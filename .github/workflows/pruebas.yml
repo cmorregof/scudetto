@@ -1,0 +1,30 @@
+# Corre las pruebas en cada push. Las que necesitan datos los bajan con
+# herramientas/bajar_datos.sh, en la versión fija de openfootball/italy (CC0 1.0).
+name: pruebas
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        shell: bash -el {0}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Entorno de entorno.yml
+        uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-file: entorno.yml
+          cache-environment: true
+
+      - name: Datos de openfootball/italy
+        run: bash herramientas/bajar_datos.sh
+
+      - name: Pruebas
+        run: |
+          export CMDSTAN="$CONDA_PREFIX/bin/cmdstan"
+          python -m pytest -q -rs pruebas
