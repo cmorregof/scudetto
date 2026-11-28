@@ -30,13 +30,21 @@ Las ofertas de empleo de clubes y proveedores leídas en 2025 y 2026 repiten tre
 
 ## Pieza 2 · El tracking
 
-**Pregunta propuesta.** Cuánto espacio genera un equipo sin balón antes de un remate, medido con control del campo.
+**Lo comprobado el 28 de noviembre de 2026.**
 
-**Por qué esa.** Conecta con la pieza 1, porque explica de dónde salen las ocasiones. Usa un método con literatura abierta, el control del campo de Spearman, y código de referencia con licencia MIT en LaurieOnTracking.
+- El Analytics Cup 2.0 de SkillCorner y PySport cerró inscripciones. Quien ya estaba inscrito entrega hasta el 18 de diciembre de 2026. Las finales son el 17 de febrero de 2027 en París y el 24 de febrero en Boston. Fuente: https://pysport.org/analytics-cup/editions/analytics-cup2
+- Carlos no está inscrito, así que esta edición queda fuera salvo que la organización acepte una inscripción tardía.
+- Los datos abiertos de SkillCorner (`SkillCorner/opendata`) tienen licencia MIT y piden dar crédito. Según la página del concurso son 20 partidos de tracking de la A-League australiana 2024/25, eventos dinámicos de 10 de ellos, agregados físicos de 175 partidos y pose corporal de dos partidos. No es la Serie A.
 
-**Datos.** SkillCorner Open Data. Según la búsqueda bibliográfica son diez partidos de la liga australiana 2024/2025. No es la Serie A. La licencia de los datos está por confirmar y hay que leerla antes de descargar.
+**Lo que el concurso enseña sobre qué se valora.**
 
-**Por decidir.** La pregunta exacta, después de leer las bases del Analytics Cup 2027 y los trabajos ganadores de 2026. Si el concurso admite participación a distancia.
+- El tema que propusieron para fútbol es el posicionamiento defensivo: forma del equipo, espacios, presión, compacidad y marcas.
+- La entrega es un video de tres minutos como máximo y código reproducible sin software propietario.
+- El trabajo ganador de 2026 fue una optimización posicional con recocido simulado, que después entró a un paquete abierto.
+
+**Pregunta propuesta, por aprobar.** Cuánto espacio le concede una defensa al rival antes de un remate, medido con control del campo. Responde al tema del concurso y conecta con la guía, porque explica de dónde salen las ocasiones.
+
+**Destino.** Portafolio, con forma de entrega de concurso: cuaderno reproducible, video de tres minutos y texto corto. Sirve para la edición siguiente y para cualquier prueba técnica de un proveedor.
 
 ## Pieza 3 · La herramienta
 
