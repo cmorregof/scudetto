@@ -1,0 +1,11 @@
+# Llaves y secretos locales
+.env
+# Datos de terceros: cada quien los baja de la fuente con herramientas/bajar_datos.sh
+datos/
+# Textos de la bibliografía: acceso abierto no implica permiso de redistribución
+bibliografia/*
+!bibliografia/MANIFIESTO.md
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
