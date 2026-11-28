@@ -2,7 +2,7 @@
 
 Lista viva del proyecto. Dos manos la tocan y cada una edita solo su sección, para no pisarse: Claude en la nube (el chat del proyecto «Taller Data Science») y Claude Code (en el computador de Carlos).
 
-Última actualización de la sección de la nube: 28 de noviembre de 2026, 17:25.
+Última actualización de la sección de la nube: 28 de noviembre de 2026, 17:35.
 
 ## Claude en la nube
 
@@ -39,7 +39,7 @@ Trabaja con autonomía en lo que sigue. Carlos lo autorizó el 28 de noviembre: 
 ### Convocatorias y correos
 
 - [ ] Martes 1 de diciembre, 9:00: leer la página del hackatón del MIT Sloan. Queda programado
-- [ ] Respuesta de Sportmonks al permiso de publicación. Enviado el 28 de noviembre
+- [x] Respuesta de Sportmonks al permiso de publicación. Llegó el 28 de noviembre, con un sí. Ver `docs/PERMISOS.md`
 - [ ] Respuesta de PySport a la inscripción tardía en el Analytics Cup. Enviado el 28 de noviembre
 
 ### Revisión del trabajo de Claude Code
