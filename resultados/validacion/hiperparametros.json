@@ -1,0 +1,12 @@
+{
+  "elo": {
+    "k": 10,
+    "ventaja": 0,
+    "regresion": 0.1
+  },
+  "dixon_coles": {
+    "xi": 0.0,
+    "penalizacion": 5.0
+  },
+  "frecuencias": {}
+}
