@@ -15,7 +15,7 @@ log-verosimilitud del resultado (mayor es mejor). La diferencia frente a cada re
 lleva un intervalo del 95 % por bootstrap sobre jornadas.
 
 Uso:
-    python -m simulador.validacion seleccion   # rejilla en 2024/25 y hiperparámetros
+    python -m simulador.validacion seleccion [modelos]   # rejilla en 2024/25 y hiperparámetros
     python -m simulador.validacion prueba      # una sola vez: 2025/26
 """
 from __future__ import annotations
@@ -33,6 +33,7 @@ import pandas as pd
 
 from simulador.datos import como_dataframe, leer_todo
 from simulador.dixon_coles import DixonColes
+from simulador.jerarquico_stan import JerarquicoStan
 from simulador.referencias import Elo, Frecuencias
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -61,11 +62,15 @@ REJILLAS: dict[str, dict[str, list]] = {
     "dixon_coles": {"xi": [0.0, 0.0005, 0.001, 0.0019, 0.003, 0.005],
                     "penalizacion": [0.1, 1.0, 5.0, 10.0, 20.0, 50.0],
                     "ventana": [730, 1095, 1460, 1825]},
+    # Paso 5. Se fijó antes de correr el jerárquico en la validación. Se ajusta con Stan
+    # (ver docs/INFORME_SIMULADOR.md para la razón).
+    "jerarquico": {"version": ["basica", "mezcla"], "ventana": [365, 730, 1095, 1460]},
 }
 CONSTRUCTORES: dict[str, Callable] = {
     "frecuencias": lambda **kw: Frecuencias(**kw),
     "elo": lambda **kw: Elo(**kw),
     "dixon_coles": lambda **kw: DixonColes(**kw),
+    "jerarquico": lambda **kw: JerarquicoStan(**kw),
 }
 REFERENCIAS = ["frecuencias", "elo"]
 
@@ -159,10 +164,13 @@ def cargar() -> pd.DataFrame:
     return como_dataframe(leer_todo(DATOS))
 
 
-def seleccionar(df: pd.DataFrame, temporada: str = VALIDACION) -> tuple[dict, pd.DataFrame]:
+def seleccionar(df: pd.DataFrame, temporada: str = VALIDACION,
+                modelos: list[str] | None = None) -> tuple[dict, pd.DataFrame]:
     """Recorre las rejillas y elige, por modelo, los hiperparámetros con menor RPS."""
     filas, elegidos = [], {}
     for nombre, rejilla in REJILLAS.items():
+        if modelos and nombre not in modelos:
+            continue
         claves = list(rejilla)
         for valores in itertools.product(*rejilla.values()):
             params = dict(zip(claves, valores))
@@ -172,10 +180,15 @@ def seleccionar(df: pd.DataFrame, temporada: str = VALIDACION) -> tuple[dict, pd
             print(filas[-1], flush=True)
         rej = pd.DataFrame([f for f in filas if f["modelo"] == nombre])
         mejor = rej.sort_values("rps").iloc[0]
-        elegidos[nombre] = {c: (float(mejor[c]) if isinstance(mejor[c], (float, np.floating)) else int(mejor[c]))
-                            for c in claves}
+        elegidos[nombre] = {c: _nativo(mejor[c]) for c in claves}
     elegidos["frecuencias"] = {}
     return elegidos, pd.DataFrame(filas)
+
+
+def _nativo(x):
+    if isinstance(x, str):
+        return x
+    return float(x) if isinstance(x, (float, np.floating)) else int(x)
 
 
 def evaluar(df: pd.DataFrame, temporada: str, hiper: dict) -> dict[str, pd.DataFrame]:
@@ -213,11 +226,16 @@ def _sin_cambios(ruta: Path) -> bool:
     return seguido and r.stdout.strip() == ""
 
 
-def main(orden: str) -> None:
+def main(orden: str, modelos: list[str] | None = None) -> None:
     df = cargar()
     if orden == "seleccion":
-        elegidos, rejilla = seleccionar(df)
+        elegidos, rejilla = seleccionar(df, modelos=modelos)
         SALIDA.mkdir(parents=True, exist_ok=True)
+        if modelos and HIPERPARAMETROS.exists():
+            # Solo se corren los modelos pedidos; los demás conservan su rejilla y su elección.
+            previa = pd.read_csv(SALIDA / "rejilla.csv")
+            rejilla = pd.concat([previa[~previa.modelo.isin(modelos)], rejilla], ignore_index=True)
+            elegidos = {**json.loads(HIPERPARAMETROS.read_text()), **elegidos}
         rejilla.to_csv(SALIDA / "rejilla.csv", index=False)
         HIPERPARAMETROS.write_text(json.dumps(elegidos, indent=2) + "\n")
         pron = evaluar(df, VALIDACION, elegidos)
@@ -237,4 +255,4 @@ def main(orden: str) -> None:
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "")
+    main(sys.argv[1] if len(sys.argv) > 1 else "", sys.argv[2:] or None)

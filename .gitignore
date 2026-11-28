@@ -9,3 +9,6 @@ __pycache__/
 .ipynb_checkpoints/
 *.pyc
 .DS_Store
+# Ejecutables que compila cmdstanpy junto a cada modelo de Stan
+simulador/stan/*
+!simulador/stan/*.stan

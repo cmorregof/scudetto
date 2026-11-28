@@ -1,0 +1,5 @@
+version,herramienta,rhat_max,ess_bulk_min,ess_tail_min,divergencias,sorteos
+basica,pymc,1.00059,41172.37226,23156.90604,0,32000
+basica,stan,1.00036,43766.40000,21212.10000,0,32000
+mezcla,pymc,1.00051,24707.59579,20458.07987,0,32000
+mezcla,stan,1.00138,11394.00000,3887.85000,0,32000

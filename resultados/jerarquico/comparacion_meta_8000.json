@@ -1,0 +1,8 @@
+{
+  "corte": "2024-08-17",
+  "ventana": 730,
+  "sorteos_por_cadena": 8000,
+  "umbral_en_sd": 0.1,
+  "compatibles": true,
+  "peor_diferencia_en_sd": 0.07153992014824842
+}
