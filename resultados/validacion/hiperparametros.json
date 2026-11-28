@@ -1,12 +1,13 @@
 {
   "elo": {
-    "k": 10,
+    "k": 4,
     "ventaja": 0,
     "regresion": 0.1
   },
   "dixon_coles": {
-    "xi": 0.0,
-    "penalizacion": 5.0
+    "xi": 0.001,
+    "penalizacion": 5.0,
+    "ventana": 1825
   },
   "frecuencias": {}
 }
