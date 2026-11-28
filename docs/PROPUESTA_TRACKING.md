@@ -11,7 +11,9 @@ Fuente: `SkillCorner/opendata` en GitHub, con licencia MIT. Piden dar crédito a
 - Agregados físicos, de carreras sin balón y de pases para toda la temporada.
 - Pose corporal de dos partidos. En el clon solo se vio una muestra.
 
-**Un límite práctico.** Los archivos de tracking pesan unos 90 MB cada uno y están en Git LFS. Desde la sesión en la nube no se pudieron bajar. Hay que bajarlos en el computador de Carlos con `git lfs pull`. Son cerca de 1,8 GB.
+**Descarga.** Los 20 archivos de tracking se bajaron al computador de Carlos el 28 de noviembre de 2026, en `datos/skillcorner_opendata/`, y se verificaron contra las huellas del repositorio de origen. Pesan 2 GB. `herramientas/bajar_tracking.sh` repite la descarga.
+
+**Calidad de las posiciones.** Una muestra de un cuadro de cada cien dio que el 56,6 % de las posiciones de jugadores están detectadas y el resto extrapoladas. Por partido va de 49,5 % a 66,9 %. Falta medirlo cerca del balón, donde debería ser mayor.
 
 ## Inventario de los eventos de los 20 partidos
 
