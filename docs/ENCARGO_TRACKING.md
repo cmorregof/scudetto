@@ -13,7 +13,7 @@ Las ofertas de empleo de clubes y proveedores de datos piden experiencia con dat
 1. `docs/PROPUESTA_TRACKING.md`: inventario de los datos, la pregunta y lo que no se podrá afirmar.
 2. `docs/DISENO.md`, sección de la pieza 2.
 3. El README de `SkillCorner/opendata` y el glosario de sus eventos dinámicos. Las marcas como `stop_possession_danger` o `reduce_possession_danger` son definiciones de SkillCorner. Hay que leerlas antes de interpretarlas.
-4. La pregunta elegida por Carlos está al final de `docs/PROPUESTA_TRACKING.md`, en la sección «Decisión». Si esa sección no existe, detente y pregúntale.
+4. La sección «Decisión», al final de `docs/PROPUESTA_TRACKING.md`. Carlos eligió tres preguntas, en orden: A, la confiabilidad del tracking de TV; B, el espacio que le quitan al poseedor; C, la presión que tapa pases. La C solo se hace si la A muestra que hay receptores detectados suficientes.
 
 ## Lo que ya está hecho
 
@@ -34,9 +34,10 @@ Un paso a la vez. Cada paso termina con pruebas que pasan, un commit y un aviso 
 1. **Lector.** `tracking/datos.py`, con pruebas. Carga un partido, une tracking y eventos por cuadro, y reporta por cuadro cuántos jugadores están detectados. Confirma la cifra de 56,6 % con todos los cuadros, y mírala por zona de la cancha y por cercanía al balón. Es probable que cerca del balón la detección sea mucho mayor. Ese número decide qué análisis son viables.
 2. **Velocidades.** Derivadas de posición con suavizado. Reporta cuántas velocidades salen físicamente imposibles y qué se hizo con ellas.
 3. **Control del campo.** `tracking/control.py`, a partir del método de Spearman y del código de LaurieOnTracking, con licencia MIT y con el crédito correspondiente. Pruebas con casos de respuesta conocida: dos jugadores quietos y simétricos, un jugador más rápido, un jugador que ya corre hacia el punto.
-4. **Unión.** Cada acción defensiva con el control del campo en su cuadro y en la zona relevante para la pregunta.
-5. **Análisis.** Intervalos por bootstrap sobre partidos, porque las acciones de un mismo partido no son independientes. Controles por zona, fase de juego y marcador. Todo se repite usando solo cuadros con los jugadores relevantes detectados.
-6. **Entrega.** Cuaderno reproducible, `docs/INFORME_TRACKING.md` de menos de 1.000 palabras con dos figuras como máximo, y el guion de un video de tres minutos. El video lo graba Carlos.
+4. **Pregunta A.** El mapa de confiabilidad. Termina con una lista escrita de qué situaciones son analizables. Para y avisa.
+5. **Pregunta B.** Une cada acción defensiva con el control del campo en su cuadro. Intervalos por bootstrap sobre partidos, porque las acciones de un mismo partido no son independientes. Controles por zona, fase de juego y marcador. Todo se repite usando solo cuadros con los jugadores relevantes detectados.
+6. **Pregunta C.** Solo si la A lo permite. Si no, escribe por qué no es respondible con estos datos.
+7. **Entrega.** Un cuaderno reproducible por pregunta, `docs/INFORME_TRACKING.md` con tres partes, cada una de menos de 1.000 palabras y con dos figuras como máximo, y el guion de un video de tres minutos sobre la B. El video lo graba Carlos.
 
 ## Reglas
 
@@ -54,7 +55,9 @@ Un paso a la vez. Cada paso termina con pruebas que pasan, un commit y un aviso 
 
 ## Para y avisa cuando
 
-- Termines el paso 1. La fracción de posiciones detectadas cerca del balón decide si la pregunta es viable.
+- Termines el paso 1. La fracción de posiciones detectadas cerca del balón decide qué es viable.
+- Termines la pregunta A, antes de empezar la B.
+- Vayas a decidir si la C se hace.
 - El control del campo no pase las pruebas de casos conocidos.
 - El resultado dependa sobre todo de posiciones extrapoladas.
 - Vayas a escribir el informe.

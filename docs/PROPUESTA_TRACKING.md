@@ -74,3 +74,31 @@ Responde al tema que el Analytics Cup propuso para fútbol, el posicionamiento d
 
 1. Si la pregunta propuesta va, o prefieres otra.
 2. Si el paso 1 lo hace Claude Code en tu computador cuando termine el simulador.
+
+## Decisión
+
+28 de noviembre de 2026. Carlos, al ver cinco opciones de pregunta: «Podemos hacer 1, 5 y 2».
+
+Se hacen tres preguntas, en este orden. Cada una es una entrega que se sostiene sola.
+
+### A · Qué tan confiable es el tracking de TV para analizar la defensa (opción 5)
+
+Va primero porque decide cuánto se les puede creer a las otras dos.
+
+- Qué fracción de las posiciones está detectada, por zona de la cancha, por distancia al balón, por rol del jugador y por fase de juego.
+- Cuánto cambian las medidas defensivas habituales al quitar las posiciones extrapoladas: distancia al poseedor, altura de la última línea, compacidad.
+- Qué análisis resisten y cuáles no. El resultado es un mapa de dónde se puede confiar en el dato.
+
+### B · El espacio que le quitan al poseedor (opción 1)
+
+Cuánto control del campo pierde el poseedor en su zona de avance cuando lo presionan, y si eso se asocia con que la posesión pierda peligro. La unidad es la acción defensiva, con unas 17.000 observaciones. Se restringe a las situaciones que la pregunta A marque como confiables.
+
+### C · La presión que tapa pases (opción 2)
+
+Cuántas opciones de pase le cierra una presión al poseedor, comparando las opciones disponibles antes y después. Mide la defensa que no toca el balón.
+
+Es la más frágil de las tres, porque los receptores potenciales suelen estar lejos del balón. **Solo se hace si la pregunta A muestra que hay suficientes receptores detectados.** Si no los hay, se reporta que la pregunta no es respondible con estos datos y se explica por qué. Ese resultado también es una entrega.
+
+### Lo que comparten
+
+El lector, las velocidades y el control del campo se construyen una vez y sirven a las tres. La entrega final es un solo informe con tres partes, y el video de tres minutos cuenta la B, que es la que mejor se ve.
