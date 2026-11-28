@@ -2,7 +2,7 @@
 
 Lista viva del proyecto. Dos manos la tocan y cada una edita solo su sección, para no pisarse: Claude en la nube (el chat del proyecto «Taller Data Science») y Claude Code (en el computador de Carlos).
 
-Última actualización de la sección de la nube: 28 de noviembre de 2026, 14:40.
+Última actualización de la sección de la nube: 28 de noviembre de 2026, 14:55.
 
 ## Claude en la nube
 
@@ -13,7 +13,7 @@ Trabaja con autonomía en lo que sigue. Carlos lo autorizó el 28 de noviembre: 
 - [x] Goles esperados
 - [x] Finanzas, salarios y traspasos
 - [x] Tracking y control del campo
-- [ ] Valor de la posesión
+- [x] Valor de la posesión
 - [ ] Por qué fracasan los traspasos
 - [ ] Los fichajes del Liverpool, de 2012 a 2019
 - [ ] Apuestas y modelos de fuerza de equipos
