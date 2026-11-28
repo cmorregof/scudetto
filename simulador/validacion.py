@@ -44,10 +44,23 @@ VALIDACION, TEST = "2024-25", "2025-26"
 SEMILLA = 20261128
 N_BOOTSTRAP = 2000
 
-# Rejillas de hiperparámetros. Se fijaron antes de mirar ningún resultado de validación.
+# Rejillas de hiperparámetros.
+#
+# La primera rejilla (commit 9da728b) se fijó antes de mirar la validación:
+#   elo:          k en [10, 15, 20, 25, 30], ventaja en [0, 50, 100], regresion en [0.1, 0.25, 0.5]
+#   dixon_coles:  xi en [0, 0.001, 0.0019, 0.003, 0.005], penalizacion en [0.1, 1, 5], ventana 1095
+# En esa rejilla los dos modelos quedaron en el borde: el Elo en el menor k y la menor
+# regresión, y Dixon y Coles en ξ = 0 y en la mayor penalización. El 28-nov-2026 Carlos
+# decidió ampliarla una sola vez, en los bordes y para los dos modelos. Como ξ no puede
+# bajar de 0, para Dixon y Coles se amplía también la ventana, que es la otra forma de dar
+# más peso a la historia. Esta ampliación se hizo después de ver la validación de 2024/25,
+# y así queda dicho en el informe. No se vuelve a ampliar.
 REJILLAS: dict[str, dict[str, list]] = {
-    "elo": {"k": [10, 15, 20, 25, 30], "ventaja": [0, 50, 100], "regresion": [0.1, 0.25, 0.5]},
-    "dixon_coles": {"xi": [0.0, 0.001, 0.0019, 0.003, 0.005], "penalizacion": [0.1, 1.0, 5.0]},
+    "elo": {"k": [4, 6, 8, 10, 15, 20, 25, 30], "ventaja": [0, 50, 100],
+            "regresion": [0.0, 0.05, 0.1, 0.25, 0.5]},
+    "dixon_coles": {"xi": [0.0, 0.0005, 0.001, 0.0019, 0.003, 0.005],
+                    "penalizacion": [0.1, 1.0, 5.0, 10.0, 20.0, 50.0],
+                    "ventana": [730, 1095, 1460, 1825]},
 }
 CONSTRUCTORES: dict[str, Callable] = {
     "frecuencias": lambda **kw: Frecuencias(**kw),
