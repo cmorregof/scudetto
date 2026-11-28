@@ -9,5 +9,3 @@ __pycache__/
 .ipynb_checkpoints/
 *.pyc
 .DS_Store
-# Tablas oficiales leídas de legaseriea.it: fuera del repositorio hasta que Carlos decida (docs/REGLAS.md)
-pruebas/referencia/tablas_finales_legaseriea.csv

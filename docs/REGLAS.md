@@ -49,21 +49,22 @@ Las sanciones no vienen en openfootball. Están en `simulador/reglas/sanciones.c
 
 Tres sanciones se impusieron y se anularon antes del final, así que no cuentan: Parma −5 en 2018/19, anulada el 9 de agosto de 2018; Napoli −1 en 2020/21, anulada por el Colegio de Garantía del CONI el 22 de diciembre de 2020; Salernitana −1 en 2021/22, anulada en apelación el 23 de febrero de 2022. Los dos partidos de esos casos se jugaron después, y openfootball trae el resultado jugado.
 
-Las demás temporadas no tienen sanciones en la tabla final. Se comprobó de dos maneras. Las notas de la tabla final en Wikipedia no registran ninguna. Además, en la tabla oficial de la Lega Serie A, los puntos de cada club son tres por victoria más uno por empate, salvo en los tres casos de arriba.
+Las demás temporadas no tienen sanciones en la tabla final. Las tablas finales de Wikipedia solo registran ajustes de puntos en los tres casos de arriba, y `pruebas/test_tabla.py` comprueba que `sanciones.csv` coincide con esos ajustes.
 
 Hasta el 28 de noviembre de 2026 no se encontró ninguna sanción aplicada a un club de Serie A en 2026/27. **Por confirmar** si llega alguna durante la temporada. El simulador la tendría que agregar a `sanciones.csv`.
 
 ## Comprobación contra la tabla oficial
 
-`pruebas/test_tabla.py` arma la tabla final de las trece temporadas con los partidos de openfootball, las sanciones y el spareggio de 2022/23. Después la compara con la tabla oficial publicada en [legaseriea.it](https://www.legaseriea.it/serie-a/classifica), leída el 28 de noviembre de 2026. Ese archivo de referencia está solo en la copia local, por la razón que explica la última sección. Las trece coinciden en el orden de los veinte equipos y en puntos, partidos, victorias, empates, derrotas y goles a favor y en contra.
+`pruebas/test_tabla.py` arma la tabla final de las trece temporadas con los partidos de openfootball, las sanciones y el spareggio de 2022/23. Después la compara con la tabla final de Wikipedia en inglés. `herramientas/bajar_tablas_wikipedia.py` baja esas tablas en revisiones fijas y las guarda en `pruebas/referencia/tablas_finales_wikipedia.csv`, con el enlace a cada revisión. Las trece coinciden en el orden de los veinte equipos y en puntos, partidos, victorias, empates, derrotas y goles a favor y en contra.
 
 La comparación prueba los casos que exigen las reglas. Por ejemplo, en 2018/19 Genoa y Empoli terminaron con 38 puntos y el duelo directo salvó al Genoa. En 2022/23 Spezia y Verona terminaron con 31 y el spareggio salvó al Verona, aunque la classifica avulsa ponía primero al Spezia. Las sanciones de Parma, Chievo y Juventus también quedan probadas.
 
 ## Condiciones de uso de las fuentes consultadas
 
-Las reglas se leyeron en documentos públicos de la FIGC y de la Lega Serie A. Ningún archivo de esos sitios quedó en el repositorio.
+Las reglas se leyeron en documentos públicos de la FIGC, la Lega Serie A y la UEFA. Ningún archivo de esos sitios quedó en el repositorio. Se citan y se resumen, sin reproducirlos.
 
-- **FIGC** ([condiciones de uso](https://www.figc.it/it/condizioni-di-utilizzo-del-servizio)). Permite reproducir contenidos solo para uso personal. Cualquier otro uso requiere autorización escrita. Pide también acceder solo con el navegador. Los comunicados se consultaron con un lector automático y no se reproducen aquí, solo se citan y se resumen.
-- **Lega Serie A** ([términos de uso](https://www.legaseriea.it/terms-and-conditions), actualizados el 1 de diciembre de 2025). Permite el uso personal y no comercial. Prohíbe extraer o usar contenidos sin consentimiento escrito, y prohíbe los robots y la minería de datos.
+- **FIGC** ([condiciones de uso](https://www.figc.it/it/condizioni-di-utilizzo-del-servizio)). Permite reproducir contenidos solo para uso personal. Cualquier otro uso requiere autorización escrita. Pide también acceder solo con el navegador.
+- **Lega Serie A** ([términos de uso](https://www.legaseriea.it/terms-and-conditions), actualizados el 1 de diciembre de 2025). Permite el uso personal y no comercial. Prohíbe extraer o usar contenidos sin consentimiento escrito, y prohíbe los robots y la minería de datos. Por eso ninguna tabla de ese sitio se guarda en el proyecto.
+- **Wikipedia** ([términos de uso de Wikimedia](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use)). El texto tiene licencia CC BY-SA 4.0, que permite reutilizarlo con atribución y bajo la misma licencia. El acceso automático se permite si no carga los servidores y respeta la política de User-Agent. El script baja trece páginas por la API, una tras otra y con pausas, y respeta las esperas que pide el servidor. El archivo de referencia lleva la licencia, la atribución y el enlace a la revisión de cada tabla.
 
-**Pendiente de decisión de Carlos.** Las tablas finales oficiales que sirven de referencia a las pruebas se leyeron de legaseriea.it con un script en el navegador antes de leer estos términos. El archivo `pruebas/referencia/tablas_finales_legaseriea.csv` existe en la copia local y no se subió al repositorio. Sin él, la prueba contra la tabla oficial se salta.
+El 28 de noviembre de 2026 se compararon las tablas de Wikipedia con las de legaseriea.it, leídas en el navegador. Coincidieron en las 260 filas. Esa copia de legaseriea.it se borró después.

@@ -1,8 +1,8 @@
 """Pruebas de la tabla. Las de datos reales necesitan herramientas/bajar_datos.sh.
 
-La referencia es la tabla final publicada por la Lega Serie A para cada temporada,
-leída el 28-nov-2026. El archivo no está en el repositorio mientras Carlos decide si
-puede estarlo (docs/REGLAS.md); sin él, esas pruebas se saltan.
+La referencia es la tabla final de cada temporada en Wikipedia en inglés (CC BY-SA 4.0),
+bajada con herramientas/bajar_tablas_wikipedia.py en revisiones fijas y guardada en
+pruebas/referencia/tablas_finales_wikipedia.csv.
 """
 from datetime import date
 from pathlib import Path
@@ -19,22 +19,19 @@ AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent / "datos" / "openfootball_italy"
 COMPLETAS = [f"{a}-{str(a + 1)[2:]}" for a in range(2013, 2026)]
 
-# Nombre corto de legaseriea.it -> nombre canónico de simulador.datos
-OFICIAL = {
-    "ATALANTA": "Atalanta BC", "BENEVENTO": "Benevento Calcio", "BOLOGNA": "Bologna FC 1909",
-    "BRESCIA": "Brescia Calcio", "CAGLIARI": "Cagliari Calcio", "CARPI": "Carpi FC",
-    "CATANIA": "Calcio Catania", "CESENA": "AC Cesena", "CHIEVOVERONA": "Chievo Verona",
-    "COMO": "Como 1907", "CREMONESE": "US Cremonese", "CROTONE": "FC Crotone",
-    "EMPOLI": "Empoli FC", "FIORENTINA": "ACF Fiorentina", "FROSINONE": "Frosinone Calcio",
-    "GENOA": "Genoa CFC", "INTER": "FC Internazionale Milano", "JUVENTUS": "Juventus FC",
-    "LAZIO": "SS Lazio", "LECCE": "US Lecce", "LIVORNO": "AS Livorno", "MILAN": "AC Milan",
-    "MONZA": "AC Monza", "NAPOLI": "SSC Napoli", "PALERMO": "US Palermo",
-    "PARMA": "Parma Calcio 1913", "PESCARA": "Delfino Pescara", "PISA": "Pisa",
-    "ROMA": "AS Roma", "SALERNITANA": "US Salernitana 1919", "SAMPDORIA": "UC Sampdoria",
-    "SASSUOLO": "US Sassuolo Calcio", "SPAL": "SPAL 2013 Ferrara", "SPEZIA": "Spezia Calcio",
-    "TORINO": "Torino FC", "UDINESE": "Udinese Calcio", "VENEZIA": "Venezia FC",
-    "VERONA": "Hellas Verona FC",
+# Enlace de Wikipedia -> nombre canónico de simulador.datos. Lo que no está aquí se
+# compara después de quitar los puntos de las siglas (A.C. Milan -> AC Milan).
+WIKIPEDIA = {
+    "A.C. ChievoVerona": "Chievo Verona", "Carpi F.C. 1909": "Carpi FC",
+    "Delfino Pescara 1936": "Delfino Pescara", "Inter Milan": "FC Internazionale Milano",
+    "Palermo F.C.": "US Palermo", "U.S. Città di Palermo": "US Palermo",
+    "Parma F.C.": "Parma Calcio 1913", "Pisa SC": "Pisa", "S.P.A.L.": "SPAL 2013 Ferrara",
+    "SPAL": "SPAL 2013 Ferrara", "U.S. Livorno 1915": "AS Livorno",
 }
+
+
+def _canonico_wikipedia(club: str) -> str:
+    return WIKIPEDIA.get(club, club.replace(".", ""))
 
 
 # ------------------------------------------------------------------ casos pequeños sin datos
@@ -104,12 +101,8 @@ def todo():
 
 @pytest.fixture(scope="module")
 def oficial():
-    archivo = AQUI / "referencia" / "tablas_finales_legaseriea.csv"
-    if not archivo.exists():
-        pytest.skip("falta la tabla oficial de referencia (ver docs/REGLAS.md)")
-    df = pd.read_csv(archivo, comment="#")
-    df["equipo"] = df.club.map(OFICIAL)
-    assert df.equipo.notna().all(), df[df.equipo.isna()].club.unique()
+    df = pd.read_csv(AQUI / "referencia" / "tablas_finales_wikipedia.csv", comment="#")
+    df["equipo"] = df.club.map(_canonico_wikipedia)
     return df
 
 
@@ -118,6 +111,13 @@ def test_sanciones_registradas():
     assert sanciones_de("2018-19") == {"Chievo Verona": 3}
     assert sanciones_de("2022-23") == {"Juventus FC": 10}
     assert sanciones_de("2025-26") == {}
+
+
+def test_sanciones_iguales_a_las_de_la_referencia(oficial):
+    ajustes = oficial[oficial.ajuste != 0]
+    for temporada in COMPLETAS:
+        esperado = {r.equipo: -r.ajuste for r in ajustes[ajustes.temporada == temporada].itertuples()}
+        assert sanciones_de(temporada) == esperado, temporada
 
 
 @pytest.mark.parametrize("temporada", COMPLETAS)
