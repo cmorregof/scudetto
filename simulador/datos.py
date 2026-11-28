@@ -134,3 +134,26 @@ if __name__ == "__main__":
         r = resumen(partidos)
         print(f"{temporada:10} {r['partidos']:>8} {r['jugados']:>8} {r['equipos']:>8} "
               f"{r['pares_distintos']:>6} {r['goles']:>6}")
+
+
+def como_dataframe(todo: dict[str, list[Partido]]):
+    """Todos los partidos en una tabla de pandas, ordenada por fecha.
+
+    Columnas: temporada, jornada, fecha, local, visitante, gl, gv, despacho, jugado y
+    resultado (0 gana el local, 1 empate, 2 gana el visitante; vacío si no se jugó).
+    """
+    import pandas as pd
+
+    filas = [{"temporada": p.temporada, "jornada": p.jornada, "fecha": pd.Timestamp(p.fecha),
+              "local": p.local, "visitante": p.visitante, "gl": p.goles_local,
+              "gv": p.goles_visitante, "despacho": p.despacho, "jugado": p.jugado}
+             for partidos in todo.values() for p in partidos]
+    df = pd.DataFrame(filas).sort_values(["fecha", "temporada", "jornada", "local"],
+                                         kind="stable").reset_index(drop=True)
+    df["gl"] = df["gl"].astype("Int64")
+    df["gv"] = df["gv"].astype("Int64")
+    df["resultado"] = pd.Series(pd.NA, index=df.index, dtype="Int64")
+    j = df["jugado"]
+    df.loc[j, "resultado"] = ((df.loc[j, "gl"] < df.loc[j, "gv"]).astype(int) * 2
+                              + (df.loc[j, "gl"] == df.loc[j, "gv"]).astype(int))
+    return df
