@@ -2,7 +2,7 @@
 
 Todos los modelos del simulador comparten la misma forma:
 
-    modelo.ajustar(historia)            # partidos jugados antes del corte
+    modelo.ajustar(historia, corte)     # partidos jugados antes de la fecha de corte
     modelo.probabilidades(partidos)     # matriz n × 3: gana local, empate, gana visitante
 
 `historia` y `partidos` son tablas de `simulador.datos.como_dataframe`. Los partidos de
@@ -35,7 +35,7 @@ class Frecuencias:
     nombre: str = "frecuencias"
     p: np.ndarray = field(default_factory=lambda: np.full(3, 1 / 3))
 
-    def ajustar(self, historia: pd.DataFrame) -> "Frecuencias":
+    def ajustar(self, historia: pd.DataFrame, corte=None) -> "Frecuencias":
         r = _para_ajustar(historia)["resultado"].astype(int).to_numpy()
         self.p = np.bincount(r, minlength=3) / len(r)
         return self
@@ -103,7 +103,7 @@ class Elo:
     def _x(self, local: str, visitante: str) -> float:
         return (self.rating[local] + self.ventaja - self.rating[visitante]) / 400
 
-    def ajustar(self, historia: pd.DataFrame) -> "Elo":
+    def ajustar(self, historia: pd.DataFrame, corte=None) -> "Elo":
         self.rating, self._ultima, self._temporada, self._anterior = {}, {}, None, None
         datos = _para_ajustar(historia)
         xs, ys, primera = [], [], datos["temporada"].iloc[0]
