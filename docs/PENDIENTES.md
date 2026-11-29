@@ -59,16 +59,16 @@ Sigue `docs/ENCARGO_CLAUDE_CODE.md` y después `docs/ENCARGO_TRACKING.md`. Marca
 - [x] Paso 3 · Dixon y Coles
 - [x] Paso 4 · Validación hacia adelante
 - [x] Paso 5 · Modelo bayesiano jerárquico, con PyMC y con Stan
-- [ ] Paso 6 · Simulación y pronóstico registrado de 2026/27
-- [ ] Paso 7 · Aplicación
-- [ ] Paso 8 · Cuaderno e informe
+- [x] Paso 6 · Simulación y pronóstico registrado de 2026/27
+- [ ] Paso 7 · Aplicación. Desplegada y con tres páginas. Falta que Carlos vea las vistas y apruebe el texto
+- [ ] Paso 8 · Cuaderno e informe. El informe está en `docs/INFORME_SIMULADOR.md`. Falta el cuaderno
 
 ### Tracking
 
-- [ ] Paso 1 · Lector y fracción de posiciones detectadas
-- [ ] Paso 2 · Velocidades
-- [ ] Paso 3 · Control del campo
-- [ ] Pregunta A · Confiabilidad del tracking de TV
+- [x] Paso 1 · Lector y fracción de posiciones detectadas
+- [x] Paso 2 · Velocidades
+- [x] Paso 3 · Control del campo
+- [x] Pregunta A · Confiabilidad del tracking de TV. Ver `docs/TRACKING_A_CONFIABILIDAD.md`
 - [ ] Pregunta B · El espacio que le quitan al poseedor
 - [ ] Pregunta C · La presión que tapa pases, si la A lo permite
 - [ ] Entrega
@@ -78,21 +78,34 @@ Sigue `docs/ENCARGO_CLAUDE_CODE.md` y después `docs/ENCARGO_TRACKING.md`. Marca
 Carlos dio el visto bueno para medir 2025/26 y viajó. Una sesión coordinadora reparte el trabajo en tres carriles, cada uno en su rama y su worktree, y fusiona a `main` solo lo que pasa todas las pruebas.
 
 - [x] Paso 0. `app/Inicio.py` y `requirements.txt` en `main`, commit `5b4299c`. La aplicación lee `resultados/validacion/metricas.csv` y se probó en local.
-- [ ] Carril 1, simulador (`carril-1-simulador`). Medición de 2025/26, pronóstico de 2026/27 y comprobación retrospectiva
-- [ ] Carril 2, vitrina (`carril-2-vitrina`). Aplicación en inglés con tres páginas y README en inglés
-- [ ] Carril 3, tracking (`carril-3-tracking`). Lector, velocidades, control del campo y pregunta A
+- [x] Carril 1, simulador. En `main` con la fusión `94cfdd9`. Trae la tabla final real de 2025/26, la evolución por jornada de 2025/26 y 2026/27, la comprobación retrospectiva desde la jornada 13 de once temporadas y el pronóstico registrado de 2026/27. El preregistro es `6562028` y el corte es el 20 de septiembre de 2026, con 50 partidos. El informe está en `docs/INFORME_SIMULADOR.md`.
+- [x] Carril 2, vitrina. README en inglés con figura (`e6cff52`) y tres páginas: comparación de modelos, carrera por el título y pronóstico de 2026/27 (`c7a75fa`). Quedan ajustes menores con los datos reales, en curso.
+- [x] Carril 4, diseño, abierto a pedido de Carlos. Sistema visual, portada y estilo de las tres páginas (`3c81737` y `884a13c`).
+- [x] Carril 3, tracking, hasta la pregunta A. En `main` con la fusión `543257c`. La pregunta A terminó bien y la B está en curso, restringida a lo local.
+
+**Lo que falta.**
+
+- Que Carlos lea `docs/INFORME_SIMULADOR.md` y los textos de la aplicación.
+- El cuaderno del capítulo 1.
+- La pregunta B del tracking. La C se decide después de la B.
+- `resultados/prueba/meta.json` no trae `commit_del_codigo`. El código que corrió la prueba es `cd160ff`, y el archivo no se tocó.
+
+**Lo que necesita a Carlos.**
+
+- Leer el resultado de la prueba antes de citarlo. En 2025/26 el jerárquico queda empatado con los demás según sus intervalos, pero en la comparación pareada Dixon y Coles le gana por poco: +0,0029 de RPS, con intervalo de 0,00001 a 0,0056. El README y la aplicación lo dicen así.
+- Conseguir el glosario de eventos dinámicos de SkillCorner si la lectura pública de GitHub no alcanza. Sin él, varias marcas quedan por confirmar.
 
 **Decisiones tomadas sin Carlos.**
 
 1. El jerárquico se ajusta con Stan en la medición y en la simulación. Así entró a la validación de 2024/25, y PyMC ya dio posteriores compatibles con un umbral de 0,1 desviaciones estándar (`resultados/jerarquico/comparacion_meta_8000.json`). PyMC no se vuelve a correr.
 2. El jerárquico es el modelo principal porque Carlos lo pidió. En la validación de 2024/25 no le gana a los demás: su RPS es 0,1901 y el intervalo de cada modelo abarca a los otros. Eso se reporta tal cual.
 3. La prueba de 2025/26 ya está medida y no se repite. La midió una sola vez la sesión «Encargo Claude Code», con el sí de Carlos en su chat, a las 07:36 y antes de que llegara esta coordinación. Los resultados están en `resultados/prueba/` (commit `5d444de`), y su `meta.json` registra el commit previo `cd160ff`, cuyo único cambio sobre `6b90c61` son notas de este archivo. Por eso el preregistro previsto aquí no se hizo para la prueba. El carril 1 solo saca de 2025/26 la tabla final real y la evolución por jornada, que es una simulación nueva hecha después de la medición y así se declara. El pronóstico de 2026/27 sí lleva su commit de preregistro antes de correrse.
-4. La evolución de las probabilidades por jornada de 2025/26 sale de los mismos ajustes del pronóstico hacia adelante, así que la prueba es una sola corrida.
+4. La evolución de las probabilidades por jornada de 2025/26 se calculó con ajustes nuevos del jerárquico, uno por corte, después de medir la prueba. No cambia ninguna métrica de la prueba, y el commit `3f6d17b` y la aplicación lo dicen.
 5. Contrato nuevo en `resultados/`, además del de `docs/ENCARGO_CLAUDE_CODE.md`: `evolucion.csv` (probabilidades por jornada y equipo), `prueba/posicion_final.csv`, y una columna `evento` en `calibracion.csv`.
-6. La aplicación vive en `app/Inicio.py` con páginas en `app/pages/`, y `requirements.txt` va en la raíz. Así lo pidió Carlos hoy, aunque el encargo decía `app/app.py` y `app/requirements.txt`.
+6. La aplicación vive en `app/Inicio.py`, y `requirements.txt` va en la raíz. Así lo pidió Carlos hoy, aunque el encargo decía `app/app.py` y `app/requirements.txt`. Las páginas están en `app/paginas/` y no en `app/pages/`, porque esa carpeta hacía que Streamlit mostrara «Page not found» al abrir un enlace directo.
 7. Corridas pesadas. Un candado de directorio en la carpeta temporal de la sesión deja correr una sola a la vez entre Stan y tracking. El simulador tiene prioridad y el tracking suelta el candado cada 20 minutos como mucho.
 8. Datos. La copia de `openfootball/italy` en el commit `48954d1` estaba solo en otro worktree. Se copió a `datos/` del clon principal, que pesa 2,8 MB, y los worktrees la enlazan. No se descargó nada.
-9. Las pruebas de Stan se saltan si Python corre sin activar el entorno, porque cmdstanpy no encuentra CmdStan. Con `conda run -n scudetto python -m pytest -q pruebas` pasan las 60.
+9. Las pruebas de Stan se saltan si Python corre sin activar el entorno, porque cmdstanpy no encuentra CmdStan. Con `conda run -n scudetto python -m pytest -q pruebas` pasan todas. En `main`, después de los tres carriles, son 132 con los datos enlazados.
 
 ## De Carlos
 
