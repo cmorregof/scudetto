@@ -15,7 +15,7 @@ from streamlit.testing.v1 import AppTest
 
 RAIZ = Path(__file__).resolve().parent.parent
 APP = RAIZ / "app"
-PAGINAS = ["pages/comparacion_modelos.py"]
+PAGINAS = ["paginas/comparacion_modelos.py", "paginas/carrera.py", "paginas/pronostico.py"]
 MODELOS = ["elo", "dixon_coles", "jerarquico", "elo_margen", "frecuencias", "dixon_coles_local",
            "promedio"]
 REFERENCIAS = ["frecuencias", "elo", "dixon_coles"]
@@ -61,25 +61,37 @@ def resultados_sinteticos(raiz: Path) -> None:
     res = raiz / "resultados"
     _evaluacion(res / "validacion", "2024-25", rng, {"commit_del_codigo": "a" * 40})
     _evaluacion(res / "prueba", "2025-26", rng, {"commit_previo": "b" * 40, "commit_del_codigo": "c" * 40})
-    fuerza = np.sort(rng.dirichlet(np.ones(20)))[::-1]
     pd.DataFrame({"equipo": EQUIPOS, "puesto": range(1, 21),
                   "puntos": np.sort(rng.integers(20, 90, 20))[::-1]}).to_csv(
         res / "prueba" / "posicion_final.csv", index=False)
+
+    def simular(fuerza: np.ndarray, ruido: float) -> np.ndarray:
+        """Matriz equipo × puesto con la frecuencia de cada puesto en 2000 temporadas falsas."""
+        orden = np.argsort(-(fuerza + rng.normal(0, ruido, (2000, 20))), axis=1)
+        puestos = np.empty_like(orden)
+        np.put_along_axis(puestos, orden, np.arange(20), axis=1)
+        return np.stack([(puestos == k).mean(axis=0) for k in range(20)], axis=1)
+
     evol = []
     for t, jornadas in [("2025-26", range(0, 39)), ("2026-27", range(0, 6))]:
+        fuerza = np.linspace(2, -2, 20)
         for j in jornadas:
-            for e, f in zip(EQUIPOS, fuerza):
-                evol.append({"temporada": t, "jornada": j, "fecha_de_corte": f"2025-09-{1 + j % 28:02d}",
-                             "equipo": e, "p_titulo": f, "p_champions": min(1, 4 * f),
-                             "p_descenso": max(0, 0.15 - f), "modelo": "jerarquico"})
+            fuerza = fuerza + rng.normal(0, 0.15, 20)
+            m = simular(fuerza, 1.5 * (1 - j / 40))
+            for i, e in enumerate(EQUIPOS):
+                evol.append({"temporada": t, "jornada": j,
+                             "fecha_de_corte": str(pd.Timestamp("2025-08-20") + pd.Timedelta(weeks=j)),
+                             "equipo": e, "p_titulo": m[i, 0], "p_champions": m[i, :4].sum(),
+                             "p_descenso": m[i, 17:].sum(), "modelo": "jerarquico"})
     pd.DataFrame(evol).to_csv(res / "evolucion.csv", index=False)
-    pts = np.sort(rng.integers(20, 90, 20))[::-1]
-    pd.DataFrame({"equipo": EQUIPOS, "p_titulo": fuerza, "p_champions": np.minimum(1, 4 * fuerza),
-                  "p_descenso": np.maximum(0, 0.15 - fuerza), "puntos_p05": pts - 10, "puntos_p50": pts,
-                  "puntos_p95": pts + 10, "puntos_actuales": pts // 8, "partidos_jugados": 5}).to_csv(
-        res / "probabilidades.csv", index=False)
-    pd.DataFrame([{"equipo": e, "puesto": k, "probabilidad": 1 / 20} for e in EQUIPOS
-                  for k in range(1, 21)]).to_csv(res / "puestos.csv", index=False)
+    m = simular(np.linspace(2, -2, 20), 1.5)
+    pts = np.linspace(80, 30, 20).round()
+    pd.DataFrame({"equipo": EQUIPOS, "p_titulo": m[:, 0], "p_champions": m[:, :4].sum(axis=1),
+                  "p_descenso": m[:, 17:].sum(axis=1), "puntos_p05": pts - 12, "puntos_p50": pts,
+                  "puntos_p95": pts + 12, "puntos_actuales": (pts // 8).astype(int),
+                  "partidos_jugados": 5}).to_csv(res / "probabilidades.csv", index=False)
+    pd.DataFrame([{"equipo": e, "puesto": k + 1, "probabilidad": m[i, k]} for i, e in enumerate(EQUIPOS)
+                  for k in range(20)]).to_csv(res / "puestos.csv", index=False)
     pd.concat([pd.DataFrame({"probabilidad_pronosticada": np.linspace(0.05, 0.95, 10),
                              "frecuencia_observada": np.linspace(0.05, 0.95, 10), "n": 30, "evento": ev})
                for ev in ["titulo", "champions", "descenso"]]).to_csv(res / "calibracion.csv", index=False)
@@ -141,21 +153,21 @@ def test_paginas_sin_prueba_ni_simulacion(app_solo_validacion, pagina):
 
 
 def test_comparacion_lee_los_sinteticos_y_no_los_reales(app_sintetica):
-    at = correr(app_sintetica, "pages/comparacion_modelos.py")
+    at = correr(app_sintetica, "paginas/comparacion_modelos.py")
     assert [t.label for t in at.tabs] == ["Test season 2025/26 (main result)",
                                           "Validation season 2024/25 (secondary result)"]
     assert "bbbbbbb" in textos(at)
 
 
 def test_comparacion_sin_prueba_avisa_que_esta_pendiente(app_solo_validacion):
-    at = correr(app_solo_validacion, "pages/comparacion_modelos.py")
+    at = correr(app_solo_validacion, "paginas/comparacion_modelos.py")
     assert [t.label for t in at.tabs] == ["Validation season 2024/25 (current result)"]
     assert any("pending" in m.value for m in at.info)
 
 
 def test_veredicto_sale_de_los_intervalos():
     """Con los resultados reales, la frase sobre el modelo principal sigue a los intervalos."""
-    at = correr(APP / "Inicio.py", "pages/comparacion_modelos.py")
+    at = correr(APP / "Inicio.py", "paginas/comparacion_modelos.py")
     texto = textos(at)
     metricas = pd.read_csv(RAIZ / "resultados" / "validacion" / "metricas.csv").set_index("modelo")
     j = metricas.loc["jerarquico"]
@@ -163,3 +175,57 @@ def test_veredicto_sale_de_los_intervalos():
     assert f"RPS {j.rps:.4f}" in texto
     if len(solapan) > 1:
         assert "so on this measure they are tied" in texto
+
+
+def test_no_hay_carpeta_pages():
+    """Con app/pages/ junto a st.navigation, la primera sesión de cada servidor corre el modo
+    antiguo de páginas, no reconoce la dirección /model-comparison y muestra «Page not found».
+    Por eso las páginas viven en app/paginas/."""
+    assert not (APP / "pages").exists()
+
+
+@pytest.mark.parametrize("pagina", ["paginas/carrera.py", "paginas/pronostico.py"])
+def test_paginas_de_simulacion_avisan_que_estan_pendientes(app_solo_validacion, pagina):
+    at = correr(app_solo_validacion, pagina)
+    assert any("pending" in m.value for m in at.info)
+
+
+def test_carrera_con_el_contrato_completo(app_sintetica):
+    at = correr(app_sintetica, "paginas/carrera.py")
+    assert not at.info
+    assert at.selectbox[0].value == "2025-26"
+    assert len(at.multiselect[0].value) == 3
+    assert "retrospective exercise" in textos(at)
+    assert any("Final position" in d.value.columns for d in at.dataframe)
+    # Cambiar de temporada y de resultado no rompe la página.
+    at.selectbox[0].select("2026-27").run()
+    at.selectbox[1].select("p_descenso").run()
+    assert not at.exception
+    assert "The lines stop after round 5" in textos(at)
+
+
+def test_carrera_sin_tabla_final(app_sintetica):
+    (app_sintetica.parent.parent / "resultados" / "prueba" / "posicion_final.csv").unlink()
+    at = correr(app_sintetica, "paginas/carrera.py")
+    assert any("posicion_final.csv" in m.value for m in at.info)
+
+
+def test_pronostico_con_el_contrato_completo(app_sintetica):
+    at = correr(app_sintetica, "paginas/pronostico.py")
+    assert not at.info
+    texto = textos(at)
+    assert "**Data cutoff** 21 September 2026" in texto
+    assert "**Matches played** 50" in texto
+    assert "Only 50 matches" in texto
+    assert "fffffff" in texto and "eeeeeee" in texto
+    assert "to be confirmed" in texto
+    assert "January transfers" in texto
+    at.selectbox[0].select("Team T").run()
+    assert not at.exception
+
+
+def test_pronostico_sin_puestos_ni_calibracion(app_sintetica):
+    for nombre in ["puestos.csv", "calibracion.csv"]:
+        (app_sintetica.parent.parent / "resultados" / nombre).unlink()
+    at = correr(app_sintetica, "paginas/pronostico.py")
+    assert sum("pending" in m.value for m in at.info) == 2

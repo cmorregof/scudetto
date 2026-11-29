@@ -1,0 +1,133 @@
+"""Title and Champions race: probabilidades por jornada, una línea por equipo.
+
+Lee resultados/evolucion.csv y, cuando existe, resultados/prueba/posicion_final.csv con la
+tabla final real de 2025/26. Si falta un archivo, la página lo dice y no se rompe.
+"""
+import altair as alt
+import pandas as pd
+import streamlit as st
+
+import comun
+
+RESULTADOS = comun.raiz_resultados(__file__)
+TEMPORADA_PRUEBA = (comun.leer_json(RESULTADOS / "prueba" / "meta.json") or {}).get("temporada")
+
+
+def grafica(df: pd.DataFrame, col: str, resaltados: list[str], titulo: str) -> alt.Chart:
+    df = df.assign(Probability=df[col], Team=df.equipo, Round=df.jornada,
+                   Cutoff=df.fecha_de_corte.astype(str))
+    x = alt.X("Round:Q", title="Rounds completed before the cutoff", axis=alt.Axis(tickMinStep=1))
+    y = alt.Y("Probability:Q", title=titulo, scale=alt.Scale(domain=[0, 1]), axis=alt.Axis(format="%"))
+    tooltip = [alt.Tooltip("Team:N"), alt.Tooltip("Round:Q"), alt.Tooltip("Cutoff:N", title="Data cutoff"),
+               alt.Tooltip("Probability:Q", format=".1%")]
+    fondo = alt.Chart(df[~df.Team.isin(resaltados)]).mark_line(
+        color=comun.GRIS, strokeWidth=1.2, opacity=0.45).encode(x=x, y=y, detail="Team:N", tooltip=tooltip)
+    capas = [fondo]
+    if resaltados:
+        color = alt.Color("Team:N", title=None, sort=resaltados,
+                          scale=alt.Scale(domain=resaltados, range=comun.RESALTADOS[:len(resaltados)]),
+                          legend=alt.Legend(orient="bottom", labelLimit=220))
+        capas.append(alt.Chart(df[df.Team.isin(resaltados)]).mark_line(strokeWidth=2.8).encode(
+            x=x, y=y, color=color, tooltip=tooltip))
+    return alt.layer(*capas).properties(height=420)
+
+
+def tabla_final(evol: pd.DataFrame, final: pd.DataFrame, col: str, jornada: int) -> pd.DataFrame:
+    en_jornada = evol[evol.jornada == jornada].set_index("equipo")[col]
+    t = final.sort_values("puesto")
+    return pd.DataFrame({
+        "Final position": t.puesto.astype(int),
+        "Team": t.equipo,
+        "Points": t.puntos.astype(int),
+        f"Probability after round {jornada}": [comun.porcentaje(en_jornada[e]) if e in en_jornada.index
+                                               else "not in the file" for e in t.equipo],
+    })
+
+
+def frase_desenlace(evol: pd.DataFrame, final: pd.DataFrame, col: str, jornada: int) -> str | None:
+    """Qué dijo el modelo en `jornada` sobre quienes cumplieron el evento."""
+    final = final.sort_values("puesto")
+    if col == "p_titulo":
+        quienes, evento = list(final.equipo[:1]), "won the title"
+    elif col == "p_champions":
+        quienes, evento = list(final.equipo[:4]), "finished in the top four"
+    else:
+        quienes, evento = list(final.equipo[-3:]), "were relegated"
+    p = evol[evol.jornada == jornada].set_index("equipo")[col]
+    partes = [f"{e} ({comun.porcentaje(p[e])})" for e in quienes if e in p.index]
+    if not partes:
+        return None
+    sujeto = "team that" if len(quienes) == 1 else "teams that"
+    return (f"After round {jornada}, the model gave the {sujeto} {evento} these probabilities: "
+            f"{', '.join(partes[:-1]) + ' and ' + partes[-1] if len(partes) > 1 else partes[0]}.")
+
+
+st.title("Title and Champions race")
+st.markdown(
+    "Each line follows one team through the season. At every cutoff the simulator refits the "
+    "model with the matches played so far and simulates the rest of the season many times. The "
+    "line shows the share of simulations in which the team wins the title, finishes in the top "
+    "four or goes down. The simulator uses four Champions League places."
+)
+
+evol = comun.leer_csv(RESULTADOS / "evolucion.csv")
+if evol is None:
+    comun.pendiente("This page needs `resultados/evolucion.csv`, with the probabilities round by round.")
+    comun.pie()
+    st.stop()
+
+temporadas = sorted(evol.temporada.unique())
+defecto = temporadas.index(TEMPORADA_PRUEBA) if TEMPORADA_PRUEBA in temporadas else len(temporadas) - 1
+c1, c2 = st.columns(2)
+temporada = c1.selectbox("Season", temporadas, index=defecto, format_func=comun.temporada)
+col = c2.selectbox("Outcome", list(comun.EVENTOS), format_func=comun.EVENTOS.get)
+modelos = sorted(evol.modelo.unique())
+modelo = modelos[0]
+if len(modelos) > 1:
+    principal = modelos.index(comun.MODELO_PRINCIPAL) if comun.MODELO_PRINCIPAL in modelos else 0
+    modelo = st.selectbox("Model", modelos, index=principal, format_func=comun.nombre)
+
+sub = evol[(evol.temporada == temporada) & (evol.modelo == modelo)].sort_values(["equipo", "jornada"])
+if not len(sub):
+    st.info("There are no rows for this season and model in `resultados/evolucion.csv`.")
+    comun.pie()
+    st.stop()
+
+es_prueba = temporada == TEMPORADA_PRUEBA
+if es_prueba:
+    st.markdown(
+        f"**{comun.temporada(temporada)} is the test season, and it is already over.** These "
+        "probabilities were computed after the season ended, as a retrospective exercise. Each "
+        "cutoff uses only the matches played before it, so the lines show what the model would "
+        "have said at the time, not forecasts that were registered then."
+    )
+else:
+    ultima = sub.jornada.max()
+    st.markdown(
+        f"**{comun.temporada(temporada)}.** The lines stop after round {ultima}, the last round "
+        f"complete in the data (cutoff {comun.fecha(sub[sub.jornada == ultima].fecha_de_corte.iloc[0])})."
+    )
+
+orden = sub.groupby("equipo")[col].mean().sort_values(ascending=False)
+resaltados = st.multiselect("Highlight up to three teams", list(orden.index), default=list(orden.index[:3]),
+                            max_selections=3, key=f"resaltar_{temporada}_{col}")
+st.altair_chart(grafica(sub, col, resaltados, comun.EVENTOS[col]), width="stretch")
+st.caption(f"Model: {comun.nombre(modelo)}. Gray lines are the other teams. "
+           "Hover over a line to read the team, the round and the probability.")
+
+if es_prueba:
+    st.subheader("How the season ended")
+    final = comun.leer_csv(RESULTADOS / "prueba" / "posicion_final.csv")
+    if final is None:
+        comun.pendiente("The real final table needs `resultados/prueba/posicion_final.csv`.")
+    else:
+        jornadas = sorted(sub.jornada.unique())
+        jornada = st.select_slider("Compare with the probabilities after round", jornadas,
+                                   value=jornadas[len(jornadas) // 2])
+        frase = frase_desenlace(sub, final, col, jornada)
+        if frase:
+            st.markdown(frase)
+        st.dataframe(tabla_final(sub, final, col, jornada), hide_index=True, width="stretch")
+        st.caption("Real final positions and points, read from `resultados/prueba/posicion_final.csv`.")
+
+comun.pie()

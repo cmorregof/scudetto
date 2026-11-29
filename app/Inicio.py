@@ -58,8 +58,12 @@ def portada() -> None:
     comun.pie()
 
 
-COMPARACION = st.Page(APP / "pages" / "comparacion_modelos.py", title="Model comparison",
+COMPARACION = st.Page(APP / "paginas" / "comparacion_modelos.py", title="Model comparison",
                       url_path="model-comparison", icon=":material/leaderboard:")
+CARRERA = st.Page(APP / "paginas" / "carrera.py", title="Title and Champions race",
+                  url_path="title-race", icon=":material/show_chart:")
+PRONOSTICO = st.Page(APP / "paginas" / "pronostico.py", title="2026/27 forecast",
+                     url_path="forecast", icon=":material/table_chart:")
 INICIO = st.Page(portada, title="Home", icon=":material/home:", default=True)
 
-st.navigation([INICIO, COMPARACION]).run()
+st.navigation([INICIO, COMPARACION, CARRERA, PRONOSTICO]).run()
