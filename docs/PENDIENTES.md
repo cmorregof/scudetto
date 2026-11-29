@@ -73,7 +73,7 @@ Sigue `docs/ENCARGO_CLAUDE_CODE.md` y después `docs/ENCARGO_TRACKING.md`. Marca
 - [x] Paso 5 · Modelo bayesiano jerárquico, con PyMC y con Stan
 - [x] Paso 6 · Simulación y pronóstico registrado de 2026/27
 - [ ] Paso 7 · Aplicación. Desplegada y con tres páginas. Falta que Carlos vea las vistas y apruebe el texto
-- [ ] Paso 8 · Cuaderno e informe. El informe está en `docs/INFORME_SIMULADOR.md`. Falta el cuaderno
+- [x] Paso 8 · Cuaderno e informe. El informe está en `docs/INFORME_SIMULADOR.md` y el cuaderno del capítulo 1 en `cuadernos/01_cuantos_puntos_hacen_falta.ipynb` (`3223cf5`)
 
 ### Tracking
 
@@ -82,8 +82,8 @@ Sigue `docs/ENCARGO_CLAUDE_CODE.md` y después `docs/ENCARGO_TRACKING.md`. Marca
 - [x] Paso 3 · Control del campo
 - [x] Pregunta A · Confiabilidad del tracking de TV. Ver `docs/TRACKING_A_CONFIABILIDAD.md`
 - [x] Pregunta B · El espacio que le quitan al poseedor. Ver `docs/TRACKING_B_ESPACIO.md`
-- [ ] Pregunta C · La presión que tapa pases, si la A lo permite
-- [ ] Entrega
+- [x] Pregunta C · La presión que tapa pases. Ver `docs/TRACKING_C_PRESION.md`. Respondible en parte: mide la marca sobre los compañeros cercanos, no las líneas de pase
+- [x] Entrega · Cuadernos `cuadernos/02` a `04`, `docs/INFORME_TRACKING.md` y `docs/GUION_VIDEO_TRACKING.md`. Falta que Carlos lea el informe y el guion, y que grabe el video
 
 ### Coordinación del 29 de noviembre
 
@@ -99,8 +99,8 @@ Carlos dio el visto bueno para medir 2025/26 y viajó. Una sesión coordinadora 
 **Lo que falta.**
 
 - Que Carlos lea `docs/INFORME_SIMULADOR.md` y los textos de la aplicación.
-- El cuaderno del capítulo 1.
-- La pregunta C del tracking y la entrega (un cuaderno por pregunta, `docs/INFORME_TRACKING.md` y el guion del video). Quedan para otra sesión, sin prisa.
+- ~~El cuaderno del capítulo 1.~~ Hecho en `3223cf5`.
+- ~~La pregunta C del tracking y la entrega.~~ Hechas en el cierre, ver abajo.
 - Decisión para la C, tomada sin Carlos. Las «opciones de pase» de SkillCorner salen de un modelo del proveedor (`passing_option_score` mayor que 0,6), así que medirlas mediría en parte ese modelo. La C se hará con opciones definidas por nuestro control del campo sobre compañeros detectados a menos de 20 m del poseedor, y las de SkillCorner quedan como comprobación de sensibilidad.
 - El carril 3 leyó en la web el README de SkillCorner/opendata, la especificación de eventos dinámicos que ese README enlaza (un PDF fuera de GitHub, del 16 de febrero de 2025) y la licencia de LaurieOnTracking. Solo leyó documentación y no descargó datos. Quedan por confirmar la diferencia entre `direct_regain` e `indirect_regain` y el sentido de la zona de las acciones defensivas.
 - `resultados/prueba/meta.json` no trae `commit_del_codigo`. El código que corrió la prueba es `cd160ff`, y el archivo no se tocó.
@@ -149,6 +149,32 @@ Una sesión de cierre revisó todo lo que estaba en `main` (desde `ea2aae0`) y t
 - Revisión. `jupyter nbconvert --execute` lo reproduce: todos los archivos de `resultados/capitulo1/` y las tres figuras salen idénticos byte a byte, y solo cambian las marcas de tiempo del cuaderno. Las figuras usan la paleta. Pesa 205 kB.
 - Estilo. Se cambió una frase con dos puntos dramáticos en el primer bloque de texto, sin volver a ejecutar el cuaderno.
 - Idea para Carlos, no hecha. El capítulo mide cuánto varían los umbrales. No mide cuánto se repiten los puntos de un mismo equipo de un año al siguiente, que también responde a «cuánto varían de un año a otro». Si lo quieres, es una sección corta sobre las mismas tablas.
+
+**Bloque 3 · Pregunta C del tracking.**
+
+- Hecha con la definición fijada por la coordinación: opciones de pase con nuestro control del campo sobre compañeros de campo detectados a menos de 20 m del poseedor, y las `passing_option` de SkillCorner como sensibilidad. Código en `tracking/presion.py`, resultados en `resultados/tracking/presion_*`, informe en `docs/TRACKING_C_PRESION.md` y 13 pruebas en `pruebas/test_tracking_presion.py`.
+- Decisión: una opción está abierta con un control de 0,7 o más, y no de 0,5. Con los dos quietos, el modelo da 0,5 solo si el defensor está encima del compañero, así que con 0,5 casi ninguna opción quedaría cerrada. El umbral se fijó con ese caso de respuesta conocida antes de medir. Los umbrales de 0,5 y 0,9 y el control medio quedan como sensibilidad.
+- Decisión: el poseedor no cuenta para controlar el punto de un compañero, porque no puede recibir su propio pase. La primera pasada lo contaba. Se corrigió antes de correr ningún modelo, aunque después de ver las medias descriptivas de esa pasada, y la pasada se repitió entera.
+- Decisión: los porteros no cuentan como opción, porque están detectados en el 17,6 % de sus posiciones.
+- Análisis añadido. La comparación del cambio de opciones en posesiones con y sin acción defensiva, controlada por duración, viene del plan que la sesión «Encargo Claude Code» subió y retiró (`3ee03aa` y `307319d`). Se agregó después de fijar las demás, y el informe lo dice.
+- Resultado. La presión cercana no se asocia con menos opciones cercanas. Se asocia con más compañeros cerca y con una fracción libre apenas menor, 1,3 puntos sobre 57,7 %. En la comparación con posesiones sin acción, nuestra medida no ve diferencia y la de SkillCorner ve una pérdida pequeña, −0,05 opciones. Los resultados no cambian con solo jugadores relevantes detectados.
+- Lo que no se puede medir. Las líneas de pase cerradas, porque el modelo de Spearman mide el control en un punto y, con sus parámetros, nadie llega a un punto antes de 0,7 s, cuando el balón ya recorrió 10,5 m.
+- La pasada sobre los cuadros tarda unos 3 minutos y el análisis unos 2. El análisis usa un remuestreo con las filas agrupadas una sola vez, que sortea los mismos partidos que el de la B. Una prueba lo comprueba.
+
+**Bloque 4 · Entrega del tracking.**
+
+- Un cuaderno por pregunta: `cuadernos/02_tracking_a_confiabilidad.ipynb`, `03_tracking_b_espacio.ipynb` y `04_tracking_c_presion.ipynb`. Leen solo `resultados/tracking/`, comprueban cifras contra las tablas por acción y vuelven a dibujar las figuras, que salen idénticas byte a byte. Las pasadas pesadas sobre los cuadros quedan como órdenes escritas en cada cuaderno, porque tardan y leen 2 GB. `pruebas/test_cuadernos_tracking.py` ejecuta los tres sin reescribir figuras.
+- `docs/INFORME_TRACKING.md`, con tres partes de 503, 455 y unas 650 palabras y dos figuras como máximo cada una. Cada parte dice cuánto del control aportan posiciones extrapoladas y compara con la muestra de jugadores relevantes detectados.
+- `docs/GUION_VIDEO_TRACKING.md`, unas 370 palabras habladas sobre la B, con las figuras que van en pantalla. Una toma está marcada «por grabar».
+- Crédito a SkillCorner y a PySport en el informe, en los cuadernos y en una sección nueva del README. El README también dice ahora que el capítulo 1 tiene cuaderno y que el tracking respondió sus tres preguntas.
+
+**Preguntas para Carlos de los bloques 3 y 4.**
+
+- Si el video va en inglés para el Analytics Cup. El guion está en español.
+- Si quieres una C completa con líneas de pase. Pediría un modelo de intercepción calibrado, que no existe en el proyecto.
+- Leer el informe y el guion antes de mostrarlos.
+
+**Bloque 5 · Cierre.** Las casillas de «Simulador» y «Tracking» quedaron al día: el paso 8 del simulador, la pregunta C y la entrega están hechos. El paso 7 sigue abierto hasta que apruebes los textos de la aplicación. Esta sesión no publicó nada, no envió correos, no creó cuentas y no borró nada fuera del repositorio. No quedó ninguna acción hacia afuera pendiente de su parte.
 
 ## De Carlos
 
