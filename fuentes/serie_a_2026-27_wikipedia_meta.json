@@ -1,0 +1,37 @@
+{
+ "pagina": "Serie A 2026-2027",
+ "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027",
+ "revision": 153602364,
+ "fecha_de_la_revision_utc": "2026-11-29T20:04:10Z",
+ "leida_utc": "2026-11-29T20:43:07Z",
+ "licencia": "CC BY-SA 4.0",
+ "partidos_en_el_calendario": 380,
+ "partidos_con_marcador": 127,
+ "ultima_fecha_con_marcador": "2026-11-29",
+ "comprobaciones": {
+  "en_openfootball": 50,
+  "diferencias_con_openfootball": [],
+  "nuevos": 77,
+  "nuevos_fuera_del_calendario": [],
+  "de_openfootball_que_faltan": [],
+  "equipos_que_coinciden_con_la_tabla": 20,
+  "equipos_que_difieren_de_la_tabla": {},
+  "sin_marcador_en_jornadas_empezadas": [
+   {
+    "jornada": 13,
+    "fecha": "2026-11-30",
+    "partido": "Cagliari-Milan"
+   },
+   {
+    "jornada": 13,
+    "fecha": "2026-11-29",
+    "partido": "Como-Juventus"
+   },
+   {
+    "jornada": 13,
+    "fecha": "2026-11-30",
+    "partido": "Lecce-Atalanta"
+   }
+  ]
+ }
+}

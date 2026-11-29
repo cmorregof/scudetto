@@ -36,6 +36,7 @@ Uso:
     python -m simulador.simular retrospectiva       # jornada 13 de 2014/15 a 2024/25
     python -m simulador.simular posicion_final 2025-26
     python -m simulador.simular pronostico          # pronóstico registrado de 2026/27
+    python -m simulador.simular corte               # corte nuevo de 2026/27, con fuentes/
 """
 from __future__ import annotations
 
@@ -531,10 +532,85 @@ def pronostico(df: pd.DataFrame, temporada: str = TEMPORADA_EN_CURSO, crear: Cal
     (carpeta / "meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n")
 
 
+# ------------------------------------------------------------------------- corte nuevo
+
+FUENTES = RAIZ / "fuentes"
+REGISTRO_DE_LA_FUENTE = FUENTES / "serie_a_2026-27_wikipedia_meta.json"
+
+
+def corte_nuevo(df: pd.DataFrame, temporada: str = TEMPORADA_EN_CURSO, crear: Callable = construir,
+                n_sim: int = N_SIMULACIONES, carpeta: Path | None = None,
+                fuente: dict | None = None, registro: Callable = print) -> Path:
+    """Corte nuevo del pronóstico de la temporada en curso, con los marcadores de `fuentes/`.
+
+    Usa el mismo modelo, los mismos hiperparámetros, el mismo número de sorteos y la misma
+    semilla que el pronóstico registrado. Solo cambian los partidos que ve. Escribe en una
+    carpeta propia, `resultados/corte_<fecha de corte>/`, y no toca el pronóstico
+    registrado. Se niega a correr si esa carpeta ya tiene `meta.json` o si el código, los
+    hiperparámetros o `fuentes/` tienen cambios sin commit."""
+    temp = df[df.temporada == temporada]
+    ultimo = temp[temp.jugado].fecha.max()
+    corte = ultimo + pd.Timedelta(days=1)
+    carpeta = carpeta or RESULTADOS / f"corte_{ultimo.date().isoformat()}"
+    if (carpeta / "meta.json").exists():
+        sys.exit(f"El corte del {ultimo.date().isoformat()} ya está registrado. No se repite.")
+    if not codigo_sin_cambios() or _git("status", "--porcelain", "--", str(FUENTES)) != "":
+        sys.exit("El código, los hiperparámetros y fuentes/ deben estar guardados con commit.")
+    commit = _git("rev-parse", "HEAD")
+    if fuente is None:
+        fuente = json.loads(REGISTRO_DE_LA_FUENTE.read_text(encoding="utf-8"))
+    t = time.time()
+    modelo = ajustar(df, corte, crear)
+    sim = simular(modelo, df, temporada, corte, n_sim=n_sim, semilla=SEMILLA)
+    registro(f"corte {temporada} {ultimo.date()}: {time.time() - t:.0f} s {modelo.posterior.diagnosticos}")
+    # Partidos sin marcador de jornadas que ya empezaron: el modelo los simula.
+    empezadas = temp[temp.jugado].jornada.unique()
+    faltan = temp[~temp.jugado & temp.jornada.isin(empezadas)].sort_values(["jornada", "fecha", "local"])
+    carpeta.mkdir(parents=True, exist_ok=True)
+    sim.probabilidades().to_csv(carpeta / "probabilidades.csv", index=False, float_format="%.5f")
+    sim.puestos().to_csv(carpeta / "puestos.csv", index=False, float_format="%.5f")
+    hp = hiperparametros()
+    jugados, pendientes = int(temp.jugado.sum()), int((~temp.jugado).sum())
+    meta = {"fecha_de_corte": ultimo.date().isoformat(),
+            "criterio_de_corte": "incluye los partidos con marcador en la fuente, jugados hasta "
+                                 "fecha_de_corte. Los de partidos_sin_marcador no entran, "
+                                 "aunque alguno sea de esa fecha",
+            "temporada": temporada,
+            "modelo": f"Baio y Blangiardo (2010), versión {hp['version']}, ventana de "
+                      f"{hp['ventana']} días, ajustado con Stan",
+            "hiperparametros": hp, "n_simulaciones": n_sim,
+            "sorteos_de_la_posterior": int(modelo.posterior.diagnosticos.get("sorteos", 0)),
+            "commit_de_datos": commit_de_datos(),
+            "fuente_adicional": {k: fuente.get(k) for k in (
+                "pagina", "url", "revision", "fecha_de_la_revision_utc", "leida_utc", "licencia",
+                "partidos_con_marcador")},
+            "commit_del_codigo": commit, "commit_previo": commit,
+            "partidos_jugados": jugados, "partidos_pendientes": pendientes,
+            "ultima_jornada_empezada": int(max(empezadas)),
+            "partidos_sin_marcador": [
+                {"jornada": int(r.jornada), "fecha_prevista": r.fecha.date().isoformat(),
+                 "local": r.local, "visitante": r.visitante} for r in faltan.itertuples()],
+            "semilla": SEMILLA, "diagnosticos": modelo.posterior.diagnosticos,
+            "salvedad": f"El corte usa {jugados} partidos de {temporada}. Los 50 primeros salen "
+                        "de openfootball/italy y los demás de Wikipedia en italiano "
+                        "(fuentes/README.md). El pronóstico registrado es otro, con corte el "
+                        "2026-09-20, y no se reemplaza.",
+            "nota_champions": "p_champions es la probabilidad de terminar entre los cuatro "
+                              "primeros. Un quinto puesto de Champions está por confirmar "
+                              "(docs/REGLAS.md).",
+            "nota_desempates": "Los partidos de desempate se simulan siempre, porque el "
+                               "simulador no sabe qué equipos jugarán una final europea."}
+    (carpeta / "meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n")
+    return carpeta
+
+
 # ------------------------------------------------------------------------- entrada
 
 def main(orden: str, args: list[str]) -> None:
     from simulador.validacion import cargar
+    if orden == "corte":
+        corte_nuevo(cargar(adicional=True))
+        return
     df = cargar()
     if orden == "evolucion":
         temporada = args[0]

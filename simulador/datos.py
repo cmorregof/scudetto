@@ -119,13 +119,75 @@ def leer_temporada(archivo: Path, temporada: str) -> list[Partido]:
     return partidos
 
 
-def leer_todo(raiz: Path) -> dict[str, list[Partido]]:
-    """Devuelve {temporada: partidos} para cada carpeta AAAA-AA con 1-seriea.txt."""
+def leer_todo(raiz: Path, adicional: bool = False) -> dict[str, list[Partido]]:
+    """Devuelve {temporada: partidos} para cada carpeta AAAA-AA con 1-seriea.txt.
+
+    Con `adicional`, la temporada en curso se completa con los marcadores de
+    `FUENTE_ADICIONAL`. Sin él, sale solo lo que trae openfootball/italy, que es lo que
+    usaron la validación, la prueba y el pronóstico registrado."""
     salida = {}
     for carpeta in sorted(p for p in raiz.iterdir() if re.fullmatch(r"\d{4}-\d{2}", p.name)):
         archivo = carpeta / "1-seriea.txt"
         if archivo.exists():
             salida[carpeta.name] = leer_temporada(archivo, carpeta.name)
+    if adicional:
+        for temporada, (archivo, nombres) in FUENTE_ADICIONAL.items():
+            salida[temporada] = completar(
+                salida[temporada], leer_fuente_adicional(archivo, nombres, temporada))
+    return salida
+
+
+# ------------------------------------------------------------------ fuente adicional
+
+FUENTES = Path(__file__).resolve().parent.parent / "fuentes"
+# openfootball/italy se quedó en el 20 de septiembre de 2026. Los marcadores posteriores
+# de 2026/27 salen de Wikipedia en italiano (fuentes/README.md).
+FUENTE_ADICIONAL = {
+    "2026-27": (FUENTES / "serie_a_2026-27_wikipedia.csv",
+                FUENTES / "serie_a_2026-27_wikipedia_nombres.json"),
+}
+
+
+def leer_fuente_adicional(archivo: Path, nombres: Path, temporada: str) -> list[Partido]:
+    """Partidos jugados de un CSV de `fuentes/`, con los nombres de openfootball/italy."""
+    import csv
+    import json
+
+    nombre = json.loads(nombres.read_text(encoding="utf-8"))
+    with archivo.open(encoding="utf-8", newline="") as f:
+        return [Partido(temporada, int(r["jornada"]), date.fromisoformat(r["fecha"]),
+                        nombre[r["local"]], nombre[r["visitante"]],
+                        int(r["goles_local"]), int(r["goles_visitante"]))
+                for r in csv.DictReader(f)]
+
+
+def completar(base: list[Partido], adicionales: list[Partido]) -> list[Partido]:
+    """Pone en `base` los marcadores de `adicionales` para los partidos sin jugar.
+
+    Un partido que `base` ya trae jugado no se toca, y la fuente adicional debe darle el
+    mismo marcador. Un partido nuevo debe existir en el calendario de `base` con la misma
+    jornada. Toma la fecha de la fuente adicional, porque la del calendario es la
+    prevista y no la del día en que se jugó. Cualquier desacuerdo es un error."""
+    nuevos = {}
+    for p in adicionales:
+        if (p.local, p.visitante) in nuevos:
+            raise ValueError(f"partido repetido en la fuente adicional: {p}")
+        nuevos[(p.local, p.visitante)] = p
+    salida = []
+    for p in base:
+        otro = nuevos.pop((p.local, p.visitante), None)
+        if otro is None:
+            salida.append(p)
+        elif p.jugado:
+            if (p.goles_local, p.goles_visitante) != (otro.goles_local, otro.goles_visitante):
+                raise ValueError(f"las dos fuentes no coinciden: {p} y {otro}")
+            salida.append(p)
+        else:
+            if p.jornada != otro.jornada:
+                raise ValueError(f"la jornada no coincide: {p} y {otro}")
+            salida.append(otro)
+    if nuevos:
+        raise ValueError(f"partidos que no están en el calendario: {sorted(nuevos)}")
     return salida
 
 

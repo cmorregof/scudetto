@@ -194,8 +194,10 @@ def comparar(pronosticos: dict[str, pd.DataFrame], referencias=REFERENCIAS) -> p
 
 # ------------------------------------------------------------------------- selección
 
-def cargar() -> pd.DataFrame:
-    return como_dataframe(leer_todo(DATOS))
+def cargar(adicional: bool = False) -> pd.DataFrame:
+    """Todos los partidos. Con `adicional`, 2026/27 lleva además los marcadores de
+    `fuentes/` (ver `simulador.datos.FUENTE_ADICIONAL`)."""
+    return como_dataframe(leer_todo(DATOS, adicional=adicional))
 
 
 def seleccionar(df: pd.DataFrame, temporada: str = VALIDACION,

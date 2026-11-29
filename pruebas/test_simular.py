@@ -2,6 +2,7 @@
 
 Ninguna lee resultados/prueba/.
 """
+import json
 from pathlib import Path
 
 import numpy as np
@@ -247,3 +248,68 @@ def test_commit_de_datos_es_el_fijado():
         pytest.skip("faltan los datos")
     fijado = (Path(__file__).resolve().parent.parent / "herramientas" / "bajar_datos.sh").read_text()
     assert sm.commit_de_datos() in fijado
+
+
+# ------------------------------------------------------------------ corte nuevo
+
+@pytest.fixture(scope="module")
+def df_adicional():
+    if not RAIZ.exists():
+        pytest.skip("faltan los datos")
+    from simulador.datos import como_dataframe, leer_todo
+    return como_dataframe(leer_todo(RAIZ, adicional=True))
+
+
+def _registrado() -> dict:
+    return {n: (sm.RESULTADOS / n).read_bytes()
+            for n in ("probabilidades.csv", "puestos.csv", "meta.json", "evolucion.csv")}
+
+
+def test_corte_nuevo_escribe_aparte_y_dice_lo_que_falta(df_adicional, tmp_path, monkeypatch):
+    monkeypatch.setattr(sm, "codigo_sin_cambios", lambda: True)
+    monkeypatch.setattr(sm, "_git", lambda *a: "" if a[0] == "status" else "abc123")
+    antes = _registrado()
+    fuente = {"pagina": "Serie A 2026-2027", "revision": 1, "licencia": "CC BY-SA 4.0"}
+    carpeta = sm.corte_nuevo(df_adicional, crear=lambda: Falso(ventana=1095), n_sim=50,
+                             carpeta=tmp_path / "corte", fuente=fuente, registro=lambda *_: None)
+    assert _registrado() == antes
+    assert sorted(p.name for p in carpeta.iterdir()) == ["meta.json", "probabilidades.csv", "puestos.csv"]
+    meta = json.loads((carpeta / "meta.json").read_text())
+    temp = df_adicional[df_adicional.temporada == "2026-27"]
+    assert meta["partidos_jugados"] == int(temp.jugado.sum()) > 50
+    assert meta["partidos_jugados"] + meta["partidos_pendientes"] == 380
+    assert meta["fecha_de_corte"] == temp[temp.jugado].fecha.max().date().isoformat()
+    assert meta["commit_previo"] == meta["commit_del_codigo"] == "abc123"
+    assert meta["fuente_adicional"]["revision"] == 1
+    assert meta["hiperparametros"] == sm.hiperparametros() and meta["semilla"] == sm.SEMILLA
+    # Lo que falta de las jornadas empezadas es lo que no llega a 10 partidos por jornada.
+    por_jornada = temp[temp.jugado].groupby("jornada").size()
+    assert len(meta["partidos_sin_marcador"]) == int((10 - por_jornada).sum())
+    assert all(f["jornada"] <= meta["ultima_jornada_empezada"] for f in meta["partidos_sin_marcador"])
+    prob = pd.read_csv(carpeta / "probabilidades.csv")
+    assert len(prob) == 20 and prob.p_titulo.sum() == pytest.approx(1)
+    assert prob.p_champions.sum() == pytest.approx(4) and prob.p_descenso.sum() == pytest.approx(3)
+    assert prob.partidos_jugados.sum() == 2 * meta["partidos_jugados"]
+    assert (prob.puntos_p05 >= prob.puntos_actuales).all()
+
+
+def test_corte_nuevo_no_se_repite_ni_corre_con_cambios(df_adicional, tmp_path, monkeypatch):
+    monkeypatch.setattr(sm, "_git", lambda *a: "" if a[0] == "status" else "abc123")
+    monkeypatch.setattr(sm, "codigo_sin_cambios", lambda: False)
+    with pytest.raises(SystemExit, match="commit"):
+        sm.corte_nuevo(df_adicional, crear=lambda: Falso(ventana=1095), carpeta=tmp_path, fuente={})
+    monkeypatch.setattr(sm, "codigo_sin_cambios", lambda: True)
+    (tmp_path / "meta.json").write_text("{}")
+    with pytest.raises(SystemExit, match="No se repite"):
+        sm.corte_nuevo(df_adicional, crear=lambda: Falso(ventana=1095), carpeta=tmp_path, fuente={})
+
+
+def test_el_pronostico_registrado_sigue_en_su_corte(df):
+    """Sin la fuente adicional, 2026/27 sigue con los 50 partidos del corte registrado."""
+    from simulador.validacion import cargar
+    temp = cargar()
+    temp = temp[temp.temporada == "2026-27"]
+    assert int(temp.jugado.sum()) == 50 and temp[temp.jugado].fecha.max() == pd.Timestamp("2026-09-20")
+    meta = json.loads((sm.RESULTADOS / "meta.json").read_text())
+    assert (meta["partidos_jugados"], meta["fecha_de_corte"]) == (50, "2026-09-20")
+    assert meta["commit_previo"].startswith("6562028")
