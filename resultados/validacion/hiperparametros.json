@@ -9,9 +9,14 @@
     "penalizacion": 5.0,
     "ventana": 1825
   },
-  "frecuencias": {},
   "jerarquico": {
     "version": "mezcla",
     "ventana": 1095
-  }
+  },
+  "elo_margen": {
+    "k": 4,
+    "ventaja": 0,
+    "regresion": 0.05
+  },
+  "frecuencias": {}
 }
