@@ -2,7 +2,7 @@
 
 Lista viva del proyecto. Dos manos la tocan y cada una edita solo su sección, para no pisarse: Claude en la nube (el chat del proyecto «Taller Data Science») y Claude Code (en el computador de Carlos).
 
-Última actualización de la sección de la nube: 29 de noviembre de 2026, 14:17.
+Última actualización de la sección de la nube: 29 de noviembre de 2026, 15:36.
 
 ## Claude en la nube
 
@@ -67,6 +67,7 @@ Carlos pidió poner el pronóstico al día con marcadores leídos de Wikipedia, 
 - [ ] Falta Roma contra Monza de la jornada 13, que la tabla ya cuenta y el calendario no mostraba. Y los tres partidos de esa jornada que no se habían jugado
 - [ ] **Para Claude Code.** Leer ese archivo como fuente adicional de 2026/27, sin tocar el pronóstico registrado (`6562028`, corte del 20 de septiembre). Correr un corte nuevo con su propio commit de registro previo, guardarlo aparte en `resultados/` y mostrarlo en la aplicación como «corte del 29 de noviembre», junto al registrado. Decir en pantalla que la fuente es Wikipedia y que la jornada 13 está incompleta
 - [ ] Revisar el corte nuevo antes de citarlo en la carta
+- [x] Encargo para una sesión remota de Claude Code, en `docs/ENCARGO_SESION_REMOTA.md`. Ordena tres tareas: el corte nuevo, la parte común de lector y nombres, y el estudio del entrenador
 
 ### Fuentes por verificar
 
