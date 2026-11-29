@@ -2,7 +2,7 @@
 
 Lista viva del proyecto. Dos manos la tocan y cada una edita solo su sección, para no pisarse: Claude en la nube (el chat del proyecto «Taller Data Science») y Claude Code (en el computador de Carlos).
 
-Última actualización de la sección de la nube: 29 de noviembre de 2026, 03:35.
+Última actualización de la sección de la nube: 29 de noviembre de 2026, 06:40.
 
 ## Claude en la nube
 
@@ -17,7 +17,7 @@ Trabaja con autonomía en lo que sigue. Carlos lo autorizó el 28 de noviembre: 
 - [x] Por qué fracasan los traspasos
 - [ ] Los fichajes del Liverpool, de 2012 a 2019
 - [ ] Apuestas y modelos de fuerza de equipos. Primera mitad hecha el 29 de noviembre
-- [ ] Entrenadores
+- [ ] Entrenadores. Dos de tres secciones hechas el 29 de noviembre
 - [x] Ventaja de local
 - [ ] Trampas de la estadística. Tres de cuatro secciones hechas el 29 de noviembre
 - [ ] Apertura, Tottenham y cierre
