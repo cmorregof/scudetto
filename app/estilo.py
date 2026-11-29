@@ -202,7 +202,7 @@ def color_de(modelo: str) -> str:
 
 
 def grafica_intervalos(df: pd.DataFrame, col: str, inf: str, sup: str, titulo: str, *,
-                       ascendente: bool = True, etiqueta: str | None = None,
+                       ascendente: bool | None = True, etiqueta: str | None = None,
                        nombre: str = "Model", resaltar: str | None = comun.MODELO_PRINCIPAL,
                        banda: bool = True, cero: bool = False, color_fijo: str | None = None,
                        formato: str = ".4f", marca: str | None = None, alto_fila: int = 48,
@@ -224,14 +224,18 @@ def grafica_intervalos(df: pd.DataFrame, col: str, inf: str, sup: str, titulo: s
     d["_grosor"] = [3.6 if p else 2.2 for p in principal]
     d["_tam"] = [130 if p else 80 for p in principal]
     d["_etiqueta"] = d[etiqueta] if etiqueta else d[col].map(lambda v: format(v, formato).replace("-", "\u2212"))
-    orden = list(d.sort_values(col, ascending=ascendente)[nombre])
+    # Con ascendente=None se respeta el orden de df. El eje y usa el número de fila y no el
+    # nombre, porque en un gráfico de capas con filtros Vega-Lite puede perder un orden por nombre.
+    orden = list(d[nombre]) if ascendente is None else list(
+        d.sort_values(col, ascending=ascendente, kind="stable")[nombre])
+    d["_fila"] = d[nombre].map({n: i for i, n in enumerate(orden)})
 
     # El eje deja libre el borde derecho, donde va escrita la cifra de cada fila.
     reserva = 124 if etiqueta else 60
     escala = alt.Scale(zero=False, nice=True, padding=14, range=[0, alt.ExprRef(f"width - {reserva}")])
     ejex = alt.X(f"{inf}:Q", title=titulo, scale=escala,
                  axis=alt.Axis(tickCount=5, domain=False, ticks=False, titleAnchor="start", labelOverlap="greedy"))
-    y = alt.Y(f"{nombre}:N", sort=orden, axis=None, scale=alt.Scale(paddingInner=0, paddingOuter=0))
+    y = alt.Y("_fila:O", sort="ascending", axis=None, scale=alt.Scale(paddingInner=0, paddingOuter=0))
     color = alt.Color("_color:N", scale=None, legend=None)
     tooltip = [alt.Tooltip(f"{nombre}:N"), alt.Tooltip(f"{col}:Q", title=titulo, format=formato),
                alt.Tooltip(f"{inf}:Q", title=extremos[0], format=formato),

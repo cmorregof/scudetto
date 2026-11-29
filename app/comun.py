@@ -245,3 +245,21 @@ def lo_que_no_ve() -> None:
         "and suspensions, January transfers, changes of coach and the extra load of European "
         "fixtures. It also assumes that each team's strength stays the same for the rest of the season."
     )
+
+
+VERSIONES_JERARQUICO = {"mezcla": "mixture version", "basica": "basic version"}
+
+
+def rotulo_modelo_pronostico(meta: dict) -> str:
+    """Rótulo en inglés del modelo del pronóstico, armado con meta["hiperparametros"].
+
+    meta["modelo"] es una frase en español, así que no se muestra. El pronóstico usa el
+    modelo principal, el jerárquico.
+    """
+    partes = [f"{NOMBRES[MODELO_PRINCIPAL]} (Baio and Blangiardo, 2010)"]
+    hiper = meta.get("hiperparametros") or {}
+    if hiper.get("version") in VERSIONES_JERARQUICO:
+        partes.append(VERSIONES_JERARQUICO[hiper["version"]])
+    if hiper.get("ventana"):
+        partes.append(f"fitted on the matches of the previous {int(hiper['ventana'])} days")
+    return ", ".join(partes)

@@ -16,26 +16,30 @@ ANTETITULO = "Serie A season simulator"
 
 def tabla(prob: pd.DataFrame) -> None:
     t = prob.sort_values(["p_titulo", "p_champions", "puntos_p50"], ascending=False)
+    # Las probabilidades van primero y el equipo queda fijo, para leerlas en un teléfono sin desplazar.
     vista = pd.DataFrame({
         "Team": t.equipo,
-        "Points now": t.puntos_actuales.astype(int),
-        "Played": t.partidos_jugados.astype(int),
         "Title": 100 * t.p_titulo,
         "Top four": 100 * t.p_champions,
         "Relegation": 100 * t.p_descenso,
+        "Points now": t.puntos_actuales.astype(int),
+        "Played": t.partidos_jugados.astype(int),
         "Final points, median": t.puntos_p50.round().astype(int),
         "Final points, 90 % band": [f"{a:.0f} to {b:.0f}" for a, b in zip(t.puntos_p05, t.puntos_p95)],
     })
     barra = {c: st.column_config.ProgressColumn(c, format="%.1f %%", min_value=0.0, max_value=100.0)
              for c in ["Title", "Top four", "Relegation"]}
+    barra["Team"] = st.column_config.TextColumn("Team", pinned=True)
     st.dataframe(vista, hide_index=True, width="stretch", column_config=barra, height=36 * len(vista) + 40)
 
 
 def franjas(prob: pd.DataFrame) -> alt.LayerChart:
-    df = prob.rename(columns={"equipo": "Team", "puntos_p05": "Low", "puntos_p50": "Median",
-                              "puntos_p95": "High", "puntos_actuales": "Now"})
+    # Orden por mediana de puntos; a igual mediana, primero quien tiene más probabilidad de título.
+    df = prob.sort_values(["puntos_p50", "p_titulo"], ascending=False).rename(columns={
+        "equipo": "Team", "puntos_p05": "Low", "puntos_p50": "Median", "puntos_p95": "High",
+        "puntos_actuales": "Now"})
     return estilo.grafica_intervalos(
-        df, "Median", "Low", "High", "Points at the end of the season", ascendente=False,
+        df, "Median", "Low", "High", "Points at the end of the season", ascendente=None,
         nombre="Team", resaltar=None, banda=False, color_fijo=comun.AZUL, formato=".0f",
         marca="Now", alto_fila=40, extremos=("5th percentile", "95th percentile"))
 
@@ -118,13 +122,18 @@ st.markdown(
     f"**Data cutoff** {comun.fecha(meta.get('fecha_de_corte'))}  \n"
     f"**Matches played** {meta.get('partidos_jugados', 'to be confirmed')}  \n"
     f"**Simulated seasons** {simulaciones}  \n"
-    f"**Model** {comun.nombre(meta.get('modelo', '')) or 'to be confirmed'}"
+    f"**Model** {comun.rotulo_modelo_pronostico(meta)}"
 )
+if meta.get("commit_previo") and meta.get("commit_previo") == meta.get("commit_del_codigo"):
+    codigo = (f"The code was fixed in commit {comun.enlace_commit(meta.get('commit_previo'))} before "
+              "the forecast was run, and the forecast was produced with that same code.")
+else:
+    codigo = (f"The settings were fixed in commit {comun.enlace_commit(meta.get('commit_previo'))} "
+              "before the forecast was run. The forecast was produced by code at commit "
+              f"{comun.enlace_commit(meta.get('commit_del_codigo'))}.")
 st.markdown(
-    "**A registered forecast.** The settings were fixed in commit "
-    f"{comun.enlace_commit(meta.get('commit_previo'))} before the forecast was run. The forecast "
-    f"was produced by code at commit {comun.enlace_commit(meta.get('commit_del_codigo'))}, with "
-    f"openfootball/italy data at commit `{comun.commit_corto(meta.get('commit_de_datos'))}`. "
+    f"**A registered forecast.** {codigo} It used openfootball/italy data at commit "
+    f"`{comun.commit_corto(meta.get('commit_de_datos'))}`. "
     "It will be scored once the season's results are known."
 )
 
@@ -160,13 +169,19 @@ comun.lo_que_no_ve()
 
 estilo.seccion("Has the simulator been right before?")
 cal = comun.leer_csv(RESULTADOS / "calibracion.csv")
+retro = comun.leer_csv(RESULTADOS / "retrospectiva.csv")
 if cal is None or "evento" not in cal:
     comun.pendiente("The back-test of the simulator needs `resultados/calibracion.csv`.")
 else:
+    if retro is not None and retro.jornada.nunique() == 1:
+        cuando = (f"after round {int(retro.jornada.iloc[0])} of the seasons "
+                  f"{comun.temporada(retro.temporada.min())} to {comun.temporada(retro.temporada.max())}")
+    else:
+        cuando = "part way through past seasons"
     st.markdown(
-        "To check the simulator, it was run after round 13 of past seasons, and its probabilities "
-        "were compared with what happened. When it gives an outcome some probability, that "
-        "outcome should happen about that often."
+        f"To check the simulator, it was run {cuando}, and its probabilities were compared with "
+        "what happened. When it gives an outcome some probability, that outcome should happen "
+        "about that often."
     )
     estilo.mostrar(calibracion(cal))
     st.caption("Points on the dashed diagonal are perfectly calibrated, and larger points hold more "
