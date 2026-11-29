@@ -1,10 +1,87 @@
 # Informe del simulador de la Serie A
 
-Fecha: 29 de noviembre de 2026. Este informe cubre los pasos 4, 5 y 6 del encargo: la prueba en 2025/26, la comparación entre PyMC y Stan, la evolución de las probabilidades por jornada, la comprobación retrospectiva y el pronóstico registrado de 2026/27. Cada cifra sale de un archivo de `resultados/`, que se cita al lado.
+Fecha: 29 de noviembre de 2026. Este informe cubre los pasos 1 a 6 del encargo: los modelos, la selección de hiperparámetros en 2024/25, la prueba en 2025/26, la comparación entre PyMC y Stan, la evolución de las probabilidades por jornada, la comprobación retrospectiva y el pronóstico registrado de 2026/27. Cada cifra sale de un archivo de `resultados/`, que se cita al lado.
 
 ## Resumen
 
-El simulador estima la probabilidad de título, de Champions y de descenso de cada equipo con el modelo jerárquico de Baio y Blangiardo (2010), en su versión de mezcla y ajustado con Stan. En la prueba de 2025/26, medida una sola vez, el jerárquico le gana con claridad a las frecuencias históricas, pero no a Dixon y Coles. Su puntaje de probabilidad ordenada es 0,2031 frente a 0,2003, y el intervalo de esa diferencia queda justo por encima de cero. En la comprobación retrospectiva de once temporadas, hecha desde la jornada 13, el simulador mejora a un pronóstico constante en los tres eventos, y el favorito al título fue campeón en 7 de las 11. El pronóstico de 2026/27 quedó registrado antes de correrse, con el commit de preregistro `6562028`. Usa los 50 partidos que trae la fuente, hasta el 20 de septiembre de 2026, así que no ve los dos meses jugados después.
+El simulador estima la probabilidad de título, de Champions y de descenso de cada equipo con el modelo jerárquico de Baio y Blangiardo (2010), en su versión de mezcla y ajustado con Stan. Los hiperparámetros de todos los modelos se eligieron en 2024/25, y en esa temporada ningún modelo se separó de los demás. En la prueba de 2025/26, medida una sola vez, el jerárquico le gana con claridad a las frecuencias históricas, pero no a Dixon y Coles. Su puntaje de probabilidad ordenada es 0,2031 frente a 0,2003, y el intervalo de esa diferencia queda justo por encima de cero. En la comprobación retrospectiva de once temporadas, hecha desde la jornada 13, el simulador mejora a un pronóstico constante en los tres eventos, y el favorito al título fue campeón en 7 de las 11. El pronóstico de 2026/27 quedó registrado antes de correrse, con el commit de preregistro `6562028`. Usa los 50 partidos que trae la fuente, hasta el 20 de septiembre de 2026, así que no ve los dos meses jugados después.
+
+## La tabla y los modelos
+
+**La tabla.** `simulador/tabla.py` ordena la clasificación con las reglas de `docs/REGLAS.md`. Primero van los puntos, ya restadas las sanciones de `simulador/reglas/sanciones.csv`. Entre equipos empatados a puntos decide la classifica avulsa, que mira los partidos entre ellos antes que la diferencia de goles general. Desde 2022/23, un empate en el primer puesto o en el límite del descenso se resuelve con un partido de desempate. La prueba `test_tabla_final_igual_a_la_oficial` comprueba que la tabla calculada coincide, equipo por equipo y columna por columna, con la tabla final de Wikipedia en inglés en las 13 temporadas completas, de 2013/14 a 2025/26 (`pruebas/referencia/tablas_finales_wikipedia.csv`).
+
+**Los modelos.** Todos comparten la misma forma. Se ajustan con los partidos jugados antes de un corte y devuelven, para cada partido, la probabilidad de victoria local, empate y victoria visitante. Los partidos de despacho no entran a ningún ajuste, porque su resultado no salió de la cancha.
+
+- **Frecuencias históricas** (`simulador/referencias.py`). Dan a cada partido la frecuencia histórica de cada resultado. No saben nada de los equipos, así que marcan el piso.
+- **Elo** (`simulador/referencias.py`). Un Elo con ventaja de local. Las probabilidades salen de un logit ordenado sobre la diferencia de rating, ajustado por máxima verosimilitud. Tiene tres hiperparámetros: el factor k, la ventaja de local y la regresión, que es la fracción de la distancia a la media que cada equipo pierde al empezar una temporada.
+- **Elo con margen de goles.** Es el mismo Elo, con cada cambio de rating multiplicado según la diferencia de goles. La regla es la de los World Football Elo Ratings: 1 si se empata o se gana por un gol, 1,5 si se gana por dos y (11 + d)/8 si se gana por d ≥ 3.
+- **Dixon y Coles** (`simulador/dixon_coles.py`). Los goles son Poisson, con la corrección de Dixon y Coles en los marcadores 0-0, 1-0, 0-1 y 1-1. Cada partido pesa exp(−ξ · días antes del corte) y solo entran los de los últimos `ventana` días. Una penalización L2 sobre ataque y defensa evita que un recién ascendido que no marca en sus primeros partidos reciba un ataque de menos infinito. Un equipo sin partidos en la temporada anterior ni en la actual recibe la media de los tres últimos de la temporada anterior.
+- **Dixon y Coles con ventaja de local variable.** Carlos lo pidió el 29 de noviembre, a partir de las observaciones sobre la ventaja de local de `docs/PENDIENTES.md`. Hay tres variantes. La primera deja que la ventaja cambie en línea recta con el tiempo. La segunda da un efecto propio a los partidos sin público, que son los de 2019/20 desde el 1 de junio de 2020 y todos los de 2020/21. La tercera junta las dos.
+- **Jerárquico** (`simulador/jerarquico.py`, con `simulador/stan/baio_basica.stan` y `simulador/stan/baio_mezcla.stan`). Es el modelo de Baio y Blangiardo (2010), en sus dos versiones. En la básica, ataque y defensa salen de una normal común. En la de mezcla, cada efecto sale de una mezcla de tres t con cuatro grados de libertad, una por grupo de la tabla, lo que corrige el exceso de contracción de la básica. El muestreador NUTS no admite variables discretas, así que la pertenencia a cada grupo se integra: con la previa Dirichlet(1, 1, 1) del artículo, cada grupo queda con peso 1/3.
+- **Promedio.** Es la media simple de las probabilidades del Elo, de Dixon y Coles y del jerárquico, cada uno con sus hiperparámetros elegidos. No tiene hiperparámetros propios.
+
+**Tres diferencias con el artículo de Baio y Blangiardo**, decididas antes de mirar ningún resultado y anotadas en `simulador/jerarquico.py`:
+
+1. Se agrega un intercepto. Sin él, la suma cero obliga a que el visitante promedio marque cerca de un gol por partido.
+2. En la mezcla, la verosimilitud usa los efectos centrados. El código WinBUGS del apéndice del artículo los centra, pero usa los sin centrar en la verosimilitud.
+3. El artículo ajusta una temporada completa. Aquí el modelo usa los partidos de los últimos `ventana` días antes del corte, y los recién ascendidos reciben, en cada sorteo de la posterior, la media de los tres últimos de la temporada anterior.
+
+## La selección en 2024/25
+
+**El método** (`simulador/validacion.py`). Cada modelo pronostica los 380 partidos de 2024/25 jornada por jornada. El corte de cada jornada es la fecha de su primer partido, y el modelo solo ve lo jugado antes. La historia empieza en 2013/14. Para cada modelo se recorre una rejilla de hiperparámetros y se elige la combinación con menor RPS. Los intervalos salen de 2000 remuestreos de las jornadas, con la semilla 20261128. Las diferencias entre dos modelos se calculan sobre los mismos partidos.
+
+La misma temporada sirve para elegir y para medir, así que las cifras de 2024/25 son optimistas. El sesgo crece con el tamaño de la rejilla, que fue de 120 combinaciones para cada versión del Elo, 144 para Dixon y Coles, 432 para su variante de local y 8 para el jerárquico (`resultados/validacion/rejilla.csv`). Por eso la cifra que vale para comparar es la de la prueba de 2025/26.
+
+**La ampliación de las rejillas.** La primera rejilla se fijó antes de mirar la validación (commit `9da728b`). Con ella, los dos modelos quedaron en un borde. El Elo eligió el menor k, que era 10, y la menor regresión, que era 0,1. Dixon y Coles eligió ξ = 0 y la mayor penalización, que era 5. El 28 de noviembre Carlos decidió ampliar las rejillas una sola vez, en los bordes. Como ξ no puede bajar de cero, a Dixon y Coles se le agregó también la ventana, que antes valía 1095 días y pasó a variar de 730 a 1825. Esta ampliación se hizo después de ver la validación, y la selección quedó menos limpia de lo previsto. La rejilla final está en `simulador/validacion.py`, con la primera anotada en un comentario.
+
+La ampliación ganó poco. En `resultados/validacion/rejilla.csv`, el mejor Elo con los valores de la primera rejilla tiene un RPS de 0,1896, y el mejor de la ampliada, 0,1888. En Dixon y Coles, el mejor con la ventana de 1095 días y los valores de ξ y penalización de la primera rejilla tiene 0,1898, y el mejor de la ampliada, 0,1896. Aun así, dos elecciones siguen en un borde. El Elo, con y sin margen, eligió k = 4, que es el menor valor de la rejilla ampliada. Dixon y Coles eligió una ventana de 1825 días, que es la mayor. Como se acordó, las rejillas no se volvieron a ampliar.
+
+**El jerárquico en la rejilla.** Su rejilla se fijó antes de correrlo: las dos versiones con ventanas de 365, 730, 1095 y 1460 días.
+
+| Ventana | Básica | Mezcla |
+|---|---|---|
+| 365 días | 0,1971 | 0,1960 |
+| 730 días | 0,1927 | 0,1922 |
+| 1095 días | 0,1907 | 0,1901 |
+| 1460 días | 0,1909 | 0,1905 |
+
+La mezcla gana en las cuatro ventanas, por entre 0,0004 y 0,0011 de RPS, y la ventana de 1095 días es la mejor en las dos versiones. Se eligió la mezcla con 1095 días. El ajuste de la mezcla tardó unas siete veces más que el de la básica: 279 segundos frente a 40 para las 38 jornadas con esa ventana.
+
+**Diagnósticos del jerárquico en la validación** (`resultados/validacion/diagnosticos_mcmc.csv`). Cada jornada se ajustó con 4 cadenas de 500 sorteos y `adapt_delta` de 0,9. En los 38 ajustes, el R-hat máximo fue de 1,006 a 1,022. El tamaño efectivo mínimo fue de 176 sorteos en el centro y de 40 en las colas. Hubo divergencias en dos ajustes: 2 en la jornada 13 y 125 en la jornada 20. Los otros 36 no tuvieron ninguna. Subir `adapt_delta` habría cambiado el muestreador después de ver la validación, y Carlos decidió medir la prueba sin ese cambio.
+
+**Los resultados.** La tabla de la prueba trae el RPS de cada modelo en 2024/25. Las diferencias sobre los mismos partidos están en `resultados/validacion/comparacion.csv`.
+
+| Diferencia de RPS en 2024/25 | Valor | Intervalo |
+|---|---|---|
+| Promedio − Elo | −0,0005 | −0,0035 a 0,0026 |
+| Elo con margen − Elo | −0,0003 | −0,0011 a 0,0004 |
+| Dixon y Coles − Elo | 0,0008 | −0,0036 a 0,0053 |
+| Jerárquico − Elo | 0,0012 | −0,0041 a 0,0065 |
+| Jerárquico − Dixon y Coles | 0,0005 | −0,0023 a 0,0031 |
+| Promedio − Dixon y Coles | −0,0012 | −0,0029 a 0,0004 |
+| Dixon y Coles con local variable − Dixon y Coles | −0,0001 | −0,0005 a 0,0002 |
+
+Todos los modelos le ganan a las frecuencias históricas por entre 0,0388 y 0,0405, con intervalos lejos del cero. Entre los otros seis, ningún intervalo excluye el cero. Las dos versiones del Elo fueron los mejores modelos individuales en 2024/25 y los dos peores de los seis en la prueba. Eso cuadra con el optimismo de la selección, pero dos temporadas no alcanzan para separarlo de la variación entre temporadas.
+
+Las dos variantes pedidas el 29 de noviembre no mejoran a su modelo base. El margen de goles le quita 0,0003 de RPS al Elo, con un intervalo que cruza el cero. De las tres variantes de la ventaja de local, la mejor es la del efecto sin público, y las tres quedan a menos de 0,0001 entre sí (`resultados/validacion/rejilla.csv`).
+
+**Calibración** (`resultados/validacion/calibracion.csv`). La curva junta los tres resultados de cada partido en tramos de 0,1. Para el jerárquico, en los seis tramos con al menos 50 casos, la mayor distancia entre lo pronosticado y lo observado es de 0,10, en el tramo de 0,5 a 0,6: pronosticó 0,544 en promedio y el resultado ocurrió en 0,646 de los 99 casos. En la prueba, con los mismos tramos, la mayor distancia baja a 0,036 (`resultados/prueba/calibracion.csv`).
+
+**La corrección de las fechas.** El 29 de noviembre se corrigió el lector (`fb6a536`). Los 124 partidos de 2019/20 jugados entre junio y agosto de 2020 quedaban fechados en 2019. El error tocaba el orden de los partidos, la ponderación de Dixon y Coles, la ventana del jerárquico y el Elo, así que la validación se repitió entera. Entre la rejilla anterior (`c84c9e4`) y la repetida (`7abd1f0`), el RPS de cada combinación cambió menos de 0,00002 en el Elo y como mucho 0,00034 en Dixon y Coles. En el jerárquico y en la comparación entre PyMC y Stan no cambió nada. Los hiperparámetros elegidos fueron los mismos. La prueba no se había medido, así que el error no la tocó.
+
+**Hiperparámetros fijados** (`resultados/validacion/hiperparametros.json`, commit `6b90c61`).
+
+| Modelo | Hiperparámetros |
+|---|---|
+| Elo | k = 4, ventaja 0, regresión 0,1 |
+| Elo con margen | k = 4, ventaja 0, regresión 0,05 |
+| Dixon y Coles | ξ = 0,001, penalización 5, ventana 1825 días |
+| Dixon y Coles con local variable | los de Dixon y Coles, con efecto sin público |
+| Jerárquico | mezcla, ventana 1095 días |
+
+La validación se reproduce con `python -m simulador.validacion seleccion`, y la comparación entre PyMC y Stan con `python -m simulador.comparar_herramientas`. La orden `python -m simulador.validacion prueba` se niega a correr si `resultados/prueba/` ya existe o si `hiperparametros.json` tiene cambios sin commit.
+
+**Las pruebas.** `.github/workflows/pruebas.yml` corre la suite en GitHub Actions con cada push. Instala el entorno de `entorno.yml` y baja los datos con `herramientas/bajar_datos.sh`, así que las pruebas con datos reales también corren allí.
 
 ## La prueba en 2025/26
 
@@ -126,6 +203,10 @@ python -m simulador.simular pronostico
 
 ## Lo que no funcionó o queda débil
 
+- Los hiperparámetros se eligieron y se midieron en la misma temporada, 2024/25, así que esas cifras son optimistas.
+- La rejilla del Elo y la de Dixon y Coles se ampliaron una vez después de ver la validación. Aun así, el Elo quedó en el menor k y Dixon y Coles en la mayor ventana, y no se volvieron a ampliar.
+- El margen de goles en el Elo y la ventaja de local variable en Dixon y Coles no mejoran a sus modelos base, ni en 2024/25 ni en la prueba.
+- En la validación, un ajuste del jerárquico tuvo 125 divergencias y el peor tamaño efectivo en las colas fue de 40 sorteos.
 - El jerárquico, que es el modelo principal, queda detrás de Dixon y Coles en la prueba de 2025/26. La diferencia es pequeña, pero su intervalo no incluye el cero.
 - El preregistro previsto para la prueba no se hizo como estaba planeado. La prueba la corrió otra sesión, con el sí de Carlos, antes de que llegara la coordinación. Su commit previo, `cd160ff`, solo agrega notas al de los hiperparámetros, `6b90c61`, así que la medición sigue limpia. Su `meta.json` no trae `commit_del_codigo`.
 - La versión de mezcla mezcla mal con 2000 sorteos. En la prueba, los ajustes llegaron a un R-hat de 1,041 y a un tamaño efectivo de 63 sorteos. Con 10 000 sorteos los diagnósticos mejoran, aunque siguen apareciendo divergencias sueltas.
