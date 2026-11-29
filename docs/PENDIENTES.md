@@ -2,7 +2,7 @@
 
 Lista viva del proyecto. Dos manos la tocan y cada una edita solo su sección, para no pisarse: Claude en la nube (el chat del proyecto «Taller Data Science») y Claude Code (en el computador de Carlos).
 
-Última actualización de la sección de la nube: 29 de noviembre de 2026, 13:44.
+Última actualización de la sección de la nube: 29 de noviembre de 2026, 13:49.
 
 ## Claude en la nube
 
@@ -48,7 +48,8 @@ Carlos pidió incorporar a la estrategia el proceso de fichajes que describe Gra
 - [x] Borrador 1
 - [x] Cuatro decisiones de Carlos, tomadas el 29 de noviembre por llamada. Mínimo de 2.500 minutos, con lista aparte de 1.500 a 2.500. Tres franjas de edad y ninguna excluida: de 21 a 25, de 26 a 29 y de 30 en adelante, esta última con la última temporada y horizonte corto. Solo Serie A por ahora. El método se demuestra sobre 2015/16. Están en el borrador 2
 - [ ] Fuente de eventos recientes con condiciones claras, para una recomendación actual
-- [ ] Modelo de fuerza entre ligas. Búsqueda de fuentes en curso el 29 de noviembre. Con el informe se arma la lista de pendientes para Claude Code
+- [x] Modelo de fuerza entre ligas, búsqueda de fuentes. Hecha el 29 de noviembre. openfootball tiene repositorios hermanos con la misma licencia y formato. El punto débil son las copas europeas: la Europa League solo está desde 2020/21. La lista de pendientes para Claude Code está en `docs/ENCARGO_FUERZA_ENTRE_LIGAS.md`, en espera de que Carlos diga cuándo se entrega
+- [ ] Llave de Sportmonks. El `.env` de `proyectos/futbol/` en la carpeta del taller no contiene una llave: tiene el texto de un comando pegado. Sportmonks respondió 401. Falta comprobar el `.env` de `scudetto` y, si tampoco sirve, que Carlos copie la llave de nuevo. Después, una consulta para ver qué ligas y temporadas cubre el plan
 - [ ] Especificación, con qué cifra sale de qué dato
 - [ ] Prueba del método sobre la Serie A 2015/16, con datos hasta el invierno y revisión contra lo que pasó después
 
