@@ -1,0 +1,32 @@
+{
+  "temporada": "2025-26",
+  "commit_previo": "cd160ffa33b8e3ba24f39ffaddb25b8cb0bf973f",
+  "hiperparametros": {
+    "elo": {
+      "k": 4,
+      "ventaja": 0,
+      "regresion": 0.1
+    },
+    "dixon_coles": {
+      "xi": 0.001,
+      "penalizacion": 5.0,
+      "ventana": 1825
+    },
+    "jerarquico": {
+      "version": "mezcla",
+      "ventana": 1095
+    },
+    "elo_margen": {
+      "k": 4,
+      "ventaja": 0,
+      "regresion": 0.05
+    },
+    "frecuencias": {},
+    "dixon_coles_local": {
+      "xi": 0.001,
+      "penalizacion": 5.0,
+      "ventana": 1825,
+      "variante": "sin_publico"
+    }
+  }
+}
