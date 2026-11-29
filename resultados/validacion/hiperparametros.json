@@ -9,5 +9,9 @@
     "penalizacion": 5.0,
     "ventana": 1825
   },
-  "frecuencias": {}
+  "frecuencias": {},
+  "jerarquico": {
+    "version": "mezcla",
+    "ventana": 1095
+  }
 }
