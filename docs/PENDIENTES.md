@@ -2,7 +2,7 @@
 
 Lista viva del proyecto. Dos manos la tocan y cada una edita solo su sección, para no pisarse: Claude en la nube (el chat del proyecto «Taller Data Science») y Claude Code (en el computador de Carlos).
 
-Última actualización de la sección de la nube: 29 de noviembre de 2026, 10:37.
+Última actualización de la sección de la nube: 29 de noviembre de 2026, 13:44.
 
 ## Claude en la nube
 
@@ -46,14 +46,16 @@ Pieza del capítulo 4 y post. Sale de las notas de Graham sobre entrenadores.
 Carlos pidió incorporar a la estrategia el proceso de fichajes que describe Graham, mejorado. El primer borrador está en el proyecto, en `claude/protocolo-de-recomendacion.md`, con nueve pasos.
 
 - [x] Borrador 1
-- [ ] Cuatro decisiones de Carlos: mínimo de minutos, edad, alcance por ligas y fuente de eventos recientes
+- [x] Cuatro decisiones de Carlos, tomadas el 29 de noviembre por llamada. Mínimo de 2.500 minutos, con lista aparte de 1.500 a 2.500. Tres franjas de edad y ninguna excluida: de 21 a 25, de 26 a 29 y de 30 en adelante, esta última con la última temporada y horizonte corto. Solo Serie A por ahora. El método se demuestra sobre 2015/16. Están en el borrador 2
+- [ ] Fuente de eventos recientes con condiciones claras, para una recomendación actual
+- [ ] Modelo de fuerza entre ligas. Búsqueda de fuentes en curso el 29 de noviembre. Con el informe se arma la lista de pendientes para Claude Code
 - [ ] Especificación, con qué cifra sale de qué dato
 - [ ] Prueba del método sobre la Serie A 2015/16, con datos hasta el invierno y revisión contra lo que pasó después
 
 ### Fuentes por verificar
 
 - [x] Masa salarial de la Serie A. Calcio e Finanza publica una estimación por club para 2026/27, sin condiciones de reutilización en la página y con totales que no cuadran entre sí. Falta una fuente con temporadas anteriores, sin la cual no se puede validar su uso en el modelo
-- [ ] Understat: si volvió a estar en línea y qué dicen sus condiciones
+- [ ] Understat: si volvió a estar en línea y qué dicen sus condiciones. Seguía fuera de línea el 29 de noviembre a las 13:45: la página de la Serie A solo muestra un aviso de que volverá pronto
 - [ ] Referencias históricas que cita Graham (experimento de 1962, artículo de 1997), antes de citarlas en la guía. Las fichas completas, tal como las da el libro, están en el bloque de apertura, Tottenham y cierre de las notas. Falta verificarlas contra la fuente
 
 ### Convocatorias y correos
