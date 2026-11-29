@@ -58,7 +58,7 @@ La medida aguanta un error moderado en las posiciones extrapoladas. Si a cada po
 
 ## Las opciones de pase, para la pregunta C
 
-SkillCorner marca 48.275 opciones de pase en los 20 partidos. El receptor está detectado en el cuadro de inicio en el 78,9 % de ellas, y el 15,3 % lleva la marca `fully_extrapolated` del proveedor, cuya definición exacta está por confirmar. La detección depende de la distancia al poseedor: 95,9 % a menos de 10 m, 86,3 % de 10 a 20 m, 65,6 % de 20 a 30 m, 46,7 % de 30 a 40 m y 27,1 % a más de 40 m. Las opciones a menos de 20 m son el 66,8 % del total y tienen el receptor detectado en el 89,2 % de los casos. Solo el 58,3 % de las 16.866 posesiones con opciones tiene todas sus opciones detectadas [`confiabilidad_resumen.json`].
+SkillCorner marca 48.275 opciones de pase en los 20 partidos. El receptor está detectado en el cuadro de inicio en el 78,9 % de ellas, y el 15,3 % lleva la marca `fully_extrapolated`. Según la especificación de SkillCorner, esa marca indica que el jugador no se detectó en ningún momento del evento. La detección depende de la distancia al poseedor: 95,9 % a menos de 10 m, 86,3 % de 10 a 20 m, 65,6 % de 20 a 30 m, 46,7 % de 30 a 40 m y 27,1 % a más de 40 m. Las opciones a menos de 20 m son el 66,8 % del total y tienen el receptor detectado en el 89,2 % de los casos. Solo el 58,3 % de las 16.866 posesiones con opciones tiene todas sus opciones detectadas [`confiabilidad_resumen.json`].
 
 ## Situaciones analizables
 
@@ -92,8 +92,8 @@ La pregunta C es viable solo para las opciones de pase cortas y medias, a menos 
 
 ## Por confirmar
 
-- La documentación de SkillCorner no está en local. La carpeta de datos no trae el README ni el glosario de los eventos dinámicos, y no se buscó en la web. Las definiciones de `stop_possession_danger`, `reduce_possession_danger`, `force_backward`, `fully_extrapolated` y de los subtipos de acción defensiva quedan por confirmar antes de la pregunta B.
+- Las definiciones de SkillCorner se leyeron después, el 29 de noviembre de 2026, con autorización de la coordinación. Están en la especificación «Dynamic Events CSV Specifications» del 16 de febrero de 2025, enlazada desde el README de https://github.com/SkillCorner/opendata. La pregunta B las resume en `docs/TRACKING_B_ESPACIO.md`.
 - El error real de las posiciones extrapoladas. El dato no permite medirlo, como se explicó arriba.
 - El método de extrapolación del proveedor.
 - El umbral de 12 m/s para las velocidades imposibles es el de LaurieOnTracking. Su comparación con velocidades punta publicadas está por confirmar con una fuente.
-- El código de LaurieOnTracking no estaba en local y no se descargó. `tracking/control.py` se escribió desde la descripción del método, y pasa las pruebas de casos con respuesta conocida.
+- El código de LaurieOnTracking no estaba en local y no se descargó. `tracking/control.py` se escribió desde la descripción del método, y pasa las pruebas de casos con respuesta conocida. La nota de copyright de su LICENSE es «Copyright (c) 2021 Friends-of-Tracking-Data-FoTD», leída el 29 de noviembre de 2026.
