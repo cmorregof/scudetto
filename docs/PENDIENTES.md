@@ -131,6 +131,13 @@ Una sesión de cierre revisó todo lo que estaba en `main` (desde `ea2aae0`) y t
 - Las preguntas A y B cuentan distinto las acciones medibles: 17.430 en la A y 17.438 en la B. Cada cifra cuadra con su archivo. El origen de la diferencia está por confirmar, y no se tocó.
 - Los conteos 226 y 589 de la B y la cifra de 56,6 % del encargo no tienen clave propia en `resultados/tracking/`. Los dos primeros salen de contar `espacio_acciones.csv`.
 
+**Bloque 2 · Cuaderno del capítulo 1.**
+
+- Mientras esta sesión lo escribía, la sesión «Encargo Claude Code» subió a `main` su propio cuaderno del capítulo 1 (`3223cf5`, 09:36), con `cuadernos/capitulo1.py`, `resultados/capitulo1/` y cuatro pruebas. Decisión: queda el suyo, porque ya estaba en `main` y cubre lo pedido. Mide cada umbral de dos maneras, lo que hizo quien lo logró y lo que habría bastado, y agrega la curva de suficiencia y los puntos por puesto. La versión de esta sesión no se subió.
+- Revisión. `jupyter nbconvert --execute` lo reproduce: todos los archivos de `resultados/capitulo1/` y las tres figuras salen idénticos byte a byte, y solo cambian las marcas de tiempo del cuaderno. Las figuras usan la paleta. Pesa 205 kB.
+- Estilo. Se cambió una frase con dos puntos dramáticos en el primer bloque de texto, sin volver a ejecutar el cuaderno.
+- Idea para Carlos, no hecha. El capítulo mide cuánto varían los umbrales. No mide cuánto se repiten los puntos de un mismo equipo de un año al siguiente, que también responde a «cuánto varían de un año a otro». Si lo quieres, es una sección corta sobre las mismas tablas.
+
 ## De Carlos
 
 - [ ] Elegir la licencia del repositorio
