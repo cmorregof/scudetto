@@ -6,6 +6,7 @@ Uso:
     python -m tracking.figuras control          # lee los datos crudos de un partido
     python -m tracking.figuras confiabilidad
     python -m tracking.figuras espacio
+    python -m tracking.figuras presion
 """
 from __future__ import annotations
 
@@ -367,6 +368,94 @@ def figura_espacio() -> list[Path]:
     return rutas
 
 
+NOMBRES_PRESION = {
+    "n_abiertas_det_ini": "Opciones abiertas (control ≥ 0,7)",
+    "n_abiertas_det_50_ini": "Opciones abiertas (control ≥ 0,5)",
+    "n_abiertas_det_90_ini": "Opciones abiertas (control ≥ 0,9)",
+    "n_comp_det_ini": "Compañeros detectados a menos de 20 m",
+    "sc_opciones_ini": "Opciones de SkillCorner a menos de 20 m",
+    "frac_abiertas_ini": "Fracción de compañeros cercanos abiertos",
+    "control_medio_det_ini": "Control medio en los compañeros cercanos",
+}
+
+
+def figura_presion() -> list[Path]:
+    """Pregunta C: opciones abiertas por quinto de distancia del defensor y efectos con intervalos."""
+    import json
+    estilo()
+    FIGURAS.mkdir(parents=True, exist_ok=True)
+    rutas = []
+    q = pd.read_csv(SALIDA / "presion_por_quinto.csv")
+    r = json.loads((SALIDA / "presion_resumen.json").read_text())
+    fig, ejes = plt.subplots(1, 2, figsize=(10.5, 3.9))
+    for ax, medida in zip(ejes, ("n_abiertas_det_ini", "frac_abiertas_ini")):
+        g = q[q["medida"] == medida].sort_values("quinto")
+        ax.errorbar(g["quinto"], g["media"], yerr=[g["media"] - g["ic_bajo"], g["ic_alto"] - g["media"]],
+                    color=AZUL, lw=2, marker="o", ms=6, capsize=3, elinewidth=1.2)
+        ax.set_xticks(list(g["quinto"]), [f"{k}\n{d:.1f} m".replace(".", ",")
+                                          for k, d in zip(g["quinto"], g["distancia_media_m"])])
+        ax.set_title(NOMBRES_PRESION[medida], loc="left", fontsize=10)
+        ax.set_xlabel("Quinto de distancia del defensor más cercano\n(1 = presión más cercana)")
+        if medida == "frac_abiertas_ini":
+            ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: pct(v, 0)))
+        else:
+            ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(
+                lambda v, _: f"{v:.1f}".replace(".", ",")))
+        lo, hi = float(g["ic_bajo"].min()), float(g["ic_alto"].max())
+        ax.set_ylim(lo - 0.25 * (hi - lo), hi + 0.25 * (hi - lo))
+    fig.suptitle("Opciones de pase del poseedor según la cercanía del defensor, al inicio de la acción",
+                 x=0.01, ha="left", fontweight="bold", fontsize=11)
+    n = r["c3_muestra_todas"]["n"]
+    fig.text(0.01, -0.04, NOTA_DATOS + f" {n:,} acciones defensivas sobre el poseedor. ".replace(",", ".")
+             + "Sin controles. Intervalos del 95 % por bootstrap sobre partidos. Asociación, no efecto causal.",
+             fontsize=8, color=GRIS)
+    fig.tight_layout()
+    ruta = FIGURAS / "presion_por_quinto.png"
+    fig.savefig(ruta, dpi=150, bbox_inches="tight")
+    plt.close(fig)
+    rutas.append(ruta)
+
+    e = pd.read_csv(SALIDA / "presion_efectos.csv")
+    grupos = [["n_abiertas_det_ini", "n_abiertas_det_50_ini", "n_abiertas_det_90_ini", "n_comp_det_ini",
+               "sc_opciones_ini"], ["frac_abiertas_ini", "control_medio_det_ini"]]
+    fig, ejes = plt.subplots(2, 1, figsize=(9.0, 6.4), gridspec_kw={"height_ratios": [5, 2.2]})
+    for ax, medidas, dec in zip(ejes, grupos, (2, 3)):
+        ys = {m: k for k, m in enumerate(medidas[::-1])}
+        for muestra, color, dy, etiqueta in (("todas", AZUL, 0.15, "todas las acciones"),
+                                             ("relevantes_detectados", ROJO, -0.15,
+                                              "solo con los jugadores relevantes detectados")):
+            g = e[(e["muestra"] == muestra) & e["medida"].isin(medidas)]
+            for k, fila in enumerate(g.itertuples()):
+                y = ys[fila.medida] + dy
+                ax.plot([fila.efecto_ic_bajo, fila.efecto_ic_alto], [y, y], color=color, lw=2)
+                ax.plot(fila.efecto_q25_a_q75, y, "o", color=color, ms=7,
+                        label=etiqueta if (k == 0 and ax is ejes[0]) else None)
+        ax.axvline(0, color=GRIS, lw=1)
+        ax.set_ylim(-0.6, len(medidas) - 0.4)
+        ax.set_yticks(list(ys.values()), [NOMBRES_PRESION[m] for m in ys])
+        ax.grid(axis="y", visible=False)
+        bajo = min(0.0, float(e[e["medida"].isin(medidas)]["efecto_ic_bajo"].min()))
+        alto = max(0.0, float(e[e["medida"].isin(medidas)]["efecto_ic_alto"].max()))
+        margen = 0.08 * (alto - bajo)
+        ax.set_xlim(bajo - margen, alto + margen)
+        ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(
+            lambda v, _, dec=dec: "0" if abs(v) < 1e-9 else f"{v:+.{dec}f}".replace(".", ",").replace("-", "−")))
+    ejes[0].set_xlabel("Cambio en número de jugadores")
+    ejes[1].set_xlabel("Cambio en la fracción de compañeros abiertos o en el control medio")
+    q25, q75 = r["c3_cuartiles_distancia_m"]
+    fig.suptitle(f"Qué cambia cuando el defensor más cercano está a {q75:.1f} m en vez de a {q25:.1f} m".replace(".", ","),
+                 x=0.01, ha="left", fontweight="bold", fontsize=11)
+    ejes[0].legend(loc="lower left", bbox_to_anchor=(0, 1.0), ncol=2, fontsize=9, frameon=False)
+    fig.text(0.01, -0.02, NOTA_DATOS + " Controles: zona, carril, fase, marcador y tipo de acción.\nIntervalos del "
+             "95 % por bootstrap sobre partidos. Asociación, no efecto causal.", fontsize=8, color=GRIS)
+    fig.tight_layout()
+    ruta = FIGURAS / "presion_efectos.png"
+    fig.savefig(ruta, dpi=150, bbox_inches="tight")
+    plt.close(fig)
+    rutas.append(ruta)
+    return rutas
+
+
 def main(argv):
     if argv[1] == "deteccion":
         print(figura_deteccion())
@@ -378,6 +467,8 @@ def main(argv):
         print(figura_espacio())
     elif argv[1] == "confiabilidad":
         print(figura_confiabilidad())
+    elif argv[1] == "presion":
+        print(figura_presion())
     else:
         raise SystemExit(__doc__)
 

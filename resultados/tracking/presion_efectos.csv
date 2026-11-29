@@ -1,0 +1,15 @@
+muestra,medida,n,media,media_ic_bajo,media_ic_alto,efecto_q25_a_q75,efecto_ic_bajo,efecto_ic_alto
+todas,n_abiertas_det_ini,17441,2.1104,2.0622,2.1578,-0.4781,-0.5204,-0.4309
+todas,frac_abiertas_ini,17045,0.577,0.5659,0.5869,0.0126,0.0051,0.0203
+todas,n_abiertas_det_50_ini,17441,3.0173,2.9555,3.077,-0.7269,-0.7822,-0.6711
+todas,n_abiertas_det_90_ini,17441,1.0543,1.005,1.099,-0.1492,-0.173,-0.124
+todas,control_medio_det_ini,17045,0.7265,0.7205,0.7322,0.0106,0.0064,0.0145
+todas,n_comp_det_ini,17441,3.6003,3.5346,3.6684,-0.8572,-0.9169,-0.7934
+todas,sc_opciones_ini,17441,1.4205,1.3997,1.4444,-0.2672,-0.2974,-0.2307
+relevantes_detectados,n_abiertas_det_ini,10982,2.1681,2.1145,2.2187,-0.545,-0.5879,-0.4943
+relevantes_detectados,frac_abiertas_ini,10776,0.6047,0.5943,0.6138,0.0172,0.0107,0.0242
+relevantes_detectados,n_abiertas_det_50_ini,10982,3.0063,2.949,3.0662,-0.8109,-0.8734,-0.7454
+relevantes_detectados,n_abiertas_det_90_ini,10982,1.1217,1.0721,1.1692,-0.1835,-0.2104,-0.1534
+relevantes_detectados,control_medio_det_ini,10776,0.7403,0.7346,0.7456,0.0126,0.0082,0.0166
+relevantes_detectados,n_comp_det_ini,10982,3.5348,3.4704,3.5987,-0.9589,-1.027,-0.8836
+relevantes_detectados,sc_opciones_ini,10982,1.3324,1.3076,1.3595,-0.2977,-0.3313,-0.2579
