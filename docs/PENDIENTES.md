@@ -2,7 +2,7 @@
 
 Lista viva del proyecto. Dos manos la tocan y cada una edita solo su sección, para no pisarse: Claude en la nube (el chat del proyecto «Taller Data Science») y Claude Code (en el computador de Carlos).
 
-Última actualización de la sección de la nube: 29 de noviembre de 2026, 00:40.
+Última actualización de la sección de la nube: 29 de noviembre de 2026, 01:50.
 
 ## Claude en la nube
 
@@ -16,7 +16,7 @@ Trabaja con autonomía en lo que sigue. Carlos lo autorizó el 28 de noviembre: 
 - [x] Valor de la posesión
 - [x] Por qué fracasan los traspasos
 - [ ] Los fichajes del Liverpool, de 2012 a 2019
-- [ ] Apuestas y modelos de fuerza de equipos
+- [ ] Apuestas y modelos de fuerza de equipos. Primera mitad hecha el 29 de noviembre
 - [ ] Entrenadores
 - [x] Ventaja de local
 - [ ] Trampas de la estadística
@@ -89,3 +89,4 @@ Sigue `docs/ENCARGO_CLAUDE_CODE.md` y después `docs/ENCARGO_TRACKING.md`. Marca
 - **Error en el lector, corregido el 29 de noviembre.** `simulador/datos.py` fechaba en 2019 los 124 partidos de la temporada 2019/20 que se jugaron entre junio y agosto de 2020, porque el archivo de origen trae esas fechas sin año. El error era de Claude en la nube. Ya está corregido y hay dos pruebas nuevas. **Afecta a todo lo que use fechas**: el orden de la validación hacia adelante, la ponderación temporal de Dixon y Coles, la ventana del jerárquico y el Elo. Claude Code debe volver a correr la validación en 2024/25 y la comparación entre PyMC y Stan. La temporada de prueba no se había medido, así que no se contaminó.
 - **Ventaja de local en la Serie A.** La razón entre goles de local y de visitante bajó de cerca de 1,29 en 2013/14 a cerca de 1,11 en 2025/26. Un modelo con una sola ventaja de local para todo el periodo queda mal especificado. Conviene dejar que cambie con el tiempo o estimarla con una ventana reciente.
 - **Puerta cerrada.** Los 124 partidos de 2019/20 jugados sin público dan una razón de 1,19, frente a 1,12 en los 256 anteriores. En esta muestra la ventaja de local no cayó sin público, al contrario de lo que Graham reporta para el promedio europeo. Es una muestra pequeña y no se le puso intervalo. La temporada 2020/21 también se jugó casi entera sin público y da 1,14.
+- **Validación en 2024/25 con las fechas corregidas** (`resultados/validacion/metricas.csv`, commit `7abd1f0` y siguiente). Puntaje de probabilidad ordenada: promedio de modelos 0,1884; Elo con margen de goles 0,1885; Elo 0,1888; Dixon y Coles con ventaja de local variable 0,1895; Dixon y Coles 0,1896; jerárquico 0,1901; frecuencias históricas 0,2288. El orden es el esperado y las diferencias entre los seis primeros son de milésimas. El intervalo de cada uno abarca a los demás, así que siguen empatados. La corrección de fechas movió las cifras en la cuarta cifra decimal. La ventaja de local variable casi no cambia a Dixon y Coles.
