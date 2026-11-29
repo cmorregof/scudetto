@@ -3,6 +3,7 @@
 Uso:
     python -m tracking.figuras deteccion
     python -m tracking.figuras velocidades
+    python -m tracking.figuras control          # lee los datos crudos de un partido
     python -m tracking.figuras confiabilidad
 """
 from __future__ import annotations
@@ -243,11 +244,64 @@ def figura_confiabilidad() -> list[Path]:
     return [ruta]
 
 
+def figura_control_ejemplo(match_id: int = 1886347, n_accion: int = 100) -> list[Path]:
+    """Control del campo en el cuadro de inicio de una acción defensiva, para revisar el modelo a ojo.
+
+    Es la única figura que lee los datos crudos de un partido. Los círculos llenos son
+    posiciones detectadas y los vacíos, extrapoladas.
+    """
+    from tracking.control import control_del_campo, rejilla
+    from tracking.datos import cargar_partido
+    from tracking.velocidades import velocidad_suavizada
+    estilo()
+    p = cargar_partido(match_id)
+    ev = p.eventos[p.eventos["event_type"] == "on_ball_engagement"].iloc[n_accion]
+    f = int(ev["frame_start"])
+    jp = p.indice(int(ev["player_in_possession_id"]))
+    vel = velocidad_suavizada(p)[f].astype(float)
+    xy, det = p.xy[f].astype(float), p.detectado[f]
+    eq = p.jugadores["equipo"].to_numpy()
+    att = (eq == eq[jp]) & ~np.isnan(xy[:, 0])
+    dfn = (eq != eq[jp]) & ~np.isnan(xy[:, 0])
+    gk = p.jugadores["es_portero"].to_numpy(bool)
+    puntos, forma = rejilla(p.largo, p.ancho, 60)
+    bal = p.cuadros[["balon_x", "balon_y"]].to_numpy()[f]
+    a, _ = control_del_campo(puntos, bal, xy[att], vel[att], xy[dfn], vel[dfn], portero_def=gk[dfn])
+    div = LinearSegmentedColormap.from_list("rojo_azul", [ROJO, "#F2F0EB", AZUL])
+    fig, ax = plt.subplots(figsize=(8.2, 5.6))
+    ext = [-p.largo / 2, p.largo / 2, -p.ancho / 2, p.ancho / 2]
+    im = ax.imshow(a.reshape(forma), origin="lower", extent=ext, cmap=div, vmin=0, vmax=1,
+                   alpha=0.85, zorder=1)
+    _cancha(ax, p.largo, p.ancho)
+    for m, color in ((att, AZUL), (dfn, ROJO)):
+        for j in np.flatnonzero(m):
+            ax.scatter(*xy[j], s=60, zorder=5, color=color if det[j] else FONDO,
+                       edgecolor=color, linewidth=1.6)
+            if np.all(np.isfinite(vel[j])):
+                ax.annotate("", xy=xy[j] + vel[j], xytext=xy[j], zorder=4,
+                            arrowprops=dict(arrowstyle="-|>", color=color, lw=1))
+    ax.scatter(*bal, s=25, color=TINTA, zorder=6)
+    cb = fig.colorbar(im, ax=ax, orientation="horizontal", fraction=0.05, pad=0.04, shrink=0.6)
+    cb.set_label("Control del campo del equipo con el balón (azul)")
+    cb.outline.set_visible(False)
+    ax.set_title("Control del campo en el inicio de una acción defensiva", loc="left", pad=20)
+    ax.text(0, 1.015, f"Partido {match_id}, cuadro {f}. Relleno: detectado. Vacío: extrapolado. "
+            "Flecha: velocidad en 1 s.", transform=ax.transAxes, fontsize=9, color=TINTA)
+    fig.text(0.01, 0.01, NOTA_DATOS + " Modelo de Spearman (2018).", fontsize=8, color=GRIS)
+    FIGURAS.mkdir(parents=True, exist_ok=True)
+    ruta = FIGURAS / "control_ejemplo.png"
+    fig.savefig(ruta, dpi=150, bbox_inches="tight")
+    plt.close(fig)
+    return [ruta]
+
+
 def main(argv):
     if argv[1] == "deteccion":
         print(figura_deteccion())
     elif argv[1] == "velocidades":
         print(figura_velocidades())
+    elif argv[1] == "control":
+        print(figura_control_ejemplo())
     elif argv[1] == "confiabilidad":
         print(figura_confiabilidad())
     else:
