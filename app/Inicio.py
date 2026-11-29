@@ -12,45 +12,113 @@ APP = Path(__file__).resolve().parent
 sys.path.insert(0, str(APP))
 
 import comun  # noqa: E402
+import estilo  # noqa: E402
 
 RESULTADOS = comun.raiz_resultados(__file__)
+PRINCIPAL = comun.MODELO_PRINCIPAL
+BASE = "frecuencias"
 
 st.set_page_config(page_title="Anatomy of a Scudetto", layout="wide")
+estilo.aplicar()
+
+
+def intervalo(fila, inf: str = "rps_inf", sup: str = "rps_sup") -> str:
+    return f"95 % interval {comun.f4(fila[inf])} to {comun.f4(fila[sup])}"
+
+
+def cifras_clave(df, papel: str, temporada: str, medida_una_vez: bool) -> None:
+    """Tres tarjetas leídas de metricas.csv: la temporada, el modelo principal y la referencia."""
+    final = "measured once." if medida_una_vez else "used to choose the settings."
+    items = [{"etiqueta": papel, "valor": temporada, "color": "azul",
+              "nota": f"{int(df.partidos.max())} matches, predicted round by round and {final}"}]
+    for modelo, etiqueta, color in [(PRINCIPAL, "Main model, RPS", "rojo"), (BASE, "Naive baseline, RPS", "gris")]:
+        fila = df[df.modelo == modelo]
+        if len(fila):
+            f = fila.iloc[0]
+            items.append({"etiqueta": etiqueta, "valor": comun.f4(f.rps), "color": color,
+                          "nota": f"{f.Model}. {intervalo(f)}. Lower is better."})
+    estilo.tarjetas(items)
+
+
+def frases_pareadas(ev: dict) -> str:
+    """Una frase por referencia que no sea la ingenua, armada con el intervalo de la diferencia."""
+    hiper = ev["hiperparametros"]
+    comp = ev["comparacion"]
+    filas = comp[(comp.modelo == PRINCIPAL) & (comp.referencia != BASE)]
+    frases = []
+    for r in filas.itertuples():
+        ref = comun.nombre(r.referencia, hiper)
+        cifra = (f"{comun.con_signo(r.dif_rps)} (95 % interval {comun.con_signo(r.dif_rps_inf)} "
+                 f"to {comun.con_signo(r.dif_rps_sup)})")
+        corta = comun.lectura_corta(r.dif_rps_inf, r.dif_rps_sup, True)
+        cierre = {"tied": "and the interval includes zero, so the two stay tied",
+                  "better": "so the main model scores better",
+                  "worse": f"so {ref} scores better"}[corta]
+        frases.append(f"Against {ref}, the RPS difference of the main model is {cifra}, {cierre}.")
+    return " ".join(frases)
+
+
+def resultado(ev: dict, papel: str, temporada: str) -> None:
+    df = comun.con_nombres(ev["metricas"], ev["hiperparametros"])
+    estilo.seccion(
+        "How the models scored",
+        "The ranked probability score (RPS) measures how far each forecast of home win, draw and "
+        "away win fell from the result. It runs from 0 to 1, and lower is better.",
+        marca=f"{papel} {temporada}")
+    texto = comun.veredicto(df, "rps_inf", "rps_sup", menor_mejor=True)
+    if texto:
+        p = df[df.modelo == PRINCIPAL].iloc[0]
+        estilo.destacado(f"<b>{p.Model}</b>, the main model, has RPS {comun.f4(p.rps)}, with a 95 % interval "
+                         f"from {comun.f4(p.rps_inf)} to {comun.f4(p.rps_sup)}. {texto}")
+    estilo.mostrar(estilo.grafica_intervalos(df, "rps", "rps_inf", "rps_sup", "RPS (lower is better)"))
+    st.caption(f"Each point is the average over {int(df.partidos.max())} matches, and each bar is a "
+               "95 % interval. The shaded band is the interval of the main model, so a bar that "
+               "reaches it overlaps with it.")
+    pareadas = frases_pareadas(ev)
+    if pareadas:
+        st.markdown("A paired comparison on the same matches is a sharper test. " + pareadas)
 
 
 def portada() -> None:
-    st.title("Anatomy of a Scudetto")
+    estilo.encabezado(
+        "Serie A season simulator",
+        "Anatomy of a <em>Scudetto</em>",
+        "A season simulator for Serie A, the Italian top division. It estimates how strong each "
+        "team is in attack and in defence from past match results. Then it plays out the rest of "
+        "the season many times, so it can say how often each team wins the title, finishes in "
+        "the Champions League places or goes down.")
+
+    validacion = comun.cargar_evaluacion(RESULTADOS / "validacion")
+    prueba = comun.cargar_evaluacion(RESULTADOS / "prueba")
+    ev, papel = (prueba, "Test season") if prueba else (validacion, "Validation season")
+    if ev:
+        t = comun.temporada(ev["meta"]["temporada"])
+        cifras_clave(comun.con_nombres(ev["metricas"], ev["hiperparametros"]), papel, t, bool(prueba))
+        resultado(ev, papel, t)
+
+    estilo.seccion("Pages")
+    st.page_link(COMPARACION, label="Model comparison", icon=":material/leaderboard:")
+    st.caption("How well each model predicted match results, with 95 % intervals, paired "
+               "differences and a calibration curve.")
+
+    estilo.seccion("How it works")
     st.markdown(
-        "This is a season simulator for Serie A, the Italian top division. "
-        "It estimates how strong each team is in attack and in defence from past match results. "
-        "With those estimates it simulates the rest of the season many times, so it can say how "
-        "often each team wins the title, finishes in the Champions League places or goes down."
-    )
-    st.markdown(
-        "Several models compete for that job. The main one is the hierarchical Bayesian model of "
+        "Several models compete for the job. The main one is the hierarchical Bayesian model of "
         "Baio and Blangiardo (2010), which its authors applied to Serie A. It is compared with the "
         "Dixon-Coles model, with Elo ratings and with a naive baseline that always predicts the "
-        "historical shares of home wins, draws and away wins. Every model predicts each round "
-        "using only the matches played before it, as a forecaster would have done at the time."
+        "historical shares of home wins, draws and away wins."
     )
-
-    validacion = comun.leer_json(RESULTADOS / "validacion" / "meta.json")
-    prueba = comun.leer_json(RESULTADOS / "prueba" / "meta.json")
-    partes = []
+    partes = ["Every model predicts each round using only the matches played before it, as a "
+              "forecaster would have done at the time."]
     if validacion:
-        partes.append(f"Hyperparameters were chosen on the {comun.temporada(validacion['temporada'])} "
-                      "season (validation).")
+        partes.append("Hyperparameters were chosen on the "
+                      f"{comun.temporada(validacion['meta']['temporada'])} season (validation).")
     if prueba:
-        partes.append(f"The models were then measured once on the {comun.temporada(prueba['temporada'])} "
+        partes.append(f"The models were then measured once on the {comun.temporada(prueba['meta']['temporada'])} "
                       "season (test), with settings fixed in an earlier commit.")
     else:
         partes.append("The measurement on the reserved test season is pending.")
     st.markdown(" ".join(partes))
-
-    st.subheader("Pages")
-    st.page_link(COMPARACION, label="Model comparison", icon=":material/leaderboard:")
-    st.caption("How well each model predicted match results, with 95 % intervals and a "
-               "calibration curve.")
     st.markdown(
         "This app fits no model. It reads the result files committed to the repository, so "
         "every number on screen can be traced back to code and a commit."
