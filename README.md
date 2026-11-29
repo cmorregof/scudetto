@@ -2,7 +2,7 @@
 
 A season simulator for Serie A, and the first piece of a project that asks how a Scudetto is won.
 It compares a hierarchical Bayesian model (Baio and Blangiardo, 2010) with Dixon-Coles, two Elo ratings and a naive baseline of historical frequencies.
-Each model predicts every round using only the matches played before it. Settings were chosen on 2024/25, and the models were then measured once on 2025/26.
+Each model predicts every round using only the matches played before it. Settings were chosen on 2024/25, the models were measured once on 2025/26, and the 2026/27 forecast was registered before it ran.
 So far every model clearly beats the baseline, and the 95 % interval of the main model overlaps with that of every model except the baseline, so on that measure they are tied.
 A paired comparison on the same test matches is sharper, and in it Dixon-Coles scores slightly better than the hierarchical model, with an interval that only just excludes zero.
 
@@ -20,7 +20,7 @@ The project has three pieces, and each answers a different question.
 
 | Piece | What it is | Status |
 |---|---|---|
-| The simulator | Probability of the title, of the Champions League places and of relegation, with its uncertainty | Models built, validated on 2024/25 and measured once on 2025/26. The 2026/27 forecast is in progress |
+| The simulator | Probability of the title, of the Champions League places and of relegation, with its uncertainty | Models built, validated on 2024/25 and measured once on 2025/26. The 2026/27 forecast is registered: the code was fixed in commit `6562028` before it ran, with matches up to 20 September 2026 |
 | The guide | Five chapters on Serie A event data | Not started |
 | The tracking | Work with tracking data for the Analytics Cup 2027 | In progress |
 
@@ -28,7 +28,7 @@ The full design is in `docs/DISENO.md`, and the simulator specification is in `d
 
 ## The app
 
-The Streamlit app lives in `app/Inicio.py`, with its pages in `app/pages/`. It fits no model. It only reads the files in `resultados/`, so every number on screen comes from a committed file. The pages that depend on the season simulation show a notice until their files exist.
+The Streamlit app lives in `app/Inicio.py`, with its pages in `app/pages/`. It fits no model. It only reads the files in `resultados/`, so every number on screen comes from a committed file. If a result file is missing, its page shows a notice instead of breaking.
 
 ## How to reproduce
 
