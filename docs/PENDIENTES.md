@@ -110,6 +110,27 @@ Carlos dio el visto bueno para medir 2025/26 y viajó. Una sesión coordinadora 
 8. Datos. La copia de `openfootball/italy` en el commit `48954d1` estaba solo en otro worktree. Se copió a `datos/` del clon principal, que pesa 2,8 MB, y los worktrees la enlazan. No se descargó nada.
 9. Las pruebas de Stan se saltan si Python corre sin activar el entorno, porque cmdstanpy no encuentra CmdStan. Con `conda run -n scudetto python -m pytest -q pruebas` pasan todas. En `main`, después de los tres carriles, son 132 con los datos enlazados.
 
+### Cierre del 29 de noviembre
+
+Una sesión de cierre revisó todo lo que estaba en `main` (desde `ea2aae0`) y terminó lo que faltaba, sin preguntar a Carlos. Cada decisión queda anotada aquí.
+
+**Bloque 1 · Revisión de lo que estaba en `main`.**
+
+- La suite pasa en un clon limpio de la rama, con los datos enlazados: 141 pruebas en 108 s.
+- La aplicación en vivo carga sus cuatro páginas a 1280 px y a 390 px, sin errores y sin desplazamiento horizontal. Toda cifra en pantalla se arma con archivos de `resultados/`.
+- Un texto de la aplicación decía que la configuración de la prueba se fijó «en el commit `cd160ff`». Los hiperparámetros se fijaron en `6b90c61`, y `cd160ff` es el commit previo a la corrida, que los contiene. La página dice ahora que el código y la configuración son los de `cd160ff`, registrado antes de la corrida.
+- El README decía que las páginas estaban en `app/pages/`. Están en `app/paginas/`.
+- Cifras de los informes corregidas en el texto, sin tocar ningún archivo de resultados:
+  - `INFORME_SIMULADOR.md`. El R-hat máximo de la retrospectiva es 1,0023 y no 1,0024. Las tres variantes de local quedan «a unas 0,0001» entre sí, porque la distancia es 0,000101. La mejora del Brier es mayor en la Champions y menor en el descenso solo en proporción, así que se agregó «en proporción». Las medias de la versión básica se separaban «hasta» 0,05 desviaciones estándar, que es el máximo y no lo típico. Los 279 y 40 segundos ahora citan `resultados/validacion/rejilla.csv`.
+  - `TRACKING_A_CONFIABILIDAD.md`. La fracción con todos los jugadores de más de 5 % detectados es 62,4 % (10.885 de 17.430) y no 62,5 %, en los dos lugares donde aparece. El salto al reaparecer «no pasa de» 0,5 m en el 90 % de los casos, porque en el tramo más corto el percentil 90 es 0,5 m. El área y el largo del bloque con solo detectadas son los de las acciones defensivas y no los de la muestra de cuadros, y el texto ahora lo dice. La sensibilidad con 5 m en acciones de «jugadores relevantes detectados» usa el umbral de 1 %, y el texto ahora lo dice.
+- Estilo. El resumen de `INFORME_SIMULADOR.md` tenía siete cifras y ahora tiene menos. Las demás siguen en el cuerpo. Se partió una frase con punto y coma y se quitó un cierre de párrafo sin contenido. En el README se partió una frase larga. Ninguna cifra, salvedad ni nivel de evidencia cambió.
+
+**Preguntas para Carlos del bloque 1.**
+
+- `INFORME_SIMULADOR.md` dice que `tabla.py` arma una tabla «en unos 0,3 milisegundos». Esa cifra no está en ningún archivo. Queda como está hasta que digas si se mide y se guarda, o si se quita.
+- Las preguntas A y B cuentan distinto las acciones medibles: 17.430 en la A y 17.438 en la B. Cada cifra cuadra con su archivo. El origen de la diferencia está por confirmar, y no se tocó.
+- Los conteos 226 y 589 de la B y la cifra de 56,6 % del encargo no tienen clave propia en `resultados/tracking/`. Los dos primeros salen de contar `espacio_acciones.csv`.
+
 ## De Carlos
 
 - [ ] Elegir la licencia del repositorio

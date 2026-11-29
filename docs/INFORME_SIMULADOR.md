@@ -4,7 +4,7 @@ Fecha: 29 de noviembre de 2026. Este informe cubre los pasos 1 a 6 del encargo: 
 
 ## Resumen
 
-El simulador estima la probabilidad de título, de Champions y de descenso de cada equipo con el modelo jerárquico de Baio y Blangiardo (2010), en su versión de mezcla y ajustado con Stan. Los hiperparámetros de todos los modelos se eligieron en 2024/25, y en esa temporada ningún modelo se separó de los demás. En la prueba de 2025/26, medida una sola vez, el jerárquico le gana con claridad a las frecuencias históricas, pero no a Dixon y Coles. Su puntaje de probabilidad ordenada es 0,2031 frente a 0,2003, y el intervalo de esa diferencia queda justo por encima de cero. En la comprobación retrospectiva de once temporadas, hecha desde la jornada 13, el simulador mejora a un pronóstico constante en los tres eventos, y el favorito al título fue campeón en 7 de las 11. El pronóstico de 2026/27 quedó registrado antes de correrse, con el commit de preregistro `6562028`. Usa los 50 partidos que trae la fuente, hasta el 20 de septiembre de 2026, así que no ve los dos meses jugados después.
+El simulador estima la probabilidad de título, de Champions y de descenso de cada equipo de la Serie A. Su modelo es el jerárquico de Baio y Blangiardo (2010), en su versión de mezcla y ajustado con Stan, y se compara con Dixon y Coles, dos versiones del Elo y las frecuencias históricas. Los hiperparámetros de todos los modelos se eligieron en 2024/25, y en esa temporada ningún modelo se separó de los demás. La prueba de 2025/26 se midió una sola vez. En ella el jerárquico le gana con claridad a las frecuencias históricas, pero no a Dixon y Coles. Su puntaje de probabilidad ordenada es 0,2031 frente a 0,2003, y el intervalo de esa diferencia queda justo por encima de cero. La comprobación retrospectiva, hecha desde la jornada 13 de once temporadas pasadas, muestra que el simulador mejora a un pronóstico constante en los tres eventos. El pronóstico de 2026/27 quedó registrado antes de correrse. Usa los partidos que trae la fuente, que llegan al 20 de septiembre de 2026, así que no ve los dos meses jugados después.
 
 ## La tabla y los modelos
 
@@ -45,7 +45,7 @@ La ampliación ganó poco. En `resultados/validacion/rejilla.csv`, el mejor Elo 
 | 1095 días | 0,1907 | 0,1901 |
 | 1460 días | 0,1909 | 0,1905 |
 
-La mezcla gana en las cuatro ventanas, por entre 0,0004 y 0,0011 de RPS, y la ventana de 1095 días es la mejor en las dos versiones. Se eligió la mezcla con 1095 días. El ajuste de la mezcla tardó unas siete veces más que el de la básica: 279 segundos frente a 40 para las 38 jornadas con esa ventana.
+La mezcla gana en las cuatro ventanas, por entre 0,0004 y 0,0011 de RPS, y la ventana de 1095 días es la mejor en las dos versiones. Se eligió la mezcla con 1095 días. El ajuste de la mezcla tardó unas siete veces más que el de la básica: 279 segundos frente a 40 para las 38 jornadas con esa ventana (`resultados/validacion/rejilla.csv`, columna `segundos`).
 
 **Diagnósticos del jerárquico en la validación** (`resultados/validacion/diagnosticos_mcmc.csv`). Cada jornada se ajustó con 4 cadenas de 500 sorteos y `adapt_delta` de 0,9. En los 38 ajustes, el R-hat máximo fue de 1,006 a 1,022. El tamaño efectivo mínimo fue de 176 sorteos en el centro y de 40 en las colas. Hubo divergencias en dos ajustes: 2 en la jornada 13 y 125 en la jornada 20. Los otros 36 no tuvieron ninguna. Subir `adapt_delta` habría cambiado el muestreador después de ver la validación, y Carlos decidió medir la prueba sin ese cambio.
 
@@ -63,7 +63,7 @@ La mezcla gana en las cuatro ventanas, por entre 0,0004 y 0,0011 de RPS, y la ve
 
 Todos los modelos le ganan a las frecuencias históricas por entre 0,0388 y 0,0405, con intervalos lejos del cero. Entre los otros seis, ningún intervalo excluye el cero. Las dos versiones del Elo fueron los mejores modelos individuales en 2024/25 y los dos peores de los seis en la prueba. Eso cuadra con el optimismo de la selección, pero dos temporadas no alcanzan para separarlo de la variación entre temporadas.
 
-Las dos variantes pedidas el 29 de noviembre no mejoran a su modelo base. El margen de goles le quita 0,0003 de RPS al Elo, con un intervalo que cruza el cero. De las tres variantes de la ventaja de local, la mejor es la del efecto sin público, y las tres quedan a menos de 0,0001 entre sí (`resultados/validacion/rejilla.csv`).
+Las dos variantes pedidas el 29 de noviembre no mejoran a su modelo base. El margen de goles le quita 0,0003 de RPS al Elo, con un intervalo que cruza el cero. De las tres variantes de la ventaja de local, la mejor es la del efecto sin público, y las tres quedan a unas 0,0001 entre sí (`resultados/validacion/rejilla.csv`).
 
 **Calibración** (`resultados/validacion/calibracion.csv`). La curva junta los tres resultados de cada partido en tramos de 0,1. Para el jerárquico, en los seis tramos con al menos 50 casos, la mayor distancia entre lo pronosticado y lo observado es de 0,10, en el tramo de 0,5 a 0,6: pronosticó 0,544 en promedio y el resultado ocurrió en 0,646 de los 99 casos. En la prueba, con los mismos tramos, la mayor distancia baja a 0,036 (`resultados/prueba/calibracion.csv`).
 
@@ -119,10 +119,10 @@ Así que el modelo principal, elegido porque Carlos lo pidió y no por su puntaj
 
 El encargo pedía ajustar el jerárquico con las dos herramientas y comprobar que dan la misma posterior. La comparación está en `resultados/jerarquico/` y la hace `simulador/comparar_herramientas.py`. Las dos ajustan los mismos partidos, los de los 730 días anteriores al 17 de agosto de 2024, con las mismas previas. El criterio se fijó antes de correr: las posteriores son compatibles si, en cada parámetro, la diferencia de medias y la de cada extremo del intervalo del 95 % son menores que 0,1 desviaciones estándar posteriores.
 
-La comparación pasó a la tercera corrida, y las dos anteriores enseñaron algo.
+La comparación pasó a la tercera corrida. Las dos primeras no pasaron, por las razones que siguen.
 
 1. Con 2000 sorteos por cadena no pasó. La peor diferencia fue de 0,153 desviaciones estándar, en un extremo de intervalo (`comparacion_meta_2000.json`). El error de Monte Carlo de un percentil 2,5 explica diferencias de ese tamaño.
-2. Con 8000 sorteos por cadena tampoco pasó, por poco: 0,101 (`comparacion_meta_8000_sin_corregir.json`). Pero las medias de la versión básica seguían separadas unas 0,05 desviaciones estándar, igual que con 2000 sorteos, y eso no es ruido. La causa era un error en el archivo de Stan de la versión básica: la previa sobre el vector de suma cero tenía un factor σ de más. Se corrigió.
+2. Con 8000 sorteos por cadena tampoco pasó, por poco: 0,101 (`comparacion_meta_8000_sin_corregir.json`). Pero las medias de la versión básica seguían separadas hasta 0,05 desviaciones estándar, igual que con 2000 sorteos, y eso no es ruido. La causa era un error en el archivo de Stan de la versión básica: la previa sobre el vector de suma cero tenía un factor σ de más. Se corrigió.
 3. Con el archivo corregido y 8000 sorteos, la peor diferencia fue 0,072 y las dos posteriores son compatibles (`comparacion_meta_8000.json`). La diferencia máxima de medias fue 0,016 desviaciones estándar en la básica y 0,026 en la mezcla (`comparacion_pymc_stan_8000.csv`).
 
 Los diagnósticos de esa corrida (`diagnosticos_8000.csv`) no muestran divergencias en ninguna herramienta. En la mezcla, Stan dio menos tamaño efectivo que PyMC: 11 394 sorteos en el centro y 3888 en las colas, frente a 24 708 y 20 458.
@@ -153,11 +153,11 @@ La comprobación retrospectiva mide si las probabilidades de temporada están bi
 | Champions | 0,0567 | 0,1600 |
 | Descenso | 0,0756 | 0,1275 |
 
-El simulador mejora a la referencia en los tres eventos. La mejora es mayor en la Champions y menor en el descenso, que es el evento más difícil de anticipar en la jornada 13.
+El simulador mejora a la referencia en los tres eventos. En proporción, la mejora es mayor en la Champions y menor en el descenso, que es el evento más difícil de anticipar en la jornada 13.
 
 **Aciertos del favorito.** El equipo con mayor probabilidad de título en la jornada 13 fue campeón en 7 de las 11 temporadas. De los 44 equipos que terminaron entre los cuatro primeros, 34 estaban entre los cuatro más probables de su temporada. De los 33 descendidos, 21 estaban entre los tres más probables.
 
-**Curva de calibración.** Con 220 pares por evento y la mayoría de las probabilidades cerca de cero, la mayoría de los tramos tienen menos de diez casos y la curva solo se puede leer en grueso. En los tramos con más casos coincide bien: los 192 equipos con probabilidad de título menor que 0,1 tenían en promedio 0,006, y ninguno fue campeón; los 150 equipos con menos de 0,1 de Champions tenían en promedio 0,007, y el 1,3 % entró. El desvío más claro está en el descenso entre 0,1 y 0,2: el simulador daba en promedio 0,139 y descendió el 4,5 % de esos 22 equipos. En el otro sentido, tres descensos llegaron con probabilidades bajas en la jornada 13: el Sassuolo con 0,049 y el Frosinone con 0,062 en 2023/24, y el Empoli con 0,080 en 2024/25.
+**Curva de calibración.** Con 220 pares por evento y la mayoría de las probabilidades cerca de cero, la mayoría de los tramos tienen menos de diez casos y la curva solo se puede leer en grueso. En los tramos con más casos coincide bien. Los 192 equipos con probabilidad de título menor que 0,1 tenían en promedio 0,006, y ninguno fue campeón. Los 150 equipos con menos de 0,1 de Champions tenían en promedio 0,007, y el 1,3 % entró. El desvío más claro está en el descenso entre 0,1 y 0,2: el simulador daba en promedio 0,139 y descendió el 4,5 % de esos 22 equipos. En el otro sentido, tres descensos llegaron con probabilidades bajas en la jornada 13: el Sassuolo con 0,049 y el Frosinone con 0,062 en 2023/24, y el Empoli con 0,080 en 2024/25.
 
 **Intervalo de puntos.** Los puntos finales reales cayeron entre los percentiles 5 y 95 de la simulación en 193 de los 220 casos, una fracción de 0,877 (`cobertura_puntos_retrospectiva.csv`). Un intervalo bien calibrado del 90 % daría cerca de 0,9. Los 27 casos de fuera se reparten entre 14 por debajo y 13 por encima, así que el intervalo es apenas estrecho y no está corrido hacia ningún lado.
 
@@ -166,7 +166,7 @@ El simulador mejora a la referencia en los tres eventos. La mejora es mayor en l
 - El evento «Champions» es terminar entre los cuatro primeros en todas las temporadas. El número real de plazas de la Serie A cambió en el periodo y está por confirmar para cada temporada.
 - En 2014/15 la ventana de 1095 días solo encuentra partidos desde 2013/14, porque los datos empiezan ahí.
 - Las sanciones se restan solo si ya se conocían en el corte. La del Chievo en 2018/19 sí entra. Las del Parma en 2014/15 y la de la Juventus en 2022/23 se impusieron después de la jornada 13, así que el pronóstico no las ve y la tabla real sí.
-- Los 11 ajustes tienen R-hat máximo de 1,0024 o menos. El de 2014/15 tuvo una divergencia y el de 2016/17 tuvo cuatro (`diagnosticos_retrospectiva.csv`).
+- Los 11 ajustes tienen R-hat máximo de 1,0023 o menos. El de 2014/15 tuvo una divergencia y el de 2016/17 tuvo cuatro (`diagnosticos_retrospectiva.csv`).
 
 ## Pronóstico registrado de 2026/27
 

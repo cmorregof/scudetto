@@ -252,8 +252,9 @@ if prueba:
     pestañas.append(f"Test season {t} (main result)")
     contenidos.append((prueba, "prueba",
         f"**Test season {t}, the main result.** This season was held out while the models were "
-        "built and tuned, and it was measured a single time. The settings it used were fixed "
-        f"before that run, in commit {comun.enlace_commit(prueba['meta'].get('commit_previo'))}."))
+        "built and tuned, and it was measured a single time. The code and settings it used are "
+        f"those of commit {comun.enlace_commit(prueba['meta'].get('commit_previo'))}, recorded "
+        "before that run."))
 if validacion:
     t = comun.temporada(validacion["meta"]["temporada"])
     papel = "secondary result" if prueba else "current result"

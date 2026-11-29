@@ -32,7 +32,7 @@ El orden de cercanía cuenta lo mismo de otra forma. El jugador más cercano al 
 
 Una posición extrapolada medio segundo después de la última detección no vale lo mismo que una extrapolada medio minuto después. Del total de 8.356.279 posiciones extrapoladas, el 10,4 % lleva menos de 1 s sin verse, el 33,7 % entre 1 y 5 s, el 30,6 % entre 5 y 20 s y el 9,2 % más de 20 s. El 16,1 % restante no tiene detección previa en el tramo, porque viene de un corte de la transmisión. A menos de 15 m del balón las rachas son más cortas, porque el 19,8 % de las extrapoladas lleva menos de 1 s sin verse y el 53,1 % entre 1 y 5 s [`confiabilidad_resumen.json`, claves `extrapoladas_agrupadas` y `extrapoladas_a_menos_de_15m_agrupadas`].
 
-El error de esas posiciones no se puede medir con estos datos. La idea era medir el salto entre la última posición extrapolada y la primera detectada cuando el jugador reaparece. Ese salto queda por debajo de 0,5 m en el 90 % de los casos, con cualquier duración de la racha, igual que el paso normal entre dos cuadros detectados [`confiabilidad_saltos.csv`]. Eso indica que el proveedor empalma la extrapolación con la detección siguiente, así que el salto no informa del error. Por eso las pruebas de sensibilidad de abajo usan errores supuestos de 2 y 5 m, que no salen del dato.
+El error de esas posiciones no se puede medir con estos datos. La idea era medir el salto entre la última posición extrapolada y la primera detectada cuando el jugador reaparece. Ese salto no pasa de 0,5 m en el 90 % de los casos, con cualquier duración de la racha, igual que el paso normal entre dos cuadros detectados [`confiabilidad_saltos.csv`]. Eso indica que el proveedor empalma la extrapolación con la detección siguiente, así que el salto no informa del error. Por eso las pruebas de sensibilidad de abajo usan errores supuestos de 2 y 5 m, que no salen del dato.
 
 Las posiciones extrapoladas se mueven más despacio. La mediana de la rapidez es de 1,1 a 1,4 m/s en las extrapoladas y de 1,8 a 2,2 m/s en las detectadas, según el partido [`velocidades_partidos.csv`]. Las velocidades imposibles son raras. De 19.334.986 velocidades suavizadas, 538 pasan de 12 m/s y quedan como faltantes [`velocidades_resumen.json`].
 
@@ -44,7 +44,7 @@ Las tres medidas se calcularon en el cuadro de inicio de las 17.430 acciones def
 
 **La altura de la última línea no resiste.** El defensor de campo más retrasado está detectado en el 52,9 % de las acciones, con un rango de 41,0 % a 65,3 % por partido, y en el 48,5 % de la muestra de cuadros. Si se usan solo detectadas, la medida cambia en casi la mitad de los casos, y en el 10 % de las acciones cambia en más de 16,9 m.
 
-**La compacidad tampoco resiste.** Los diez defensores de campo están detectados a la vez en el 15,7 % de la muestra, y en promedio se ven 7,0 de los 10. Con solo detectadas, el área de la envolvente convexa del bloque baja de una mediana de 686 m² a 369 m², y el largo del bloque de 29,3 m a 20,0 m. La compacidad calculada con todas las posiciones descansa en jugadores que la cámara no ve, y la calculada con solo las detectadas describe un bloque al que le faltan jugadores.
+**La compacidad tampoco resiste.** Los diez defensores de campo están detectados a la vez en el 15,7 % de la muestra, y en promedio se ven 7,0 de los 10. En el cuadro de inicio de las acciones defensivas, con solo detectadas, el área de la envolvente convexa del bloque baja de una mediana de 686 m² a 369 m², y el largo del bloque de 29,3 m a 20,0 m. La compacidad calculada con todas las posiciones descansa en jugadores que la cámara no ve, y la calculada con solo las detectadas describe un bloque al que le faltan jugadores.
 
 ## El control del campo alrededor del poseedor
 
@@ -52,9 +52,9 @@ La zona de avance es el semicírculo de 20 m de radio delante del poseedor, haci
 
 En la acción típica, los jugadores extrapolados aportan poco control en esa zona. La mediana de su aporte es 1,9 % del control total. En el 59,0 % de las acciones aportan menos del 5 % y en el 83,6 % menos del 25 %. La distribución tiene una cola larga, porque en el 10 % de las acciones aportan más del 37,3 %, y hay acciones con todo el control a cargo de jugadores extrapolados [`confiabilidad_resumen.json`, `figuras/confiabilidad_acciones_defensivas.png`].
 
-Que todos los jugadores con aporte relevante estén detectados es menos frecuente. Con un umbral de 5 % del control de la zona, pasa en el 62,5 % de las acciones, de 50,6 % a 78,9 % según el partido. Con un umbral de 1 %, pasa en el 47,0 %. La contrapresión es el subtipo más afectado, con 30,0 %, frente a valores de 43,1 % a 50,5 % en los demás subtipos de SkillCorner.
+Que todos los jugadores con aporte relevante estén detectados es menos frecuente. Con un umbral de 5 % del control de la zona, pasa en el 62,4 % de las acciones, de 50,6 % a 78,9 % según el partido. Con un umbral de 1 %, pasa en el 47,0 %. La contrapresión es el subtipo más afectado, con 30,0 %, frente a valores de 43,1 % a 50,5 % en los demás subtipos de SkillCorner.
 
-La medida aguanta un error moderado en las posiciones extrapoladas. Si a cada posición extrapolada se le suma un error al azar de 2 m, el control medio del atacante en la zona cambia en una mediana de 0,004 y en menos de 0,030 en el 90 % de las acciones. Con 5 m, los mismos números son 0,010 y 0,062. Como referencia, la desviación estándar de esa medida entre acciones es 0,119. En las acciones con todos los jugadores relevantes detectados, el cambio con 5 m queda por debajo de 0,010 en el 90 % de los casos. Los errores de 2 y 5 m son supuestos, no medidos.
+La medida aguanta un error moderado en las posiciones extrapoladas. Si a cada posición extrapolada se le suma un error al azar de 2 m, el control medio del atacante en la zona cambia en una mediana de 0,004 y en menos de 0,030 en el 90 % de las acciones. Con 5 m, los mismos números son 0,010 y 0,062. Como referencia, la desviación estándar de esa medida entre acciones es 0,119. En las acciones con todos los jugadores de más de 1 % del control detectados, el cambio con 5 m queda por debajo de 0,010 en el 90 % de los casos. Los errores de 2 y 5 m son supuestos, no medidos.
 
 ## Las opciones de pase, para la pregunta C
 
@@ -67,7 +67,7 @@ La lista resume qué se puede medir con estos datos y con qué condición. Lo qu
 **Analizables.**
 
 1. La relación entre el poseedor y su defensor directo en el inicio de la acción defensiva, por ejemplo la distancia entre ellos. Los dos están detectados en el 93,55 % de las acciones.
-2. El control del campo en la zona de avance del poseedor, en el inicio de la acción defensiva. Se reporta con la fracción del control que aportan jugadores extrapolados, y se repite con las acciones en que esa fracción es menor de 5 % (59,0 % de las acciones) o con todos los jugadores de más de 5 % del control detectados (62,5 %).
+2. El control del campo en la zona de avance del poseedor, en el inicio de la acción defensiva. Se reporta con la fracción del control que aportan jugadores extrapolados, y se repite con las acciones en que esa fracción es menor de 5 % (59,0 % de las acciones) o con todos los jugadores de más de 5 % del control detectados (62,4 %).
 3. Cualquier medida a menos de unos 15 m del balón, en cuadros con el balón detectado. Ahí la detección pasa del 93 %.
 4. Las opciones de pase a menos de 20 m del poseedor, con 89,2 % de receptores detectados.
 
