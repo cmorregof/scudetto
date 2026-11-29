@@ -220,8 +220,20 @@ def test_calibracion_por_evento():
     ch = cal[cal.evento == "champions"].iloc[0]
     assert (ch.probabilidad_pronosticada, ch.frecuencia_observada, ch.n) == (0.5, 0.5, 4)
     assert cal.groupby("evento").n.sum().eq(4).all()
+    pares["temporada"] = "2030-31"
     res = sm.resumen_retrospectiva(pares).set_index("evento")
-    assert res.loc["descenso", "esperados"] == pytest.approx(2.0) and res.loc["descenso", "ocurridos"] == 2
+    # Descenso: ocurrió a los dos con 0,9, que son los dos más probables.
+    assert res.loc["descenso", "ocurridos"] == 2
+    assert res.loc["descenso", "aciertos_entre_los_mas_probables"] == 2
+    assert res.loc["titulo", "aciertos_entre_los_mas_probables"] == 1
+    assert res.loc["descenso", "brier"] == pytest.approx(0.01)
+
+
+def test_cobertura_de_puntos():
+    pares = pd.DataFrame({"puntos_p05": [10, 10, 10], "puntos_p95": [20, 20, 20],
+                          "puntos_reales": [9, 15, 20]})
+    c = sm.cobertura_de_puntos(pares).iloc[0]
+    assert (c.dentro, c.por_debajo, c.por_encima) == (2, 1, 0)
 
 
 def test_pronostico_no_se_repite(df, tmp_path):

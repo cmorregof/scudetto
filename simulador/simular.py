@@ -34,6 +34,7 @@ más precisión de Monte Carlo. La versión y la ventana del modelo son las de
 Uso:
     python -m simulador.simular evolucion 2025-26   # probabilidades por jornada
     python -m simulador.simular retrospectiva       # jornada 13 de 2014/15 a 2024/25
+    python -m simulador.simular posicion_final 2025-26
     python -m simulador.simular pronostico          # pronóstico registrado de 2026/27
 """
 from __future__ import annotations
@@ -381,15 +382,41 @@ def calibracion_por_evento(pares: pd.DataFrame, n_bins: int = 10) -> pd.DataFram
 
 
 def resumen_retrospectiva(pares: pd.DataFrame) -> pd.DataFrame:
-    """Por evento: puntaje de Brier, el de un pronóstico constante con la frecuencia del
-    evento, y cuántos eventos se esperaban frente a cuántos ocurrieron."""
+    """Por evento: puntaje de Brier del simulador y el de un pronóstico constante con la
+    frecuencia del evento (1/20, 4/20 y 3/20), y cuántos de los equipos a los que les
+    pasó el evento estaban entre los k más probables de su temporada, con k igual al
+    número de equipos a los que les pasó (1, 4 y 3)."""
     filas = []
     for ev in EVENTOS:
         p, o = pares[f"p_{ev}"].to_numpy(), pares[ev].to_numpy()
+        aciertos = 0
+        for _, g in pares.groupby("temporada"):
+            k = int(g[ev].sum())
+            aciertos += int(g.nlargest(k, f"p_{ev}")[ev].sum())
         filas.append({"evento": ev, "n": len(p), "brier": float(np.mean((p - o) ** 2)),
                       "brier_constante": float(np.mean((o.mean() - o) ** 2)),
-                      "esperados": float(p.sum()), "ocurridos": int(o.sum())})
+                      "aciertos_entre_los_mas_probables": aciertos, "ocurridos": int(o.sum())})
     return pd.DataFrame(filas)
+
+
+def cobertura_de_puntos(pares: pd.DataFrame) -> pd.DataFrame:
+    """Fracción de equipos cuyos puntos finales reales cayeron entre los percentiles 5 y
+    95 de los puntos simulados. Si el intervalo está bien calibrado, debe rondar 0,9."""
+    dentro = (pares.puntos_reales >= pares.puntos_p05) & (pares.puntos_reales <= pares.puntos_p95)
+    return pd.DataFrame([{"n": len(pares), "dentro": int(dentro.sum()),
+                          "fraccion": float(dentro.mean()),
+                          "por_debajo": int((pares.puntos_reales < pares.puntos_p05).sum()),
+                          "por_encima": int((pares.puntos_reales > pares.puntos_p95).sum())}])
+
+
+def escribir_retrospectiva(pares: pd.DataFrame, diag: pd.DataFrame | None = None) -> None:
+    pares.to_csv(RESULTADOS / "retrospectiva.csv", index=False, float_format="%.5f")
+    calibracion_por_evento(pares).to_csv(RESULTADOS / "calibracion.csv", index=False,
+                                         float_format="%.5f")
+    guardar_diagnosticos(resumen_retrospectiva(pares), "resumen_retrospectiva.csv")
+    guardar_diagnosticos(cobertura_de_puntos(pares), "cobertura_puntos_retrospectiva.csv")
+    if diag is not None:
+        guardar_diagnosticos(diag, "diagnosticos_retrospectiva.csv")
 
 
 def retrospectiva(df: pd.DataFrame, temporadas: list[str] = RETROSPECTIVA,
@@ -515,11 +542,11 @@ def main(orden: str, args: list[str]) -> None:
         r = resultado_real(df, temporada)
         r[["equipo", "puesto", "puntos"]].to_csv(RESULTADOS / "prueba" / "posicion_final.csv", index=False)
     elif orden == "retrospectiva":
-        pares, cal, res, diag = retrospectiva(df)
-        pares.to_csv(RESULTADOS / "retrospectiva.csv", index=False, float_format="%.5f")
-        cal.to_csv(RESULTADOS / "calibracion.csv", index=False, float_format="%.5f")
-        guardar_diagnosticos(res, "resumen_retrospectiva.csv")
-        guardar_diagnosticos(diag, "diagnosticos_retrospectiva.csv")
+        pares, _, _, diag = retrospectiva(df)
+        escribir_retrospectiva(pares, diag)
+    elif orden == "resumen_retrospectiva":
+        # Rehace los resúmenes desde resultados/retrospectiva.csv, sin ajustar nada.
+        escribir_retrospectiva(pd.read_csv(RESULTADOS / "retrospectiva.csv"))
     elif orden == "pronostico":
         pronostico(df)
     else:
