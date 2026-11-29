@@ -215,6 +215,35 @@ Una sesión de cierre revisó todo lo que estaba en `main` (desde `ea2aae0`) y t
 
 **Bloque 5 · Cierre.** Las casillas de «Simulador» y «Tracking» quedaron al día: el paso 8 del simulador, la pregunta C y la entrega están hechos. El paso 7 sigue abierto hasta que apruebes los textos de la aplicación. Esta sesión no publicó nada, no envió correos, no creó cuentas y no borró nada fuera del repositorio. No quedó ninguna acción hacia afuera pendiente de su parte.
 
+### Corte nuevo del pronóstico de 2026/27, 29 de noviembre
+
+Tarea 1 de `docs/ENCARGO_SESION_REMOTA.md`. La hizo Claude Code en el Mac de Carlos y no en una máquina remota, porque el pedido llegó a esta sesión. El entorno `scudetto` ya existía y coincide con `entorno.yml`, los datos estaban en el commit fijado y no se descargó nada. Las pruebas pasaron antes de empezar, 162 y ninguna saltada.
+
+- [x] Jornada 13. Se leyó Roma contra Monza, 4-0, de la revisión 153602364 del artículo. Como contra Juventus, Cagliari contra Milan y Lecce contra Atalanta no tenían marcador en el calendario y quedaron fuera. El archivo tiene 127 partidos
+- [x] `herramientas/leer_calendario_wikipedia.py` lee una revisión fija por la API y repite las tres comprobaciones. Reprodujo sin diferencias los 126 partidos de la primera lectura. Con 127 partidos la tabla recalculada coincide con la de la página en los 20 equipos. `fuentes/README.md` quedó al día
+- [x] El lector acepta una fuente adicional para 2026/27 (`leer_todo(raiz, adicional=True)`). Sin ella todo sale como antes. Una prueba comprueba que los 50 partidos de openfootball salen idénticos
+- [x] Registro previo en `72f3cc7` y resultados en `6313f81`, una sola corrida. Mismo modelo, hiperparámetros, sorteos y semilla del registrado. Sin divergencias, R-hat máximo 1,0019
+- [x] Resultados en `resultados/corte_2026-11-29/`. El pronóstico registrado y `resultados/prueba/` no se tocaron
+- [x] La página del pronóstico muestra los dos cortes lado a lado, cada uno con su fecha. Dice que la fuente del nuevo es Wikipedia y nombra los tres partidos que faltan de la jornada 13. Se revisó en el navegador
+- [x] Sección nueva en `docs/INFORME_SIMULADOR.md` y dos líneas en el README
+
+**La cifra del Milan** (`resultados/corte_2026-11-29/probabilidades.csv`). Probabilidad de terminar entre los cuatro primeros: 0,597, frente a 0,460 en el corte registrado. Título: 0,033. Puntos finales: mediana de 72, con intervalo del 5 al 95 % de 60 a 83. Corte del 29 de noviembre de 2026, con 127 partidos de la liga y 12 del Milan.
+
+**Decisiones tomadas sin preguntar.**
+
+- El corte se corrió con lo que traía la fuente a las 15:43 de Colombia, sin esperar el final de Como contra Juventus. El encargo dice que un partido sin marcador queda fuera y se dice.
+- La fecha de corte es el 29 de noviembre, que es la del último partido con marcador. Como contra Juventus es de ese día y no entra. `meta.json` lo dice en `criterio_de_corte` y en `partidos_sin_marcador`.
+- En `partidos_sin_marcador`, `fecha_prevista` es la del calendario de openfootball, que pone toda la jornada el 29. Las fechas reales de Cagliari contra Milan y Lecce contra Atalanta son del 30, según Wikipedia.
+- El archivo guarda la mediana de puntos y los percentiles 5 y 95, igual que el registrado. No guarda la media.
+- No se rehízo la evolución por jornada de 2026/27. `resultados/evolucion.csv` sigue con las jornadas 0 a 5 del registrado.
+- En la aplicación, el detalle de la página arranca en el pronóstico registrado y el lector cambia al corte nuevo con un selector.
+
+**Para Carlos.**
+
+- Revisar el corte antes de citarlo en la carta. La cifra del Milan no ve su partido contra el Cagliari ni Como contra Juventus, que enfrenta a dos rivales directos por los cuatro primeros puestos.
+- Decidir si se corre otro corte cuando termine la jornada 13. Sería `resultados/corte_2026-11-30/`, con su propio registro previo.
+- Las tareas 2 y 3 del encargo esperan a que revises esta.
+
 ## De Carlos
 
 - [ ] Elegir la licencia del repositorio
