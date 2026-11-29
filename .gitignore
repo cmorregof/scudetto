@@ -12,3 +12,5 @@ __pycache__/
 # Ejecutables que compila cmdstanpy junto a cada modelo de Stan
 simulador/stan/*
 !simulador/stan/*.stan
+# Resultados sintéticos para desarrollar la aplicación; nunca se suben
+resultados/_sintetico/

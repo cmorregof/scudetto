@@ -1,0 +1,10 @@
+# Tema de la aplicación, con la paleta del proyecto. Streamlit lo lee desde la raíz del repositorio.
+[theme]
+base = "light"
+primaryColor = "#1D4E89"
+backgroundColor = "#FBFAF7"
+secondaryBackgroundColor = "#EEF1F4"
+textColor = "#1F2933"
+
+[browser]
+gatherUsageStats = false
