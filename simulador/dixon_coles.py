@@ -22,6 +22,13 @@ Eetvelde (2019, sección 2). Hay tres decisiones propias:
    recibe la media de ataque y defensa de los tres últimos de la temporada anterior.
 
 Los partidos de despacho no entran al ajuste.
+
+**Ventaja de local variable** (pedido de Carlos el 29-nov-2026, a partir de las
+observaciones de `docs/PENDIENTES.md`). Con `tendencia=True`, la ventaja de local cambia
+en línea recta con el tiempo: local + δ · (años desde el corte). Con `sin_publico=True`,
+los partidos a puerta cerrada suman a la ventaja un efecto η propio. Se consideran a
+puerta cerrada los de 2019/20 desde el 1 de junio de 2020 y todos los de 2020/21. Al
+pronosticar, el partido lleva su propia distancia al corte y se supone con público.
 """
 from __future__ import annotations
 
@@ -33,6 +40,12 @@ from scipy.optimize import minimize
 from scipy.stats import poisson
 
 MAX_GOLES = 10
+
+
+def sin_publico(df: pd.DataFrame) -> np.ndarray:
+    """True en los partidos de la Serie A jugados a puerta cerrada por la pandemia."""
+    return (((df["temporada"] == "2019-20") & (df["fecha"] >= pd.Timestamp("2020-06-01")))
+            | (df["temporada"] == "2020-21")).to_numpy()
 
 
 def tau(x, y, lam, mu, rho):
@@ -57,15 +70,19 @@ def resultado_desde_marcadores(m: np.ndarray) -> np.ndarray:
     return np.array([np.tril(m, -1).sum(), np.trace(m), np.triu(m, 1).sum()])
 
 
-def menos_log_verosimilitud(theta, h, a, x, y, w, n, penalizacion):
+def menos_log_verosimilitud(theta, h, a, x, y, w, n, penalizacion, z=None):
     """−(log-verosimilitud ponderada − penalización) y su gradiente.
 
-    theta = [ataque (n), defensa (n), local, ρ]. El ataque se centra en cero dentro de
-    la función, así que el modelo queda identificado sin restricciones.
+    theta = [ataque (n), defensa (n), local, ρ, β (q)]. El ataque se centra en cero dentro
+    de la función, así que el modelo queda identificado sin restricciones. `z` (m × q)
+    son covariables que modifican la ventaja de local, con coeficientes β.
     """
     at, de, gam, rho = theta[:n], theta[n:2 * n], theta[2 * n], theta[2 * n + 1]
+    beta = theta[2 * n + 2:]
     at = at - at.mean()
     log_lam, log_mu = gam + at[h] + de[a], at[a] + de[h]
+    if z is not None and len(beta):
+        log_lam = log_lam + z @ beta
     lam, mu = np.exp(log_lam), np.exp(log_mu)
     t = np.clip(tau(x, y, lam, mu, rho), 1e-10, None)
     ll = w * (np.log(t) + x * log_lam - lam + y * log_mu - mu)
@@ -82,6 +99,8 @@ def menos_log_verosimilitud(theta, h, a, x, y, w, n, penalizacion):
     g_at = g_at - g_at.mean()  # derivada a través del centrado del ataque
     pen = 0.5 * penalizacion * (np.sum(at ** 2) + np.sum(de ** 2))
     grad = np.concatenate([g_at, g_de, [g_lam.sum(), np.sum(w * dr)]])
+    if z is not None and len(beta):
+        grad = np.concatenate([grad, z.T @ g_lam])
     return -(ll.sum() - pen), -grad
 
 
@@ -99,12 +118,15 @@ class DixonColes:
     xi: float = 0.0019            # por día; 0.0065 por media semana en Dixon y Coles
     penalizacion: float = 1.0
     ventana: int = 3 * 365
+    tendencia: bool = False
+    sin_publico: bool = False
     nombre: str = "dixon_coles"
     equipos: list = field(default_factory=list, repr=False)
     ataque: np.ndarray = field(default=None, repr=False)
     defensa: np.ndarray = field(default=None, repr=False)
     local: float = 0.0
     rho: float = 0.0
+    beta: np.ndarray = field(default=None, repr=False)   # δ (tendencia) y η (sin público)
     corte: pd.Timestamp = field(default=None, repr=False)
     _temporada: str | None = field(default=None, repr=False)
     _anterior: str | None = field(default=None, repr=False)
@@ -114,6 +136,15 @@ class DixonColes:
     def pesos(self, fechas: pd.Series, corte: pd.Timestamp) -> np.ndarray:
         dias = (corte - fechas).dt.days.to_numpy()
         return np.exp(-self.xi * dias)
+
+    def covariables(self, df: pd.DataFrame) -> np.ndarray | None:
+        """Columnas que modifican la ventaja de local: años desde el corte y puerta cerrada."""
+        cols = []
+        if self.tendencia:
+            cols.append(((df["fecha"] - self.corte).dt.days / 365.25).to_numpy())
+        if self.sin_publico:
+            cols.append(sin_publico(df).astype(float))
+        return np.column_stack(cols) if cols else None
 
     def ajustar(self, historia: pd.DataFrame, corte: pd.Timestamp | None = None,
                 pesos_extra: np.ndarray | None = None) -> "DixonColes":
@@ -137,15 +168,18 @@ class DixonColes:
         w = self.pesos(datos.fecha, self.corte) * extra
         n = len(self.equipos)
 
-        objetivo = lambda theta: menos_log_verosimilitud(theta, h, a, x, y, w, n, self.penalizacion)
-        theta0 = np.concatenate([np.zeros(2 * n), [0.25, 0.0]])
-        limites = [(None, None)] * (2 * n + 1) + [(-0.25, 0.25)]
+        z = self.covariables(datos)
+        q = 0 if z is None else z.shape[1]
+        objetivo = lambda theta: menos_log_verosimilitud(theta, h, a, x, y, w, n, self.penalizacion, z)
+        theta0 = np.concatenate([np.zeros(2 * n), [0.25, 0.0], np.zeros(q)])
+        limites = [(None, None)] * (2 * n + 1) + [(-0.25, 0.25)] + [(None, None)] * q
         res = minimize(objetivo, theta0, jac=True, method="L-BFGS-B", bounds=limites)
         if not res.success:
             raise RuntimeError(f"Dixon y Coles no convergió: {res.message}")
         at = res.x[:n]
         self.ataque, self.defensa = at - at.mean(), res.x[n:2 * n]
         self.local, self.rho = float(res.x[2 * n]), float(res.x[2 * n + 1])
+        self.beta = res.x[2 * n + 2:]
         self._fijar_descendidos()
         return self
 
@@ -187,11 +221,14 @@ class DixonColes:
 
     # ------------------------------------------------------------- predicción
     def medias(self, partidos: pd.DataFrame) -> tuple[np.ndarray, np.ndarray]:
+        local = np.full(len(partidos), self.local)
+        if self.tendencia:   # al pronosticar, los partidos se suponen con público
+            local += self.beta[0] * ((partidos["fecha"] - self.corte).dt.days / 365.25).to_numpy()
         lam, mu = [], []
-        for r in partidos.itertuples():
+        for loc, r in zip(local, partidos.itertuples()):
             ah, dh = self.parametros(r.local, r.temporada)
             aa, da = self.parametros(r.visitante, r.temporada)
-            lam.append(np.exp(self.local + ah + da))
+            lam.append(np.exp(loc + ah + da))
             mu.append(np.exp(aa + dh))
         return np.array(lam), np.array(mu)
 

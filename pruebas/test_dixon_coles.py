@@ -111,3 +111,31 @@ def test_ascendido_recibe_la_media_de_los_descendidos(df):
     i = m.equipos.index("FC Internazionale Milano")
     assert m.parametros("FC Internazionale Milano", "2024-25") == pytest.approx(
         (m.ataque[i], m.defensa[i]))
+
+
+def test_gradiente_con_covariables_de_la_ventaja_de_local():
+    rng = np.random.default_rng(3)
+    n, m = 6, 200
+    h = rng.integers(0, n, m)
+    a = (h + rng.integers(1, n, m)) % n
+    x, y, w = rng.poisson(1.4, m), rng.poisson(1.1, m), rng.random(m)
+    z = np.column_stack([rng.uniform(-3, 0, m), rng.random(m) < 0.2]).astype(float)
+    theta = np.concatenate([rng.normal(0, 0.3, 2 * n), [0.2, -0.08, 0.05, -0.1]])
+    f = lambda t: menos_log_verosimilitud(t, h, a, x, y, w, n, 0.7, z)[0]
+    g = lambda t: menos_log_verosimilitud(t, h, a, x, y, w, n, 0.7, z)[1]
+    assert check_grad(f, g, theta) < 1e-4
+
+
+def test_marca_de_partidos_sin_publico(df):
+    from simulador.dixon_coles import sin_publico
+    marca = sin_publico(df)
+    t = df[marca].groupby("temporada").size()
+    assert set(t.index) == {"2019-20", "2020-21"} and t["2019-20"] == 124 and t["2020-21"] == 380
+
+
+def test_ventaja_variable_ajusta_y_pronostica(df):
+    hist = df[df.temporada < "2024-25"]
+    m = DixonColes(tendencia=True, sin_publico=True, ventana=1825).ajustar(hist)
+    assert len(m.beta) == 2
+    p = m.probabilidades(df[df.temporada == "2024-25"].head(20))
+    assert np.allclose(p.sum(1), 1)

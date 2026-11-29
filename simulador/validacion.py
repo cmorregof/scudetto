@@ -70,6 +70,12 @@ REJILLAS: dict[str, dict[str, list]] = {
     "elo_margen": {"k": [4, 6, 8, 10, 15, 20, 25, 30], "ventaja": [0, 50, 100],
                    "regresion": [0.0, 0.05, 0.1, 0.25, 0.5]},
 }
+# Pedido de Carlos el 29-nov-2026: ventaja de local con tendencia en el tiempo y efecto
+# propio de los partidos sin público. Es Dixon y Coles con su misma rejilla, más la
+# variante. Se fijó antes de correrla.
+VARIANTES_LOCAL = {"tendencia": (True, False), "sin_publico": (False, True), "ambas": (True, True)}
+REJILLAS["dixon_coles_local"] = {**REJILLAS["dixon_coles"], "variante": list(VARIANTES_LOCAL)}
+
 # Promedio simple de las probabilidades de estos modelos, cada uno con los
 # hiperparámetros elegidos. No tiene hiperparámetros propios.
 PROMEDIO = ["elo", "dixon_coles", "jerarquico"]
@@ -79,6 +85,9 @@ CONSTRUCTORES: dict[str, Callable] = {
     "dixon_coles": lambda **kw: DixonColes(**kw),
     "jerarquico": lambda **kw: JerarquicoStan(**kw),
     "elo_margen": lambda **kw: Elo(margen=True, nombre="elo_margen", **kw),
+    "dixon_coles_local": lambda variante, **kw: DixonColes(
+        tendencia=VARIANTES_LOCAL[variante][0], sin_publico=VARIANTES_LOCAL[variante][1],
+        nombre="dixon_coles_local", **kw),
 }
 REFERENCIAS = ["frecuencias", "elo", "dixon_coles"]
 
