@@ -255,3 +255,29 @@ def test_franjas_de_puntos_ordenadas_por_mediana():
     datos = espacio["franjas"](prob).to_dict()["datasets"]
     filas = next(v for v in datos.values() if v and "_fila" in v[0])
     assert [f["Team"] for f in sorted(filas, key=lambda f: f["_fila"])] == ["B", "D", "A", "C"]
+
+
+def test_cada_corrida_usa_los_modulos_en_disco(app_sintetica, monkeypatch):
+    """Simula un git pull con la aplicación corriendo: un comun viejo queda en sys.modules,
+    el archivo cambia en disco y la corrida siguiente debe ver la versión nueva."""
+    import sys
+    for nombre in ("comun", "estilo"):
+        monkeypatch.delitem(sys.modules, nombre, raising=False)
+    comun_py = app_sintetica.parent / "comun.py"
+    nuevo = comun_py.read_text()
+    assert "def rotulo_modelo_pronostico" in nuevo
+    viejo = nuevo.replace("def rotulo_modelo_pronostico", "def _rotulo_retirado")
+    comun_py.write_text(viejo)
+
+    at = AppTest.from_file(str(app_sintetica), default_timeout=60).run()
+    at.switch_page("paginas/pronostico.py").run()
+    assert at.exception and "rotulo_modelo_pronostico" in at.exception[0].message
+    assert not hasattr(sys.modules["comun"], "rotulo_modelo_pronostico")
+
+    comun_py.write_text(nuevo)  # el pull trae la función
+    at = AppTest.from_file(str(app_sintetica), default_timeout=60).run()
+    at.switch_page("paginas/pronostico.py").run()
+    assert not at.exception, at.exception
+    assert hasattr(sys.modules["comun"], "rotulo_modelo_pronostico")
+    # estilo depende de comun, así que también se recarga y apunta al comun nuevo.
+    assert sys.modules["estilo"].comun is sys.modules["comun"]

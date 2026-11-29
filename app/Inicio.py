@@ -3,13 +3,52 @@
 Arma la navegación y muestra la portada. La aplicación no ajusta modelos: solo lee
 archivos de resultados/, con rutas relativas a este archivo.
 """
+import hashlib
+import importlib.util
 import sys
 from pathlib import Path
 
 import streamlit as st
 
 APP = Path(__file__).resolve().parent
-sys.path.insert(0, str(APP))
+if str(APP) not in sys.path:
+    sys.path.insert(0, str(APP))
+
+# Módulos propios de la aplicación, en orden de dependencias: estilo importa comun.
+MODULOS_PROPIOS = ("comun", "estilo")
+
+
+def modulos_frescos() -> None:
+    """Deja en sys.modules la versión en disco de los módulos propios.
+
+    Streamlit vuelve a ejecutar los scripts de página en cada corrida, pero los módulos
+    importados quedan en sys.modules. Tras un git pull en Streamlit Community Cloud, una
+    página nueva podía llamar a una función que el comun viejo no tenía. Aquí cada corrida
+    compara el contenido y la ruta de cada archivo con los del módulo cargado. Si cambió,
+    o si el módulo cargado viene de otra carpeta, lo saca de sys.modules y lo importa de
+    nuevo, junto con todos los que vienen después en MODULOS_PROPIOS, que dependen de él.
+    Las páginas hacen `import comun` después de esto, así que reciben el módulo fresco.
+    """
+    recargar = False
+    for nombre in MODULOS_PROPIOS:
+        ruta = APP / f"{nombre}.py"
+        firma = (str(ruta), hashlib.sha256(ruta.read_bytes()).hexdigest())
+        modulo = sys.modules.get(nombre)
+        recargar = recargar or modulo is None or getattr(modulo, "_firma_en_disco", None) != firma
+        if recargar:
+            # Se carga desde la ruta exacta, así no importa qué otra carpeta esté en sys.path.
+            spec = importlib.util.spec_from_file_location(nombre, ruta)
+            modulo = importlib.util.module_from_spec(spec)
+            sys.modules[nombre] = modulo
+            try:
+                spec.loader.exec_module(modulo)
+            except BaseException:
+                sys.modules.pop(nombre, None)
+                raise
+            modulo._firma_en_disco = firma
+
+
+modulos_frescos()
 
 import comun  # noqa: E402
 import estilo  # noqa: E402
