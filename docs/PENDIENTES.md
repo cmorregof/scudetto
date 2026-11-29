@@ -73,10 +73,32 @@ Sigue `docs/ENCARGO_CLAUDE_CODE.md` y después `docs/ENCARGO_TRACKING.md`. Marca
 - [ ] Pregunta C · La presión que tapa pases, si la A lo permite
 - [ ] Entrega
 
+### Coordinación del 29 de noviembre
+
+Carlos dio el visto bueno para medir 2025/26 y viajó. Una sesión coordinadora reparte el trabajo en tres carriles, cada uno en su rama y su worktree, y fusiona a `main` solo lo que pasa todas las pruebas.
+
+- [x] Paso 0. `app/Inicio.py` y `requirements.txt` en `main`, commit `5b4299c`. La aplicación lee `resultados/validacion/metricas.csv` y se probó en local.
+- [ ] Carril 1, simulador (`carril-1-simulador`). Medición de 2025/26, pronóstico de 2026/27 y comprobación retrospectiva
+- [ ] Carril 2, vitrina (`carril-2-vitrina`). Aplicación en inglés con tres páginas y README en inglés
+- [ ] Carril 3, tracking (`carril-3-tracking`). Lector, velocidades, control del campo y pregunta A
+
+**Decisiones tomadas sin Carlos.**
+
+1. El jerárquico se ajusta con Stan en la medición y en la simulación. Así entró a la validación de 2024/25, y PyMC ya dio posteriores compatibles con un umbral de 0,1 desviaciones estándar (`resultados/jerarquico/comparacion_meta_8000.json`). PyMC no se vuelve a correr.
+2. El jerárquico es el modelo principal porque Carlos lo pidió. En la validación de 2024/25 no le gana a los demás: su RPS es 0,1901 y el intervalo de cada modelo abarca a los otros. Eso se reporta tal cual.
+3. Antes de medir 2025/26, el carril 1 deja un commit de preregistro con el código y los hiperparámetros fijos, y se detiene. La coordinación lo revisa y solo entonces se corre la prueba, una vez. Ese mismo commit cubre el pronóstico de 2026/27.
+4. La evolución de las probabilidades por jornada de 2025/26 sale de los mismos ajustes del pronóstico hacia adelante, así que la prueba es una sola corrida.
+5. Contrato nuevo en `resultados/`, además del de `docs/ENCARGO_CLAUDE_CODE.md`: `evolucion.csv` (probabilidades por jornada y equipo), `prueba/posicion_final.csv`, y una columna `evento` en `calibracion.csv`.
+6. La aplicación vive en `app/Inicio.py` con páginas en `app/pages/`, y `requirements.txt` va en la raíz. Así lo pidió Carlos hoy, aunque el encargo decía `app/app.py` y `app/requirements.txt`.
+7. Corridas pesadas. Un candado de directorio en la carpeta temporal de la sesión deja correr una sola a la vez entre Stan y tracking. El simulador tiene prioridad y el tracking suelta el candado cada 20 minutos como mucho.
+8. Datos. La copia de `openfootball/italy` en el commit `48954d1` estaba solo en otro worktree. Se copió a `datos/` del clon principal, que pesa 2,8 MB, y los worktrees la enlazan. No se descargó nada.
+9. Las pruebas de Stan se saltan si Python corre sin activar el entorno, porque cmdstanpy no encuentra CmdStan. Con `conda run -n scudetto python -m pytest -q pruebas` pasan las 60.
+
 ## De Carlos
 
 - [ ] Elegir la licencia del repositorio
 - [ ] Crear y conectar la cuenta de Streamlit Community Cloud, cuando Claude Code lo pida
+- [ ] Desplegar `app/Inicio.py` desde `main` y pegar el enlace en `README.md`, donde dice «App link: pending deployment»
 - [ ] Grabar el video de tres minutos de la pieza de tracking
 - [ ] Decidir si la Champions se hace como simulación, reutilizando el simulador
 
