@@ -41,7 +41,7 @@ Regresión logística jerárquica con franja de edad, origen, cesión y club com
 ## Límites
 
 - Ganancia pequeña, margen mínimo y una sola cohorte de prueba, la de la pandemia.
-- Parte de la señal solo separa llegadas juveniles de las de primer equipo. Desde otras categorías italianas funcionan 5 de 133.
+- Sin medir: cuánta señal queda al quitar las llegadas juveniles. Desde otras categorías italianas funcionan 5 de 133.
 - La vara cuenta como fallo a quien sale del club.
 - Tablas hechas por voluntarios, contrastadas en una temporada. Lista de traspasos completa: por confirmar.
 
