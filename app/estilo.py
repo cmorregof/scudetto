@@ -21,6 +21,7 @@ import comun
 TINTA, TINTA_SUAVE, TINTA_TENUE = "#1F2933", "#52606D", "#7B8794"
 LINEA, BLANCO = "#E4E7EB", "#FFFFFF"
 AZUL_MEDIO = "#6F93BF"
+GRIS_LINEA = "#C5CCD3"
 COLOR_TARJETA = {"rojo": comun.ROJO, "azul": comun.AZUL, "morado": comun.MORADO, "gris": comun.GRIS}
 
 FUENTE_TEXTO = "Inter, 'Helvetica Neue', Arial, sans-serif"
@@ -204,7 +205,8 @@ def grafica_intervalos(df: pd.DataFrame, col: str, inf: str, sup: str, titulo: s
                        ascendente: bool = True, etiqueta: str | None = None,
                        nombre: str = "Model", resaltar: str | None = comun.MODELO_PRINCIPAL,
                        banda: bool = True, cero: bool = False, color_fijo: str | None = None,
-                       formato: str = ".4f") -> alt.LayerChart:
+                       formato: str = ".4f", marca: str | None = None, alto_fila: int = 48,
+                       extremos: tuple[str, str] = ("95 % low", "95 % high")) -> alt.LayerChart:
     """Puntos con su intervalo, una fila por modelo, con el nombre y la cifra escritos en la fila.
 
     df trae las columnas `modelo`, la de `nombre`, col, inf y sup. La fila de `resaltar` va más
@@ -212,6 +214,8 @@ def grafica_intervalos(df: pd.DataFrame, col: str, inf: str, sup: str, titulo: s
     vistazo qué otros intervalos lo tocan. `cero` dibuja una línea en cero, para diferencias.
     `etiqueta` es la columna con el texto de la derecha; si falta, se escribe la cifra de `col`.
     `color_fijo` pinta todas las filas de un color en vez de usar el del grupo de cada modelo.
+    `marca` es una columna que se dibuja como una raya vertical oscura en cada fila, y `extremos`
+    son los nombres de inf y sup en la etiqueta emergente.
     """
     d = df.reset_index(drop=True).copy()
     d["_color"] = color_fijo or [color_de(m) for m in d.modelo]
@@ -230,8 +234,8 @@ def grafica_intervalos(df: pd.DataFrame, col: str, inf: str, sup: str, titulo: s
     y = alt.Y(f"{nombre}:N", sort=orden, axis=None, scale=alt.Scale(paddingInner=0, paddingOuter=0))
     color = alt.Color("_color:N", scale=None, legend=None)
     tooltip = [alt.Tooltip(f"{nombre}:N"), alt.Tooltip(f"{col}:Q", title=titulo, format=formato),
-               alt.Tooltip(f"{inf}:Q", title="95 % low", format=formato),
-               alt.Tooltip(f"{sup}:Q", title="95 % high", format=formato)]
+               alt.Tooltip(f"{inf}:Q", title=extremos[0], format=formato),
+               alt.Tooltip(f"{sup}:Q", title=extremos[1], format=formato)]
     base = alt.Chart(d).encode(y=y)
     capas = []
     if banda and any(principal):
@@ -246,6 +250,12 @@ def grafica_intervalos(df: pd.DataFrame, col: str, inf: str, sup: str, titulo: s
         strokeWidth=alt.StrokeWidth("_grosor:Q", scale=None, legend=None)))
     capas.append(base.mark_point(filled=True, opacity=1, stroke=comun.FONDO, strokeWidth=1.5, yOffset=8).encode(
         x=f"{col}:Q", color=color, tooltip=tooltip, size=alt.Size("_tam:Q", scale=None, legend=None)))
+    if marca:
+        # Una línea tenue une la raya con el comienzo del intervalo, para leerlas como una fila.
+        capas.insert(0, base.mark_rule(color=GRIS_LINEA, strokeWidth=1.5, strokeDash=[2, 3], yOffset=8).encode(
+            x=f"{marca}:Q", x2=f"{inf}:Q"))
+        capas.append(base.mark_tick(color=TINTA, thickness=2, size=14, yOffset=8).encode(
+            x=f"{marca}:Q", tooltip=tooltip))
     for es_principal, peso in [(True, 700), (False, 500)]:
         filtro = alt.datum._principal if es_principal else ~alt.datum._principal
         capas.append(base.transform_filter(filtro).mark_text(
@@ -255,4 +265,9 @@ def grafica_intervalos(df: pd.DataFrame, col: str, inf: str, sup: str, titulo: s
             align="right", baseline="bottom", dy=-4, fontSize=13, fontWeight=peso).encode(
             x=alt.value("width"), text="_etiqueta:N", color=color))
     # Streamlit cuenta el eje dentro del alto, así que se suma aparte del alto de las filas.
-    return alt.layer(*capas).properties(height=48 * len(d) + 56)
+    return alt.layer(*capas).properties(height=alto_fila * len(d) + 56)
+
+
+def eje_porcentaje(**kw) -> alt.Axis:
+    """Eje de probabilidades, en porcentaje y sin línea de dominio."""
+    return alt.Axis(format="%", tickCount=5, domain=False, ticks=False, **kw)

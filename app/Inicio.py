@@ -100,6 +100,12 @@ def portada() -> None:
     st.page_link(COMPARACION, label="Model comparison", icon=":material/leaderboard:")
     st.caption("How well each model predicted match results, with 95 % intervals, paired "
                "differences and a calibration curve.")
+    st.page_link(CARRERA, label="Title and Champions race", icon=":material/show_chart:")
+    st.caption("The probability of the title, of the top four and of relegation for every team, "
+               "round by round.")
+    st.page_link(PRONOSTICO, label="2026/27 forecast", icon=":material/table_chart:")
+    st.caption("The registered forecast for the season in progress, with final points and "
+               "final positions.")
 
     estilo.seccion("How it works")
     st.markdown(

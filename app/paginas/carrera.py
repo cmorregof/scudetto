@@ -3,11 +3,14 @@
 Lee resultados/evolucion.csv y, cuando existe, resultados/prueba/posicion_final.csv con la
 tabla final real de 2025/26. Si falta un archivo, la página lo dice y no se rompe.
 """
+from html import escape
+
 import altair as alt
 import pandas as pd
 import streamlit as st
 
 import comun
+import estilo
 
 RESULTADOS = comun.raiz_resultados(__file__)
 TEMPORADA_PRUEBA = (comun.leer_json(RESULTADOS / "prueba" / "meta.json") or {}).get("temporada")
@@ -16,8 +19,10 @@ TEMPORADA_PRUEBA = (comun.leer_json(RESULTADOS / "prueba" / "meta.json") or {}).
 def grafica(df: pd.DataFrame, col: str, resaltados: list[str], titulo: str) -> alt.Chart:
     df = df.assign(Probability=df[col], Team=df.equipo, Round=df.jornada,
                    Cutoff=df.fecha_de_corte.astype(str))
-    x = alt.X("Round:Q", title="Rounds completed before the cutoff", axis=alt.Axis(tickMinStep=1))
-    y = alt.Y("Probability:Q", title=titulo, scale=alt.Scale(domain=[0, 1]), axis=alt.Axis(format="%"))
+    x = alt.X("Round:Q", title="Rounds completed before the cutoff",
+              scale=alt.Scale(domain=[int(df.Round.min()), int(df.Round.max())], nice=False),
+              axis=alt.Axis(tickMinStep=1, domain=False, ticks=False, grid=False, labelOverlap="greedy"))
+    y = alt.Y("Probability:Q", title=titulo, scale=alt.Scale(domain=[0, 1]), axis=estilo.eje_porcentaje())
     tooltip = [alt.Tooltip("Team:N"), alt.Tooltip("Round:Q"), alt.Tooltip("Cutoff:N", title="Data cutoff"),
                alt.Tooltip("Probability:Q", format=".1%")]
     fondo = alt.Chart(df[~df.Team.isin(resaltados)]).mark_line(
@@ -26,7 +31,8 @@ def grafica(df: pd.DataFrame, col: str, resaltados: list[str], titulo: str) -> a
     if resaltados:
         color = alt.Color("Team:N", title=None, sort=resaltados,
                           scale=alt.Scale(domain=resaltados, range=comun.RESALTADOS[:len(resaltados)]),
-                          legend=alt.Legend(orient="bottom", labelLimit=220))
+                          legend=alt.Legend(orient="top", direction="vertical", columns=1, symbolType="stroke",
+                                            symbolStrokeWidth=3, labelLimit=220))
         capas.append(alt.Chart(df[df.Team.isin(resaltados)]).mark_line(strokeWidth=2.8).encode(
             x=x, y=y, color=color, tooltip=tooltip))
     return alt.layer(*capas).properties(height=420)
@@ -62,12 +68,14 @@ def frase_desenlace(evol: pd.DataFrame, final: pd.DataFrame, col: str, jornada: 
             f"{', '.join(partes[:-1]) + ' and ' + partes[-1] if len(partes) > 1 else partes[0]}.")
 
 
-st.title("Title and Champions race")
+estilo.encabezado(
+    "Serie A season simulator",
+    "Title and Champions race",
+    "Each line follows one team through the season. It shows the share of simulations in which "
+    "the team wins the title, finishes in the top four or goes down.")
 st.markdown(
-    "Each line follows one team through the season. At every cutoff the simulator refits the "
-    "model with the matches played so far and simulates the rest of the season many times. The "
-    "line shows the share of simulations in which the team wins the title, finishes in the top "
-    "four or goes down. The simulator uses four Champions League places."
+    "At every cutoff the simulator refits the model with the matches played so far and simulates "
+    "the rest of the season many times. The simulator uses four Champions League places."
 )
 
 evol = comun.leer_csv(RESULTADOS / "evolucion.csv")
@@ -95,28 +103,28 @@ if not len(sub):
 
 es_prueba = temporada == TEMPORADA_PRUEBA
 if es_prueba:
-    st.markdown(
-        f"**{comun.temporada(temporada)} is the test season, and it is already over.** These "
+    estilo.destacado(
+        f"<b>{comun.temporada(temporada)} is the test season, and it is already over.</b> These "
         "probabilities were computed after the season ended, as a retrospective exercise. Each "
         "cutoff uses only the matches played before it, so the lines show what the model would "
-        "have said at the time, not forecasts that were registered then."
-    )
+        "have said at the time, not forecasts that were registered then.", color="azul")
 else:
     ultima = sub.jornada.max()
-    st.markdown(
-        f"**{comun.temporada(temporada)}.** The lines stop after round {ultima}, the last round "
-        f"complete in the data (cutoff {comun.fecha(sub[sub.jornada == ultima].fecha_de_corte.iloc[0])})."
-    )
+    estilo.destacado(
+        f"<b>{comun.temporada(temporada)}.</b> The lines stop after round {ultima}, the last round "
+        f"complete in the data (cutoff {comun.fecha(sub[sub.jornada == ultima].fecha_de_corte.iloc[0])}).",
+        color="azul")
 
+estilo.seccion(comun.EVENTOS[col], marca=f"Season {comun.temporada(temporada)}")
 orden = sub.groupby("equipo")[col].mean().sort_values(ascending=False)
 resaltados = st.multiselect("Highlight up to three teams", list(orden.index), default=list(orden.index[:3]),
                             max_selections=3, key=f"resaltar_{temporada}_{col}")
-st.altair_chart(grafica(sub, col, resaltados, comun.EVENTOS[col]), width="stretch")
+estilo.mostrar(grafica(sub, col, resaltados, "Probability"))
 st.caption(f"Model: {comun.nombre(modelo)}. Gray lines are the other teams. "
            "Hover over a line to read the team, the round and the probability.")
 
 if es_prueba:
-    st.subheader("How the season ended")
+    estilo.seccion("How the season ended")
     final = comun.leer_csv(RESULTADOS / "prueba" / "posicion_final.csv")
     if final is None:
         comun.pendiente("The real final table needs `resultados/prueba/posicion_final.csv`.")
@@ -126,8 +134,9 @@ if es_prueba:
                                    value=jornadas[len(jornadas) // 2])
         frase = frase_desenlace(sub, final, col, jornada)
         if frase:
-            st.markdown(frase)
-        st.dataframe(tabla_final(sub, final, col, jornada), hide_index=True, width="stretch")
+            estilo.destacado(escape(frase))
+        st.dataframe(tabla_final(sub, final, col, jornada), hide_index=True, width="stretch",
+                     height=36 * len(final) + 40)
         st.caption("Real final positions and points, read from `resultados/prueba/posicion_final.csv`.")
 
 comun.pie()

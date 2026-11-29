@@ -8,8 +8,10 @@ import pandas as pd
 import streamlit as st
 
 import comun
+import estilo
 
 RESULTADOS = comun.raiz_resultados(__file__)
+ANTETITULO = "Serie A season simulator"
 
 
 def tabla(prob: pd.DataFrame) -> None:
@@ -29,34 +31,29 @@ def tabla(prob: pd.DataFrame) -> None:
     st.dataframe(vista, hide_index=True, width="stretch", column_config=barra, height=36 * len(vista) + 40)
 
 
-def franjas(prob: pd.DataFrame) -> alt.Chart:
+def franjas(prob: pd.DataFrame) -> alt.LayerChart:
     df = prob.rename(columns={"equipo": "Team", "puntos_p05": "Low", "puntos_p50": "Median",
                               "puntos_p95": "High", "puntos_actuales": "Now"})
-    orden = list(df.sort_values("Median", ascending=False).Team)
-    y = alt.Y("Team:N", sort=orden, title=None, axis=alt.Axis(labelLimit=220))
-    tooltip = [alt.Tooltip("Team:N"), alt.Tooltip("Now:Q", title="Points now"),
-               alt.Tooltip("Low:Q", title="5th percentile", format=".0f"),
-               alt.Tooltip("Median:Q", format=".0f"),
-               alt.Tooltip("High:Q", title="95th percentile", format=".0f")]
-    base = alt.Chart(df).encode(y=y, tooltip=tooltip)
-    barra = base.mark_rule(strokeWidth=6, color=comun.AZUL, opacity=0.35).encode(
-        x=alt.X("Low:Q", title="Points at the end of the season"), x2="High:Q")
-    mediana = base.mark_point(filled=True, size=80, color=comun.AZUL, opacity=1).encode(x="Median:Q")
-    ahora = base.mark_tick(color=comun.ROJO, thickness=2, size=16).encode(x="Now:Q")
-    return (barra + mediana + ahora).properties(height=26 * len(df) + 40)
+    return estilo.grafica_intervalos(
+        df, "Median", "Low", "High", "Points at the end of the season", ascendente=False,
+        nombre="Team", resaltar=None, banda=False, color_fijo=comun.AZUL, formato=".0f",
+        marca="Now", alto_fila=40, extremos=("5th percentile", "95th percentile"))
 
 
 def mapa_puestos(puestos: pd.DataFrame) -> alt.Chart:
     df = puestos.rename(columns={"equipo": "Team", "puesto": "Position", "probabilidad": "Probability"})
     esperado = (df.Position * df.Probability).groupby(df.Team).sum().sort_values()
     return alt.Chart(df).mark_rect(stroke=comun.FONDO, strokeWidth=1).encode(
-        x=alt.X("Position:O", title="Final position", axis=alt.Axis(labelAngle=0)),
+        x=alt.X("Position:O", title="Final position",
+                axis=alt.Axis(labelAngle=0, domain=False, ticks=False, labelOverlap="greedy")),
         y=alt.Y("Team:N", sort=list(esperado.index), title=None,
-                axis=alt.Axis(labelLimit=220, labelOverlap=False)),
+                axis=alt.Axis(labelLimit=150, labelOverlap=False, domain=False, ticks=False,
+                              labelColor=estilo.TINTA)),
         color=alt.Color("Probability:Q", title="Probability",
                         scale=alt.Scale(range=[comun.FONDO, comun.AZUL], interpolate="rgb",
                                         domain=[0, float(df.Probability.max())]),
-                        legend=alt.Legend(format="%", orient="bottom")),
+                        legend=alt.Legend(format="%", orient="top", direction="horizontal",
+                                          gradientLength=180, title=None)),
         tooltip=[alt.Tooltip("Team:N"), alt.Tooltip("Position:O"),
                  alt.Tooltip("Probability:Q", format=".1%")],
     ).properties(height=alt.Step(24))
@@ -64,9 +61,10 @@ def mapa_puestos(puestos: pd.DataFrame) -> alt.Chart:
 
 def barras_equipo(puestos: pd.DataFrame, equipo: str) -> alt.Chart:
     df = puestos[puestos.equipo == equipo].rename(columns={"puesto": "Position", "probabilidad": "Probability"})
-    return alt.Chart(df).mark_bar(color=comun.AZUL).encode(
-        x=alt.X("Position:O", title="Final position", axis=alt.Axis(labelAngle=0)),
-        y=alt.Y("Probability:Q", axis=alt.Axis(format="%")),
+    return alt.Chart(df).mark_bar(color=comun.AZUL, cornerRadiusTopLeft=2, cornerRadiusTopRight=2).encode(
+        x=alt.X("Position:O", title="Final position",
+                axis=alt.Axis(labelAngle=0, domain=False, ticks=False, labelOverlap="greedy")),
+        y=alt.Y("Probability:Q", axis=estilo.eje_porcentaje()),
         tooltip=[alt.Tooltip("Position:O"), alt.Tooltip("Probability:Q", format=".1%")],
     ).properties(height=260)
 
@@ -76,34 +74,44 @@ def calibracion(cal: pd.DataFrame) -> alt.Chart:
     eventos = list(dict.fromkeys(df.Outcome))
     color = alt.Color("Outcome:N", title=None, sort=eventos,
                       scale=alt.Scale(domain=eventos, range=comun.RESALTADOS[:len(eventos)]),
-                      legend=alt.Legend(orient="bottom", labelLimit=260))
-    x = alt.X("probabilidad_pronosticada:Q", title="Forecast probability", scale=alt.Scale(domain=[0, 1]))
-    y = alt.Y("frecuencia_observada:Q", title="Observed frequency", scale=alt.Scale(domain=[0, 1]))
+                      legend=alt.Legend(orient="top", direction="vertical", columns=1,
+                                        symbolType="circle", labelLimit=260))
+    x = alt.X("probabilidad_pronosticada:Q", title="Forecast probability", scale=alt.Scale(domain=[0, 1]),
+              axis=estilo.eje_porcentaje())
+    y = alt.Y("frecuencia_observada:Q", title="Observed frequency", scale=alt.Scale(domain=[0, 1]),
+              axis=estilo.eje_porcentaje())
     tooltip = [alt.Tooltip("Outcome:N"),
                alt.Tooltip("probabilidad_pronosticada:Q", title="Average forecast", format=".3f"),
                alt.Tooltip("frecuencia_observada:Q", title="Observed frequency", format=".3f"),
                alt.Tooltip("n:Q", title="Forecasts in bin")]
     diagonal = alt.Chart(pd.DataFrame({"x": [0, 1], "y": [0, 1]})).mark_line(
-        color=comun.GRIS, strokeDash=[4, 3]).encode(x="x:Q", y="y:Q")
+        color=estilo.TINTA_TENUE, strokeDash=[3, 3], strokeWidth=1.2).encode(x="x:Q", y="y:Q")
     lineas = alt.Chart(df).mark_line(strokeWidth=2).encode(x=x, y=y, color=color)
-    puntos = alt.Chart(df).mark_point(filled=True, opacity=1).encode(
+    puntos = alt.Chart(df).mark_point(filled=True, opacity=1, stroke=comun.FONDO, strokeWidth=1).encode(
         x=x, y=y, color=color, tooltip=tooltip,
-        size=alt.Size("n:Q", legend=None, scale=alt.Scale(range=[20, 260])))
+        size=alt.Size("n:Q", legend=None, scale=alt.Scale(range=[30, 280])))
     return (diagonal + lineas + puntos).properties(height=400)
 
-
-st.title("2026/27 forecast")
 
 meta = comun.leer_json(RESULTADOS / "meta.json")
 prob = comun.leer_csv(RESULTADOS / "probabilidades.csv")
 puestos = comun.leer_csv(RESULTADOS / "puestos.csv")
 
 if meta is None or prob is None:
+    estilo.encabezado(ANTETITULO, "2026/27 forecast")
     comun.pendiente("This page needs `resultados/probabilidades.csv` and `resultados/meta.json`, "
                     "with the 2026/27 forecast.")
     comun.lo_que_no_ve()
     comun.pie()
     st.stop()
+
+estilo.encabezado(
+    ANTETITULO, "2026/27 forecast",
+    f"The forecast uses the matches played up to {comun.fecha(meta.get('fecha_de_corte'))}. "
+    f"Only {meta.get('partidos_jugados', 'a few')} matches of the season had been played by then, "
+    "so most of what the model knows about each team comes from earlier seasons.")
+estilo.destacado("Read these numbers as a statistical exercise with wide uncertainty, not as a "
+                 "prediction about any club.", color="azul")
 
 simulaciones = f"{meta['n_simulaciones']:,}" if "n_simulaciones" in meta else "to be confirmed"
 st.markdown(
@@ -112,13 +120,6 @@ st.markdown(
     f"**Simulated seasons** {simulaciones}  \n"
     f"**Model** {comun.nombre(meta.get('modelo', '')) or 'to be confirmed'}"
 )
-
-st.markdown(
-    f"The forecast uses the matches played up to {comun.fecha(meta.get('fecha_de_corte'))}. "
-    f"Only {meta.get('partidos_jugados', 'a few')} matches of the season had been played by then, "
-    "so most of what the model knows about each team comes from earlier seasons. Read these "
-    "numbers as a statistical exercise with wide uncertainty, not as a prediction about any club."
-)
 st.markdown(
     "**A registered forecast.** The settings were fixed in commit "
     f"{comun.enlace_commit(meta.get('commit_previo'))} before the forecast was run. The forecast "
@@ -126,6 +127,8 @@ st.markdown(
     f"openfootball/italy data at commit `{comun.commit_corto(meta.get('commit_de_datos'))}`. "
     "It will be scored once the season's results are known."
 )
+
+estilo.seccion("Probabilities by team")
 st.markdown(
     "**Champions League places.** The table gives the probability of finishing in the top four. "
     "Serie A may also earn a fifth place for 2027/28 through UEFA's European Performance Spot, "
@@ -133,29 +136,29 @@ st.markdown(
     "this season, so it will only be known when the season ends. That fifth place is possible "
     "and still to be confirmed, so it is not in the numbers."
 )
-
-st.subheader("Probabilities by team")
 tabla(prob)
 
-st.subheader("Final points")
-st.altair_chart(franjas(prob), width="stretch")
-st.caption("The bar spans the 5th to the 95th percentile of final points across the simulations, "
-           "the dot is the median and the red mark shows the points each team has now.")
+estilo.seccion("Final points")
+estilo.mostrar(franjas(prob))
+st.caption("The bar spans the 5th to the 95th percentile of final points across the simulations. "
+           "The dot and the number on the right are the median, and the dark mark shows the points "
+           "each team has now.")
 
-st.subheader("Final position")
+estilo.seccion("Final position")
 if puestos is None:
     comun.pendiente("The distribution of final positions needs `resultados/puestos.csv`.")
 else:
     st.markdown("Each row shows how often a team finished in each position across the simulations. "
                 "Darker cells are more likely. Teams are sorted by their average position.")
-    st.altair_chart(mapa_puestos(puestos), width="stretch")
+    estilo.mostrar(mapa_puestos(puestos))
     equipos = list(prob.sort_values("puntos_p50", ascending=False).equipo)
     equipo = st.selectbox("One team in detail", equipos)
-    st.altair_chart(barras_equipo(puestos, equipo), width="stretch")
+    estilo.mostrar(barras_equipo(puestos, equipo))
 
+estilo.seccion("Limits")
 comun.lo_que_no_ve()
 
-st.subheader("Has the simulator been right before?")
+estilo.seccion("Has the simulator been right before?")
 cal = comun.leer_csv(RESULTADOS / "calibracion.csv")
 if cal is None or "evento" not in cal:
     comun.pendiente("The back-test of the simulator needs `resultados/calibracion.csv`.")
@@ -163,9 +166,10 @@ else:
     st.markdown(
         "To check the simulator, it was run after round 13 of past seasons, and its probabilities "
         "were compared with what happened. When it gives an outcome some probability, that "
-        "outcome should happen about that often. Points on the dashed diagonal are perfectly calibrated, and larger points "
-        f"hold more forecasts. The check covers {int(cal.n.sum())} forecasts in all."
+        "outcome should happen about that often."
     )
-    st.altair_chart(calibracion(cal), width="stretch")
+    estilo.mostrar(calibracion(cal))
+    st.caption("Points on the dashed diagonal are perfectly calibrated, and larger points hold more "
+               f"forecasts. The check covers {int(cal.n.sum())} forecasts in all.")
 
 comun.pie()
