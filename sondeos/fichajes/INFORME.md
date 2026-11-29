@@ -13,13 +13,13 @@
 | openfootball/italy | CC0 | Resultados | Alineaciones | No |
 | Wyscout en Figshare | CC BY 4.0 | Alineaciones de una temporada | El resto | No |
 
-Otras tres candidatas, las URL, la licencia citada y la fecha de lectura están en `resultados/mapa_fuentes.csv`. Las 298 páginas leídas, con su revisión, en `resultados/fuentes_leidas.csv`.
+Detalle, licencia citada y otras candidatas: `resultados/mapa_fuentes.csv`. Las 298 páginas leídas y su revisión: `resultados/fuentes_leidas.csv`.
 
 **Contraste.** En 2015/16 las titularidades de Wikipedia coinciden con StatsBomb en 572 de 592 jugadores. La diferencia máxima es 1.
 
 ## Criterio de descarte
 
-- **La fuente: se cumple, con un límite.** Licencia clara y siete temporadas casi completas. Desde 2021/22 cubre la mitad de los clubes o menos.
+- **La fuente: se cumple, con un límite.** Licencia clara y siete temporadas casi completas. Después, media liga o menos.
 - **Mejorar a la tasa base: se cumple por poco.** El sondeo no se descarta. El resultado es frágil.
 
 ## Datos
@@ -34,26 +34,24 @@ Regresión logística jerárquica con franja de edad, origen, cesión y club com
 
 - Ajuste: 797 llegadas de 2014 a 2018. R-hat máximo 1,005, tamaño efectivo mínimo 1127, cero divergencias.
 - **Reserva principal, 2019: 164 llegadas de 17 clubes. Brier 0,1607 contra 0,1718 de la tasa base. Diferencia −0,0111, IC 95 % de −0,0213 a −0,0004 remuestreando clubes.**
-- Remuestreando filas el intervalo va de −0,0234 a +0,0011. Con la puntuación log, de −0,0616 a +0,0030. Los dos tocan el cero.
+- Remuestreando filas va de −0,0234 a +0,0011. Con la puntuación log, de −0,0616 a +0,0030. Los dos tocan el cero.
 - Reserva secundaria, 2020 a 2024: 251 llegadas de 11 clubes. Diferencia −0,0166, de −0,0215 a −0,0119. Cobertura sesgada.
-- Ejemplo: una compra de 24 a 26 años desde la Serie A tiene probabilidad 0,34, con intervalo del 90 % de 0,26 a 0,43.
+- Ejemplo: compra de 24 a 26 años desde la Serie A, probabilidad 0,34 (intervalo del 90 %: 0,26 a 0,43).
 
 ## Límites
 
-- Ganancia pequeña y margen mínimo. Una sola cohorte de prueba, la de la temporada de la pandemia.
-- Buena parte de la señal separa llegadas de primer equipo de llegadas juveniles. Desde otras categorías italianas funcionan 5 de 133. Cuánto queda sin eso: por confirmar.
-- La vara cuenta como fallo a quien sale del club, por la razón que sea.
-- Quedan fuera los clubes sin tabla completa, sobre todo descendidos.
-- Las tablas las llenan voluntarios. Se contrastó una temporada. Que la lista de traspasos esté completa: por confirmar.
+- Ganancia pequeña, margen mínimo y una sola cohorte de prueba, la de la pandemia.
+- Parte de la señal solo separa llegadas juveniles de las de primer equipo. Desde otras categorías italianas funcionan 5 de 133.
+- La vara cuenta como fallo a quien sale del club.
+- Tablas hechas por voluntarios, contrastadas en una temporada. Lista de traspasos completa: por confirmar.
 
 ## Desviaciones
 
 1. Reserva principal en 2019 y no en 2024, por cobertura. La de 2024 va en la secundaria.
 2. Indicador de cesión añadido al modelo.
-3. Edad por franjas, con una franja «sin dato».
-4. Sin categoría de cantera: la fuente no la trae.
-5. La terminal sí llegó a la API de Wikipedia. Sus límites de frecuencia se respetaron con lotes y esperas.
+3. Edad por franjas, con una franja «sin dato». Sin categoría de cantera: la fuente no la trae.
+4. La terminal sí llegó a la API de Wikipedia. Sus límites de frecuencia se respetaron con lotes y esperas.
 
 ## Qué costaría completarlo
 
-Titularidades de unos 10 clubes por temporada desde 2021/22: un proveedor con licencia, o armarlas desde actas oficiales con condiciones por confirmar.
+Titularidades de unos 10 clubes por temporada desde 2021/22, de un proveedor con licencia o de actas oficiales.
