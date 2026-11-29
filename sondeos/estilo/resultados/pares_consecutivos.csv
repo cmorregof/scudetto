@@ -1,0 +1,154 @@
+player_id,jugador,temporada_t,temporada_t1,posicion_t,posicion_t1,cambia_posicion,d_a_completa,d_a_mitades,d_b_t,d_b_t1
+3087,Gnégnéri Yaya Touré,2007/2008,2008/2009,mediocentro defensivo,mediocentro defensivo,False,0.4000,0.6344,0.8671,0.4130
+3087,Gnégnéri Yaya Touré,2008/2009,2009/2010,mediocentro defensivo,mediocentro defensivo,False,0.6223,0.6902,0.4130,0.4973
+3385,Alexis Alejandro Sánchez Sánchez,2011/2012,2012/2013,extremo,extremo,False,0.3719,0.5260,0.4442,0.5896
+3385,Alexis Alejandro Sánchez Sánchez,2012/2013,2013/2014,extremo,extremo,False,0.6064,0.7131,0.5896,0.3842
+3478,Francesc Fàbregas i Soler,2011/2012,2012/2013,interior,interior,False,0.3096,0.4820,0.4650,0.5594
+3478,Francesc Fàbregas i Soler,2012/2013,2013/2014,interior,interior,False,0.3446,0.5311,0.5594,0.5927
+3501,Philippe Coutinho Correia,2017/2018,2018/2019,extremo,extremo,False,0.5308,0.6182,0.5415,0.3207
+3958,Pedro Eliezer Rodríguez Ledesma,2009/2010,2010/2011,extremo,extremo,False,0.5386,0.6280,0.3721,0.5395
+3958,Pedro Eliezer Rodríguez Ledesma,2010/2011,2011/2012,extremo,extremo,False,0.4175,0.5564,0.5395,0.5462
+3958,Pedro Eliezer Rodríguez Ledesma,2011/2012,2012/2013,extremo,extremo,False,0.4479,0.5411,0.5462,0.2630
+3958,Pedro Eliezer Rodríguez Ledesma,2012/2013,2013/2014,extremo,extremo,False,0.6966,0.7382,0.2630,0.5266
+3958,Pedro Eliezer Rodríguez Ledesma,2013/2014,2014/2015,extremo,extremo,False,0.3326,0.4275,0.5266,0.3145
+4320,Neymar da Silva Santos Junior,2013/2014,2014/2015,extremo,extremo,False,0.5843,0.6554,0.4682,0.3630
+4320,Neymar da Silva Santos Junior,2014/2015,2015/2016,extremo,extremo,False,0.3790,0.4491,0.3630,0.3085
+4320,Neymar da Silva Santos Junior,2015/2016,2016/2017,extremo,extremo,False,0.4986,0.5326,0.3085,0.3720
+4324,Daniel Alves da Silva,2008/2009,2009/2010,lateral,lateral,False,0.3355,0.4096,0.3729,0.2948
+4324,Daniel Alves da Silva,2009/2010,2010/2011,lateral,lateral,False,0.5905,0.6303,0.2948,0.3816
+4324,Daniel Alves da Silva,2010/2011,2011/2012,lateral,lateral,False,0.2884,0.3715,0.3816,0.3355
+4324,Daniel Alves da Silva,2011/2012,2012/2013,lateral,lateral,False,0.3821,0.4766,0.3355,0.4942
+4324,Daniel Alves da Silva,2012/2013,2013/2014,lateral,lateral,False,0.3606,0.4476,0.4942,0.3037
+4324,Daniel Alves da Silva,2013/2014,2014/2015,lateral,lateral,False,0.3528,0.4366,0.3037,0.4323
+4324,Daniel Alves da Silva,2014/2015,2015/2016,lateral,lateral,False,0.4485,0.5516,0.4323,0.4872
+5203,Sergio Busquets i Burgos,2008/2009,2009/2010,mediocentro defensivo,mediocentro defensivo,False,0.6298,0.7483,0.6710,0.4383
+5203,Sergio Busquets i Burgos,2009/2010,2010/2011,mediocentro defensivo,mediocentro defensivo,False,0.4039,0.5210,0.4383,0.4527
+5203,Sergio Busquets i Burgos,2010/2011,2011/2012,mediocentro defensivo,mediocentro defensivo,False,0.3519,0.4784,0.4527,0.4962
+5203,Sergio Busquets i Burgos,2011/2012,2012/2013,mediocentro defensivo,mediocentro defensivo,False,0.3787,0.4804,0.4962,0.3371
+5203,Sergio Busquets i Burgos,2012/2013,2013/2014,mediocentro defensivo,mediocentro defensivo,False,0.3354,0.4476,0.3371,0.4716
+5203,Sergio Busquets i Burgos,2013/2014,2014/2015,mediocentro defensivo,mediocentro defensivo,False,0.4579,0.5454,0.4716,0.4062
+5203,Sergio Busquets i Burgos,2014/2015,2015/2016,mediocentro defensivo,mediocentro defensivo,False,0.2300,0.3370,0.4062,0.3212
+5203,Sergio Busquets i Burgos,2015/2016,2016/2017,mediocentro defensivo,mediocentro defensivo,False,0.3171,0.4453,0.3212,0.5220
+5203,Sergio Busquets i Burgos,2016/2017,2017/2018,mediocentro defensivo,mediocentro defensivo,False,0.2903,0.4455,0.5220,0.3945
+5203,Sergio Busquets i Burgos,2017/2018,2018/2019,mediocentro defensivo,mediocentro defensivo,False,0.2720,0.4051,0.3945,0.4723
+5203,Sergio Busquets i Burgos,2018/2019,2019/2020,mediocentro defensivo,mediocentro defensivo,False,0.3252,0.4246,0.4723,0.3410
+5203,Sergio Busquets i Burgos,2019/2020,2020/2021,mediocentro defensivo,mediocentro defensivo,False,0.2830,0.4066,0.3410,0.5055
+5208,Thiago Alcântara do Nascimento,2011/2012,2012/2013,interior,interior,False,0.5627,0.6855,0.3113,0.7182
+5211,Jordi Alba Ramos,2014/2015,2015/2016,lateral,lateral,False,0.4403,0.5623,0.5863,0.4015
+5211,Jordi Alba Ramos,2015/2016,2016/2017,lateral,lateral,False,0.2617,0.3900,0.4015,0.4176
+5211,Jordi Alba Ramos,2016/2017,2017/2018,lateral,lateral,False,0.5622,0.6190,0.4176,0.2866
+5211,Jordi Alba Ramos,2017/2018,2018/2019,lateral,lateral,False,0.4155,0.4866,0.2866,0.4060
+5211,Jordi Alba Ramos,2018/2019,2019/2020,lateral,lateral,False,0.3959,0.4937,0.4060,0.4377
+5211,Jordi Alba Ramos,2019/2020,2020/2021,lateral,lateral,False,0.3642,0.4526,0.4377,0.2841
+5213,Gerard Piqué Bernabéu,2008/2009,2009/2010,central,central,False,0.3547,0.5048,0.5881,0.4732
+5213,Gerard Piqué Bernabéu,2009/2010,2010/2011,central,central,False,0.3556,0.4734,0.4732,0.4176
+5213,Gerard Piqué Bernabéu,2010/2011,2011/2012,central,central,False,0.4168,0.5133,0.4176,0.4607
+5213,Gerard Piqué Bernabéu,2011/2012,2012/2013,central,central,False,0.4924,0.5654,0.4607,0.3155
+5213,Gerard Piqué Bernabéu,2012/2013,2013/2014,central,central,False,0.6489,0.7006,0.3155,0.4422
+5213,Gerard Piqué Bernabéu,2013/2014,2014/2015,central,central,False,0.6006,0.6505,0.4422,0.3527
+5213,Gerard Piqué Bernabéu,2014/2015,2015/2016,central,central,False,0.3386,0.4476,0.3527,0.4559
+5213,Gerard Piqué Bernabéu,2015/2016,2016/2017,central,central,False,0.3423,0.4589,0.4559,0.4497
+5213,Gerard Piqué Bernabéu,2016/2017,2017/2018,central,central,False,0.4835,0.5527,0.4497,0.3062
+5213,Gerard Piqué Bernabéu,2017/2018,2018/2019,central,central,False,0.2934,0.3534,0.3062,0.2927
+5213,Gerard Piqué Bernabéu,2018/2019,2019/2020,central,central,False,0.4549,0.5004,0.2927,0.4227
+5213,Gerard Piqué Bernabéu,2019/2020,2020/2021,central,central,False,0.4478,0.6375,0.4227,0.7943
+5216,Andrés Iniesta Luján,2006/2007,2007/2008,interior,interior,False,0.4736,0.5866,0.4287,0.5583
+5216,Andrés Iniesta Luján,2007/2008,2008/2009,interior,extremo,True,0.5740,0.6655,0.5583,0.4017
+5216,Andrés Iniesta Luján,2008/2009,2009/2010,extremo,interior,True,0.3426,0.4643,0.4017,0.4634
+5216,Andrés Iniesta Luján,2009/2010,2010/2011,interior,interior,False,0.4631,0.5312,0.4634,0.2844
+5216,Andrés Iniesta Luján,2010/2011,2011/2012,interior,interior,False,0.3576,0.4535,0.2844,0.4709
+5216,Andrés Iniesta Luján,2011/2012,2012/2013,interior,interior,False,0.4004,0.5296,0.4709,0.4733
+5216,Andrés Iniesta Luján,2012/2013,2013/2014,interior,interior,False,0.5098,0.6063,0.4733,0.4339
+5216,Andrés Iniesta Luján,2013/2014,2014/2015,interior,interior,False,0.4389,0.5976,0.4339,0.6360
+5216,Andrés Iniesta Luján,2014/2015,2015/2016,interior,interior,False,0.3867,0.5901,0.6360,0.7001
+5216,Andrés Iniesta Luján,2015/2016,2016/2017,interior,interior,False,0.4053,0.6299,0.7001,0.5931
+5216,Andrés Iniesta Luján,2016/2017,2017/2018,interior,extremo,True,0.4450,0.6384,0.5931,0.7104
+5246,Luis Alberto Suárez Díaz,2014/2015,2015/2016,delantero centro,delantero centro,False,0.3673,0.4506,0.3582,0.2548
+5246,Luis Alberto Suárez Díaz,2015/2016,2016/2017,delantero centro,delantero centro,False,0.2913,0.3874,0.2548,0.4575
+5246,Luis Alberto Suárez Díaz,2016/2017,2017/2018,delantero centro,delantero centro,False,0.3957,0.4820,0.4575,0.2976
+5246,Luis Alberto Suárez Díaz,2017/2018,2018/2019,delantero centro,delantero centro,False,0.3637,0.4624,0.2976,0.4973
+5246,Luis Alberto Suárez Díaz,2018/2019,2019/2020,delantero centro,delantero centro,False,0.6115,0.7272,0.4973,0.5188
+5470,Ivan Rakitić,2014/2015,2015/2016,interior,interior,False,0.3768,0.4437,0.3479,0.3304
+5470,Ivan Rakitić,2015/2016,2016/2017,interior,interior,False,0.2883,0.3893,0.3304,0.4263
+5470,Ivan Rakitić,2016/2017,2017/2018,interior,mediocentro defensivo,True,0.6742,0.7195,0.4263,0.2888
+5470,Ivan Rakitić,2017/2018,2018/2019,mediocentro defensivo,interior,True,0.2829,0.3653,0.2888,0.3746
+5470,Ivan Rakitić,2018/2019,2019/2020,interior,interior,False,0.5786,0.6382,0.3746,0.4049
+5487,Antoine Griezmann,2019/2020,2020/2021,extremo,delantero centro,True,0.3655,0.4162,0.2971,0.2715
+5492,Samuel Yves Umtiti,2016/2017,2017/2018,central,central,False,0.6413,0.7124,0.4330,0.5195
+5492,Samuel Yves Umtiti,2017/2018,2018/2019,central,central,False,0.6772,0.7572,0.5195,0.4378
+5492,Samuel Yves Umtiti,2018/2019,2019/2020,central,central,False,0.5459,0.6445,0.4378,0.5361
+5503,Lionel Andrés Messi Cuccittini,2005/2006,2006/2007,extremo,extremo,False,0.6947,0.7389,0.5140,0.3439
+5503,Lionel Andrés Messi Cuccittini,2006/2007,2007/2008,extremo,extremo,False,0.4589,0.5379,0.3439,0.4863
+5503,Lionel Andrés Messi Cuccittini,2007/2008,2008/2009,extremo,extremo,False,0.4532,0.5588,0.4863,0.4506
+5503,Lionel Andrés Messi Cuccittini,2008/2009,2009/2010,extremo,extremo,False,0.3541,0.4759,0.4506,0.4609
+5503,Lionel Andrés Messi Cuccittini,2009/2010,2010/2011,extremo,delantero centro,True,0.4808,0.5657,0.4609,0.4247
+5503,Lionel Andrés Messi Cuccittini,2010/2011,2011/2012,delantero centro,delantero centro,False,0.2572,0.3970,0.4247,0.4448
+5503,Lionel Andrés Messi Cuccittini,2011/2012,2012/2013,delantero centro,delantero centro,False,0.3705,0.4648,0.4448,0.3964
+5503,Lionel Andrés Messi Cuccittini,2012/2013,2013/2014,delantero centro,delantero centro,False,0.3529,0.4325,0.3964,0.2831
+5503,Lionel Andrés Messi Cuccittini,2013/2014,2014/2015,delantero centro,extremo,True,0.4234,0.4862,0.2831,0.4498
+5503,Lionel Andrés Messi Cuccittini,2014/2015,2015/2016,extremo,extremo,False,0.3757,0.4517,0.4498,0.3267
+5503,Lionel Andrés Messi Cuccittini,2015/2016,2016/2017,extremo,extremo,False,0.4767,0.5166,0.3267,0.3025
+5503,Lionel Andrés Messi Cuccittini,2016/2017,2017/2018,extremo,delantero centro,True,0.3301,0.4074,0.3025,0.3975
+5503,Lionel Andrés Messi Cuccittini,2017/2018,2018/2019,delantero centro,extremo,True,0.3091,0.3744,0.3975,0.2380
+5503,Lionel Andrés Messi Cuccittini,2018/2019,2019/2020,extremo,extremo,False,0.3053,0.3699,0.2380,0.3706
+5503,Lionel Andrés Messi Cuccittini,2019/2020,2020/2021,extremo,delantero centro,True,0.2817,0.3661,0.3706,0.2888
+5506,Javier Alejandro Mascherano,2010/2011,2011/2012,mediocentro defensivo,central,True,0.7885,0.8889,0.7529,0.2963
+5506,Javier Alejandro Mascherano,2011/2012,2012/2013,central,central,False,0.4990,0.5771,0.2963,0.4824
+5506,Javier Alejandro Mascherano,2012/2013,2013/2014,central,central,False,0.3315,0.5140,0.4824,0.5970
+5506,Javier Alejandro Mascherano,2013/2014,2014/2015,central,central,False,0.5827,0.6870,0.5970,0.4427
+5506,Javier Alejandro Mascherano,2014/2015,2015/2016,central,central,False,0.3500,0.4920,0.4427,0.5084
+5506,Javier Alejandro Mascherano,2015/2016,2016/2017,central,central,False,0.4309,0.5915,0.5084,0.5746
+5558,Rafael Márquez Álvarez,2005/2006,2006/2007,central,central,False,0.5686,0.7037,0.6002,0.6015
+5558,Rafael Márquez Álvarez,2006/2007,2007/2008,central,central,False,0.6157,0.7585,0.6015,0.6640
+5558,Rafael Márquez Álvarez,2007/2008,2008/2009,central,central,False,0.5350,0.6374,0.6640,0.4040
+6374,Nélson Cabral Semedo,2017/2018,2018/2019,lateral,lateral,False,0.5428,0.6673,0.4510,0.5863
+6374,Nélson Cabral Semedo,2018/2019,2019/2020,lateral,lateral,False,0.2182,0.3827,0.5863,0.2745
+6379,Sergi Roberto Carnicer,2015/2016,2016/2017,lateral,lateral,False,0.4004,0.5124,0.5161,0.4745
+6379,Sergi Roberto Carnicer,2016/2017,2017/2018,lateral,lateral,False,0.2395,0.3529,0.4745,0.2869
+6379,Sergi Roberto Carnicer,2017/2018,2018/2019,lateral,lateral,False,0.4616,0.5163,0.2869,0.3457
+6379,Sergi Roberto Carnicer,2018/2019,2019/2020,lateral,lateral,False,0.3173,0.4775,0.3457,0.5880
+6379,Sergi Roberto Carnicer,2019/2020,2020/2021,lateral,lateral,False,0.3111,0.4697,0.5880,0.4124
+6826,Clément Lenglet,2018/2019,2019/2020,central,central,False,0.6478,0.7177,0.4375,0.5071
+6826,Clément Lenglet,2019/2020,2020/2021,central,central,False,0.5349,0.6208,0.5071,0.4045
+7068,Marc Bartra Aregall,2013/2014,2014/2015,central,central,False,0.5154,0.6080,0.2885,0.5375
+8118,Frenkie de Jong,2019/2020,2020/2021,interior,interior,False,0.4674,0.5905,0.6214,0.3234
+8206,Arturo Erasmo Vidal Pardo,2018/2019,2019/2020,interior,interior,False,0.4430,0.5245,0.5580,0.4091
+10609,Jérémy Mathieu,2014/2015,2015/2016,central,central,False,0.4513,0.6162,0.5472,0.6809
+11392,Arthur Henrique Ramos de Oliveira Melo,2018/2019,2019/2020,interior,interior,False,0.4262,0.6308,0.7318,0.5925
+12737,David Villa Sánchez,2010/2011,2011/2012,extremo,extremo,False,0.5412,0.6785,0.4344,0.5652
+12737,David Villa Sánchez,2011/2012,2012/2013,extremo,extremo,False,0.4827,0.7410,0.5652,0.9745
+15516,Thierry Henry,2007/2008,2008/2009,delantero centro,extremo,True,0.5261,0.6184,0.4591,0.4792
+15516,Thierry Henry,2008/2009,2009/2010,extremo,extremo,False,0.4890,0.6669,0.4792,0.7389
+15774,Gianluca Zambrotta,2006/2007,2007/2008,lateral,lateral,False,0.2545,0.4028,0.4624,0.4358
+19298,Samuel Eto''o Fils,2005/2006,2006/2007,delantero centro,delantero centro,False,0.3948,0.5671,0.7685,0.4296
+19757,Anderson Luís de Souza,2005/2006,2006/2007,interior,interior,False,0.6911,0.8175,0.7801,0.4871
+19757,Anderson Luís de Souza,2006/2007,2007/2008,interior,interior,False,0.3148,0.6029,0.4871,0.9468
+20125,Carles Puyol i Saforcada,2005/2006,2006/2007,central,central,False,0.6704,0.7869,0.7956,0.3679
+20125,Carles Puyol i Saforcada,2006/2007,2007/2008,central,central,False,0.5330,0.6280,0.3679,0.5774
+20125,Carles Puyol i Saforcada,2007/2008,2008/2009,central,central,False,0.7204,0.7948,0.5774,0.3746
+20125,Carles Puyol i Saforcada,2008/2009,2009/2010,central,central,False,0.4286,0.5411,0.3746,0.5754
+20125,Carles Puyol i Saforcada,2009/2010,2010/2011,central,central,False,0.5452,0.7665,0.5754,0.9411
+20125,Carles Puyol i Saforcada,2010/2011,2011/2012,central,central,False,0.4030,0.6555,0.9411,0.4808
+20125,Carles Puyol i Saforcada,2011/2012,2012/2013,central,central,False,0.4402,0.6264,0.4808,0.7052
+20131,Xavier Hernández Creus,2006/2007,2007/2008,interior,interior,False,0.4002,0.5011,0.3822,0.4827
+20131,Xavier Hernández Creus,2007/2008,2008/2009,interior,interior,False,0.4968,0.5585,0.4827,0.3420
+20131,Xavier Hernández Creus,2008/2009,2009/2010,interior,interior,False,0.3766,0.4378,0.3420,0.3040
+20131,Xavier Hernández Creus,2009/2010,2010/2011,interior,interior,False,0.4279,0.4850,0.3040,0.3675
+20131,Xavier Hernández Creus,2010/2011,2011/2012,interior,interior,False,0.2986,0.3979,0.3675,0.3418
+20131,Xavier Hernández Creus,2011/2012,2012/2013,interior,interior,False,0.2986,0.3847,0.3418,0.3584
+20131,Xavier Hernández Creus,2012/2013,2013/2014,interior,interior,False,0.5640,0.6087,0.3584,0.3028
+20131,Xavier Hernández Creus,2013/2014,2014/2015,interior,interior,False,0.4944,0.5694,0.3028,0.4787
+20169,Seydou Kéita,2008/2009,2009/2010,interior,interior,False,0.4975,0.6580,0.5653,0.6691
+20169,Seydou Kéita,2009/2010,2010/2011,interior,interior,False,0.5461,0.7082,0.6691,0.5509
+20169,Seydou Kéita,2010/2011,2011/2012,interior,interior,False,0.5767,0.6892,0.5509,0.6451
+20177,Eric-Sylvain Bilal Abidal,2007/2008,2008/2009,lateral,lateral,False,0.3282,0.4862,0.4562,0.5700
+20177,Eric-Sylvain Bilal Abidal,2008/2009,2009/2010,lateral,lateral,False,0.2905,0.5053,0.5700,0.5882
+20177,Eric-Sylvain Bilal Abidal,2009/2010,2010/2011,lateral,central,True,0.6539,0.8239,0.5882,0.7607
+20177,Eric-Sylvain Bilal Abidal,2010/2011,2011/2012,central,central,False,0.2607,0.5199,0.7607,0.5086
+22102,Adriano Correia Claro,2011/2012,2012/2013,lateral,lateral,False,0.4755,0.6759,0.4832,0.7891
+22102,Adriano Correia Claro,2012/2013,2013/2014,lateral,lateral,False,0.5286,0.7004,0.7891,0.4137
+22102,Adriano Correia Claro,2013/2014,2014/2015,lateral,lateral,False,0.5734,0.7809,0.4137,0.9461
+25879,Ronaldo de Assis Moreira,2005/2006,2006/2007,extremo,extremo,False,0.3677,0.6137,0.7221,0.7131
+25879,Ronaldo de Assis Moreira,2006/2007,2007/2008,extremo,extremo,False,0.4493,0.6816,0.7131,0.7774
+25910,José Edmílson Gomes de Moraes,2005/2006,2006/2007,mediocentro defensivo,mediocentro defensivo,False,0.3936,0.6565,0.6965,0.7880
+26613,Maxwell Scherrer Cabelino Andrade,2009/2010,2010/2011,lateral,lateral,False,0.3410,0.5471,0.4982,0.6858
