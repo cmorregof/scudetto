@@ -1,0 +1,401 @@
+equipo,puesto,probabilidad
+AC Milan,1,0.03320
+AC Milan,2,0.13500
+AC Milan,3,0.21080
+AC Milan,4,0.21820
+AC Milan,5,0.16460
+AC Milan,6,0.11100
+AC Milan,7,0.06690
+AC Milan,8,0.03820
+AC Milan,9,0.01290
+AC Milan,10,0.00690
+AC Milan,11,0.00150
+AC Milan,12,0.00050
+AC Milan,13,0.00020
+AC Milan,14,0.00010
+AC Milan,15,0.00000
+AC Milan,16,0.00000
+AC Milan,17,0.00000
+AC Milan,18,0.00000
+AC Milan,19,0.00000
+AC Milan,20,0.00000
+AC Monza,1,0.00000
+AC Monza,2,0.00000
+AC Monza,3,0.00000
+AC Monza,4,0.00000
+AC Monza,5,0.00000
+AC Monza,6,0.00000
+AC Monza,7,0.00020
+AC Monza,8,0.00010
+AC Monza,9,0.00050
+AC Monza,10,0.00360
+AC Monza,11,0.01040
+AC Monza,12,0.01710
+AC Monza,13,0.03270
+AC Monza,14,0.05210
+AC Monza,15,0.08230
+AC Monza,16,0.10480
+AC Monza,17,0.12940
+AC Monza,18,0.16540
+AC Monza,19,0.18910
+AC Monza,20,0.21230
+ACF Fiorentina,1,0.00000
+ACF Fiorentina,2,0.00010
+ACF Fiorentina,3,0.00000
+ACF Fiorentina,4,0.00030
+ACF Fiorentina,5,0.00090
+ACF Fiorentina,6,0.00350
+ACF Fiorentina,7,0.00810
+ACF Fiorentina,8,0.02360
+ACF Fiorentina,9,0.04840
+ACF Fiorentina,10,0.08860
+ACF Fiorentina,11,0.13210
+ACF Fiorentina,12,0.15850
+ACF Fiorentina,13,0.14840
+ACF Fiorentina,14,0.12920
+ACF Fiorentina,15,0.09650
+ACF Fiorentina,16,0.06700
+ACF Fiorentina,17,0.04750
+ACF Fiorentina,18,0.02600
+ACF Fiorentina,19,0.01640
+ACF Fiorentina,20,0.00490
+AS Roma,1,0.15440
+AS Roma,2,0.39450
+AS Roma,3,0.21710
+AS Roma,4,0.11840
+AS Roma,5,0.06330
+AS Roma,6,0.03130
+AS Roma,7,0.01460
+AS Roma,8,0.00450
+AS Roma,9,0.00180
+AS Roma,10,0.00010
+AS Roma,11,0.00000
+AS Roma,12,0.00000
+AS Roma,13,0.00000
+AS Roma,14,0.00000
+AS Roma,15,0.00000
+AS Roma,16,0.00000
+AS Roma,17,0.00000
+AS Roma,18,0.00000
+AS Roma,19,0.00000
+AS Roma,20,0.00000
+Atalanta BC,1,0.00060
+Atalanta BC,2,0.00550
+Atalanta BC,3,0.02270
+Atalanta BC,4,0.04930
+Atalanta BC,5,0.09210
+Atalanta BC,6,0.13130
+Atalanta BC,7,0.18780
+Atalanta BC,8,0.19410
+Atalanta BC,9,0.14780
+Atalanta BC,10,0.08520
+Atalanta BC,11,0.04300
+Atalanta BC,12,0.02370
+Atalanta BC,13,0.00930
+Atalanta BC,14,0.00510
+Atalanta BC,15,0.00170
+Atalanta BC,16,0.00050
+Atalanta BC,17,0.00000
+Atalanta BC,18,0.00020
+Atalanta BC,19,0.00010
+Atalanta BC,20,0.00000
+Bologna FC 1909,1,0.00010
+Bologna FC 1909,2,0.00200
+Bologna FC 1909,3,0.00720
+Bologna FC 1909,4,0.02000
+Bologna FC 1909,5,0.04120
+Bologna FC 1909,6,0.07990
+Bologna FC 1909,7,0.11920
+Bologna FC 1909,8,0.17720
+Bologna FC 1909,9,0.21980
+Bologna FC 1909,10,0.15190
+Bologna FC 1909,11,0.08520
+Bologna FC 1909,12,0.04760
+Bologna FC 1909,13,0.02720
+Bologna FC 1909,14,0.01230
+Bologna FC 1909,15,0.00540
+Bologna FC 1909,16,0.00230
+Bologna FC 1909,17,0.00080
+Bologna FC 1909,18,0.00050
+Bologna FC 1909,19,0.00020
+Bologna FC 1909,20,0.00000
+Cagliari Calcio,1,0.00000
+Cagliari Calcio,2,0.00000
+Cagliari Calcio,3,0.00000
+Cagliari Calcio,4,0.00030
+Cagliari Calcio,5,0.00110
+Cagliari Calcio,6,0.00330
+Cagliari Calcio,7,0.00750
+Cagliari Calcio,8,0.02230
+Cagliari Calcio,9,0.04830
+Cagliari Calcio,10,0.09750
+Cagliari Calcio,11,0.13330
+Cagliari Calcio,12,0.15130
+Cagliari Calcio,13,0.14480
+Cagliari Calcio,14,0.13070
+Cagliari Calcio,15,0.09860
+Cagliari Calcio,16,0.07100
+Cagliari Calcio,17,0.04430
+Cagliari Calcio,18,0.02890
+Cagliari Calcio,19,0.01200
+Cagliari Calcio,20,0.00480
+Como 1907,1,0.01470
+Como 1907,2,0.07620
+Como 1907,3,0.15180
+Como 1907,4,0.18360
+Como 1907,5,0.18450
+Como 1907,6,0.16080
+Como 1907,7,0.10850
+Como 1907,8,0.06990
+Como 1907,9,0.03200
+Como 1907,10,0.01250
+Como 1907,11,0.00390
+Como 1907,12,0.00130
+Como 1907,13,0.00020
+Como 1907,14,0.00010
+Como 1907,15,0.00000
+Como 1907,16,0.00000
+Como 1907,17,0.00000
+Como 1907,18,0.00000
+Como 1907,19,0.00000
+Como 1907,20,0.00000
+FC Internazionale Milano,1,0.74060
+FC Internazionale Milano,2,0.17990
+FC Internazionale Milano,3,0.05050
+FC Internazionale Milano,4,0.02050
+FC Internazionale Milano,5,0.00630
+FC Internazionale Milano,6,0.00150
+FC Internazionale Milano,7,0.00060
+FC Internazionale Milano,8,0.00000
+FC Internazionale Milano,9,0.00010
+FC Internazionale Milano,10,0.00000
+FC Internazionale Milano,11,0.00000
+FC Internazionale Milano,12,0.00000
+FC Internazionale Milano,13,0.00000
+FC Internazionale Milano,14,0.00000
+FC Internazionale Milano,15,0.00000
+FC Internazionale Milano,16,0.00000
+FC Internazionale Milano,17,0.00000
+FC Internazionale Milano,18,0.00000
+FC Internazionale Milano,19,0.00000
+FC Internazionale Milano,20,0.00000
+Frosinone Calcio,1,0.00000
+Frosinone Calcio,2,0.00020
+Frosinone Calcio,3,0.00170
+Frosinone Calcio,4,0.00460
+Frosinone Calcio,5,0.01100
+Frosinone Calcio,6,0.02890
+Frosinone Calcio,7,0.04980
+Frosinone Calcio,8,0.09160
+Frosinone Calcio,9,0.14400
+Frosinone Calcio,10,0.19240
+Frosinone Calcio,11,0.16620
+Frosinone Calcio,12,0.11330
+Frosinone Calcio,13,0.08020
+Frosinone Calcio,14,0.05310
+Frosinone Calcio,15,0.03100
+Frosinone Calcio,16,0.01780
+Frosinone Calcio,17,0.00860
+Frosinone Calcio,18,0.00370
+Frosinone Calcio,19,0.00150
+Frosinone Calcio,20,0.00040
+Genoa CFC,1,0.00000
+Genoa CFC,2,0.00000
+Genoa CFC,3,0.00020
+Genoa CFC,4,0.00050
+Genoa CFC,5,0.00170
+Genoa CFC,6,0.00520
+Genoa CFC,7,0.01400
+Genoa CFC,8,0.03550
+Genoa CFC,9,0.07450
+Genoa CFC,10,0.13460
+Genoa CFC,11,0.16540
+Genoa CFC,12,0.16030
+Genoa CFC,13,0.13720
+Genoa CFC,14,0.10530
+Genoa CFC,15,0.07210
+Genoa CFC,16,0.04630
+Genoa CFC,17,0.02610
+Genoa CFC,18,0.01460
+Genoa CFC,19,0.00510
+Genoa CFC,20,0.00140
+Juventus FC,1,0.00400
+Juventus FC,2,0.02610
+Juventus FC,3,0.06930
+Juventus FC,4,0.11920
+Juventus FC,5,0.17420
+Juventus FC,6,0.20110
+Juventus FC,7,0.17080
+Juventus FC,8,0.11110
+Juventus FC,9,0.07320
+Juventus FC,10,0.03020
+Juventus FC,11,0.01340
+Juventus FC,12,0.00480
+Juventus FC,13,0.00210
+Juventus FC,14,0.00020
+Juventus FC,15,0.00020
+Juventus FC,16,0.00000
+Juventus FC,17,0.00010
+Juventus FC,18,0.00000
+Juventus FC,19,0.00000
+Juventus FC,20,0.00000
+Parma Calcio 1913,1,0.00000
+Parma Calcio 1913,2,0.00000
+Parma Calcio 1913,3,0.00000
+Parma Calcio 1913,4,0.00000
+Parma Calcio 1913,5,0.00000
+Parma Calcio 1913,6,0.00000
+Parma Calcio 1913,7,0.00040
+Parma Calcio 1913,8,0.00080
+Parma Calcio 1913,9,0.00300
+Parma Calcio 1913,10,0.00590
+Parma Calcio 1913,11,0.01470
+Parma Calcio 1913,12,0.02670
+Parma Calcio 1913,13,0.05020
+Parma Calcio 1913,14,0.07360
+Parma Calcio 1913,15,0.10570
+Parma Calcio 1913,16,0.12760
+Parma Calcio 1913,17,0.15390
+Parma Calcio 1913,18,0.15720
+Parma Calcio 1913,19,0.14400
+Parma Calcio 1913,20,0.13630
+SS Lazio,1,0.05150
+SS Lazio,2,0.17330
+SS Lazio,3,0.24280
+SS Lazio,4,0.21040
+SS Lazio,5,0.15510
+SS Lazio,6,0.08310
+SS Lazio,7,0.04730
+SS Lazio,8,0.02350
+SS Lazio,9,0.00920
+SS Lazio,10,0.00290
+SS Lazio,11,0.00090
+SS Lazio,12,0.00000
+SS Lazio,13,0.00000
+SS Lazio,14,0.00000
+SS Lazio,15,0.00000
+SS Lazio,16,0.00000
+SS Lazio,17,0.00000
+SS Lazio,18,0.00000
+SS Lazio,19,0.00000
+SS Lazio,20,0.00000
+SSC Napoli,1,0.00090
+SSC Napoli,2,0.00720
+SSC Napoli,3,0.02580
+SSC Napoli,4,0.05450
+SSC Napoli,5,0.10360
+SSC Napoli,6,0.15620
+SSC Napoli,7,0.19780
+SSC Napoli,8,0.18770
+SSC Napoli,9,0.13230
+SSC Napoli,10,0.06990
+SSC Napoli,11,0.03740
+SSC Napoli,12,0.01510
+SSC Napoli,13,0.00800
+SSC Napoli,14,0.00240
+SSC Napoli,15,0.00080
+SSC Napoli,16,0.00020
+SSC Napoli,17,0.00010
+SSC Napoli,18,0.00010
+SSC Napoli,19,0.00000
+SSC Napoli,20,0.00000
+Torino FC,1,0.00000
+Torino FC,2,0.00000
+Torino FC,3,0.00010
+Torino FC,4,0.00010
+Torino FC,5,0.00040
+Torino FC,6,0.00250
+Torino FC,7,0.00540
+Torino FC,8,0.01480
+Torino FC,9,0.04020
+Torino FC,10,0.08130
+Torino FC,11,0.11840
+Torino FC,12,0.15130
+Torino FC,13,0.15770
+Torino FC,14,0.13880
+Torino FC,15,0.10660
+Torino FC,16,0.07450
+Torino FC,17,0.05080
+Torino FC,18,0.03390
+Torino FC,19,0.01750
+Torino FC,20,0.00570
+US Lecce,1,0.00000
+US Lecce,2,0.00000
+US Lecce,3,0.00000
+US Lecce,4,0.00000
+US Lecce,5,0.00000
+US Lecce,6,0.00000
+US Lecce,7,0.00000
+US Lecce,8,0.00010
+US Lecce,9,0.00030
+US Lecce,10,0.00140
+US Lecce,11,0.00750
+US Lecce,12,0.01410
+US Lecce,13,0.02910
+US Lecce,14,0.04560
+US Lecce,15,0.08030
+US Lecce,16,0.11080
+US Lecce,17,0.13230
+US Lecce,18,0.18790
+US Lecce,19,0.19770
+US Lecce,20,0.19290
+US Sassuolo Calcio,1,0.00000
+US Sassuolo Calcio,2,0.00000
+US Sassuolo Calcio,3,0.00000
+US Sassuolo Calcio,4,0.00010
+US Sassuolo Calcio,5,0.00000
+US Sassuolo Calcio,6,0.00010
+US Sassuolo Calcio,7,0.00010
+US Sassuolo Calcio,8,0.00190
+US Sassuolo Calcio,9,0.00390
+US Sassuolo Calcio,10,0.01290
+US Sassuolo Calcio,11,0.02440
+US Sassuolo Calcio,12,0.04070
+US Sassuolo Calcio,13,0.05980
+US Sassuolo Calcio,14,0.09780
+US Sassuolo Calcio,15,0.11750
+US Sassuolo Calcio,16,0.13900
+US Sassuolo Calcio,17,0.14630
+US Sassuolo Calcio,18,0.12540
+US Sassuolo Calcio,19,0.12740
+US Sassuolo Calcio,20,0.10270
+Udinese Calcio,1,0.00000
+Udinese Calcio,2,0.00000
+Udinese Calcio,3,0.00000
+Udinese Calcio,4,0.00000
+Udinese Calcio,5,0.00000
+Udinese Calcio,6,0.00030
+Udinese Calcio,7,0.00090
+Udinese Calcio,8,0.00290
+Udinese Calcio,9,0.00740
+Udinese Calcio,10,0.02000
+Udinese Calcio,11,0.03640
+Udinese Calcio,12,0.06060
+Udinese Calcio,13,0.09000
+Udinese Calcio,14,0.11010
+Udinese Calcio,15,0.14000
+Udinese Calcio,16,0.14650
+Udinese Calcio,17,0.13460
+Udinese Calcio,18,0.10750
+Udinese Calcio,19,0.08640
+Udinese Calcio,20,0.05640
+Venezia FC,1,0.00000
+Venezia FC,2,0.00000
+Venezia FC,3,0.00000
+Venezia FC,4,0.00000
+Venezia FC,5,0.00000
+Venezia FC,6,0.00000
+Venezia FC,7,0.00010
+Venezia FC,8,0.00020
+Venezia FC,9,0.00040
+Venezia FC,10,0.00220
+Venezia FC,11,0.00590
+Venezia FC,12,0.01310
+Venezia FC,13,0.02290
+Venezia FC,14,0.04350
+Venezia FC,15,0.06130
+Venezia FC,16,0.09170
+Venezia FC,17,0.12520
+Venezia FC,18,0.14870
+Venezia FC,19,0.20260
+Venezia FC,20,0.28220

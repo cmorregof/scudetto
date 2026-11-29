@@ -4,7 +4,7 @@ Fecha: 29 de noviembre de 2026. Este informe cubre los pasos 1 a 6 del encargo: 
 
 ## Resumen
 
-El simulador estima la probabilidad de título, de Champions y de descenso de cada equipo de la Serie A. Su modelo es el jerárquico de Baio y Blangiardo (2010), en su versión de mezcla y ajustado con Stan, y se compara con Dixon y Coles, dos versiones del Elo y las frecuencias históricas. Los hiperparámetros de todos los modelos se eligieron en 2024/25, y en esa temporada ningún modelo se separó de los demás. La prueba de 2025/26 se midió una sola vez. En ella el jerárquico le gana con claridad a las frecuencias históricas, pero no a Dixon y Coles. Su puntaje de probabilidad ordenada es 0,2031 frente a 0,2003, y el intervalo de esa diferencia queda justo por encima de cero. La comprobación retrospectiva, hecha desde la jornada 13 de once temporadas pasadas, muestra que el simulador mejora a un pronóstico constante en los tres eventos. El pronóstico de 2026/27 quedó registrado antes de correrse. Usa los partidos que trae la fuente, que llegan al 20 de septiembre de 2026, así que no ve los dos meses jugados después.
+El simulador estima la probabilidad de título, de Champions y de descenso de cada equipo de la Serie A. Su modelo es el jerárquico de Baio y Blangiardo (2010), en su versión de mezcla y ajustado con Stan, y se compara con Dixon y Coles, dos versiones del Elo y las frecuencias históricas. Los hiperparámetros de todos los modelos se eligieron en 2024/25, y en esa temporada ningún modelo se separó de los demás. La prueba de 2025/26 se midió una sola vez. En ella el jerárquico le gana con claridad a las frecuencias históricas, pero no a Dixon y Coles. Su puntaje de probabilidad ordenada es 0,2031 frente a 0,2003, y el intervalo de esa diferencia queda justo por encima de cero. La comprobación retrospectiva, hecha desde la jornada 13 de once temporadas pasadas, muestra que el simulador mejora a un pronóstico constante en los tres eventos. El pronóstico de 2026/27 quedó registrado antes de correrse. Usa los partidos que trae la fuente, que llegan al 20 de septiembre de 2026, así que no ve los dos meses jugados después. Un corte nuevo, con los partidos jugados hasta el 29 de noviembre, se guarda aparte y no lo reemplaza.
 
 ## La tabla y los modelos
 
@@ -183,6 +183,33 @@ El simulador se ajustó con los partidos de los 1095 días anteriores al corte y
 La probabilidad de cada puesto está en `resultados/puestos.csv`, y la de las jornadas 0 a 5 en `resultados/evolucion.csv`. Antes de la primera jornada el Inter tenía 0,740 de título, de modo que las cinco jornadas casi no movieron esa cifra. El ajuste del pronóstico no tuvo divergencias y su R-hat máximo fue 1,0037. El ajuste previo a la jornada 5 tuvo 10 divergencias (`resultados/simulacion/diagnosticos_2026-27.csv`).
 
 `p_champions` es la probabilidad de terminar entre los cuatro primeros. Un quinto puesto de Champions es posible y está por confirmar, según `docs/REGLAS.md`. Los partidos de desempate por el título y la permanencia se simulan siempre, porque el simulador no sabe qué equipos jugarán una final europea.
+
+## Corte nuevo del 29 de noviembre de 2026
+
+El pronóstico registrado ve 50 partidos. Para tener una cifra al día se corrió un corte nuevo, con el mismo modelo y los partidos jugados hasta el 29 de noviembre. El corte nuevo no reemplaza al registrado. Sus archivos van aparte, en `resultados/corte_2026-11-29/`, y los del registrado siguen como en `f00a012`.
+
+**Los datos.** El corte usa 127 partidos de 2026/27. Los 50 primeros son los de openfootball/italy, y salen idénticos a los del pronóstico registrado. Los otros 77 se leyeron del calendario del artículo «Serie A 2026-2027» de Wikipedia en italiano, en la revisión 153602364, con `herramientas/leer_calendario_wikipedia.py`. Las tres comprobaciones de `fuentes/README.md` salieron sin diferencias: los 50 partidos comunes coinciden en marcador, fecha y jornada, los 77 nuevos existen en el calendario con la misma jornada, y la tabla recalculada coincide con la de la página en los 20 equipos.
+
+**Lo que falta de la jornada 13.** Tres partidos no tenían marcador en la fuente: Como contra Juventus, Cagliari contra Milan y Lecce contra Atalanta. El primero se estaba jugando a la hora de la lectura y los otros dos son del 30 de noviembre. El modelo los simula como al resto de los pendientes. El Milan, por tanto, entra con 12 partidos jugados.
+
+**El registro.** El código quedó fijo en el commit `72f3cc7`, antes de correr, y los resultados entraron en `6313f81`. El modelo, los hiperparámetros, el número de sorteos y la semilla son los del pronóstico registrado: versión de mezcla, ventana de 1095 días, Stan, 10 000 simulaciones. Solo cambian los partidos que ve. Fue una sola corrida, y `python -m simulador.simular corte` se niega a repetirla. El ajuste no tuvo divergencias y su R-hat máximo fue 1,0019 (`resultados/corte_2026-11-29/meta.json`).
+
+**Los resultados** (`resultados/corte_2026-11-29/probabilidades.csv`). La tabla compara los dos cortes para los seis primeros del corte nuevo. Los puntos finales son la mediana, con el intervalo del 5 al 95 %.
+
+| Equipo | Cuatro primeros, 20 de septiembre | Cuatro primeros, 29 de noviembre | Título, 29 de noviembre | Puntos finales | Puntos y partidos hoy |
+|---|---|---|---|---|---|
+| Inter | 0,981 | 0,992 | 0,741 | 86 (76 a 96) | 32 en 13 |
+| Roma | 0,706 | 0,884 | 0,154 | 78 (67 a 89) | 33 en 13 |
+| Lazio | 0,271 | 0,678 | 0,051 | 73 (62 a 84) | 35 en 13 |
+| Milan | 0,460 | 0,597 | 0,033 | 72 (60 a 83) | 27 en 12 |
+| Como | 0,305 | 0,426 | 0,015 | 69 (57 a 80) | 26 en 12 |
+| Juventus | 0,489 | 0,219 | 0,004 | 65 (54 a 76) | 21 en 12 |
+
+- El Milan pasa de 0,460 a 0,597 de probabilidad de terminar entre los cuatro primeros. Su probabilidad de título casi no cambia, de 0,036 en el corte registrado a 0,033 en el nuevo.
+- La Lazio es la que más sube, de 0,271 a 0,678, porque va primera con 35 puntos. La Juventus es la que más baja entre los seis, de 0,489 a 0,219.
+- El Inter sigue con 0,741 de título aunque va tercero, a tres puntos de la Lazio. La razón es la misma del pronóstico registrado: el modelo pesa los partidos de los 1095 días anteriores y no solo las trece jornadas.
+
+**Cómo leerlo.** La cifra del Milan depende de dos partidos que el corte no ve. Uno es el suyo contra el Cagliari. El otro es Como contra Juventus, que enfrenta a dos de sus rivales por los cuatro primeros puestos. Cuando la fuente traiga esos marcadores conviene un corte más, también con registro previo. Las demás salvedades son las del simulador: no ve lesiones, fichajes ni cambios de entrenador, y supone que la fuerza de cada equipo no cambia en lo que queda de temporada.
 
 ## Cómo se simula
 

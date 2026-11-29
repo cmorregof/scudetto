@@ -227,6 +227,61 @@ def test_pronostico_con_el_contrato_completo(app_sintetica):
     assert not at.exception
 
 
+def _corte_sintetico(app: Path, faltan: int = 3) -> None:
+    """Un corte nuevo en resultados/corte_2026-11-29/, con otras probabilidades."""
+    res = app.parent.parent / "resultados"
+    carpeta = res / "corte_2026-11-29"
+    carpeta.mkdir()
+    prob = pd.read_csv(res / "probabilidades.csv")
+    prob.assign(p_champions=prob.p_champions[::-1].to_numpy(), partidos_jugados=13).to_csv(
+        carpeta / "probabilidades.csv", index=False)
+    shutil.copy(res / "puestos.csv", carpeta / "puestos.csv")
+    pares = [("Team A", "Team B"), ("Team C", "Team D"), ("Team E", "Team F")][:faltan]
+    (carpeta / "meta.json").write_text(json.dumps({
+        "fecha_de_corte": "2026-11-29", "hiperparametros": {"version": "mezcla", "ventana": 1095},
+        "n_simulaciones": 10000, "commit_de_datos": "d" * 40, "commit_del_codigo": "9" * 40,
+        "commit_previo": "9" * 40, "partidos_jugados": 127, "ultima_jornada_empezada": 13,
+        "fuente_adicional": {"pagina": "Serie A 2026-2027", "url": "https://it.wikipedia.org/wiki/x",
+                             "revision": 153602364, "licencia": "CC BY-SA 4.0",
+                             "partidos_con_marcador": 127},
+        "partidos_sin_marcador": [{"jornada": 13, "local": a, "visitante": b} for a, b in pares]}))
+
+
+def test_pronostico_muestra_el_corte_nuevo_junto_al_registrado(app_sintetica):
+    _corte_sintetico(app_sintetica)
+    at = correr(app_sintetica, "paginas/pronostico.py")
+    texto = textos(at)
+    # Los dos cortes, cada uno con su fecha, la fuente del nuevo y lo que falta de la jornada.
+    assert "up to 21 September 2026, with 50 matches played" in texto
+    assert "up to 29 November 2026, with 127" in texto
+    assert "77 of them are not in openfootball/italy" in texto
+    assert "Italian Wikipedia" in texto and "revision 153602364" in texto and "CC BY-SA 4.0" in texto
+    assert "3 matches of round 13 had no score" in texto
+    assert "Team A v Team B, Team C v Team D and Team E v Team F" in texto
+    lado = next(d.value for d in at.dataframe if "Top four, 29 Nov" in d.value.columns)
+    assert "Top four, 21 Sep" in lado.columns and len(lado) == 20
+    assert np.allclose(lado["Change"], lado["Top four, 29 Nov"] - lado["Top four, 21 Sep"])
+    # El detalle arranca en el registrado y cambia al corte nuevo sin romperse.
+    assert at.radio[0].value == "Registered forecast, 21 September 2026"
+    assert "**Matches played** 50" in texto and "A registered forecast" in texto
+    at.radio[0].set_value("Update, 29 November 2026").run()
+    assert not at.exception
+    texto = textos(at)
+    assert "**Data cutoff** 29 November 2026" in texto and "**Matches played** 127" in texto
+    assert "An update, fixed before it was run" in texto and "9999999" in texto
+    assert "It does not replace the registered forecast" in texto
+
+
+def test_pronostico_con_un_solo_partido_pendiente_o_ninguno(app_sintetica):
+    _corte_sintetico(app_sintetica, faltan=1)
+    texto = textos(correr(app_sintetica, "paginas/pronostico.py"))
+    assert "One match of round 13 had no score in that source and is simulated" in texto
+    carpeta = app_sintetica.parent.parent / "resultados" / "corte_2026-11-29"
+    meta = json.loads((carpeta / "meta.json").read_text())
+    (carpeta / "meta.json").write_text(json.dumps(meta | {"partidos_sin_marcador": []}))
+    assert "Every match up to round 13 is in." in textos(correr(app_sintetica, "paginas/pronostico.py"))
+
+
 def test_pronostico_sin_puestos_ni_calibracion(app_sintetica):
     for nombre in ["puestos.csv", "calibracion.csv"]:
         (app_sintetica.parent.parent / "resultados" / nombre).unlink()

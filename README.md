@@ -20,7 +20,7 @@ The project has three pieces, and each answers a different question.
 
 | Piece | What it is | Status |
 |---|---|---|
-| The simulator | Probability of the title, of the Champions League places and of relegation, with its uncertainty | Models built, validated on 2024/25 and measured once on 2025/26. The 2026/27 forecast is registered: the code was fixed in commit `6562028` before it ran, with matches up to 20 September 2026 |
+| The simulator | Probability of the title, of the Champions League places and of relegation, with its uncertainty | Models built, validated on 2024/25 and measured once on 2025/26. The 2026/27 forecast is registered: the code was fixed in commit `6562028` before it ran, with matches up to 20 September 2026. An update with matches up to 29 November 2026 is kept next to it, in `resultados/corte_2026-11-29/` |
 | The guide | Five chapters on Serie A event data | Chapter 1, on how many points it takes, has its notebook in `cuadernos/01_cuantos_puntos_hacen_falta.ipynb` |
 | The tracking | Defensive pressure in broadcast tracking data, shaped as an Analytics Cup entry | Three questions answered, with a notebook each in `cuadernos/` and a report in `docs/INFORME_TRACKING.md`. It uses Australian A-League data and says nothing about Serie A |
 
@@ -47,6 +47,7 @@ Match results come from [openfootball/italy](https://github.com/openfootball/ita
 
 - Thirteen complete seasons, from 2013/14 to 2025/26, with 380 matches each.
 - The 2026/27 season has 50 matches played. The last update of the source is from 21 September 2026.
+- The update of the 2026/27 forecast adds 77 later matches, read from the calendar of the Italian Wikipedia article «Serie A 2026-2027» (CC BY-SA 4.0). That small file is stored in `fuentes/`, and `fuentes/README.md` gives the revision and the checks.
 - Two matches had their result decided by the sports courts, and they are flagged: Sassuolo against Pescara in 2016/17 and Verona against Roma in 2020/21.
 
 The data are not stored in this repository. Point deductions are not in the source either, so a table computed from these matches alone can differ from the official one. The deductions, with their sources, are in `simulador/reglas/`, and `docs/REGLAS.md` explains them.
@@ -60,6 +61,7 @@ The tracking piece uses [SkillCorner Open Data](https://github.com/SkillCorner/o
 - **Match data.** openfootball/italy, CC0 1.0.
 - **Tracking data.** SkillCorner Open Data, MIT, with credit to SkillCorner and PySport.
 - **Reference tables.** `pruebas/referencia/tablas_finales_wikipedia.csv` holds final Serie A tables taken from English Wikipedia, with a link to each revision. It is licensed CC BY-SA 4.0, which requires attribution and that derived work be shared under the same license.
+- **2026/27 scores after 20 September.** `fuentes/serie_a_2026-27_wikipedia.csv` holds match scores taken from the Italian Wikipedia article «Serie A 2026-2027», with the revision in `fuentes/README.md`. It is licensed CC BY-SA 4.0, on the same terms.
 - **This repository.** The license has not been chosen yet.
 
 ## Bibliography

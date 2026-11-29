@@ -1,0 +1,58 @@
+{
+  "fecha_de_corte": "2026-11-29",
+  "criterio_de_corte": "incluye los partidos con marcador en la fuente, jugados hasta fecha_de_corte. Los de partidos_sin_marcador no entran, aunque alguno sea de esa fecha",
+  "temporada": "2026-27",
+  "modelo": "Baio y Blangiardo (2010), versión mezcla, ventana de 1095 días, ajustado con Stan",
+  "hiperparametros": {
+    "version": "mezcla",
+    "ventana": 1095
+  },
+  "n_simulaciones": 10000,
+  "sorteos_de_la_posterior": 10000,
+  "commit_de_datos": "48954d163c312aa705efacb64f771267031fe6eb",
+  "fuente_adicional": {
+    "pagina": "Serie A 2026-2027",
+    "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027",
+    "revision": 153602364,
+    "fecha_de_la_revision_utc": "2026-11-29T20:04:10Z",
+    "leida_utc": "2026-11-29T20:43:07Z",
+    "licencia": "CC BY-SA 4.0",
+    "partidos_con_marcador": 127
+  },
+  "commit_del_codigo": "72f3cc7c11a4958083a096eced975ff9e0f0716b",
+  "commit_previo": "72f3cc7c11a4958083a096eced975ff9e0f0716b",
+  "partidos_jugados": 127,
+  "partidos_pendientes": 253,
+  "ultima_jornada_empezada": 13,
+  "partidos_sin_marcador": [
+    {
+      "jornada": 13,
+      "fecha_prevista": "2026-11-29",
+      "local": "Cagliari Calcio",
+      "visitante": "AC Milan"
+    },
+    {
+      "jornada": 13,
+      "fecha_prevista": "2026-11-29",
+      "local": "Como 1907",
+      "visitante": "Juventus FC"
+    },
+    {
+      "jornada": 13,
+      "fecha_prevista": "2026-11-29",
+      "local": "US Lecce",
+      "visitante": "Atalanta BC"
+    }
+  ],
+  "semilla": 20261128,
+  "diagnosticos": {
+    "rhat_max": 1.0019,
+    "ess_bulk_min": 5654.88,
+    "ess_tail_min": 5746.13,
+    "divergencias": 0,
+    "sorteos": 10000
+  },
+  "salvedad": "El corte usa 127 partidos de 2026-27. Los 50 primeros salen de openfootball/italy y los demás de Wikipedia en italiano (fuentes/README.md). El pronóstico registrado es otro, con corte el 2026-09-20, y no se reemplaza.",
+  "nota_champions": "p_champions es la probabilidad de terminar entre los cuatro primeros. Un quinto puesto de Champions está por confirmar (docs/REGLAS.md).",
+  "nota_desempates": "Los partidos de desempate se simulan siempre, porque el simulador no sabe qué equipos jugarán una final europea."
+}
