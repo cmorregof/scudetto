@@ -1,0 +1,247 @@
+{
+  "n_bootstrap": 1000,
+  "semilla": 20261129,
+  "unidad_del_bootstrap": "partido (20 partidos, con reemplazo)",
+  "b1_posesiones_todas": {
+    "n": 18651,
+    "fraccion_con_accion": 0.6917,
+    "frac_control_extrapolado_media": 0.1038,
+    "control_medio_con_accion": {
+      "estimacion": 0.4073,
+      "ic95": [
+        0.4035,
+        0.4108
+      ]
+    },
+    "control_medio_sin_accion": {
+      "estimacion": 0.5176,
+      "ic95": [
+        0.5112,
+        0.5239
+      ]
+    },
+    "diferencia_ajustada": {
+      "estimacion": -0.086,
+      "ic95": [
+        -0.0929,
+        -0.0791
+      ]
+    }
+  },
+  "b1_posesiones_relevantes_detectados": {
+    "n": 12298,
+    "fraccion_con_accion": 0.6808,
+    "frac_control_extrapolado_media": 0.0109,
+    "control_medio_con_accion": {
+      "estimacion": 0.4119,
+      "ic95": [
+        0.4077,
+        0.4156
+      ]
+    },
+    "control_medio_sin_accion": {
+      "estimacion": 0.5245,
+      "ic95": [
+        0.5168,
+        0.5319
+      ]
+    },
+    "diferencia_ajustada": {
+      "estimacion": -0.0814,
+      "ic95": [
+        -0.0882,
+        -0.0748
+      ]
+    }
+  },
+  "b2_durante_la_accion": {
+    "n": 17429,
+    "control_ini_medio": {
+      "estimacion": 0.3916,
+      "ic95": [
+        0.3881,
+        0.3951
+      ]
+    },
+    "control_fin_medio": {
+      "estimacion": 0.3942,
+      "ic95": [
+        0.3907,
+        0.3978
+      ]
+    },
+    "delta_medio": {
+      "estimacion": 0.0026,
+      "ic95": [
+        0.0017,
+        0.0035
+      ]
+    },
+    "frac_control_extrapolado_media_ini": 0.0913,
+    "frac_control_extrapolado_media_fin": 0.0782,
+    "relevantes_detectados": {
+      "n": 10466,
+      "delta_medio": {
+        "estimacion": 0.0012,
+        "ic95": [
+          0.0001,
+          0.0025
+        ]
+      },
+      "frac_control_extrapolado_media_ini": 0.0091
+    },
+    "por_subtipo": {
+      "counter_press": {
+        "n": 1626,
+        "control_ini": 0.4349,
+        "delta": {
+          "estimacion": 0.0011,
+          "ic95": [
+            -0.0013,
+            0.0037
+          ]
+        }
+      },
+      "other": {
+        "n": 3244,
+        "control_ini": 0.3837,
+        "delta": {
+          "estimacion": 0.0043,
+          "ic95": [
+            0.0027,
+            0.0058
+          ]
+        }
+      },
+      "pressing": {
+        "n": 3847,
+        "control_ini": 0.4207,
+        "delta": {
+          "estimacion": 0.0032,
+          "ic95": [
+            0.0018,
+            0.0043
+          ]
+        }
+      },
+      "pressure": {
+        "n": 4634,
+        "control_ini": 0.3929,
+        "delta": {
+          "estimacion": 0.007,
+          "ic95": [
+            0.0052,
+            0.0087
+          ]
+        }
+      },
+      "recovery_press": {
+        "n": 4078,
+        "control_ini": 0.3517,
+        "delta": {
+          "estimacion": -0.0036,
+          "ic95": [
+            -0.0065,
+            -0.0006
+          ]
+        }
+      }
+    }
+  },
+  "b3_cuartiles_control_ini": [
+    0.3128,
+    0.4696
+  ],
+  "b3_muestra_todas": {
+    "n": 17438,
+    "frac_control_extrapolado_media": 0.0913,
+    "frac_control_extrapolado_mediana": 0.0123
+  },
+  "b3_muestra_relevantes_detectados": {
+    "n": 11490,
+    "frac_control_extrapolado_media": 0.0103,
+    "frac_control_extrapolado_mediana": 0.0005
+  },
+  "b3_efectos": [
+    {
+      "muestra": "todas",
+      "resultado": "recuperacion",
+      "n": 17438,
+      "tasa": 0.1847,
+      "tasa_ic_bajo": 0.1742,
+      "tasa_ic_alto": 0.1966,
+      "efecto_q25_a_q75": -0.0229,
+      "efecto_ic_bajo": -0.03,
+      "efecto_ic_alto": -0.0155
+    },
+    {
+      "muestra": "todas",
+      "resultado": "hacia_atras",
+      "n": 17438,
+      "tasa": 0.0586,
+      "tasa_ic_bajo": 0.0516,
+      "tasa_ic_alto": 0.0648,
+      "efecto_q25_a_q75": -0.0183,
+      "efecto_ic_bajo": -0.0235,
+      "efecto_ic_alto": -0.0133
+    },
+    {
+      "muestra": "todas",
+      "resultado": "remate_10s",
+      "n": 17438,
+      "tasa": 0.1015,
+      "tasa_ic_bajo": 0.0891,
+      "tasa_ic_alto": 0.1142,
+      "efecto_q25_a_q75": 0.0025,
+      "efecto_ic_bajo": -0.0051,
+      "efecto_ic_alto": 0.0096
+    },
+    {
+      "muestra": "relevantes_detectados",
+      "resultado": "recuperacion",
+      "n": 11490,
+      "tasa": 0.1789,
+      "tasa_ic_bajo": 0.1694,
+      "tasa_ic_alto": 0.1898,
+      "efecto_q25_a_q75": -0.0247,
+      "efecto_ic_bajo": -0.0357,
+      "efecto_ic_alto": -0.0105
+    },
+    {
+      "muestra": "relevantes_detectados",
+      "resultado": "hacia_atras",
+      "n": 11490,
+      "tasa": 0.0627,
+      "tasa_ic_bajo": 0.0539,
+      "tasa_ic_alto": 0.0698,
+      "efecto_q25_a_q75": -0.0238,
+      "efecto_ic_bajo": -0.0311,
+      "efecto_ic_alto": -0.0175
+    },
+    {
+      "muestra": "relevantes_detectados",
+      "resultado": "remate_10s",
+      "n": 11490,
+      "tasa": 0.1131,
+      "tasa_ic_bajo": 0.0987,
+      "tasa_ic_alto": 0.1284,
+      "efecto_q25_a_q75": 0.0041,
+      "efecto_ic_bajo": -0.006,
+      "efecto_ic_alto": 0.0146
+    }
+  ],
+  "fraccion_acciones_que_empiezan_en_la_recepcion_o_antes": 0.5932,
+  "remate_10s_efecto_sin_controles": -0.0306,
+  "remate_10s_efecto_solo_zona_y_carril": 0.0021,
+  "remate_10s_efecto_todos_los_controles": 0.0025,
+  "control_ini_medio_por_zona": {
+    "attacking_third": 0.4641,
+    "defensive_third": 0.3526,
+    "middle_third": 0.3888
+  },
+  "remate_10s_tasa_por_zona": {
+    "attacking_third": 0.0086,
+    "defensive_third": 0.2395,
+    "middle_third": 0.0394
+  }
+}

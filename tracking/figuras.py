@@ -5,6 +5,7 @@ Uso:
     python -m tracking.figuras velocidades
     python -m tracking.figuras control          # lee los datos crudos de un partido
     python -m tracking.figuras confiabilidad
+    python -m tracking.figuras espacio
 """
 from __future__ import annotations
 
@@ -295,6 +296,77 @@ def figura_control_ejemplo(match_id: int = 1886347, n_accion: int = 100) -> list
     return [ruta]
 
 
+NOMBRES_RESULTADO = {"recuperacion": "Recupera el equipo que defiende",
+                     "hacia_atras": "El poseedor juega hacia atrás",
+                     "remate_10s": "Remate en los 10 s siguientes"}
+
+
+def figura_espacio() -> list[Path]:
+    """Pregunta B: tasas por quinto de control al inicio y efectos con intervalos."""
+    import json
+    estilo()
+    FIGURAS.mkdir(parents=True, exist_ok=True)
+    rutas = []
+    q = pd.read_csv(SALIDA / "espacio_tasas_por_quinto.csv")
+    r = json.loads((SALIDA / "espacio_resumen.json").read_text())
+    fig, ejes = plt.subplots(1, 3, figsize=(11.5, 3.9))
+    for ax, (res, nombre) in zip(ejes, NOMBRES_RESULTADO.items()):
+        g = q[q["resultado"] == res].sort_values("quinto")
+        ax.errorbar(g["quinto"], g["tasa"], yerr=[g["tasa"] - g["ic_bajo"], g["ic_alto"] - g["tasa"]],
+                    color=AZUL, lw=2, marker="o", ms=6, capsize=3, elinewidth=1.2)
+        ax.set_title(nombre, loc="left", fontsize=10)
+        ax.set_xticks([1, 2, 3, 4, 5])
+        ax.set_ylim(0, max(0.05, float(g["ic_alto"].max()) * 1.15))
+        ax.yaxis.set_major_locator(matplotlib.ticker.MultipleLocator(0.05 if res != "hacia_atras" else 0.02))
+        ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: pct(v, 0)))
+        ax.set_xlabel("Quinto de control del poseedor\n(1 = menos espacio)")
+    ejes[0].set_ylabel("Fracción de acciones")
+    fig.suptitle("Lo que pasa después de la acción defensiva, según el espacio del poseedor",
+                 x=0.01, ha="left", fontweight="bold", fontsize=11)
+    n = r["b3_muestra_todas"]["n"]
+    n_txt = f"{n:,}".replace(",", ".")
+    fig.text(0.01, -0.04, NOTA_DATOS + f" {n_txt} acciones defensivas sobre el poseedor. Intervalos "
+             "del 95 % por bootstrap sobre partidos. Asociación, no efecto causal.",
+             fontsize=8, color=GRIS)
+    fig.tight_layout()
+    ruta = FIGURAS / "espacio_tasas_por_quinto.png"
+    fig.savefig(ruta, dpi=150, bbox_inches="tight")
+    plt.close(fig)
+    rutas.append(ruta)
+
+    e = pd.read_csv(SALIDA / "espacio_efectos.csv")
+    fig, ax = plt.subplots(figsize=(8.6, 3.8))
+    ys = {res: k for k, res in enumerate(list(NOMBRES_RESULTADO)[::-1])}
+    for muestra, color, dy, etiqueta in (("todas", AZUL, 0.13, "todas las acciones"),
+                                         ("relevantes_detectados", ROJO, -0.13,
+                                          "solo con los jugadores relevantes detectados")):
+        g = e[e["muestra"] == muestra]
+        for k, fila in enumerate(g.itertuples()):
+            y = ys[fila.resultado] + dy
+            ax.plot([fila.efecto_ic_bajo, fila.efecto_ic_alto], [y, y], color=color, lw=2)
+            ax.plot(fila.efecto_q25_a_q75, y, "o", color=color, ms=7,
+                    label=etiqueta if k == 0 else None)
+    ax.axvline(0, color=GRIS, lw=1)
+    ax.set_xlim(min(-0.04, float(e["efecto_ic_bajo"].min()) - 0.005), 0.05)
+    ax.set_yticks(list(ys.values()), [NOMBRES_RESULTADO[k] for k in ys])
+    ax.grid(axis="y", visible=False)
+    ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(
+        lambda v, _: (f"{100 * v:+.0f} pp").replace("+0 pp", "0 pp")))
+    ax.set_xlabel("Cambio en la probabilidad al pasar del cuartil bajo al alto de control "
+                  "(puntos porcentuales)")
+    ax.set_title("Qué cambia cuando el poseedor tiene más espacio", loc="left", pad=22)
+    ax.text(0, 1.02, "Controles: zona, carril, fase, marcador y tipo de acción. Intervalos del 95 % "
+            "por bootstrap sobre partidos.", transform=ax.transAxes, fontsize=9, color=TINTA)
+    ax.legend(loc="center right", fontsize=9, frameon=True, facecolor=FONDO, edgecolor=FONDO, framealpha=1)
+    fig.text(0.01, -0.03, NOTA_DATOS + " Asociación, no efecto causal.", fontsize=8, color=GRIS)
+    fig.tight_layout()
+    ruta = FIGURAS / "espacio_efectos.png"
+    fig.savefig(ruta, dpi=150, bbox_inches="tight")
+    plt.close(fig)
+    rutas.append(ruta)
+    return rutas
+
+
 def main(argv):
     if argv[1] == "deteccion":
         print(figura_deteccion())
@@ -302,6 +374,8 @@ def main(argv):
         print(figura_velocidades())
     elif argv[1] == "control":
         print(figura_control_ejemplo())
+    elif argv[1] == "espacio":
+        print(figura_espacio())
     elif argv[1] == "confiabilidad":
         print(figura_confiabilidad())
     else:
