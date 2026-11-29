@@ -15,6 +15,10 @@ Dos referencias:
 * `Elo`: un Elo simple con ventaja de local. Las probabilidades salen de un logit
   ordenado sobre la diferencia de rating, ajustado por máxima verosimilitud con la
   misma historia.
+
+La variante `Elo(margen=True)` multiplica cada cambio de rating según la diferencia de
+goles, con la regla de los World Football Elo Ratings (eloratings.net): 1 si se gana por
+un gol o se empata, 1,5 si se gana por dos y (11 + d)/8 si se gana por d ≥ 3.
 """
 from __future__ import annotations
 
@@ -52,6 +56,11 @@ def _logit_ordenado(x: np.ndarray, beta: float, c1: float, c2: float) -> np.ndar
     return np.column_stack([1 - p_v_o_e, p_v_o_e - p_v, p_v])
 
 
+def multiplicador_de_margen(d: int) -> float:
+    """Multiplicador del cambio de rating según la diferencia de goles d (eloratings.net)."""
+    return 1.0 if d <= 1 else 1.5 if d == 2 else (11 + d) / 8
+
+
 @dataclass
 class Elo:
     """Elo con ventaja de local, regresión a la media entre temporadas y ascendidos.
@@ -59,6 +68,7 @@ class Elo:
     k: cuánto se mueve el rating por partido.
     ventaja: puntos de rating que se suman al local al calcular el resultado esperado.
     regresion: fracción de la distancia a la media que se pierde al empezar cada temporada.
+    margen: si es True, el cambio de rating crece con la diferencia de goles.
     Un equipo que no jugó la temporada anterior entra con el rating medio de los tres
     últimos de esa temporada, que son los que descendieron.
     """
@@ -66,6 +76,7 @@ class Elo:
     ventaja: float = 60.0
     regresion: float = 0.25
     inicial: float = 1500.0
+    margen: bool = False
     nombre: str = "elo"
     rating: dict = field(default_factory=dict, repr=False)
     _ultima: dict = field(default_factory=dict, repr=False)      # equipo -> última temporada
@@ -116,6 +127,8 @@ class Elo:
                     ys.append(r.resultado)
                 esperado = 1 / (1 + 10 ** (-x))
                 cambio = self.k * ((1.0, 0.5, 0.0)[r.resultado] - esperado)
+                if self.margen:
+                    cambio *= multiplicador_de_margen(abs(int(r.gl) - int(r.gv)))
                 self.rating[r.local] += cambio
                 self.rating[r.visitante] -= cambio
                 self._ultima[r.local] = self._ultima[r.visitante] = temporada

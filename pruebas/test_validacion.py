@@ -79,3 +79,12 @@ def test_comparar_da_cero_contra_si_mismo(df):
     tabla = v.comparar({"frecuencias": pron, "copia": pron.copy()}, referencias=["frecuencias"])
     fila = tabla.iloc[0]
     assert fila.dif_rps == 0 and fila.dif_rps_inf == 0 and fila.dif_rps_sup == 0
+
+
+def test_promedio_es_la_media_de_las_probabilidades():
+    idx = pd.Index([3, 7])
+    base = pd.DataFrame({"jornada": [1, 1], "resultado": [0, 2]}, index=idx)
+    a = base.assign(p_local=[0.5, 0.2], p_empate=[0.3, 0.3], p_visitante=[0.2, 0.5])
+    b = base.assign(p_local=[0.7, 0.4], p_empate=[0.2, 0.3], p_visitante=[0.1, 0.3])
+    p = v.promedio({"x": a, "y": b.iloc[::-1]}, modelos=["x", "y"])
+    assert np.allclose(p.p_local, [0.6, 0.3]) and np.allclose(p[["p_local", "p_empate", "p_visitante"]].sum(1), 1)

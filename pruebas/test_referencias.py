@@ -78,3 +78,17 @@ def test_elo_le_gana_a_las_frecuencias_en_una_temporada_pasada(df):
 
     assert rps(Elo().ajustar(hist).probabilidades(pred)) < rps(
         Frecuencias().ajustar(hist).probabilidades(pred))
+
+
+def test_multiplicador_de_margen():
+    from simulador.referencias import multiplicador_de_margen
+    assert [multiplicador_de_margen(d) for d in (0, 1, 2, 3, 5)] == [1, 1, 1.5, 14 / 8, 2]
+
+
+def test_elo_con_margen_mueve_mas_una_goleada():
+    goleada = _df([("A", "B", 5, 0)] * 2)
+    corto = _df([("A", "B", 1, 0)] * 2)
+    con = Elo(k=20, ventaja=0, margen=True).ajustar(goleada)
+    sin = Elo(k=20, ventaja=0).ajustar(goleada)
+    assert con.rating["A"] > sin.rating["A"]
+    assert Elo(k=20, ventaja=0, margen=True).ajustar(corto).rating == Elo(k=20, ventaja=0).ajustar(corto).rating

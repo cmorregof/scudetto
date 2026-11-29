@@ -65,14 +65,22 @@ REJILLAS: dict[str, dict[str, list]] = {
     # Paso 5. Se fijó antes de correr el jerárquico en la validación. Se ajusta con Stan
     # (ver docs/INFORME_SIMULADOR.md para la razón).
     "jerarquico": {"version": ["basica", "mezcla"], "ventana": [365, 730, 1095, 1460]},
+    # Pedido de Carlos el 29-nov-2026, antes de medir la prueba. Es la misma rejilla
+    # ampliada del Elo, fijada antes de correr esta variante.
+    "elo_margen": {"k": [4, 6, 8, 10, 15, 20, 25, 30], "ventaja": [0, 50, 100],
+                   "regresion": [0.0, 0.05, 0.1, 0.25, 0.5]},
 }
+# Promedio simple de las probabilidades de estos modelos, cada uno con los
+# hiperparámetros elegidos. No tiene hiperparámetros propios.
+PROMEDIO = ["elo", "dixon_coles", "jerarquico"]
 CONSTRUCTORES: dict[str, Callable] = {
     "frecuencias": lambda **kw: Frecuencias(**kw),
     "elo": lambda **kw: Elo(**kw),
     "dixon_coles": lambda **kw: DixonColes(**kw),
     "jerarquico": lambda **kw: JerarquicoStan(**kw),
+    "elo_margen": lambda **kw: Elo(margen=True, nombre="elo_margen", **kw),
 }
-REFERENCIAS = ["frecuencias", "elo"]
+REFERENCIAS = ["frecuencias", "elo", "dixon_coles"]
 
 
 # ------------------------------------------------------------------------- métricas
@@ -117,7 +125,7 @@ def pronosticos_hacia_adelante(df: pd.DataFrame, temporada: str, construir: Call
                                jornadas: list[int] | None = None) -> pd.DataFrame:
     """Pronóstico de cada partido de `temporada`, ajustando jornada por jornada."""
     temp = df[(df.temporada == temporada) & df.jugado & ~df.despacho]
-    salida = []
+    salida, diagnosticos = [], []
     for j, grupo in temp.groupby("jornada", sort=True):
         if jornadas is not None and j not in jornadas:
             continue
@@ -126,17 +134,34 @@ def pronosticos_hacia_adelante(df: pd.DataFrame, temporada: str, construir: Call
         modelo = construir().ajustar(historia, corte=corte)
         p = modelo.probabilidades(grupo)
         salida.append(grupo.assign(p_local=p[:, 0], p_empate=p[:, 1], p_visitante=p[:, 2]))
-    return pd.concat(salida)
+        if getattr(modelo, "posterior", None) is not None:
+            diagnosticos.append({"jornada": j, **modelo.posterior.diagnosticos})
+    pron = pd.concat(salida)
+    pron.attrs["diagnosticos"] = diagnosticos
+    return pron
 
 
 def _matriz(pron: pd.DataFrame) -> tuple[np.ndarray, np.ndarray]:
     return pron[["p_local", "p_empate", "p_visitante"]].to_numpy(), pron.resultado.astype(int).to_numpy()
 
 
-def resumen(pron: pd.DataFrame) -> dict:
+def resumen(pron: pd.DataFrame, intervalos: bool = False) -> dict:
     p, y = _matriz(pron)
-    return {"partidos": len(y), "rps": float(rps(p, y).mean()),
-            "log_verosimilitud": float(log_verosimilitud(p, y).mean())}
+    r, lv = rps(p, y), log_verosimilitud(p, y)
+    salida = {"partidos": len(y), "rps": float(r.mean()), "log_verosimilitud": float(lv.mean())}
+    if intervalos:
+        jor = pron.jornada.to_numpy()
+        _, salida["rps_inf"], salida["rps_sup"] = bootstrap_por_jornada(r, jor)
+        _, salida["logv_inf"], salida["logv_sup"] = bootstrap_por_jornada(lv, jor)
+    return salida
+
+
+def promedio(pronosticos: dict[str, pd.DataFrame], modelos=PROMEDIO) -> pd.DataFrame:
+    """Promedio simple de las probabilidades de `modelos`, partido por partido."""
+    base = pronosticos[modelos[0]].copy()
+    cols = ["p_local", "p_empate", "p_visitante"]
+    base[cols] = np.mean([pronosticos[m].loc[base.index, cols].to_numpy() for m in modelos], axis=0)
+    return base
 
 
 def comparar(pronosticos: dict[str, pd.DataFrame], referencias=REFERENCIAS) -> pd.DataFrame:
@@ -192,19 +217,26 @@ def _nativo(x):
 
 
 def evaluar(df: pd.DataFrame, temporada: str, hiper: dict) -> dict[str, pd.DataFrame]:
-    return {nombre: pronosticos_hacia_adelante(df, temporada, lambda n=nombre: CONSTRUCTORES[n](**hiper[n]))
+    pron = {nombre: pronosticos_hacia_adelante(df, temporada, lambda n=nombre: CONSTRUCTORES[n](**hiper[n]))
             for nombre in hiper if nombre in CONSTRUCTORES}
+    if all(m in pron for m in PROMEDIO):
+        pron["promedio"] = promedio(pron)
+    return pron
 
 
 def escribir_evaluacion(pronosticos: dict[str, pd.DataFrame], carpeta: Path, extra: dict) -> None:
     carpeta.mkdir(parents=True, exist_ok=True)
-    pd.DataFrame([{"modelo": m, **resumen(p)} for m, p in pronosticos.items()]).to_csv(
+    pd.DataFrame([{"modelo": m, **resumen(p, intervalos=True)} for m, p in pronosticos.items()]).to_csv(
         carpeta / "metricas.csv", index=False)
     comparar(pronosticos).to_csv(carpeta / "comparacion.csv", index=False)
     cal = []
     for m, pron in pronosticos.items():
         cal.append(calibracion(*_matriz(pron)).assign(modelo=m))
     pd.concat(cal).to_csv(carpeta / "calibracion.csv", index=False)
+    diag = [pd.DataFrame(p.attrs["diagnosticos"]).assign(modelo=m)
+            for m, p in pronosticos.items() if p.attrs.get("diagnosticos")]
+    if diag:
+        pd.concat(diag).to_csv(carpeta / "diagnosticos_mcmc.csv", index=False, float_format="%.5f")
     todos = pd.concat([p.assign(modelo=m) for m, p in pronosticos.items()])
     columnas = ["modelo", "temporada", "jornada", "fecha", "local", "visitante", "gl", "gv",
                 "resultado", "p_local", "p_empate", "p_visitante"]
