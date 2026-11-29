@@ -1899,6 +1899,386 @@ frecuencias,2024-25,38,2025-05-25,SS Lazio,US Lecce,0,1,2,0.429200,0.258355,0.31
 frecuencias,2024-25,38,2025-05-25,Torino FC,AS Roma,0,2,2,0.429200,0.258355,0.312445
 frecuencias,2024-25,38,2025-05-25,Udinese Calcio,ACF Fiorentina,2,3,2,0.429200,0.258355,0.312445
 frecuencias,2024-25,38,2025-05-25,Venezia FC,Juventus FC,2,3,2,0.429200,0.258355,0.312445
+dixon_coles_local,2024-25,1,2024-08-17,AC Milan,Torino FC,2,2,1,0.565199,0.254579,0.180223
+dixon_coles_local,2024-25,1,2024-08-17,Empoli FC,AC Monza,0,0,1,0.331601,0.312192,0.356207
+dixon_coles_local,2024-25,1,2024-08-17,Genoa CFC,FC Internazionale Milano,2,2,1,0.131031,0.222170,0.646800
+dixon_coles_local,2024-25,1,2024-08-17,Parma Calcio 1913,ACF Fiorentina,1,1,1,0.250627,0.248909,0.500464
+dixon_coles_local,2024-25,1,2024-08-18,Bologna FC 1909,Udinese Calcio,1,1,1,0.478540,0.279312,0.242148
+dixon_coles_local,2024-25,1,2024-08-18,Cagliari Calcio,AS Roma,0,0,1,0.215219,0.248063,0.536718
+dixon_coles_local,2024-25,1,2024-08-18,Hellas Verona FC,SSC Napoli,3,0,0,0.209930,0.261578,0.528492
+dixon_coles_local,2024-25,1,2024-08-18,SS Lazio,Venezia FC,3,1,0,0.669419,0.198308,0.132273
+dixon_coles_local,2024-25,1,2024-08-19,Juventus FC,Como 1907,3,0,0,0.693962,0.196082,0.109955
+dixon_coles_local,2024-25,1,2024-08-19,US Lecce,Atalanta BC,0,4,2,0.178417,0.241185,0.580398
+dixon_coles_local,2024-25,2,2024-08-24,AC Monza,Genoa CFC,0,1,2,0.408115,0.307155,0.284731
+dixon_coles_local,2024-25,2,2024-08-24,FC Internazionale Milano,US Lecce,2,0,0,0.785412,0.155154,0.059434
+dixon_coles_local,2024-25,2,2024-08-24,Parma Calcio 1913,AC Milan,2,1,0,0.178175,0.218418,0.603407
+dixon_coles_local,2024-25,2,2024-08-24,Udinese Calcio,SS Lazio,2,1,0,0.264633,0.282910,0.452457
+dixon_coles_local,2024-25,2,2024-08-25,ACF Fiorentina,Venezia FC,0,0,1,0.647163,0.218702,0.134135
+dixon_coles_local,2024-25,2,2024-08-25,AS Roma,Empoli FC,1,2,2,0.604485,0.245278,0.150237
+dixon_coles_local,2024-25,2,2024-08-25,SSC Napoli,Bologna FC 1909,3,0,0,0.532587,0.258608,0.208805
+dixon_coles_local,2024-25,2,2024-08-25,Torino FC,Atalanta BC,2,1,0,0.260451,0.274651,0.464897
+dixon_coles_local,2024-25,2,2024-08-26,Cagliari Calcio,Como 1907,1,1,1,0.432140,0.294381,0.273479
+dixon_coles_local,2024-25,2,2024-08-26,Hellas Verona FC,Juventus FC,0,3,2,0.213172,0.288937,0.497891
+dixon_coles_local,2024-25,3,2024-08-30,FC Internazionale Milano,Atalanta BC,4,0,0,0.577744,0.225354,0.196902
+dixon_coles_local,2024-25,3,2024-08-30,Venezia FC,Torino FC,0,1,2,0.248493,0.312292,0.439215
+dixon_coles_local,2024-25,3,2024-08-31,Bologna FC 1909,Empoli FC,1,1,1,0.519971,0.281027,0.199002
+dixon_coles_local,2024-25,3,2024-08-31,SS Lazio,AC Milan,2,2,1,0.384760,0.268099,0.347141
+dixon_coles_local,2024-25,3,2024-08-31,SSC Napoli,Parma Calcio 1913,2,1,0,0.691418,0.191305,0.117277
+dixon_coles_local,2024-25,3,2024-08-31,US Lecce,Cagliari Calcio,1,0,0,0.377598,0.308698,0.313704
+dixon_coles_local,2024-25,3,2024-09-01,ACF Fiorentina,AC Monza,2,2,1,0.501094,0.279115,0.219791
+dixon_coles_local,2024-25,3,2024-09-01,Genoa CFC,Hellas Verona FC,0,2,2,0.397626,0.305010,0.297364
+dixon_coles_local,2024-25,3,2024-09-01,Juventus FC,AS Roma,0,0,1,0.479233,0.282940,0.237828
+dixon_coles_local,2024-25,3,2024-09-01,Udinese Calcio,Como 1907,1,0,0,0.485432,0.293996,0.220572
+dixon_coles_local,2024-25,4,2024-09-14,AC Milan,Venezia FC,4,0,0,0.740291,0.173201,0.086508
+dixon_coles_local,2024-25,4,2024-09-14,Como 1907,Bologna FC 1909,2,2,1,0.229998,0.309554,0.460448
+dixon_coles_local,2024-25,4,2024-09-14,Empoli FC,Juventus FC,0,0,1,0.176439,0.287089,0.536472
+dixon_coles_local,2024-25,4,2024-09-15,AC Monza,FC Internazionale Milano,1,1,1,0.137806,0.229865,0.632329
+dixon_coles_local,2024-25,4,2024-09-15,Atalanta BC,ACF Fiorentina,3,2,0,0.529398,0.238522,0.232080
+dixon_coles_local,2024-25,4,2024-09-15,Cagliari Calcio,SSC Napoli,0,4,2,0.167997,0.236174,0.595829
+dixon_coles_local,2024-25,4,2024-09-15,Genoa CFC,AS Roma,1,1,1,0.259181,0.286102,0.454716
+dixon_coles_local,2024-25,4,2024-09-15,Torino FC,US Lecce,0,0,1,0.487109,0.313522,0.199369
+dixon_coles_local,2024-25,4,2024-09-16,Parma Calcio 1913,Udinese Calcio,2,3,2,0.351917,0.283348,0.364735
+dixon_coles_local,2024-25,4,2024-09-16,SS Lazio,Hellas Verona FC,2,1,0,0.570937,0.250995,0.178068
+dixon_coles_local,2024-25,5,2024-09-20,Cagliari Calcio,Empoli FC,0,2,2,0.360132,0.310384,0.329485
+dixon_coles_local,2024-25,5,2024-09-20,Hellas Verona FC,Torino FC,2,3,2,0.343067,0.324191,0.332742
+dixon_coles_local,2024-25,5,2024-09-21,Juventus FC,SSC Napoli,0,0,1,0.405025,0.301087,0.293888
+dixon_coles_local,2024-25,5,2024-09-21,US Lecce,Parma Calcio 1913,2,2,1,0.368730,0.300352,0.330918
+dixon_coles_local,2024-25,5,2024-09-21,Venezia FC,Genoa CFC,2,0,0,0.265040,0.311253,0.423707
+dixon_coles_local,2024-25,5,2024-09-22,AC Monza,Bologna FC 1909,1,2,2,0.335087,0.304926,0.359987
+dixon_coles_local,2024-25,5,2024-09-22,ACF Fiorentina,SS Lazio,2,1,0,0.352542,0.281950,0.365508
+dixon_coles_local,2024-25,5,2024-09-22,AS Roma,Udinese Calcio,3,0,0,0.535703,0.261787,0.202510
+dixon_coles_local,2024-25,5,2024-09-22,FC Internazionale Milano,AC Milan,1,2,2,0.572617,0.233155,0.194228
+dixon_coles_local,2024-25,5,2024-09-24,Atalanta BC,Como 1907,2,3,2,0.711417,0.184853,0.103730
+dixon_coles_local,2024-25,6,2024-09-27,AC Milan,US Lecce,3,0,0,0.687922,0.206543,0.105534
+dixon_coles_local,2024-25,6,2024-09-28,Bologna FC 1909,Atalanta BC,1,1,1,0.316079,0.261076,0.422845
+dixon_coles_local,2024-25,6,2024-09-28,Genoa CFC,Juventus FC,0,3,2,0.193660,0.298688,0.507652
+dixon_coles_local,2024-25,6,2024-09-28,Udinese Calcio,FC Internazionale Milano,2,3,2,0.147151,0.231757,0.621093
+dixon_coles_local,2024-25,6,2024-09-29,AS Roma,Venezia FC,2,1,0,0.680320,0.210842,0.108837
+dixon_coles_local,2024-25,6,2024-09-29,Como 1907,Hellas Verona FC,3,2,0,0.397552,0.291970,0.310478
+dixon_coles_local,2024-25,6,2024-09-29,Empoli FC,ACF Fiorentina,0,0,1,0.269340,0.300524,0.430136
+dixon_coles_local,2024-25,6,2024-09-29,SSC Napoli,AC Monza,2,0,0,0.614154,0.240442,0.145404
+dixon_coles_local,2024-25,6,2024-09-29,Torino FC,SS Lazio,2,3,2,0.296648,0.308650,0.394702
+dixon_coles_local,2024-25,6,2024-09-30,Parma Calcio 1913,Cagliari Calcio,2,3,2,0.472453,0.260344,0.267203
+dixon_coles_local,2024-25,7,2024-10-04,Hellas Verona FC,Venezia FC,2,1,0,0.514458,0.280865,0.204677
+dixon_coles_local,2024-25,7,2024-10-04,SSC Napoli,Como 1907,3,1,0,0.644477,0.212046,0.143477
+dixon_coles_local,2024-25,7,2024-10-05,Atalanta BC,Genoa CFC,5,1,0,0.642302,0.215624,0.142073
+dixon_coles_local,2024-25,7,2024-10-05,FC Internazionale Milano,Torino FC,3,2,0,0.670117,0.219809,0.110073
+dixon_coles_local,2024-25,7,2024-10-05,Udinese Calcio,US Lecce,1,0,0,0.483299,0.301576,0.215126
+dixon_coles_local,2024-25,7,2024-10-06,AC Monza,AS Roma,1,1,1,0.266284,0.293144,0.440573
+dixon_coles_local,2024-25,7,2024-10-06,ACF Fiorentina,AC Milan,2,1,0,0.309549,0.268992,0.421459
+dixon_coles_local,2024-25,7,2024-10-06,Bologna FC 1909,Parma Calcio 1913,0,0,1,0.570940,0.236189,0.192872
+dixon_coles_local,2024-25,7,2024-10-06,Juventus FC,Cagliari Calcio,1,1,1,0.696655,0.208765,0.094580
+dixon_coles_local,2024-25,7,2024-10-06,SS Lazio,Empoli FC,2,1,0,0.589208,0.257031,0.153761
+dixon_coles_local,2024-25,8,2024-10-19,AC Milan,Udinese Calcio,1,0,0,0.622292,0.224571,0.153137
+dixon_coles_local,2024-25,8,2024-10-19,Como 1907,Parma Calcio 1913,1,1,1,0.497932,0.242532,0.259536
+dixon_coles_local,2024-25,8,2024-10-19,Genoa CFC,Bologna FC 1909,2,2,1,0.295105,0.307492,0.397403
+dixon_coles_local,2024-25,8,2024-10-19,Juventus FC,SS Lazio,1,0,0,0.460680,0.297688,0.241632
+dixon_coles_local,2024-25,8,2024-10-20,AS Roma,FC Internazionale Milano,0,1,2,0.247478,0.267151,0.485371
+dixon_coles_local,2024-25,8,2024-10-20,Cagliari Calcio,Torino FC,3,2,0,0.277654,0.306709,0.415638
+dixon_coles_local,2024-25,8,2024-10-20,Empoli FC,SSC Napoli,0,1,2,0.181965,0.276675,0.541360
+dixon_coles_local,2024-25,8,2024-10-20,US Lecce,ACF Fiorentina,0,6,2,0.226402,0.302705,0.470893
+dixon_coles_local,2024-25,8,2024-10-20,Venezia FC,Atalanta BC,0,2,2,0.142889,0.213643,0.643469
+dixon_coles_local,2024-25,8,2024-10-21,Hellas Verona FC,AC Monza,0,3,2,0.389465,0.307980,0.302555
+dixon_coles_local,2024-25,9,2024-10-25,Torino FC,Como 1907,1,0,0,0.463051,0.282821,0.254128
+dixon_coles_local,2024-25,9,2024-10-25,Udinese Calcio,Cagliari Calcio,2,0,0,0.498851,0.273220,0.227929
+dixon_coles_local,2024-25,9,2024-10-26,Atalanta BC,Hellas Verona FC,6,1,0,0.647828,0.206159,0.146013
+dixon_coles_local,2024-25,9,2024-10-26,SSC Napoli,US Lecce,1,0,0,0.706800,0.204490,0.088709
+dixon_coles_local,2024-25,9,2024-10-27,AC Monza,Venezia FC,2,2,1,0.532803,0.284490,0.182707
+dixon_coles_local,2024-25,9,2024-10-27,ACF Fiorentina,AS Roma,5,1,0,0.378689,0.282801,0.338510
+dixon_coles_local,2024-25,9,2024-10-27,FC Internazionale Milano,Juventus FC,4,4,1,0.490848,0.289290,0.219861
+dixon_coles_local,2024-25,9,2024-10-27,Parma Calcio 1913,Empoli FC,1,1,1,0.385035,0.299742,0.315224
+dixon_coles_local,2024-25,9,2024-10-27,SS Lazio,Genoa CFC,3,0,0,0.591710,0.247948,0.160341
+dixon_coles_local,2024-25,9,2025-02-27,Bologna FC 1909,AC Milan,2,1,0,0.286323,0.272977,0.440700
+dixon_coles_local,2024-25,10,2024-10-29,AC Milan,SSC Napoli,0,2,2,0.404889,0.272375,0.322736
+dixon_coles_local,2024-25,10,2024-10-29,Cagliari Calcio,Bologna FC 1909,0,2,2,0.257540,0.280980,0.461481
+dixon_coles_local,2024-25,10,2024-10-29,US Lecce,Hellas Verona FC,1,0,0,0.310177,0.317478,0.372345
+dixon_coles_local,2024-25,10,2024-10-30,Atalanta BC,AC Monza,2,0,0,0.619447,0.221318,0.159235
+dixon_coles_local,2024-25,10,2024-10-30,Empoli FC,FC Internazionale Milano,0,3,2,0.122831,0.229100,0.648070
+dixon_coles_local,2024-25,10,2024-10-30,Juventus FC,Parma Calcio 1913,2,2,1,0.689841,0.203779,0.106380
+dixon_coles_local,2024-25,10,2024-10-30,Venezia FC,Udinese Calcio,3,2,0,0.266447,0.299599,0.433954
+dixon_coles_local,2024-25,10,2024-10-31,AS Roma,Torino FC,1,0,0,0.484541,0.287262,0.228197
+dixon_coles_local,2024-25,10,2024-10-31,Como 1907,SS Lazio,1,5,2,0.237564,0.263741,0.498695
+dixon_coles_local,2024-25,10,2024-10-31,Genoa CFC,ACF Fiorentina,0,1,2,0.255936,0.283192,0.460873
+dixon_coles_local,2024-25,11,2024-11-02,AC Monza,AC Milan,0,1,2,0.230566,0.266518,0.502916
+dixon_coles_local,2024-25,11,2024-11-02,Bologna FC 1909,US Lecce,1,0,0,0.562954,0.276102,0.160944
+dixon_coles_local,2024-25,11,2024-11-02,Udinese Calcio,Juventus FC,0,2,2,0.223029,0.293250,0.483721
+dixon_coles_local,2024-25,11,2024-11-03,FC Internazionale Milano,Venezia FC,1,0,0,0.832053,0.120411,0.047537
+dixon_coles_local,2024-25,11,2024-11-03,Hellas Verona FC,AS Roma,3,2,0,0.258600,0.274444,0.466956
+dixon_coles_local,2024-25,11,2024-11-03,SSC Napoli,Atalanta BC,0,3,2,0.460299,0.254197,0.285504
+dixon_coles_local,2024-25,11,2024-11-03,Torino FC,ACF Fiorentina,0,1,2,0.322716,0.302704,0.374580
+dixon_coles_local,2024-25,11,2024-11-04,Empoli FC,Como 1907,1,0,0,0.432978,0.289109,0.277913
+dixon_coles_local,2024-25,11,2024-11-04,Parma Calcio 1913,Genoa CFC,0,1,2,0.403374,0.281672,0.314954
+dixon_coles_local,2024-25,11,2024-11-04,SS Lazio,Cagliari Calcio,2,1,0,0.680357,0.201337,0.118306
+dixon_coles_local,2024-25,12,2024-11-07,Genoa CFC,Como 1907,1,1,1,0.464206,0.277189,0.258605
+dixon_coles_local,2024-25,12,2024-11-08,US Lecce,Empoli FC,1,1,1,0.317399,0.345471,0.337130
+dixon_coles_local,2024-25,12,2024-11-09,Cagliari Calcio,AC Milan,3,3,1,0.156049,0.215492,0.628459
+dixon_coles_local,2024-25,12,2024-11-09,Juventus FC,Torino FC,2,0,0,0.545274,0.284783,0.169943
+dixon_coles_local,2024-25,12,2024-11-09,Venezia FC,Parma Calcio 1913,1,2,2,0.369618,0.278716,0.351666
+dixon_coles_local,2024-25,12,2024-11-10,AC Monza,SS Lazio,0,1,2,0.259883,0.283328,0.456789
+dixon_coles_local,2024-25,12,2024-11-10,ACF Fiorentina,Hellas Verona FC,3,1,0,0.570733,0.242171,0.187095
+dixon_coles_local,2024-25,12,2024-11-10,AS Roma,Bologna FC 1909,2,3,2,0.456994,0.276038,0.266968
+dixon_coles_local,2024-25,12,2024-11-10,Atalanta BC,Udinese Calcio,2,1,0,0.635025,0.209222,0.155753
+dixon_coles_local,2024-25,12,2024-11-10,FC Internazionale Milano,SSC Napoli,1,1,1,0.524110,0.253883,0.222008
+dixon_coles_local,2024-25,13,2024-11-23,AC Milan,Juventus FC,0,0,1,0.383286,0.286641,0.330073
+dixon_coles_local,2024-25,13,2024-11-23,Hellas Verona FC,FC Internazionale Milano,0,5,2,0.126695,0.202302,0.671002
+dixon_coles_local,2024-25,13,2024-11-23,Parma Calcio 1913,Atalanta BC,1,3,2,0.175494,0.202887,0.621618
+dixon_coles_local,2024-25,13,2024-11-24,Como 1907,ACF Fiorentina,0,2,2,0.208277,0.244160,0.547563
+dixon_coles_local,2024-25,13,2024-11-24,Genoa CFC,Cagliari Calcio,2,2,1,0.447562,0.287344,0.265094
+dixon_coles_local,2024-25,13,2024-11-24,SS Lazio,Bologna FC 1909,3,0,0,0.487433,0.270787,0.241779
+dixon_coles_local,2024-25,13,2024-11-24,SSC Napoli,AS Roma,1,0,0,0.510817,0.259154,0.230029
+dixon_coles_local,2024-25,13,2024-11-24,Torino FC,AC Monza,1,1,1,0.413019,0.319913,0.267068
+dixon_coles_local,2024-25,13,2024-11-25,Empoli FC,Udinese Calcio,1,1,1,0.332521,0.317986,0.349492
+dixon_coles_local,2024-25,13,2024-11-25,Venezia FC,US Lecce,0,1,2,0.380277,0.323863,0.295860
+dixon_coles_local,2024-25,14,2024-11-29,Cagliari Calcio,Hellas Verona FC,1,0,0,0.358087,0.277659,0.364253
+dixon_coles_local,2024-25,14,2024-11-30,AC Milan,Empoli FC,3,0,0,0.647392,0.224795,0.127813
+dixon_coles_local,2024-25,14,2024-11-30,Bologna FC 1909,Venezia FC,3,0,0,0.598449,0.248067,0.153484
+dixon_coles_local,2024-25,14,2024-11-30,Como 1907,AC Monza,1,1,1,0.292544,0.295041,0.412415
+dixon_coles_local,2024-25,14,2024-12-01,Parma Calcio 1913,SS Lazio,3,1,0,0.198693,0.236132,0.565176
+dixon_coles_local,2024-25,14,2024-12-01,Torino FC,SSC Napoli,0,1,2,0.232542,0.295058,0.472400
+dixon_coles_local,2024-25,14,2024-12-01,US Lecce,Juventus FC,1,1,1,0.140239,0.282009,0.577752
+dixon_coles_local,2024-25,14,2024-12-01,Udinese Calcio,Genoa CFC,0,2,2,0.444854,0.295671,0.259474
+dixon_coles_local,2024-25,14,2024-12-02,AS Roma,Atalanta BC,0,2,2,0.341837,0.252348,0.405815
+dixon_coles_local,2024-25,14,2025-02-06,ACF Fiorentina,FC Internazionale Milano,3,0,0,0.232851,0.254638,0.512511
+dixon_coles_local,2024-25,15,2024-12-06,Atalanta BC,AC Milan,2,1,0,0.441874,0.241969,0.316157
+dixon_coles_local,2024-25,15,2024-12-06,FC Internazionale Milano,Parma Calcio 1913,3,1,0,0.810385,0.126797,0.062817
+dixon_coles_local,2024-25,15,2024-12-07,AS Roma,US Lecce,4,1,0,0.606405,0.251326,0.142269
+dixon_coles_local,2024-25,15,2024-12-07,Genoa CFC,Torino FC,0,0,1,0.325147,0.323370,0.351483
+dixon_coles_local,2024-25,15,2024-12-07,Juventus FC,Bologna FC 1909,2,2,1,0.525783,0.280465,0.193752
+dixon_coles_local,2024-25,15,2024-12-08,ACF Fiorentina,Cagliari Calcio,1,0,0,0.646077,0.214237,0.139686
+dixon_coles_local,2024-25,15,2024-12-08,Hellas Verona FC,Empoli FC,1,4,2,0.407039,0.306817,0.286144
+dixon_coles_local,2024-25,15,2024-12-08,SSC Napoli,SS Lazio,0,1,2,0.476253,0.271223,0.252524
+dixon_coles_local,2024-25,15,2024-12-08,Venezia FC,Como 1907,2,2,1,0.370572,0.293905,0.335523
+dixon_coles_local,2024-25,15,2024-12-09,AC Monza,Udinese Calcio,1,2,2,0.387010,0.306941,0.306049
+dixon_coles_local,2024-25,16,2024-12-13,Empoli FC,Torino FC,0,1,2,0.312444,0.335810,0.351746
+dixon_coles_local,2024-25,16,2024-12-14,Cagliari Calcio,Atalanta BC,0,1,2,0.151584,0.202661,0.645755
+dixon_coles_local,2024-25,16,2024-12-14,Juventus FC,Venezia FC,2,2,1,0.724498,0.193886,0.081616
+dixon_coles_local,2024-25,16,2024-12-14,Udinese Calcio,SSC Napoli,1,3,2,0.214489,0.270937,0.514574
+dixon_coles_local,2024-25,16,2024-12-15,AC Milan,Genoa CFC,0,0,1,0.649498,0.216937,0.133565
+dixon_coles_local,2024-25,16,2024-12-15,Bologna FC 1909,ACF Fiorentina,1,0,0,0.355633,0.285223,0.359144
+dixon_coles_local,2024-25,16,2024-12-15,Como 1907,AS Roma,2,0,0,0.204055,0.240560,0.555385
+dixon_coles_local,2024-25,16,2024-12-15,Parma Calcio 1913,Hellas Verona FC,2,3,2,0.421091,0.260734,0.318175
+dixon_coles_local,2024-25,16,2024-12-15,US Lecce,AC Monza,2,1,0,0.287898,0.331468,0.380634
+dixon_coles_local,2024-25,16,2024-12-16,SS Lazio,FC Internazionale Milano,0,6,2,0.258272,0.261126,0.480602
+dixon_coles_local,2024-25,17,2024-12-20,Hellas Verona FC,AC Milan,0,1,2,0.193082,0.231532,0.575386
+dixon_coles_local,2024-25,17,2024-12-21,Genoa CFC,SSC Napoli,1,2,2,0.185653,0.268922,0.545425
+dixon_coles_local,2024-25,17,2024-12-21,Torino FC,Bologna FC 1909,0,2,2,0.339921,0.315046,0.345033
+dixon_coles_local,2024-25,17,2024-12-21,US Lecce,SS Lazio,1,2,2,0.185955,0.270410,0.543635
+dixon_coles_local,2024-25,17,2024-12-22,AC Monza,Juventus FC,1,2,2,0.206717,0.293167,0.500116
+dixon_coles_local,2024-25,17,2024-12-22,AS Roma,Parma Calcio 1913,5,0,0,0.610538,0.213164,0.176298
+dixon_coles_local,2024-25,17,2024-12-22,Atalanta BC,Empoli FC,3,2,0,0.673045,0.204899,0.122056
+dixon_coles_local,2024-25,17,2024-12-22,Venezia FC,Cagliari Calcio,2,1,0,0.369056,0.288101,0.342843
+dixon_coles_local,2024-25,17,2024-12-23,ACF Fiorentina,Udinese Calcio,1,2,2,0.536877,0.257887,0.205236
+dixon_coles_local,2024-25,17,2024-12-23,FC Internazionale Milano,Como 1907,2,0,0,0.823858,0.121462,0.054680
+dixon_coles_local,2024-25,18,2024-12-28,Cagliari Calcio,FC Internazionale Milano,0,3,2,0.085877,0.165004,0.749119
+dixon_coles_local,2024-25,18,2024-12-28,Empoli FC,Genoa CFC,1,2,2,0.367930,0.322445,0.309624
+dixon_coles_local,2024-25,18,2024-12-28,Parma Calcio 1913,AC Monza,2,1,0,0.349770,0.271964,0.378265
+dixon_coles_local,2024-25,18,2024-12-28,SS Lazio,Atalanta BC,1,1,1,0.362503,0.251204,0.386293
+dixon_coles_local,2024-25,18,2024-12-29,AC Milan,AS Roma,1,1,1,0.505312,0.248619,0.246069
+dixon_coles_local,2024-25,18,2024-12-29,Juventus FC,ACF Fiorentina,2,2,1,0.478246,0.283291,0.238463
+dixon_coles_local,2024-25,18,2024-12-29,SSC Napoli,Venezia FC,1,0,0,0.739325,0.175489,0.085186
+dixon_coles_local,2024-25,18,2024-12-29,Udinese Calcio,Torino FC,2,2,1,0.368624,0.313633,0.317744
+dixon_coles_local,2024-25,18,2024-12-30,Bologna FC 1909,Hellas Verona FC,2,3,2,0.542539,0.255453,0.202009
+dixon_coles_local,2024-25,18,2024-12-30,Como 1907,US Lecce,2,0,0,0.418238,0.304762,0.277000
+dixon_coles_local,2024-25,19,2025-01-04,ACF Fiorentina,SSC Napoli,0,3,2,0.314837,0.282611,0.402552
+dixon_coles_local,2024-25,19,2025-01-04,Hellas Verona FC,Udinese Calcio,0,0,1,0.358708,0.281295,0.359997
+dixon_coles_local,2024-25,19,2025-01-04,Venezia FC,Empoli FC,1,1,1,0.327385,0.311609,0.361006
+dixon_coles_local,2024-25,19,2025-01-05,AC Monza,Cagliari Calcio,1,2,2,0.476378,0.283881,0.239740
+dixon_coles_local,2024-25,19,2025-01-05,AS Roma,SS Lazio,2,0,0,0.389574,0.270599,0.339827
+dixon_coles_local,2024-25,19,2025-01-05,Torino FC,Parma Calcio 1913,0,0,1,0.501740,0.264698,0.233561
+dixon_coles_local,2024-25,19,2025-01-05,US Lecce,Genoa CFC,0,0,1,0.303419,0.329861,0.366719
+dixon_coles_local,2024-25,19,2025-01-14,Atalanta BC,Juventus FC,1,1,1,0.408441,0.272360,0.319199
+dixon_coles_local,2024-25,19,2025-01-14,Como 1907,AC Milan,1,2,2,0.182229,0.232007,0.585764
+dixon_coles_local,2024-25,19,2025-01-15,FC Internazionale Milano,Bologna FC 1909,2,2,1,0.671481,0.203809,0.124710
+dixon_coles_local,2024-25,20,2025-01-10,SS Lazio,Como 1907,1,1,1,0.618493,0.225440,0.156067
+dixon_coles_local,2024-25,20,2025-01-11,AC Milan,Cagliari Calcio,1,1,1,0.715140,0.181783,0.103078
+dixon_coles_local,2024-25,20,2025-01-11,Empoli FC,US Lecce,1,3,2,0.424566,0.331341,0.244093
+dixon_coles_local,2024-25,20,2025-01-11,Torino FC,Juventus FC,1,1,1,0.228794,0.316367,0.454838
+dixon_coles_local,2024-25,20,2025-01-11,Udinese Calcio,Atalanta BC,0,0,1,0.224990,0.242792,0.532219
+dixon_coles_local,2024-25,20,2025-01-12,Bologna FC 1909,AS Roma,2,2,1,0.360621,0.282586,0.356793
+dixon_coles_local,2024-25,20,2025-01-12,Genoa CFC,Parma Calcio 1913,1,0,0,0.439791,0.275716,0.284494
+dixon_coles_local,2024-25,20,2025-01-12,SSC Napoli,Hellas Verona FC,2,0,0,0.679930,0.204609,0.115461
+dixon_coles_local,2024-25,20,2025-01-12,Venezia FC,FC Internazionale Milano,0,1,2,0.075274,0.160905,0.763821
+dixon_coles_local,2024-25,20,2025-01-13,AC Monza,ACF Fiorentina,2,1,0,0.267906,0.287281,0.444813
+dixon_coles_local,2024-25,21,2025-01-17,AS Roma,Genoa CFC,3,1,0,0.550199,0.264229,0.185572
+dixon_coles_local,2024-25,21,2025-01-18,Atalanta BC,SSC Napoli,2,3,2,0.383299,0.268864,0.347837
+dixon_coles_local,2024-25,21,2025-01-18,Bologna FC 1909,AC Monza,3,1,0,0.493830,0.281938,0.224232
+dixon_coles_local,2024-25,21,2025-01-18,Juventus FC,AC Milan,2,0,0,0.408674,0.290396,0.300930
+dixon_coles_local,2024-25,21,2025-01-19,ACF Fiorentina,Torino FC,1,1,1,0.474725,0.293883,0.231392
+dixon_coles_local,2024-25,21,2025-01-19,Cagliari Calcio,US Lecce,4,1,0,0.397800,0.313645,0.288555
+dixon_coles_local,2024-25,21,2025-01-19,FC Internazionale Milano,Empoli FC,3,1,0,0.769085,0.163394,0.067521
+dixon_coles_local,2024-25,21,2025-01-19,Hellas Verona FC,SS Lazio,0,3,2,0.233990,0.262468,0.503543
+dixon_coles_local,2024-25,21,2025-01-19,Parma Calcio 1913,Venezia FC,1,1,1,0.454527,0.271192,0.274282
+dixon_coles_local,2024-25,21,2025-01-20,Como 1907,Udinese Calcio,4,1,0,0.344957,0.293508,0.361535
+dixon_coles_local,2024-25,22,2025-01-24,Torino FC,Cagliari Calcio,2,0,0,0.487302,0.294634,0.218064
+dixon_coles_local,2024-25,22,2025-01-25,Como 1907,Atalanta BC,1,2,2,0.211306,0.229647,0.559046
+dixon_coles_local,2024-25,22,2025-01-25,Empoli FC,Bologna FC 1909,1,1,1,0.261371,0.299447,0.439182
+dixon_coles_local,2024-25,22,2025-01-25,SSC Napoli,Juventus FC,2,1,0,0.408313,0.307020,0.284667
+dixon_coles_local,2024-25,22,2025-01-26,AC Milan,Parma Calcio 1913,3,2,0,0.713760,0.176145,0.110095
+dixon_coles_local,2024-25,22,2025-01-26,SS Lazio,ACF Fiorentina,1,2,2,0.440093,0.273584,0.286322
+dixon_coles_local,2024-25,22,2025-01-26,US Lecce,FC Internazionale Milano,0,4,2,0.082850,0.188627,0.728523
+dixon_coles_local,2024-25,22,2025-01-26,Udinese Calcio,AS Roma,1,2,2,0.280417,0.279292,0.440291
+dixon_coles_local,2024-25,22,2025-01-27,Genoa CFC,AC Monza,2,0,0,0.373584,0.317931,0.308485
+dixon_coles_local,2024-25,22,2025-01-27,Venezia FC,Hellas Verona FC,1,1,1,0.336855,0.298092,0.365053
+dixon_coles_local,2024-25,23,2025-01-31,Parma Calcio 1913,US Lecce,1,3,2,0.448183,0.285679,0.266138
+dixon_coles_local,2024-25,23,2025-02-01,AC Monza,Hellas Verona FC,0,1,2,0.420314,0.294861,0.284825
+dixon_coles_local,2024-25,23,2025-02-01,Atalanta BC,Torino FC,1,1,1,0.572056,0.251562,0.176382
+dixon_coles_local,2024-25,23,2025-02-01,Bologna FC 1909,Como 1907,2,0,0,0.518048,0.260615,0.221336
+dixon_coles_local,2024-25,23,2025-02-01,Udinese Calcio,Venezia FC,3,2,0,0.501836,0.284256,0.213908
+dixon_coles_local,2024-25,23,2025-02-02,AC Milan,FC Internazionale Milano,1,1,1,0.268496,0.258927,0.472577
+dixon_coles_local,2024-25,23,2025-02-02,ACF Fiorentina,Genoa CFC,2,1,0,0.536521,0.270754,0.192725
+dixon_coles_local,2024-25,23,2025-02-02,AS Roma,SSC Napoli,1,1,1,0.305621,0.282580,0.411799
+dixon_coles_local,2024-25,23,2025-02-02,Juventus FC,Empoli FC,4,1,0,0.626345,0.251237,0.122419
+dixon_coles_local,2024-25,23,2025-02-03,Cagliari Calcio,SS Lazio,1,2,2,0.203147,0.254074,0.542778
+dixon_coles_local,2024-25,24,2025-02-07,Como 1907,Juventus FC,1,2,2,0.189732,0.267702,0.542566
+dixon_coles_local,2024-25,24,2025-02-08,Empoli FC,AC Milan,0,2,2,0.183633,0.258784,0.557582
+dixon_coles_local,2024-25,24,2025-02-08,Hellas Verona FC,Atalanta BC,0,5,2,0.183493,0.226622,0.589886
+dixon_coles_local,2024-25,24,2025-02-08,Torino FC,Genoa CFC,1,1,1,0.428610,0.328871,0.242519
+dixon_coles_local,2024-25,24,2025-02-09,Cagliari Calcio,Parma Calcio 1913,2,1,0,0.417521,0.264877,0.317602
+dixon_coles_local,2024-25,24,2025-02-09,SS Lazio,AC Monza,5,1,0,0.573614,0.255394,0.170993
+dixon_coles_local,2024-25,24,2025-02-09,SSC Napoli,Udinese Calcio,1,1,1,0.635069,0.230149,0.134782
+dixon_coles_local,2024-25,24,2025-02-09,US Lecce,Bologna FC 1909,0,0,1,0.217123,0.294416,0.488461
+dixon_coles_local,2024-25,24,2025-02-09,Venezia FC,AS Roma,0,1,2,0.186962,0.255705,0.557333
+dixon_coles_local,2024-25,24,2025-02-10,FC Internazionale Milano,ACF Fiorentina,2,1,0,0.625495,0.221226,0.153279
+dixon_coles_local,2024-25,25,2025-02-14,Bologna FC 1909,Torino FC,3,2,0,0.430032,0.315608,0.254360
+dixon_coles_local,2024-25,25,2025-02-15,AC Milan,Hellas Verona FC,1,0,0,0.681256,0.199976,0.118767
+dixon_coles_local,2024-25,25,2025-02-15,Atalanta BC,Cagliari Calcio,0,0,1,0.730754,0.169987,0.099259
+dixon_coles_local,2024-25,25,2025-02-15,SS Lazio,SSC Napoli,2,2,1,0.318913,0.287721,0.393365
+dixon_coles_local,2024-25,25,2025-02-16,AC Monza,US Lecce,0,0,1,0.442735,0.317743,0.239522
+dixon_coles_local,2024-25,25,2025-02-16,ACF Fiorentina,Como 1907,0,2,2,0.580142,0.240928,0.178930
+dixon_coles_local,2024-25,25,2025-02-16,Juventus FC,FC Internazionale Milano,1,0,0,0.292201,0.293507,0.414292
+dixon_coles_local,2024-25,25,2025-02-16,Parma Calcio 1913,AS Roma,0,1,2,0.204129,0.234569,0.561302
+dixon_coles_local,2024-25,25,2025-02-16,Udinese Calcio,Empoli FC,3,0,0,0.453369,0.300611,0.246020
+dixon_coles_local,2024-25,25,2025-02-17,Genoa CFC,Venezia FC,2,0,0,0.467365,0.304916,0.227718
+dixon_coles_local,2024-25,26,2025-02-21,US Lecce,Udinese Calcio,0,1,2,0.274550,0.316517,0.408933
+dixon_coles_local,2024-25,26,2025-02-22,FC Internazionale Milano,Genoa CFC,1,0,0,0.739039,0.180617,0.080344
+dixon_coles_local,2024-25,26,2025-02-22,Parma Calcio 1913,Bologna FC 1909,2,0,0,0.235210,0.254177,0.510613
+dixon_coles_local,2024-25,26,2025-02-22,Torino FC,AC Milan,2,1,0,0.250868,0.296964,0.452169
+dixon_coles_local,2024-25,26,2025-02-22,Venezia FC,SS Lazio,0,0,1,0.167936,0.249377,0.582688
+dixon_coles_local,2024-25,26,2025-02-23,Cagliari Calcio,Juventus FC,0,1,2,0.155703,0.256180,0.588117
+dixon_coles_local,2024-25,26,2025-02-23,Como 1907,SSC Napoli,2,1,0,0.192069,0.256758,0.551173
+dixon_coles_local,2024-25,26,2025-02-23,Empoli FC,Atalanta BC,0,5,2,0.166071,0.238096,0.595833
+dixon_coles_local,2024-25,26,2025-02-23,Hellas Verona FC,ACF Fiorentina,1,0,0,0.235874,0.269098,0.495028
+dixon_coles_local,2024-25,26,2025-02-24,AS Roma,AC Monza,4,0,0,0.580248,0.253508,0.166244
+dixon_coles_local,2024-25,27,2025-02-28,ACF Fiorentina,US Lecce,1,0,0,0.614050,0.250333,0.135617
+dixon_coles_local,2024-25,27,2025-03-01,Atalanta BC,Venezia FC,0,0,1,0.754836,0.164531,0.080634
+dixon_coles_local,2024-25,27,2025-03-01,SSC Napoli,FC Internazionale Milano,1,1,1,0.311575,0.282468,0.405956
+dixon_coles_local,2024-25,27,2025-03-01,Udinese Calcio,Parma Calcio 1913,1,0,0,0.512130,0.254271,0.233599
+dixon_coles_local,2024-25,27,2025-03-02,AC Milan,SS Lazio,1,2,2,0.464554,0.262943,0.272503
+dixon_coles_local,2024-25,27,2025-03-02,AC Monza,Torino FC,0,2,2,0.298207,0.326339,0.375454
+dixon_coles_local,2024-25,27,2025-03-02,AS Roma,Como 1907,2,1,0,0.555383,0.246643,0.197974
+dixon_coles_local,2024-25,27,2025-03-02,Bologna FC 1909,Cagliari Calcio,2,1,0,0.577496,0.248853,0.173651
+dixon_coles_local,2024-25,27,2025-03-02,Genoa CFC,Empoli FC,1,1,1,0.436798,0.315765,0.247437
+dixon_coles_local,2024-25,27,2025-03-03,Juventus FC,Hellas Verona FC,2,0,0,0.663568,0.222932,0.113500
+dixon_coles_local,2024-25,28,2025-03-07,Cagliari Calcio,Genoa CFC,1,1,1,0.338171,0.310955,0.350874
+dixon_coles_local,2024-25,28,2025-03-08,Como 1907,Venezia FC,1,1,1,0.520631,0.275794,0.203575
+dixon_coles_local,2024-25,28,2025-03-08,FC Internazionale Milano,AC Monza,3,2,0,0.779312,0.155819,0.064869
+dixon_coles_local,2024-25,28,2025-03-08,Parma Calcio 1913,Torino FC,2,2,1,0.280669,0.293786,0.425545
+dixon_coles_local,2024-25,28,2025-03-08,US Lecce,AC Milan,2,3,2,0.151800,0.256521,0.591679
+dixon_coles_local,2024-25,28,2025-03-09,Empoli FC,AS Roma,0,1,2,0.203166,0.273562,0.523273
+dixon_coles_local,2024-25,28,2025-03-09,Hellas Verona FC,Bologna FC 1909,1,2,2,0.262621,0.281110,0.456269
+dixon_coles_local,2024-25,28,2025-03-09,Juventus FC,Atalanta BC,0,4,2,0.420152,0.282000,0.297848
+dixon_coles_local,2024-25,28,2025-03-09,SSC Napoli,ACF Fiorentina,2,1,0,0.515963,0.267862,0.216175
+dixon_coles_local,2024-25,28,2025-03-10,SS Lazio,Udinese Calcio,1,1,1,0.546896,0.255421,0.197683
+dixon_coles_local,2024-25,29,2025-03-14,Genoa CFC,US Lecce,2,1,0,0.449374,0.326946,0.223681
+dixon_coles_local,2024-25,29,2025-03-15,AC Milan,Como 1907,2,1,0,0.613551,0.223593,0.162855
+dixon_coles_local,2024-25,29,2025-03-15,AC Monza,Parma Calcio 1913,1,1,1,0.427118,0.277151,0.295731
+dixon_coles_local,2024-25,29,2025-03-15,Torino FC,Empoli FC,1,0,0,0.490197,0.309379,0.200424
+dixon_coles_local,2024-25,29,2025-03-15,Udinese Calcio,Hellas Verona FC,0,1,2,0.474548,0.281374,0.244077
+dixon_coles_local,2024-25,29,2025-03-16,ACF Fiorentina,Juventus FC,3,0,0,0.307696,0.303121,0.389183
+dixon_coles_local,2024-25,29,2025-03-16,AS Roma,Cagliari Calcio,1,0,0,0.634613,0.225612,0.139774
+dixon_coles_local,2024-25,29,2025-03-16,Atalanta BC,FC Internazionale Milano,0,2,2,0.309957,0.256604,0.433440
+dixon_coles_local,2024-25,29,2025-03-16,Bologna FC 1909,SS Lazio,5,0,0,0.351204,0.284264,0.364532
+dixon_coles_local,2024-25,29,2025-03-16,Venezia FC,SSC Napoli,0,0,1,0.129042,0.244369,0.626588
+dixon_coles_local,2024-25,30,2025-03-29,Como 1907,Empoli FC,1,1,1,0.483743,0.285450,0.230807
+dixon_coles_local,2024-25,30,2025-03-29,Juventus FC,Genoa CFC,1,0,0,0.589094,0.266342,0.144564
+dixon_coles_local,2024-25,30,2025-03-29,US Lecce,AS Roma,0,1,2,0.178072,0.278153,0.543775
+dixon_coles_local,2024-25,30,2025-03-29,Venezia FC,Bologna FC 1909,0,1,2,0.209331,0.289105,0.501564
+dixon_coles_local,2024-25,30,2025-03-30,ACF Fiorentina,Atalanta BC,1,0,0,0.325947,0.263295,0.410758
+dixon_coles_local,2024-25,30,2025-03-30,Cagliari Calcio,AC Monza,3,0,0,0.373890,0.303152,0.322958
+dixon_coles_local,2024-25,30,2025-03-30,FC Internazionale Milano,Udinese Calcio,2,1,0,0.728263,0.181138,0.090599
+dixon_coles_local,2024-25,30,2025-03-30,SSC Napoli,AC Milan,2,1,0,0.453669,0.273569,0.272762
+dixon_coles_local,2024-25,30,2025-03-31,Hellas Verona FC,Parma Calcio 1913,0,0,1,0.433460,0.268780,0.297759
+dixon_coles_local,2024-25,30,2025-03-31,SS Lazio,Torino FC,1,1,1,0.478664,0.289858,0.231478
+dixon_coles_local,2024-25,31,2025-04-04,Genoa CFC,Udinese Calcio,1,0,0,0.356754,0.314307,0.328939
+dixon_coles_local,2024-25,31,2025-04-05,AC Milan,ACF Fiorentina,2,2,1,0.473406,0.263916,0.262678
+dixon_coles_local,2024-25,31,2025-04-05,AC Monza,Como 1907,1,3,2,0.337266,0.293794,0.368940
+dixon_coles_local,2024-25,31,2025-04-05,Parma Calcio 1913,FC Internazionale Milano,2,2,1,0.092304,0.165477,0.742219
+dixon_coles_local,2024-25,31,2025-04-06,AS Roma,Juventus FC,1,1,1,0.343005,0.304257,0.352737
+dixon_coles_local,2024-25,31,2025-04-06,Atalanta BC,SS Lazio,0,1,2,0.513889,0.243497,0.242614
+dixon_coles_local,2024-25,31,2025-04-06,Empoli FC,Cagliari Calcio,0,0,1,0.376537,0.309476,0.313988
+dixon_coles_local,2024-25,31,2025-04-06,Torino FC,Hellas Verona FC,1,1,1,0.485871,0.297841,0.216288
+dixon_coles_local,2024-25,31,2025-04-06,US Lecce,Venezia FC,1,1,1,0.363939,0.347569,0.288493
+dixon_coles_local,2024-25,31,2025-04-07,Bologna FC 1909,SSC Napoli,1,1,1,0.285525,0.288046,0.426429
+dixon_coles_local,2024-25,32,2025-04-11,Udinese Calcio,AC Milan,0,4,2,0.245095,0.266907,0.487998
+dixon_coles_local,2024-25,32,2025-04-12,FC Internazionale Milano,Cagliari Calcio,3,1,0,0.796451,0.142870,0.060680
+dixon_coles_local,2024-25,32,2025-04-12,Juventus FC,US Lecce,2,1,0,0.663943,0.237660,0.098398
+dixon_coles_local,2024-25,32,2025-04-12,Venezia FC,AC Monza,1,0,0,0.342690,0.326264,0.331046
+dixon_coles_local,2024-25,32,2025-04-13,ACF Fiorentina,Parma Calcio 1913,0,0,1,0.627762,0.217909,0.154329
+dixon_coles_local,2024-25,32,2025-04-13,Atalanta BC,Bologna FC 1909,2,0,0,0.531013,0.247278,0.221709
+dixon_coles_local,2024-25,32,2025-04-13,Como 1907,Torino FC,1,0,0,0.361956,0.306676,0.331367
+dixon_coles_local,2024-25,32,2025-04-13,Hellas Verona FC,Genoa CFC,0,0,1,0.352103,0.314352,0.333545
+dixon_coles_local,2024-25,32,2025-04-13,SS Lazio,AS Roma,1,1,1,0.399894,0.279957,0.320148
+dixon_coles_local,2024-25,32,2025-04-14,SSC Napoli,Empoli FC,3,0,0,0.688539,0.214382,0.097080
+dixon_coles_local,2024-25,33,2025-04-19,AC Monza,SSC Napoli,0,1,2,0.147898,0.248026,0.604077
+dixon_coles_local,2024-25,33,2025-04-19,AS Roma,Hellas Verona FC,1,0,0,0.612570,0.237641,0.149789
+dixon_coles_local,2024-25,33,2025-04-19,US Lecce,Como 1907,0,3,2,0.266746,0.305979,0.427274
+dixon_coles_local,2024-25,33,2025-04-20,AC Milan,Atalanta BC,0,1,2,0.398973,0.256547,0.344480
+dixon_coles_local,2024-25,33,2025-04-20,Bologna FC 1909,FC Internazionale Milano,1,0,0,0.209249,0.254654,0.536097
+dixon_coles_local,2024-25,33,2025-04-20,Empoli FC,Venezia FC,2,2,1,0.386133,0.337367,0.276500
+dixon_coles_local,2024-25,33,2025-04-23,Cagliari Calcio,ACF Fiorentina,1,2,2,0.223277,0.272348,0.504375
+dixon_coles_local,2024-25,33,2025-04-23,Genoa CFC,SS Lazio,0,2,2,0.253326,0.295968,0.450707
+dixon_coles_local,2024-25,33,2025-04-23,Parma Calcio 1913,Juventus FC,1,0,0,0.176407,0.253186,0.570407
+dixon_coles_local,2024-25,33,2025-04-23,Torino FC,Udinese Calcio,2,0,0,0.420613,0.315968,0.263419
+dixon_coles_local,2024-25,34,2025-04-27,ACF Fiorentina,Empoli FC,2,1,0,0.610166,0.244406,0.145428
+dixon_coles_local,2024-25,34,2025-04-27,Atalanta BC,US Lecce,1,1,1,0.735971,0.180840,0.083190
+dixon_coles_local,2024-25,34,2025-04-27,Como 1907,Genoa CFC,1,0,0,0.459204,0.289561,0.251236
+dixon_coles_local,2024-25,34,2025-04-27,FC Internazionale Milano,AS Roma,0,1,2,0.590700,0.234942,0.174358
+dixon_coles_local,2024-25,34,2025-04-27,Juventus FC,AC Monza,2,0,0,0.647853,0.234099,0.118048
+dixon_coles_local,2024-25,34,2025-04-27,SSC Napoli,Torino FC,2,0,0,0.558882,0.274642,0.166476
+dixon_coles_local,2024-25,34,2025-04-27,Venezia FC,AC Milan,0,2,2,0.159793,0.246036,0.594171
+dixon_coles_local,2024-25,34,2025-04-28,Hellas Verona FC,Cagliari Calcio,0,2,2,0.411534,0.291062,0.297404
+dixon_coles_local,2024-25,34,2025-04-28,SS Lazio,Parma Calcio 1913,2,2,1,0.626331,0.217329,0.156339
+dixon_coles_local,2024-25,34,2025-04-28,Udinese Calcio,Bologna FC 1909,0,0,1,0.296276,0.289496,0.414229
+dixon_coles_local,2024-25,35,2025-05-02,Torino FC,Venezia FC,1,1,1,0.507955,0.307141,0.184904
+dixon_coles_local,2024-25,35,2025-05-03,Cagliari Calcio,Udinese Calcio,1,2,2,0.338685,0.294632,0.366683
+dixon_coles_local,2024-25,35,2025-05-03,FC Internazionale Milano,Hellas Verona FC,1,0,0,0.781843,0.150711,0.067446
+dixon_coles_local,2024-25,35,2025-05-03,Parma Calcio 1913,Como 1907,0,1,2,0.322068,0.266830,0.411102
+dixon_coles_local,2024-25,35,2025-05-03,US Lecce,SSC Napoli,0,1,2,0.124828,0.246394,0.628778
+dixon_coles_local,2024-25,35,2025-05-04,AC Monza,Atalanta BC,0,4,2,0.154714,0.226228,0.619059
+dixon_coles_local,2024-25,35,2025-05-04,AS Roma,ACF Fiorentina,1,0,0,0.430149,0.280729,0.289122
+dixon_coles_local,2024-25,35,2025-05-04,Bologna FC 1909,Juventus FC,1,1,1,0.308894,0.304667,0.386439
+dixon_coles_local,2024-25,35,2025-05-04,Empoli FC,SS Lazio,0,1,2,0.200782,0.267020,0.532198
+dixon_coles_local,2024-25,35,2025-05-05,Genoa CFC,AC Milan,1,2,2,0.208931,0.271392,0.519677
+dixon_coles_local,2024-25,36,2025-05-09,AC Milan,Bologna FC 1909,3,1,0,0.496347,0.259028,0.244625
+dixon_coles_local,2024-25,36,2025-05-10,Como 1907,Cagliari Calcio,3,1,0,0.524518,0.260102,0.215380
+dixon_coles_local,2024-25,36,2025-05-10,Empoli FC,Parma Calcio 1913,2,1,0,0.357889,0.294167,0.347944
+dixon_coles_local,2024-25,36,2025-05-10,SS Lazio,Juventus FC,1,1,1,0.340589,0.294677,0.364734
+dixon_coles_local,2024-25,36,2025-05-11,Hellas Verona FC,US Lecce,1,1,1,0.431843,0.313633,0.254524
+dixon_coles_local,2024-25,36,2025-05-11,SSC Napoli,Genoa CFC,2,2,1,0.635577,0.240097,0.124327
+dixon_coles_local,2024-25,36,2025-05-11,Torino FC,FC Internazionale Milano,0,2,2,0.172194,0.261159,0.566647
+dixon_coles_local,2024-25,36,2025-05-11,Udinese Calcio,AC Monza,1,2,2,0.479642,0.285214,0.235144
+dixon_coles_local,2024-25,36,2025-05-12,Atalanta BC,AS Roma,2,1,0,0.481512,0.257967,0.260520
+dixon_coles_local,2024-25,36,2025-05-12,Venezia FC,ACF Fiorentina,2,1,0,0.196603,0.277975,0.525422
+dixon_coles_local,2024-25,37,2025-05-17,Genoa CFC,Atalanta BC,2,3,2,0.188590,0.254584,0.556826
+dixon_coles_local,2024-25,37,2025-05-18,AC Monza,Empoli FC,1,3,2,0.388787,0.312458,0.298755
+dixon_coles_local,2024-25,37,2025-05-18,ACF Fiorentina,Bologna FC 1909,3,2,0,0.420017,0.282797,0.297186
+dixon_coles_local,2024-25,37,2025-05-18,AS Roma,AC Milan,3,1,0,0.371463,0.274171,0.354366
+dixon_coles_local,2024-25,37,2025-05-18,Cagliari Calcio,Venezia FC,3,0,0,0.411585,0.305022,0.283393
+dixon_coles_local,2024-25,37,2025-05-18,FC Internazionale Milano,SS Lazio,2,2,1,0.601437,0.228415,0.170148
+dixon_coles_local,2024-25,37,2025-05-18,Hellas Verona FC,Como 1907,1,1,1,0.284315,0.282977,0.432708
+dixon_coles_local,2024-25,37,2025-05-18,Juventus FC,Udinese Calcio,2,0,0,0.583829,0.258215,0.157956
+dixon_coles_local,2024-25,37,2025-05-18,Parma Calcio 1913,SSC Napoli,0,0,1,0.157854,0.229679,0.612467
+dixon_coles_local,2024-25,37,2025-05-18,US Lecce,Torino FC,1,0,0,0.241174,0.335298,0.423528
+dixon_coles_local,2024-25,38,2025-05-23,Como 1907,FC Internazionale Milano,0,2,2,0.180347,0.236079,0.583574
+dixon_coles_local,2024-25,38,2025-05-23,SSC Napoli,Cagliari Calcio,2,0,0,0.694171,0.201114,0.104716
+dixon_coles_local,2024-25,38,2025-05-24,AC Milan,AC Monza,2,0,0,0.696893,0.193188,0.109919
+dixon_coles_local,2024-25,38,2025-05-24,Bologna FC 1909,Genoa CFC,1,3,2,0.513678,0.280980,0.205342
+dixon_coles_local,2024-25,38,2025-05-25,Atalanta BC,Parma Calcio 1913,2,3,2,0.717982,0.174506,0.107513
+dixon_coles_local,2024-25,38,2025-05-25,Empoli FC,Hellas Verona FC,1,2,2,0.372265,0.310524,0.317210
+dixon_coles_local,2024-25,38,2025-05-25,SS Lazio,US Lecce,0,1,2,0.638573,0.236089,0.125338
+dixon_coles_local,2024-25,38,2025-05-25,Torino FC,AS Roma,0,2,2,0.278110,0.311941,0.409949
+dixon_coles_local,2024-25,38,2025-05-25,Udinese Calcio,ACF Fiorentina,2,3,2,0.280002,0.283210,0.436788
+dixon_coles_local,2024-25,38,2025-05-25,Venezia FC,Juventus FC,2,3,2,0.149717,0.273258,0.577024
 promedio,2024-25,1,2024-08-17,AC Milan,Torino FC,2,2,1,0.578132,0.245778,0.176090
 promedio,2024-25,1,2024-08-17,Empoli FC,AC Monza,0,0,1,0.348615,0.299692,0.351693
 promedio,2024-25,1,2024-08-17,Genoa CFC,FC Internazionale Milano,2,2,1,0.124660,0.205790,0.669550

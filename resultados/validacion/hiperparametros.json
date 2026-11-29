@@ -18,5 +18,11 @@
     "ventaja": 0,
     "regresion": 0.05
   },
-  "frecuencias": {}
+  "frecuencias": {},
+  "dixon_coles_local": {
+    "xi": 0.001,
+    "penalizacion": 5.0,
+    "ventana": 1825,
+    "variante": "sin_publico"
+  }
 }
