@@ -1,0 +1,40 @@
+{
+ "muestra": 20,
+ "grupo": "reserva",
+ "id": "2007448:9_66",
+ "partido": {
+  "match_id": 2007448,
+  "equipo_local": "Perth Glory",
+  "equipo_visitante": "Brisbane FC"
+ },
+ "periodo": 1,
+ "minuto": 7,
+ "poseedor": {
+  "player_id": 69111,
+  "nombre": "H. Bility",
+  "dorsal": 15,
+  "equipo": "Brisbane FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 211,
+  "nombre": "A. Taggart",
+  "dorsal": 22,
+  "equipo": "Perth Glory",
+  "detectado": true
+ },
+ "jugadores_detectados": 16,
+ "jugadores_extrapolados": 6,
+ "distancia_poseedor_defensor_m": 2.53,
+ "distancia_contrafactual_m": 2.86,
+ "distancia_poseedor_porteria_m": 82.66,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.4553,
+ "espacio_contrafactual": 0.4403,
+ "reduccion": 0.015,
+ "direccion_optima": "hacia su portería",
+ "cambio_distancia": "se aleja del poseedor"
+}

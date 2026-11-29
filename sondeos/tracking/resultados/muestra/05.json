@@ -1,0 +1,40 @@
+{
+ "muestra": 5,
+ "grupo": "desarrollo",
+ "id": "1899585:9_834",
+ "partido": {
+  "match_id": 1899585,
+  "equipo_local": "Auckland FC",
+  "equipo_visitante": "Wellington P FC"
+ },
+ "periodo": 2,
+ "minuto": 86,
+ "poseedor": {
+  "player_id": 23418,
+  "nombre": "F. Gallegos",
+  "dorsal": 28,
+  "equipo": "Auckland FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 799091,
+  "nombre": "O. Van Hattum",
+  "dorsal": 24,
+  "equipo": "Wellington P FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 14,
+ "jugadores_extrapolados": 8,
+ "distancia_poseedor_defensor_m": 6.92,
+ "distancia_contrafactual_m": 5.01,
+ "distancia_poseedor_porteria_m": 31.9,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.4236,
+ "espacio_contrafactual": 0.3682,
+ "reduccion": 0.0554,
+ "direccion_optima": "en diagonal hacia su portería y la banda derecha",
+ "cambio_distancia": "se acerca al poseedor"
+}

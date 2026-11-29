@@ -1,0 +1,40 @@
+{
+ "muestra": 9,
+ "grupo": "desarrollo",
+ "id": "1953632:9_256",
+ "partido": {
+  "match_id": 1953632,
+  "equipo_local": "CC Mariners",
+  "equipo_visitante": "Melbourne City"
+ },
+ "periodo": 1,
+ "minuto": 31,
+ "poseedor": {
+  "player_id": 104563,
+  "nombre": "N. Atkinson",
+  "dorsal": 13,
+  "equipo": "Melbourne City",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 795511,
+  "nombre": "N. Paull",
+  "dorsal": 33,
+  "equipo": "CC Mariners",
+  "detectado": true
+ },
+ "jugadores_detectados": 18,
+ "jugadores_extrapolados": 4,
+ "distancia_poseedor_defensor_m": 2.92,
+ "distancia_contrafactual_m": 4.91,
+ "distancia_poseedor_porteria_m": 52.57,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.2604,
+ "espacio_contrafactual": 0.2446,
+ "reduccion": 0.0158,
+ "direccion_optima": "hacia su portería",
+ "cambio_distancia": "se aleja del poseedor"
+}

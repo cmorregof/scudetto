@@ -1,0 +1,144 @@
+{
+ "partidos": 20,
+ "acciones_pregunta_b": 17445,
+ "acciones_con_filtro_b": 11490,
+ "acciones_leidas": 11490,
+ "descartadas_por_motivo": {
+  "poseedor extrapolado": 25,
+  "sin defensor de campo detectado": 1
+ },
+ "situaciones_analizables": 11464,
+ "max_diferencia_con_control_b": 5.0000000000105516e-05,
+ "espacio_original": {
+  "media": 0.3928812412770412,
+  "p05": 0.2038091,
+  "p25": 0.31441225,
+  "mediana": 0.3929255,
+  "p75": 0.4708655,
+  "p95": 0.5833503,
+  "min": 0.0576958,
+  "max": 0.861568
+ },
+ "espacio_minimo": {
+  "media": 0.3733220115230287,
+  "p05": 0.1792154,
+  "p25": 0.292858,
+  "mediana": 0.373955,
+  "p75": 0.453323,
+  "p95": 0.5671885,
+  "min": 0.0414496,
+  "max": 0.824497
+ },
+ "reduccion": {
+  "media": 0.019559230042427597,
+  "p05": 0.001840785,
+  "p25": 0.0067395175,
+  "mediana": 0.01298515,
+  "p75": 0.025309475,
+  "p95": 0.062140745,
+  "min": -0.0100705,
+  "max": 0.12769
+ },
+ "reduccion_relativa": {
+  "media": 0.054993653311915754,
+  "p05": 0.004658171352786765,
+  "p25": 0.017321341188225214,
+  "mediana": 0.033455476958073375,
+  "p75": 0.0682624036745694,
+  "p95": 0.1872770605816612,
+  "min": -0.050050337912742146,
+  "max": 0.40792081378524137
+ },
+ "reduccion_media_de_las_ocho_direcciones": {
+  "media": -0.002430940948519016,
+  "p05": -0.0096510745,
+  "p25": -0.0039139299999999995,
+  "mediana": -0.00186688,
+  "p75": -0.00011585375,
+  "p95": 0.002230952,
+  "min": -0.0252771,
+  "max": 0.0233672
+ },
+ "fraccion_con_reduccion_positiva": 0.9839497557571528,
+ "fraccion_con_reduccion_mayor_0_01": 0.6086008374040475,
+ "fraccion_con_reduccion_mayor_0_05": 0.09071877180739707,
+ "situaciones_con_menos_de_ocho_direcciones": 126,
+ "direccion_optima": {
+  "hacia su portería": 0.21868457780879275,
+  "en diagonal hacia su portería y la banda izquierda": 0.22740753663642707,
+  "hacia la banda izquierda": 0.13232728541521285,
+  "en diagonal hacia la portería rival y la banda izquierda": 0.02564549895324494,
+  "hacia la portería rival": 0.008286810886252617,
+  "en diagonal hacia la portería rival y la banda derecha": 0.028087927424982555,
+  "hacia la banda derecha": 0.12988485694347524,
+  "en diagonal hacia su portería y la banda derecha": 0.229675505931612
+ },
+ "direccion_optima_respecto_al_eje_poseedor_porteria": {
+  "hacia la portería, sobre el eje (0 a 22,5°)": 0.1461095603628751,
+  "oblicua hacia la portería (22,5 a 67,5°)": 0.37465108164689465,
+  "perpendicular al eje (67,5 a 112,5°)": 0.33609560362875085,
+  "oblicua hacia el poseedor (112,5 a 157,5°)": 0.11898115840893231,
+  "hacia el poseedor, sobre el eje (157,5 a 180°)": 0.024162595952547106
+ },
+ "fraccion_en_que_la_optima_acerca_al_poseedor": 0.374738311235171,
+ "dist_poseedor_defensor": {
+  "media": 4.629202482320307,
+  "p05": 1.07541,
+  "p25": 2.554485,
+  "mediana": 4.30935,
+  "p75": 6.5009975,
+  "p95": 9.312381,
+  "min": 0.00999832,
+  "max": 16.7874
+ },
+ "defensor_a_5_m_o_menos": {
+  "n": 6715,
+  "reduccion": {
+   "media": 0.020682472194157853,
+   "p05": 0.002324198,
+   "p25": 0.00701507,
+   "mediana": 0.0132127,
+   "p75": 0.026692849999999997,
+   "p95": 0.06550171999999978,
+   "min": -0.0100705,
+   "max": 0.12769
+  },
+  "fraccion_acerca": 0.2744601638123604
+ },
+ "defensor_a_mas_de_5_m": {
+  "n": 4749,
+  "reduccion": {
+   "media": 0.017970985980758056,
+   "p05": 0.001032852,
+   "p25": 0.00628938,
+   "mediana": 0.012586,
+   "p75": 0.023309,
+   "p95": 0.05647635999999994,
+   "min": -0.00667939,
+   "max": 0.106655
+  },
+  "fraccion_acerca": 0.516529795746473
+ },
+ "reduccion_mediana_por_partido": {
+  "1874553": 0.012594399999999999,
+  "1886347": 0.01317875,
+  "1899585": 0.0135389,
+  "1925299": 0.0135369,
+  "1927964": 0.01235355,
+  "1953632": 0.011873700000000001,
+  "1959846": 0.013913350000000001,
+  "1986691": 0.0139035,
+  "1996435": 0.01370535,
+  "1996436": 0.01299135,
+  "2006229": 0.012326150000000001,
+  "2006363": 0.014174599999999999,
+  "2007448": 0.0129144,
+  "2007721": 0.01209475,
+  "2010085": 0.01255205,
+  "2011166": 0.014105,
+  "2013725": 0.012305449999999999,
+  "2015213": 0.0114745,
+  "2016236": 0.014152950000000001,
+  "2017461": 0.0137868
+ }
+}

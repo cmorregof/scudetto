@@ -1,0 +1,40 @@
+{
+ "muestra": 17,
+ "grupo": "desarrollo",
+ "id": "2006229:9_163",
+ "partido": {
+  "match_id": 2006229,
+  "equipo_local": "Melbourne City",
+  "equipo_visitante": "Macarthur FC"
+ },
+ "periodo": 1,
+ "minuto": 19,
+ "poseedor": {
+  "player_id": 771859,
+  "nombre": "P. Beach",
+  "dorsal": 33,
+  "equipo": "Melbourne City",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 50980,
+  "nombre": "C. Ikonomidis",
+  "dorsal": 9,
+  "equipo": "Macarthur FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 19,
+ "jugadores_extrapolados": 3,
+ "distancia_poseedor_defensor_m": 9.74,
+ "distancia_contrafactual_m": 11.07,
+ "distancia_poseedor_porteria_m": 89.75,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 3,
+ "espacio_original": 0.5892,
+ "espacio_contrafactual": 0.5829,
+ "reduccion": 0.0064,
+ "direccion_optima": "hacia la banda derecha",
+ "cambio_distancia": "se aleja del poseedor"
+}

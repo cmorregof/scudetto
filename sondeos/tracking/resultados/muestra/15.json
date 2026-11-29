@@ -1,0 +1,40 @@
+{
+ "muestra": 15,
+ "grupo": "desarrollo",
+ "id": "1996435:9_888",
+ "partido": {
+  "match_id": 1996435,
+  "equipo_local": "Sydney FC",
+  "equipo_visitante": "Adelaide United"
+ },
+ "periodo": 2,
+ "minuto": 81,
+ "poseedor": {
+  "player_id": 50971,
+  "nombre": "Y. Dukuly",
+  "dorsal": 19,
+  "equipo": "Adelaide United",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 133852,
+  "nombre": "C. Hollman",
+  "dorsal": 6,
+  "equipo": "Sydney FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 17,
+ "jugadores_extrapolados": 5,
+ "distancia_poseedor_defensor_m": 2.67,
+ "distancia_contrafactual_m": 4.63,
+ "distancia_poseedor_porteria_m": 17.27,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 3,
+ "espacio_original": 0.1852,
+ "espacio_contrafactual": 0.182,
+ "reduccion": 0.0032,
+ "direccion_optima": "en diagonal hacia su portería y la banda derecha",
+ "cambio_distancia": "se aleja del poseedor"
+}

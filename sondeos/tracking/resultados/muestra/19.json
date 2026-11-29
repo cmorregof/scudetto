@@ -1,0 +1,40 @@
+{
+ "muestra": 19,
+ "grupo": "desarrollo",
+ "id": "2006363:9_372",
+ "partido": {
+  "match_id": 2006363,
+  "equipo_local": "Melbourne V FC",
+  "equipo_visitante": "CC Mariners"
+ },
+ "periodo": 1,
+ "minuto": 36,
+ "poseedor": {
+  "player_id": 51013,
+  "nombre": "B. Hamill",
+  "dorsal": 5,
+  "equipo": "Melbourne V FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 34423,
+  "nombre": "Mikael Doka",
+  "dorsal": 10,
+  "equipo": "CC Mariners",
+  "detectado": true
+ },
+ "jugadores_detectados": 12,
+ "jugadores_extrapolados": 10,
+ "distancia_poseedor_defensor_m": 7.51,
+ "distancia_contrafactual_m": 5.58,
+ "distancia_poseedor_porteria_m": 55.63,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 3,
+ "espacio_original": 0.3938,
+ "espacio_contrafactual": 0.3888,
+ "reduccion": 0.005,
+ "direccion_optima": "hacia la portería rival",
+ "cambio_distancia": "se acerca al poseedor"
+}

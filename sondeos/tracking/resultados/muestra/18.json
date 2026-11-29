@@ -1,0 +1,40 @@
+{
+ "muestra": 18,
+ "grupo": "reserva",
+ "id": "2006229:9_659",
+ "partido": {
+  "match_id": 2006229,
+  "equipo_local": "Melbourne City",
+  "equipo_visitante": "Macarthur FC"
+ },
+ "periodo": 2,
+ "minuto": 66,
+ "poseedor": {
+  "player_id": 51044,
+  "nombre": "L. Brattan",
+  "dorsal": 26,
+  "equipo": "Macarthur FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 159941,
+  "nombre": "M. Tilio",
+  "dorsal": 23,
+  "equipo": "Melbourne City",
+  "detectado": true
+ },
+ "jugadores_detectados": 21,
+ "jugadores_extrapolados": 1,
+ "distancia_poseedor_defensor_m": 5.94,
+ "distancia_contrafactual_m": 7.94,
+ "distancia_poseedor_porteria_m": 58.05,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 3,
+ "espacio_original": 0.3714,
+ "espacio_contrafactual": 0.3588,
+ "reduccion": 0.0126,
+ "direccion_optima": "en diagonal hacia su portería y la banda izquierda",
+ "cambio_distancia": "se aleja del poseedor"
+}

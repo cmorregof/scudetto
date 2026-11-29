@@ -1,0 +1,40 @@
+{
+ "muestra": 27,
+ "grupo": "desarrollo",
+ "id": "2015213:9_207",
+ "partido": {
+  "match_id": 2015213,
+  "equipo_local": "Western United",
+  "equipo_visitante": "Auckland FC"
+ },
+ "periodo": 1,
+ "minuto": 22,
+ "poseedor": {
+  "player_id": 26844,
+  "nombre": "R. Danzaki",
+  "dorsal": 77,
+  "equipo": "Western United",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 133498,
+  "nombre": "F. De Vries",
+  "dorsal": 15,
+  "equipo": "Auckland FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 17,
+ "jugadores_extrapolados": 5,
+ "distancia_poseedor_defensor_m": 1.78,
+ "distancia_contrafactual_m": 3.08,
+ "distancia_poseedor_porteria_m": 31.18,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.2,
+ "espacio_contrafactual": 0.1777,
+ "reduccion": 0.0223,
+ "direccion_optima": "hacia su portería",
+ "cambio_distancia": "se aleja del poseedor"
+}

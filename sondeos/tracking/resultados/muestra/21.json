@@ -1,0 +1,40 @@
+{
+ "muestra": 21,
+ "grupo": "desarrollo",
+ "id": "2007448:9_671",
+ "partido": {
+  "match_id": 2007448,
+  "equipo_local": "Perth Glory",
+  "equipo_visitante": "Brisbane FC"
+ },
+ "periodo": 2,
+ "minuto": 79,
+ "poseedor": {
+  "player_id": 26920,
+  "nombre": "Y. Misao",
+  "dorsal": 17,
+  "equipo": "Perth Glory",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 50966,
+  "nombre": "B. Halloran",
+  "dorsal": 27,
+  "equipo": "Brisbane FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 16,
+ "jugadores_extrapolados": 6,
+ "distancia_poseedor_defensor_m": 2.9,
+ "distancia_contrafactual_m": 0.9,
+ "distancia_poseedor_porteria_m": 25.66,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 0,
+ "espacio_original": 0.2665,
+ "espacio_contrafactual": 0.2766,
+ "reduccion": -0.0101,
+ "direccion_optima": "hacia la banda derecha",
+ "cambio_distancia": "se acerca al poseedor"
+}

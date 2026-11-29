@@ -1,0 +1,40 @@
+{
+ "muestra": 12,
+ "grupo": "reserva",
+ "id": "1986691:9_232",
+ "partido": {
+  "match_id": 1986691,
+  "equipo_local": "Western Sydney",
+  "equipo_visitante": "Auckland FC"
+ },
+ "periodo": 1,
+ "minuto": 26,
+ "poseedor": {
+  "player_id": 624628,
+  "nombre": "J. Randall",
+  "dorsal": 21,
+  "equipo": "Auckland FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 13567,
+  "nombre": "M. Antonsson",
+  "dorsal": 9,
+  "equipo": "Western Sydney",
+  "detectado": true
+ },
+ "jugadores_detectados": 19,
+ "jugadores_extrapolados": 3,
+ "distancia_poseedor_defensor_m": 2.0,
+ "distancia_contrafactual_m": 1.8,
+ "distancia_poseedor_porteria_m": 23.16,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.2828,
+ "espacio_contrafactual": 0.2418,
+ "reduccion": 0.0409,
+ "direccion_optima": "en diagonal hacia su portería y la banda derecha",
+ "cambio_distancia": "se acerca al poseedor"
+}

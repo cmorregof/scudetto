@@ -1,0 +1,40 @@
+{
+ "muestra": 1,
+ "grupo": "desarrollo",
+ "id": "1874553:9_277",
+ "partido": {
+  "match_id": 1874553,
+  "equipo_local": "Brisbane FC",
+  "equipo_visitante": "Adelaide United"
+ },
+ "periodo": 1,
+ "minuto": 29,
+ "poseedor": {
+  "player_id": 50973,
+  "nombre": "J. Caletti",
+  "dorsal": 6,
+  "equipo": "Brisbane FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 560893,
+  "nombre": "E. Alagich",
+  "dorsal": 55,
+  "equipo": "Adelaide United",
+  "detectado": true
+ },
+ "jugadores_detectados": 16,
+ "jugadores_extrapolados": 6,
+ "distancia_poseedor_defensor_m": 6.08,
+ "distancia_contrafactual_m": 8.06,
+ "distancia_poseedor_porteria_m": 66.76,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 0,
+ "espacio_original": 0.3661,
+ "espacio_contrafactual": 0.3664,
+ "reduccion": -0.0003,
+ "direccion_optima": "en diagonal hacia su portería y la banda derecha",
+ "cambio_distancia": "se aleja del poseedor"
+}
