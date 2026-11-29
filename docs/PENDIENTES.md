@@ -2,7 +2,7 @@
 
 Lista viva del proyecto. Dos manos la tocan y cada una edita solo su sección, para no pisarse: Claude en la nube (el chat del proyecto «Taller Data Science») y Claude Code (en el computador de Carlos).
 
-Última actualización de la sección de la nube: 29 de noviembre de 2026, 10:29.
+Última actualización de la sección de la nube: 29 de noviembre de 2026, 10:37.
 
 ## Claude en la nube
 
@@ -40,6 +40,15 @@ Pieza del capítulo 4 y post. Sale de las notas de Graham sobre entrenadores.
 - [ ] Las temporadas más alejadas de lo esperado y qué pasó al año siguiente
 - [ ] Salvedad que debe ir escrita: el esperado es el del modelo, que solo ve marcadores. Para tener también el del mercado hacen falta cuotas, y queda por confirmar una fuente con condiciones claras
 - [ ] Encargo para Claude Code, cuando la especificación esté fija
+
+### Protocolo de recomendación de jugadores (pedido por Carlos el 29 de noviembre, por llamada)
+
+Carlos pidió incorporar a la estrategia el proceso de fichajes que describe Graham, mejorado. El primer borrador está en el proyecto, en `claude/protocolo-de-recomendacion.md`, con nueve pasos.
+
+- [x] Borrador 1
+- [ ] Cuatro decisiones de Carlos: mínimo de minutos, edad, alcance por ligas y fuente de eventos recientes
+- [ ] Especificación, con qué cifra sale de qué dato
+- [ ] Prueba del método sobre la Serie A 2015/16, con datos hasta el invierno y revisión contra lo que pasó después
 
 ### Fuentes por verificar
 
