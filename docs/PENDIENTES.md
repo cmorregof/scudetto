@@ -2,7 +2,7 @@
 
 Lista viva del proyecto. Dos manos la tocan y cada una edita solo su sección, para no pisarse: Claude en la nube (el chat del proyecto «Taller Data Science») y Claude Code (en el computador de Carlos).
 
-Última actualización de la sección de la nube: 29 de noviembre de 2026, 09:50.
+Última actualización de la sección de la nube: 29 de noviembre de 2026, 09:59.
 
 ## Claude en la nube
 
@@ -46,7 +46,19 @@ Trabaja con autonomía en lo que sigue. Carlos lo autorizó el 28 de noviembre: 
 
 - [x] Paso 1, reglas de la liga. Leído el 28 de noviembre. Ver «Observaciones»
 - [x] Pasos 2 y 3, y la validación en 2024/25. Leídos los resultados el 28 de noviembre. Ver «Observaciones»
-- [ ] Paso 4, validación, antes de que mida la temporada de prueba
+- [x] Paso 4, validación. La prueba ya se midió, una vez, con el sí de Carlos
+- [x] Entrega del 29 de noviembre, simulador y vitrina. Revisada a las 09:59 sobre `main`. Ver «Revisión del 29 de noviembre», abajo
+- [ ] Vistas de la aplicación desplegada, miradas como imagen
+- [ ] Tracking: documentos de las preguntas A y B, y sus figuras
+- [ ] Cuaderno del capítulo 1
+
+**Revisión del 29 de noviembre.**
+
+- Pruebas en un clon limpio, con Python 3.13 y pandas 3.0.5, que no son las versiones fijadas: 140 pasan y 5 se saltan. Tres se saltan por falta de CmdStan y dos por falta de los datos de SkillCorner. Las pruebas de Stan no quedaron comprobadas desde la nube.
+- Cifras. La tabla de la prueba y las comparaciones pareadas de `docs/INFORME_SIMULADOR.md` coinciden con `resultados/prueba/metricas.csv` y `comparacion.csv`. Las del pronóstico de 2026/27 coinciden con `resultados/probabilidades.csv`, las de la evolución de 2025/26 con `resultados/evolucion.csv` y la cobertura del intervalo con `resultados/simulacion/cobertura_puntos_retrospectiva.csv`. Se cotejaron unas treinta cifras y no hubo diferencias.
+- Figura del README, vista como imagen. Usa la paleta acordada y dice lo mismo que el texto.
+- El README en inglés cuenta el resultado sin adornarlo: empate por intervalos y Dixon y Coles algo mejor en la comparación pareada.
+- **Para Carlos.** El pronóstico de 2026/27 ve 50 partidos, hasta el 20 de septiembre, y hoy es 29 de noviembre. La aplicación lo dice. Aun así, para un club el número que se ve es el de un pronóstico de cinco jornadas. Antes de enviar el enlace conviene decidir si se añade un corte nuevo con datos al día, sin tocar el registrado. La fuente abierta no se actualiza desde el 21 de septiembre, así que el corte nuevo pediría los datos de Sportmonks.
 
 ## Claude Code
 
