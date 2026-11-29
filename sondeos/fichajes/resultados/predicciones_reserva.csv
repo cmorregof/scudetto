@@ -1,0 +1,416 @@
+reserva,cohorte,jugador,club,prob_modelo,funciono
+principal,2019,Morten Thorsby,UC Sampdoria,0.2013,1
+principal,2019,Aaron Ramsey,Juventus FC,0.3742,0
+principal,2019,Jeff Chabot,UC Sampdoria,0.2013,0
+principal,2019,Giovanni Di Lorenzo,SSC Napoli,0.3281,1
+principal,2019,Mato Jajalo,Udinese Calcio,0.0788,0
+principal,2019,Aleksa Terzić,ACF Fiorentina,0.0835,0
+principal,2019,Luis Muriel,Atalanta BC,0.3829,0
+principal,2019,Mattia Bani,Bologna FC 1909,0.341,0
+principal,2019,Paweł Jaroszyński,Genoa CFC,0.3303,0
+principal,2019,Fabio Depaoli,UC Sampdoria,0.2874,0
+principal,2019,Gonzalo Maroni,UC Sampdoria,0.0436,0
+principal,2019,Gabriel Brazão,Inter Milan,0.1216,0
+principal,2019,Andrea Adorante,Parma Calcio 1913,0.1267,0
+principal,2019,Alessandro Martella,Parma Calcio 1913,0.0354,0
+principal,2019,Fabian Pavone,Parma Calcio 1913,0.0293,0
+principal,2019,Andrea Pinamonti,Genoa CFC,0.065,0
+principal,2019,Kostas Manolas,SSC Napoli,0.3115,1
+principal,2019,Luca Pellegrini,Juventus FC,0.1281,0
+principal,2019,Leonardo Spinazzola,AS Roma,0.3347,1
+principal,2019,Marco Sala,US Sassuolo Calcio,0.1346,0
+principal,2019,Matteo Pinelli,US Sassuolo Calcio,0.1554,0
+principal,2019,Diego Godín,Inter Milan,0.3184,0
+principal,2019,Valentino Lazaro,Inter Milan,0.322,0
+principal,2019,Amadou Diawara,AS Roma,0.2822,0
+principal,2019,Adrien Rabiot,Juventus FC,0.3922,1
+principal,2019,Stefano Sensi,Inter Milan,0.1636,0
+principal,2019,Cristián Zapata,Genoa CFC,0.2745,0
+principal,2019,Filip Jagiełło,Genoa CFC,0.1941,0
+principal,2019,Bobby Adekanye,SS Lazio,0.1549,0
+principal,2019,Nicholas Rizzo,Genoa CFC,0.1209,0
+principal,2019,Denis Vavro,SS Lazio,0.2074,0
+principal,2019,Gianluigi Buffon,Juventus FC,0.3318,0
+principal,2019,Jerdy Schouten,Bologna FC 1909,0.2017,1
+principal,2019,Lucien Agoumé,Inter Milan,0.0793,0
+principal,2019,Sinan Gümüş,Genoa CFC,0.2358,0
+principal,2019,Merih Demiral,Juventus FC,0.2922,0
+principal,2019,Théo Hernandez,AC Milan,0.3278,1
+principal,2019,Stefano Denswil,Bologna FC 1909,0.2447,0
+principal,2019,Kastriot Dermaku,Parma Calcio 1913,0.0922,0
+principal,2019,Rade Krunić,AC Milan,0.3377,0
+principal,2019,Vincent Laurini,Parma Calcio 1913,0.2854,0
+principal,2019,Musa Juwara,Bologna FC 1909,0.1259,0
+principal,2019,Takehiro Tomiyasu,Bologna FC 1909,0.0823,1
+principal,2019,Tommaso Augello,UC Sampdoria,0.0525,1
+principal,2019,Rodrigo Becão,Udinese Calcio,0.2038,1
+principal,2019,Antonio Barreca,Genoa CFC,0.2336,0
+principal,2019,Federico Mattiello,Cagliari Calcio,0.17,0
+principal,2019,Luca Zamparo,Parma Calcio 1913,0.0982,0
+principal,2019,Walid Cheddira,Parma Calcio 1913,0.0784,0
+principal,2019,Pau López,AS Roma,0.3805,1
+principal,2019,Jeremy Toljan,US Sassuolo Calcio,0.2573,1
+principal,2019,Simone Colombi,Parma Calcio 1913,0.0922,0
+principal,2019,Cristian Romero,Juventus FC,0.2922,0
+principal,2019,Manuel Lazzari,SS Lazio,0.3489,1
+principal,2019,Ionuț Radu,Inter Milan,0.2796,0
+principal,2019,Hernani,Parma Calcio 1913,0.1426,1
+principal,2019,Nicolò Barella,Inter Milan,0.1636,1
+principal,2019,Andreas Karo,SS Lazio,0.2074,0
+principal,2019,Hamed Junior Traorè,US Sassuolo Calcio,0.0731,1
+principal,2019,Jeison Murillo,UC Sampdoria,0.2286,0
+principal,2019,Emmanuel Badu,Hellas Verona FC,0.187,0
+principal,2019,Filippo Costa,SSC Napoli,0.3281,0
+principal,2019,Francesco Caputo,US Sassuolo Calcio,0.3002,1
+principal,2019,Michael Folorunsho,SSC Napoli,0.0741,0
+principal,2019,Boris Radunović,Hellas Verona FC,0.1621,0
+principal,2019,Ruslan Malinovskyi,Atalanta BC,0.2556,0
+principal,2019,Yann Karamoh,Parma Calcio 1913,0.1701,0
+principal,2019,Andreaw Gravillon,US Sassuolo Calcio,0.1806,0
+principal,2019,Angelo Ndrecka,SS Lazio,0.1298,0
+principal,2019,Sofian Kiyine,SS Lazio,0.2952,0
+principal,2019,Guglielmo Vicario,Cagliari Calcio,0.0784,0
+principal,2019,Gianluca Mancini,AS Roma,0.1652,1
+principal,2019,Matthijs de Ligt,Juventus FC,0.0839,1
+principal,2019,Koray Günter,Hellas Verona FC,0.1987,1
+principal,2019,Cristo González,Udinese Calcio,0.2038,0
+principal,2019,Miguel Veloso,Hellas Verona FC,0.2736,1
+principal,2019,Jordan Veretout,AS Roma,0.2025,1
+principal,2019,Marko Rog,Cagliari Calcio,0.17,1
+principal,2019,Pedro Obiang,US Sassuolo Calcio,0.3874,0
+principal,2019,Andreas Skov Olsen,Bologna FC 1909,0.0823,0
+principal,2019,Eljif Elmas,SSC Napoli,0.0782,0
+principal,2019,Salvatore Bocchetti,Hellas Verona FC,0.1915,0
+principal,2019,Francesco Cassata,Genoa CFC,0.1626,0
+principal,2019,Alessandro Russo,US Sassuolo Calcio,0.1346,0
+principal,2019,Ilija Nestorovski,Udinese Calcio,0.093,0
+principal,2019,Giacomo Calò,Genoa CFC,0.0745,0
+principal,2019,Fabrizio Alastra,Parma Calcio 1913,0.0784,0
+principal,2019,Gustavo Cipriano,SS Lazio,0.0453,0
+principal,2019,Kevin-Prince Boateng,ACF Fiorentina,0.288,0
+principal,2019,Andrea Meroni,US Sassuolo Calcio,0.0837,0
+principal,2019,Felice D'Amico,UC Sampdoria,0.0678,0
+principal,2019,Rafael Leão,AC Milan,0.1485,0
+principal,2019,Pol Lirola,ACF Fiorentina,0.1718,0
+principal,2019,Erasmo Mulè,Juventus FC,0.1281,0
+principal,2019,Marco Pompetti,UC Sampdoria,0.0678,0
+principal,2019,Michele Zinfollino,Cagliari Calcio,0.0815,0
+principal,2019,Fabio Maistro,SS Lazio,0.0807,0
+principal,2019,Ismaël Bennacer,AC Milan,0.1672,1
+principal,2019,Radja Nainggolan,Cagliari Calcio,0.1682,1
+principal,2019,Milan Badelj,ACF Fiorentina,0.1702,0
+principal,2019,Alessandro Lovisa,ACF Fiorentina,0.0297,0
+principal,2019,Dany Mota,Juventus FC,0.0796,0
+principal,2019,Darko Lazović,Hellas Verona FC,0.3127,1
+principal,2019,Léo Duarte,AC Milan,0.1994,0
+principal,2019,Riccardo Saponara,Genoa CFC,0.1873,0
+principal,2019,Danilo,Juventus FC,0.3742,1
+principal,2019,Romelu Lukaku,Inter Milan,0.3775,1
+principal,2019,Kevin Agudelo,Genoa CFC,0.0788,0
+principal,2019,Martin Škrtel,Atalanta BC,0.2092,0
+principal,2019,Erick Pulgar,ACF Fiorentina,0.3451,1
+principal,2019,Nahitan Nández,Cagliari Calcio,0.2025,1
+principal,2019,Lasse Schöne,Genoa CFC,0.192,0
+principal,2019,Gennaro Tutino,Hellas Verona FC,0.1621,0
+principal,2019,Valerio Verre,Hellas Verona FC,0.1987,0
+principal,2019,Mehdi Léris,UC Sampdoria,0.2874,0
+principal,2019,Walace,Udinese Calcio,0.3904,0
+principal,2019,Mert Çetin,AS Roma,0.1971,0
+principal,2019,Marko Pajač,Genoa CFC,0.1992,0
+principal,2019,Mert Müldür,US Sassuolo Calcio,0.0885,0
+principal,2019,Franck Ribéry,ACF Fiorentina,0.3314,1
+principal,2019,Davide Zappacosta,AS Roma,0.2235,0
+principal,2019,Claud Adjapong,Hellas Verona FC,0.1621,0
+principal,2019,Ken Sema,Udinese Calcio,0.2448,0
+principal,2019,Hirving Lozano,SSC Napoli,0.1928,0
+principal,2019,Patryk Dziczek,SS Lazio,0.2074,0
+principal,2019,Matteo Pessina,Hellas Verona FC,0.1621,0
+principal,2019,Giuseppe Pezzella,Parma Calcio 1913,0.1701,0
+principal,2019,Guilherme Arana,Atalanta BC,0.1775,0
+principal,2019,Jony Rodríguez,SS Lazio,0.2374,0
+principal,2019,Cristiano Biraghi,Inter Milan,0.2004,0
+principal,2019,Dalbert Henrique,ACF Fiorentina,0.2101,0
+principal,2019,Gary Medel,Bologna FC 1909,0.1996,0
+principal,2019,Alexis Sánchez,Inter Milan,0.1922,0
+principal,2019,Martín Cáceres,ACF Fiorentina,0.288,1
+principal,2019,Chris Smalling,AS Roma,0.2235,1
+principal,2019,Gregoire Defrel,US Sassuolo Calcio,0.2078,0
+principal,2019,Robin Olsen,Cagliari Calcio,0.1957,0
+principal,2019,Giovanni Simeone,Cagliari Calcio,0.17,1
+principal,2019,Bogdan Jočić,Hellas Verona FC,0.0787,0
+principal,2019,Diego Laxalt,Torino FC,0.2238,0
+principal,2019,Vlad Chiricheș,US Sassuolo Calcio,0.2078,0
+principal,2019,Fernando Llorente,SSC Napoli,0.3147,0
+principal,2019,Matteo Darmian,Parma Calcio 1913,0.3709,0
+principal,2019,Andrea Seculin,UC Sampdoria,0.1946,0
+principal,2019,Simon Kjær,Atalanta BC,0.2081,0
+principal,2019,Ante Rebić,AC Milan,0.2399,0
+principal,2019,Pedro,ACF Fiorentina,0.2045,0
+principal,2019,Bobby Duncan,ACF Fiorentina,0.1527,0
+principal,2019,Samir Ujkani,Torino FC,0.2159,0
+principal,2019,Simone Verdi,Torino FC,0.2238,1
+principal,2019,Mariusz Stępiński,Hellas Verona FC,0.1987,0
+principal,2019,Cedric Gondo,SS Lazio,0.0807,0
+principal,2019,Edoardo Goldaniga,Genoa CFC,0.1992,0
+principal,2019,Filippo Romagna,US Sassuolo Calcio,0.1806,0
+principal,2019,Giorgios Kyriakopoulos,US Sassuolo Calcio,0.1222,0
+principal,2019,Wesley,Hellas Verona FC,0.0929,0
+principal,2019,Han Kwang-song,Juventus FC,0.1281,0
+principal,2019,Peter Ankersen,Genoa CFC,0.2225,0
+principal,2019,Rachid Ghezzal,ACF Fiorentina,0.2319,0
+principal,2019,Nikola Kalinić,AS Roma,0.1939,0
+principal,2019,Henrikh Mkhitaryan,AS Roma,0.1939,1
+principal,2019,Emiliano Rigoni,UC Sampdoria,0.1413,0
+principal,2019,Kaique Rocha,UC Sampdoria,0.0436,0
+principal,2019,Luka Marković,Torino FC,0.0168,0
+secundaria,2020,Simone Muratore,Atalanta BC,0.0823,0
+secundaria,2020,Arthur Melo,Juventus FC,0.3355,0
+secundaria,2020,Félix Correia,Juventus FC,0.1529,0
+secundaria,2020,Achraf Hakimi,Inter Milan,0.322,0
+secundaria,2020,Victor Osimhen,SSC Napoli,0.3184,1
+secundaria,2020,Pierre Kalulu,AC Milan,0.1485,0
+secundaria,2020,Luis Binks,Bologna FC 1909,0.0823,0
+secundaria,2020,Emil Roback,AC Milan,0.0812,0
+secundaria,2020,Ricardo Rodríguez,Torino FC,0.3457,1
+secundaria,2020,Pedro,AS Roma,0.321,0
+secundaria,2020,Karol Linetty,Torino FC,0.3632,0
+secundaria,2020,Pepe Reina,SS Lazio,0.2913,1
+secundaria,2020,Mërgim Vojvoda,Torino FC,0.2633,1
+secundaria,2020,Weston McKennie,Juventus FC,0.2033,0
+secundaria,2020,Thomas Ouwejan,Udinese Calcio,0.115,0
+secundaria,2020,Aleksei Miranchuk,Atalanta BC,0.2556,0
+secundaria,2020,Brahim Díaz,AC Milan,0.0815,1
+secundaria,2020,Cristian Romero,Atalanta BC,0.1775,0
+secundaria,2020,Lukas Björklund,AC Milan,0.0812,0
+secundaria,2020,Aleksandar Kolarov,Inter Milan,0.2759,0
+secundaria,2020,Fernando Forestieri,Udinese Calcio,0.2018,0
+secundaria,2020,Sandro Tonali,AC Milan,0.067,1
+secundaria,2020,Cristiano Piccini,Atalanta BC,0.2393,0
+secundaria,2020,Giacomo Bonaventura,ACF Fiorentina,0.288,1
+secundaria,2020,Ciprian Tătărușanu,AC Milan,0.3242,0
+secundaria,2020,Nahuel Molina,Udinese Calcio,0.2038,1
+secundaria,2020,Vedat Muriqi,SS Lazio,0.2512,0
+secundaria,2020,Borja Valero,ACF Fiorentina,0.288,0
+secundaria,2020,Darian Males,Inter Milan,0.0793,0
+secundaria,2020,Edoardo Vergani,Bologna FC 1909,0.068,0
+secundaria,2020,Nicola Murru,Torino FC,0.2238,0
+secundaria,2020,Lorenzo De Silvestri,Bologna FC 1909,0.2841,1
+secundaria,2020,Marash Kumbulla,AS Roma,0.0662,0
+secundaria,2020,Tolgay Arslan,Udinese Calcio,0.2335,1
+secundaria,2020,Jean-Daniel Akpa Akpro,SS Lazio,0.0949,0
+secundaria,2020,Andrea Pinamonti,Inter Milan,0.2796,0
+secundaria,2020,Sam Lammers,Atalanta BC,0.1198,0
+secundaria,2020,Johan Mojica,Atalanta BC,0.1398,0
+secundaria,2020,Álvaro Morata,Juventus FC,0.2325,1
+secundaria,2020,Arturo Vidal,Inter Milan,0.3184,0
+secundaria,2020,Aaron Hickey,Bologna FC 1909,0.0823,1
+secundaria,2020,Luca Palmiero,SSC Napoli,0.0499,0
+secundaria,2020,Kevin Bonifazi,Udinese Calcio,0.2094,0
+secundaria,2020,Roberto Pereyra,Udinese Calcio,0.3724,1
+secundaria,2020,Jens Petter Hauge,AC Milan,0.0812,0
+secundaria,2020,Domen Zajšek,AS Roma,0.0954,0
+secundaria,2020,Gabriel Pereira,SS Lazio,0.1004,0
+secundaria,2020,Mohamed Farès,SS Lazio,0.3489,0
+secundaria,2020,Fabio Depaoli,Atalanta BC,0.1775,0
+secundaria,2020,Andreas Pereira,SS Lazio,0.2489,0
+secundaria,2020,Rolando Mandragora,Juventus FC,0.2922,0
+secundaria,2020,Diogo Dalot,AC Milan,0.1978,0
+secundaria,2020,Matteo Darmian,Inter Milan,0.162,0
+secundaria,2020,Antonio Barreca,ACF Fiorentina,0.2457,0
+secundaria,2020,Lucas Martínez Quarta,ACF Fiorentina,0.1437,0
+secundaria,2020,Federico Chiesa,Juventus FC,0.1721,1
+secundaria,2020,Federico Bonazzoli,Torino FC,0.1835,0
+secundaria,2020,Tiémoué Bakayoko,SSC Napoli,0.2319,0
+secundaria,2020,Jean-Victor Makengo,Udinese Calcio,0.3338,0
+secundaria,2020,Gerard Deulofeu,Udinese Calcio,0.2448,1
+secundaria,2020,José Callejón,ACF Fiorentina,0.288,0
+secundaria,2020,Wesley Hoedt,SS Lazio,0.2489,0
+secundaria,2020,Amer Gojak,Torino FC,0.1241,0
+secundaria,2021,Mike Maignan,AC Milan,0.3839,1
+secundaria,2021,Hakan Çalhanoğlu,Inter Milan,0.315,1
+secundaria,2021,Alex Cordaz,Inter Milan,0.2759,0
+secundaria,2021,Juan Musso,Atalanta BC,0.3368,1
+secundaria,2021,Kevin Bonifazi,Bologna FC 1909,0.0974,0
+secundaria,2021,Sydney van Hooijdonk,Bologna FC 1909,0.2017,0
+secundaria,2021,Lorenzo Bernasconi,Atalanta BC,0.0161,0
+secundaria,2021,Rui Patrício,AS Roma,0.321,1
+secundaria,2021,Zinho Vanheusden,Inter Milan,0.1952,0
+secundaria,2021,Felipe Anderson,SS Lazio,0.3774,1
+secundaria,2021,Olivier Giroud,AC Milan,0.3242,1
+secundaria,2021,Francesco Bardi,Bologna FC 1909,0.0915,0
+secundaria,2021,Fodé Ballo-Touré,AC Milan,0.3839,0
+secundaria,2021,Giuseppe Pezzella,Atalanta BC,0.1775,0
+secundaria,2021,Matteo Lovato,Atalanta BC,0.2999,0
+secundaria,2021,Eldor Shomurodov,AS Roma,0.3347,0
+secundaria,2021,Marko Arnautović,Bologna FC 1909,0.1996,1
+secundaria,2021,Merih Demiral,Atalanta BC,0.1775,0
+secundaria,2021,Matías Viña,AS Roma,0.1971,0
+secundaria,2021,Edin Džeko,Inter Milan,0.2759,1
+secundaria,2021,Denzel Dumfries,Inter Milan,0.2371,1
+secundaria,2021,Tammy Abraham,AS Roma,0.3247,1
+secundaria,2021,Manuel Locatelli,Juventus FC,0.1721,1
+secundaria,2021,Juan Jesus,SSC Napoli,0.1597,0
+secundaria,2021,Elseid Hysaj,SS Lazio,0.3318,1
+secundaria,2021,Luka Romero,SS Lazio,0.085,0
+secundaria,2021,Alessandro Florenzi,AC Milan,0.1657,0
+secundaria,2021,Davide Zappacosta,Atalanta BC,0.3829,1
+secundaria,2021,Toma Bašić,SS Lazio,0.3956,0
+secundaria,2021,Joaquín Correa,Inter Milan,0.2004,0
+secundaria,2021,Arthur Theate,Bologna FC 1909,0.1138,0
+secundaria,2021,Teun Koopmeiners,Atalanta BC,0.1198,1
+secundaria,2021,Tiémoué Bakayoko,AC Milan,0.2399,0
+secundaria,2021,David Wieser,Bologna FC 1909,0.068,0
+secundaria,2021,Moise Kean,Juventus FC,0.2033,0
+secundaria,2021,Mattia Zaccagni,SS Lazio,0.213,1
+secundaria,2021,André-Frank Zambo Anguissa,SSC Napoli,0.2319,1
+secundaria,2021,Mohamed Ihattaren,Juventus FC,0.0447,0
+secundaria,2022,Mathías Olivera,SSC Napoli,0.3737,0
+secundaria,2022,Romelu Lukaku,Inter Milan,0.2215,0
+secundaria,2022,Kristjan Asllani,Inter Milan,0.0655,0
+secundaria,2022,Charalampos Lykogiannis,Bologna FC 1909,0.3239,0
+secundaria,2022,André Onana,Inter Milan,0.2371,0
+secundaria,2022,Khvicha Kvaratskhelia,SSC Napoli,0.1928,1
+secundaria,2022,Henrikh Mkhitaryan,Inter Milan,0.2759,1
+secundaria,2022,Divock Origi,AC Milan,0.366,0
+secundaria,2022,Raoul Bellanova,Inter Milan,0.1636,0
+secundaria,2022,Matteo Angeli,Bologna FC 1909,0.0151,0
+secundaria,2022,Éderson,Atalanta BC,0.2999,1
+secundaria,2022,Ángel Di María,Juventus FC,0.3318,0
+secundaria,2022,Paul Pogba,Juventus FC,0.3742,0
+secundaria,2022,Lewis Ferguson,Bologna FC 1909,0.2017,1
+secundaria,2022,Andrea Cambiaso,Juventus FC,0.2922,0
+secundaria,2022,Andrea Cambiaso,Bologna FC 1909,0.1692,0
+secundaria,2022,Leo Skiri Østigård,SSC Napoli,0.3184,0
+secundaria,2022,Gleison Bremer,Juventus FC,0.3457,1
+secundaria,2022,Kim Min-jae,SSC Napoli,0.2343,0
+secundaria,2022,Camil Mmaee,Bologna FC 1909,0.0823,0
+secundaria,2022,Charles De Ketelaere,AC Milan,0.1994,0
+secundaria,2022,Ademola Lookman,Atalanta BC,0.4011,1
+secundaria,2022,Mladen Devetak,Atalanta BC,0.2113,0
+secundaria,2022,Salvatore Sirigu,SSC Napoli,0.2726,0
+secundaria,2022,Filip Kostić,Juventus FC,0.3742,1
+secundaria,2022,Joaquín Sosa,Bologna FC 1909,0.0823,0
+secundaria,2022,Jhon Lucumí,Bologna FC 1909,0.2447,1
+secundaria,2022,Giovanni Simeone,SSC Napoli,0.1978,0
+secundaria,2022,Tanguy Ndombele,SSC Napoli,0.2319,0
+secundaria,2022,Brandon Soppy,Atalanta BC,0.1323,0
+secundaria,2022,Giacomo Raspadori,SSC Napoli,0.1613,0
+secundaria,2022,Arkadiusz Milik,Juventus FC,0.2325,0
+secundaria,2022,Rasmus Højlund,Atalanta BC,0.0867,0
+secundaria,2022,Nikola Moro,Bologna FC 1909,0.1417,0
+secundaria,2022,Malick Thiaw,AC Milan,0.0812,0
+secundaria,2022,Joshua Zirkzee,Bologna FC 1909,0.331,0
+secundaria,2022,Leandro Paredes,Juventus FC,0.2325,0
+secundaria,2022,Stefan Posch,Bologna FC 1909,0.2426,1
+secundaria,2022,Sergiño Dest,AC Milan,0.1978,0
+secundaria,2022,Aster Vranckx,AC Milan,0.0815,0
+secundaria,2022,Francesco Acerbi,Inter Milan,0.162,1
+secundaria,2023,Marco Sportiello,AC Milan,0.2812,0
+secundaria,2023,Ruben Loftus-Cheek,AC Milan,0.366,0
+secundaria,2023,Marcus Thuram,Inter Milan,0.3775,1
+secundaria,2023,Timothy Weah,Juventus FC,0.3355,0
+secundaria,2023,Davide Frattesi,Inter Milan,0.1636,0
+secundaria,2023,Luka Romero,AC Milan,0.1242,0
+secundaria,2023,Sead Kolašinac,Atalanta BC,0.3402,1
+secundaria,2023,Mitchel Bakker,Atalanta BC,0.3439,0
+secundaria,2023,Michel Adopo,Atalanta BC,0.2999,0
+secundaria,2023,Yann Aurel Bisseck,Inter Milan,0.1952,0
+secundaria,2023,Raffaele Di Gennaro,Inter Milan,0.0886,0
+secundaria,2023,Christian Pulisic,AC Milan,0.3839,1
+secundaria,2023,Fabiano Parisi,ACF Fiorentina,0.2917,0
+secundaria,2023,Tijjani Reijnders,AC Milan,0.2421,1
+secundaria,2023,Juan Cuadrado,Inter Milan,0.2759,0
+secundaria,2023,Noah Okafor,AC Milan,0.1994,0
+secundaria,2023,Arthur,ACF Fiorentina,0.2101,0
+secundaria,2023,Elia Caprile,SSC Napoli,0.0741,0
+secundaria,2023,Samuel Chukwueze,AC Milan,0.3839,0
+secundaria,2023,El Bilal Touré,Atalanta BC,0.2095,0
+secundaria,2023,Gino Infantino,ACF Fiorentina,0.0835,0
+secundaria,2023,Yerry Mina,ACF Fiorentina,0.3735,0
+secundaria,2023,Yunus Musah,AC Milan,0.1485,0
+secundaria,2023,Yann Sommer,Inter Milan,0.3184,1
+secundaria,2023,Natan,SSC Napoli,0.1928,0
+secundaria,2023,Gianluca Scamacca,Atalanta BC,0.4011,0
+secundaria,2023,Facundo González,Juventus FC,0.1529,0
+secundaria,2023,Jens Cajuste,SSC Napoli,0.3184,0
+secundaria,2023,M'Bala Nzola,ACF Fiorentina,0.3451,0
+secundaria,2023,Oliver Christensen,ACF Fiorentina,0.3916,0
+secundaria,2023,Emil Audero,Inter Milan,0.2004,0
+secundaria,2023,Lucas Beltrán,ACF Fiorentina,0.2045,1
+secundaria,2023,Carlos Augusto,Inter Milan,0.2004,0
+secundaria,2023,Marko Arnautović,Inter Milan,0.162,0
+secundaria,2023,Walid Cheddira,SSC Napoli,0.0928,0
+secundaria,2023,Marco Pellegrino,AC Milan,0.0812,0
+secundaria,2023,Alexis Sánchez,Inter Milan,0.3184,0
+secundaria,2023,Jesper Lindstrøm,SSC Napoli,0.3184,0
+secundaria,2023,Benjamin Pavard,Inter Milan,0.3597,1
+secundaria,2023,Emil Holm,Atalanta BC,0.1775,0
+secundaria,2023,Maxime Lopez,ACF Fiorentina,0.2101,0
+secundaria,2023,Luka Jović,AC Milan,0.3377,0
+secundaria,2023,Davy Klaassen,Inter Milan,0.1932,0
+secundaria,2024,Ben Godfrey,Atalanta BC,0.4011,0
+secundaria,2024,Tijjani Noslin,SS Lazio,0.3489,0
+secundaria,2024,Douglas Luiz,Juventus FC,0.3922,0
+secundaria,2024,Loum Tchaouna,SS Lazio,0.1298,0
+secundaria,2024,Cristóbal Muñoz,SS Lazio,0.085,0
+secundaria,2024,Michele Di Gregorio,Juventus FC,0.2106,1
+secundaria,2024,Nicolò Zaniolo,Atalanta BC,0.1489,0
+secundaria,2024,Fisayo Dele-Bashiru,SS Lazio,0.1173,0
+secundaria,2024,Piotr Zieliński,Inter Milan,0.2759,0
+secundaria,2024,Luka Topalović,Inter Milan,0.0793,0
+secundaria,2024,Moise Kean,ACF Fiorentina,0.3451,1
+secundaria,2024,Josep Martínez,Inter Milan,0.3318,0
+secundaria,2024,Leonardo Spinazzola,SSC Napoli,0.2726,1
+secundaria,2024,Khéphren Thuram,Juventus FC,0.3355,1
+secundaria,2024,Enzo Le Fée,AS Roma,0.3805,0
+secundaria,2024,Rafa Marín,SSC Napoli,0.3184,0
+secundaria,2024,Mehdi Taremi,Inter Milan,0.1932,0
+secundaria,2024,Alessandro Buongiorno,SSC Napoli,0.3281,1
+secundaria,2024,Nuno Tavares,SS Lazio,0.2489,1
+secundaria,2024,Mathew Ryan,AS Roma,0.1951,0
+secundaria,2024,Ibrahim Sulemana,Atalanta BC,0.2999,0
+secundaria,2024,Marin Pongračić,ACF Fiorentina,0.3451,1
+secundaria,2024,Juan Cabal,Juventus FC,0.2922,0
+secundaria,2024,Álvaro Morata,AC Milan,0.3242,0
+secundaria,2024,Álex Pérez,Inter Milan,0.094,0
+secundaria,2024,Gaetano Castrovilli,SS Lazio,0.3318,0
+secundaria,2024,Andrea Colpani,ACF Fiorentina,0.2101,0
+secundaria,2024,Samuel Dahl,AS Roma,0.1971,0
+secundaria,2024,Matías Soulé,AS Roma,0.2822,1
+secundaria,2024,Strahinja Pavlović,AC Milan,0.1994,1
+secundaria,2024,Artem Dovbyk,AS Roma,0.3626,0
+secundaria,2024,Mateo Retegui,Atalanta BC,0.3541,0
+secundaria,2024,David de Gea,ACF Fiorentina,0.2206,1
+secundaria,2024,Emerson Royal,AC Milan,0.3839,0
+secundaria,2024,Amir Richardson,ACF Fiorentina,0.335,0
+secundaria,2024,Marco Brescianini,Atalanta BC,0.2168,0
+secundaria,2024,Boulaye Dia,SS Lazio,0.2006,1
+secundaria,2024,Albert Guðmundsson,ACF Fiorentina,0.1977,1
+secundaria,2024,Youssouf Fofana,AC Milan,0.3839,1
+secundaria,2024,Lazar Samardžić,Atalanta BC,0.1775,0
+secundaria,2024,Pierre Kalulu,Juventus FC,0.2106,1
+secundaria,2024,David Neres,SSC Napoli,0.1263,0
+secundaria,2024,Raoul Bellanova,Atalanta BC,0.3541,1
+secundaria,2024,Nicolás González,Juventus FC,0.2106,0
+secundaria,2024,Juan Cuadrado,Atalanta BC,0.2961,0
+secundaria,2024,Francisco Conceição,Juventus FC,0.2052,1
+secundaria,2024,Rui Patricio,Atalanta BC,0.2961,0
+secundaria,2024,Saud Abdulhamid,AS Roma,0.2394,0
+secundaria,2024,Odilon Kossounou,Atalanta BC,0.2095,0
+secundaria,2024,Teun Koopmeiners,Juventus FC,0.3457,1
+secundaria,2024,Yacine Adli,ACF Fiorentina,0.1718,0
+secundaria,2024,Romelu Lukaku,SSC Napoli,0.3147,0
+secundaria,2024,Tomás Palacios,Inter Milan,0.1952,0
+secundaria,2024,Alexis Saelemaekers,AS Roma,0.2025,0
+secundaria,2024,Tammy Abraham,AC Milan,0.2048,0
+secundaria,2024,Silvano Vos,AC Milan,0.0812,0
+secundaria,2024,Manu Koné,AS Roma,0.1954,1
+secundaria,2024,Edoardo Bove,ACF Fiorentina,0.1718,0
+secundaria,2024,Danilo Cataldi,ACF Fiorentina,0.1977,0
+secundaria,2024,Samuel Gigot,SS Lazio,0.2042,0
+secundaria,2024,Scott McTominay,SSC Napoli,0.3559,1
+secundaria,2024,Billy Gilmour,SSC Napoli,0.3184,0
+secundaria,2024,Robin Gosens,ACF Fiorentina,0.2319,1
+secundaria,2024,Matías Agustín Moreno,ACF Fiorentina,0.0835,0
+secundaria,2024,Mario Hermoso,AS Roma,0.1685,0
+secundaria,2024,Mats Hummels,AS Roma,0.2131,0

@@ -13,3 +13,45 @@ ambito,grupo,llegadas,funcionaron,tasa,ic95_bajo,ic95_alto
 "ajuste, 2014 a 2018",origen: sin club,5,1,0.2,0.0362,0.6245
 "ajuste, 2014 a 2018",compra o libre,545,118,0.2165,0.184,0.253
 "ajuste, 2014 a 2018",cesión,252,39,0.1548,0.1153,0.2046
+"reserva principal, 2019",todas,164,36,0.2195,0.163,0.2889
+"reserva principal, 2019",edad: hasta 20,33,3,0.0909,0.0314,0.2357
+"reserva principal, 2019",edad: 21 a 23,51,10,0.1961,0.1102,0.3246
+"reserva principal, 2019",edad: 24 a 26,33,13,0.3939,0.2468,0.5632
+"reserva principal, 2019",edad: 27 a 29,22,4,0.1818,0.0731,0.3852
+"reserva principal, 2019",edad: 30 o más,22,6,0.2727,0.1315,0.4815
+"reserva principal, 2019",edad: sin dato,3,0,0.0,0.0,0.5615
+"reserva principal, 2019",origen: Serie A,75,19,0.2533,0.1686,0.3621
+"reserva principal, 2019",origen: otra liga grande,30,9,0.3,0.1666,0.4788
+"reserva principal, 2019","origen: Italia, otras categorías",19,1,0.0526,0.0094,0.2464
+"reserva principal, 2019","origen: extranjero, otras ligas",39,7,0.1795,0.0898,0.3267
+"reserva principal, 2019",origen: sin club,1,0,0.0,0.0,0.7935
+"reserva principal, 2019",compra o libre,103,21,0.2039,0.1374,0.2917
+"reserva principal, 2019",cesión,61,15,0.2459,0.1551,0.3668
+"reserva secundaria, 2020 a 2024",todas,251,68,0.2709,0.2197,0.329
+"reserva secundaria, 2020 a 2024",edad: hasta 20,34,3,0.0882,0.0305,0.2296
+"reserva secundaria, 2020 a 2024",edad: 21 a 23,71,15,0.2113,0.1324,0.3198
+"reserva secundaria, 2020 a 2024",edad: 24 a 26,70,22,0.3143,0.2176,0.4303
+"reserva secundaria, 2020 a 2024",edad: 27 a 29,32,15,0.4688,0.3087,0.6355
+"reserva secundaria, 2020 a 2024",edad: 30 o más,40,13,0.325,0.2008,0.4798
+"reserva secundaria, 2020 a 2024",edad: sin dato,4,0,0.0,0.0,0.4899
+"reserva secundaria, 2020 a 2024",origen: Serie A,93,27,0.2903,0.2079,0.3894
+"reserva secundaria, 2020 a 2024",origen: otra liga grande,85,26,0.3059,0.2181,0.4105
+"reserva secundaria, 2020 a 2024","origen: Italia, otras categorías",10,0,0.0,0.0,0.2775
+"reserva secundaria, 2020 a 2024","origen: extranjero, otras ligas",61,14,0.2295,0.1419,0.3491
+"reserva secundaria, 2020 a 2024",origen: sin club,2,1,0.5,0.0945,0.9055
+"reserva secundaria, 2020 a 2024",compra o libre,164,50,0.3049,0.2396,0.3791
+"reserva secundaria, 2020 a 2024",cesión,87,18,0.2069,0.1351,0.3035
+"todas, 2014 a 2024",todas,1212,261,0.2153,0.1931,0.2394
+"todas, 2014 a 2024",edad: hasta 20,229,17,0.0742,0.0469,0.1157
+"todas, 2014 a 2024",edad: 21 a 23,330,66,0.2,0.1604,0.2465
+"todas, 2014 a 2024",edad: 24 a 26,260,77,0.2962,0.244,0.3543
+"todas, 2014 a 2024",edad: 27 a 29,176,50,0.2841,0.2226,0.3548
+"todas, 2014 a 2024",edad: 30 o más,185,51,0.2757,0.2163,0.3441
+"todas, 2014 a 2024",edad: sin dato,32,0,0.0,0.0,0.1072
+"todas, 2014 a 2024",origen: Serie A,498,123,0.247,0.2111,0.2867
+"todas, 2014 a 2024",origen: otra liga grande,254,75,0.2953,0.2426,0.3541
+"todas, 2014 a 2024","origen: Italia, otras categorías",133,5,0.0376,0.0162,0.085
+"todas, 2014 a 2024","origen: extranjero, otras ligas",319,56,0.1755,0.1377,0.2211
+"todas, 2014 a 2024",origen: sin club,8,2,0.25,0.0715,0.5907
+"todas, 2014 a 2024",compra o libre,812,189,0.2328,0.205,0.263
+"todas, 2014 a 2024",cesión,400,72,0.18,0.1454,0.2206

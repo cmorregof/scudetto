@@ -205,7 +205,7 @@ def tasas(filas: list[dict], ambito: str) -> list[dict]:
         k, n = sum(r["funciono"] for r in sel), len(sel)
         lo, hi = _wilson(k, n)
         salida.append({"ambito": ambito, "grupo": nombre, "llegadas": n, "funcionaron": k,
-                       "tasa": round(k / n, 4) if n else "", "ic95_bajo": round(lo, 4) if n else "",
+                       "tasa": round(k / n, 4) if n else "", "ic95_bajo": round(max(lo, 0.0), 4) if n else "",
                        "ic95_alto": round(hi, 4) if n else ""})
     return salida
 
@@ -243,7 +243,7 @@ def principal(con_reserva: bool) -> None:
                  for (a, _), p in sorted(paginas.items(), key=lambda x: (x[0][0], x[1]["club"])) if p["nivel"] in ("A", "B")]
     _escribir("cobertura_paginas.csv", cobertura)
 
-    licencia = "CC BY-SA 4.0: «Text is available under the Creative Commons Attribution-ShareAlike 4.0 License»"
+    licencia = "«Creative Commons Attribution-Share Alike 4.0», según la API de en.wikipedia.org"
     fuentes = [{"que": "lista de traspasos", "titulo": w["titulo"], "url": w["url"], "revision": w["revision"],
                 "fecha_revision": w["fecha_revision"], "leida_utc": w["leida_utc"], "licencia": licencia} for w in listas]
     fuentes += [{"que": "presencias del club", "titulo": p["titulo"], "url": p["url"], "revision": p["revision"],
