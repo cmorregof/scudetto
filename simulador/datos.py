@@ -69,9 +69,22 @@ class Partido:
         return self.goles_local is not None
 
 
-def _año_de(temporada: str, mes: int) -> int:
+def _fecha_sin_año(temporada: str, mes: int, dia: int, anterior: date | None) -> date:
+    """Elige el año de una fecha que el archivo trae sin año.
+
+    Una temporada cubre dos años. La 2019/20 terminó en agosto de 2020, así que el mes
+    no basta para decidir. Se toma el año que deja la fecha más cerca de la anterior.
+    """
     inicio = int(temporada[:4])
-    return inicio if mes >= 7 else inicio + 1
+    if anterior is None:
+        return date(inicio if mes >= 7 else inicio + 1, mes, dia)
+    candidatas = []
+    for año in (inicio, inicio + 1):
+        try:
+            candidatas.append(date(año, mes, dia))
+        except ValueError:  # 29 de febrero en año no bisiesto
+            continue
+    return min(candidatas, key=lambda f: abs((f - anterior).days))
 
 
 def leer_temporada(archivo: Path, temporada: str) -> list[Partido]:
@@ -85,8 +98,10 @@ def leer_temporada(archivo: Path, temporada: str) -> list[Partido]:
             continue
         if m := _FECHA.match(linea):
             mes = _MESES[m.group(1)]
-            año = int(m.group(3)) if m.group(3) else _año_de(temporada, mes)
-            fecha = date(año, mes, int(m.group(2)))
+            if m.group(3):
+                fecha = date(int(m.group(3)), mes, int(m.group(2)))
+            else:
+                fecha = _fecha_sin_año(temporada, mes, int(m.group(2)), fecha)
             continue
         despacho = "[awarded]" in linea
         linea = linea.replace("[awarded]", "").rstrip()

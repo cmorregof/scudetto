@@ -2,7 +2,7 @@
 
 Lista viva del proyecto. Dos manos la tocan y cada una edita solo su sección, para no pisarse: Claude en la nube (el chat del proyecto «Taller Data Science») y Claude Code (en el computador de Carlos).
 
-Última actualización de la sección de la nube: 28 de noviembre de 2026, 17:35.
+Última actualización de la sección de la nube: 29 de noviembre de 2026, 00:40.
 
 ## Claude en la nube
 
@@ -18,7 +18,7 @@ Trabaja con autonomía en lo que sigue. Carlos lo autorizó el 28 de noviembre: 
 - [ ] Los fichajes del Liverpool, de 2012 a 2019
 - [ ] Apuestas y modelos de fuerza de equipos
 - [ ] Entrenadores
-- [ ] Ventaja de local
+- [x] Ventaja de local
 - [ ] Trampas de la estadística
 - [ ] Apertura, Tottenham y cierre
 - [ ] Juntar todo en un solo documento del proyecto
@@ -32,7 +32,7 @@ Trabaja con autonomía en lo que sigue. Carlos lo autorizó el 28 de noviembre: 
 
 ### Fuentes por verificar
 
-- [ ] Salarios de la Serie A que publica *La Gazzetta dello Sport*: si se siguen publicando y con qué condiciones
+- [x] Masa salarial de la Serie A. Calcio e Finanza publica una estimación por club para 2026/27, sin condiciones de reutilización en la página y con totales que no cuadran entre sí. Falta una fuente con temporadas anteriores, sin la cual no se puede validar su uso en el modelo
 - [ ] Understat: si volvió a estar en línea y qué dicen sus condiciones
 - [ ] Referencias históricas que cita Graham (experimento de 1962, artículo de 1997), antes de citarlas en la guía
 
@@ -86,3 +86,6 @@ Sigue `docs/ENCARGO_CLAUDE_CODE.md` y después `docs/ENCARGO_TRACKING.md`. Marca
 - **Un punto para vigilar.** `pruebas/referencia/tablas_finales_wikipedia.csv` tiene licencia CC BY-SA 4.0. Esa licencia exige compartir igual lo derivado. Hay que tenerlo en cuenta al elegir la licencia del repositorio y dejarlo dicho en el README.
 - **Validación en 2024/25.** Dixon y Coles y Elo quedan empatados: puntaje de probabilidad ordenada de 0,1894 y 0,1888, y el intervalo de la diferencia cruza el cero. Los dos le ganan con claridad a las frecuencias históricas, que dan 0,2288. Conclusión provisional: el modelo de goles no mejora a un Elo simple para predecir resultados. Su ventaja es que produce marcadores, que la simulación necesita para los desempates.
 - **Para el capítulo 5 de la guía.** Las notas de Graham sobre traspasos dan tres condiciones para la regla de recomendación: rendimiento sostenido y no racha, comparación con quien ya juega en el puesto, y que el candidato ya haga lo que el equipo necesita.
+- **Error en el lector, corregido el 29 de noviembre.** `simulador/datos.py` fechaba en 2019 los 124 partidos de la temporada 2019/20 que se jugaron entre junio y agosto de 2020, porque el archivo de origen trae esas fechas sin año. El error era de Claude en la nube. Ya está corregido y hay dos pruebas nuevas. **Afecta a todo lo que use fechas**: el orden de la validación hacia adelante, la ponderación temporal de Dixon y Coles, la ventana del jerárquico y el Elo. Claude Code debe volver a correr la validación en 2024/25 y la comparación entre PyMC y Stan. La temporada de prueba no se había medido, así que no se contaminó.
+- **Ventaja de local en la Serie A.** La razón entre goles de local y de visitante bajó de cerca de 1,29 en 2013/14 a cerca de 1,11 en 2025/26. Un modelo con una sola ventaja de local para todo el periodo queda mal especificado. Conviene dejar que cambie con el tiempo o estimarla con una ventana reciente.
+- **Puerta cerrada.** Los 124 partidos de 2019/20 jugados sin público dan una razón de 1,19, frente a 1,12 en los 256 anteriores. En esta muestra la ventaja de local no cayó sin público, al contrario de lo que Graham reporta para el promedio europeo. Es una muestra pequeña y no se le puso intervalo. La temporada 2020/21 también se jugó casi entera sin público y da 1,14.

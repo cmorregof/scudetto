@@ -61,3 +61,22 @@ def test_temporada_en_curso_a_medias(todo):
     actual = todo["2026-27"]
     assert len(actual) == 380
     assert sum(p.jugado for p in actual) == 50
+
+
+def test_la_2019_20_termina_en_agosto_de_2020(todo):
+    """La temporada se interrumpió en marzo de 2020 y terminó el 2 de agosto de 2020."""
+    from datetime import date
+    partidos = todo["2019-20"]
+    assert min(p.fecha for p in partidos) == date(2019, 8, 24)
+    assert max(p.fecha for p in partidos) == date(2020, 8, 2)
+    assert not [p for p in partidos if date(2020, 3, 10) <= p.fecha <= date(2020, 6, 19)]
+
+
+def test_ninguna_temporada_dura_mas_de_un_año(todo):
+    for temporada in COMPLETAS:
+        fechas = [p.fecha for p in todo[temporada]]
+        assert (max(fechas) - min(fechas)).days < 366, temporada
+        por_jornada = {}
+        for p in todo[temporada]:
+            por_jornada.setdefault(p.jornada, []).append(p.fecha)
+        assert min(por_jornada[38]) > min(por_jornada[1]), temporada
