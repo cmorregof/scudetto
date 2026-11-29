@@ -48,5 +48,5 @@ Una búsqueda del 29 de noviembre revisó la organización openfootball en GitHu
 ## Decisiones que quedan para Carlos
 
 1. **Decidida el 29 de noviembre.** El modelo entre ligas arranca en 2020/21, que es desde cuando hay Europa League en la fuente. No se busca otra fuente para los años anteriores. Las temporadas previas de cada liga se pueden leer igual, para darle historia al modelo, pero la conexión entre países se estima desde 2020/21.
-2. Si lee las condiciones de football-data.co.uk para decidir sobre las cuotas.
-3. Qué ligas de segundo nivel entran en la primera versión. Con lo encontrado, las más completas son Austria, Países Bajos y Portugal.
+2. **Decidida el 29 de noviembre.** El modelo arranca sin cuotas. football-data.co.uk no se usa, porque sus condiciones excluyen a programas automáticos y de IA y Carlos no tiene tiempo de revisarlas. Claude en la nube busca aparte otra fuente de cuotas con condiciones que lo permitan.
+3. **Decidida el 29 de noviembre.** Entran las cinco grandes ligas más Austria, Países Bajos, Portugal y Bélgica. Carlos pidió incluir a Bélgica por su interés para el mercado del Milan. Según la búsqueda, a Bélgica le faltan 2020/21 y 2022/23 dentro del periodo del modelo, así que entra marcada con huecos y hay que reportar qué tan bien queda conectada.
