@@ -69,7 +69,7 @@ Sigue `docs/ENCARGO_CLAUDE_CODE.md` y después `docs/ENCARGO_TRACKING.md`. Marca
 - [x] Paso 2 · Velocidades
 - [x] Paso 3 · Control del campo
 - [x] Pregunta A · Confiabilidad del tracking de TV. Ver `docs/TRACKING_A_CONFIABILIDAD.md`
-- [ ] Pregunta B · El espacio que le quitan al poseedor
+- [x] Pregunta B · El espacio que le quitan al poseedor. Ver `docs/TRACKING_B_ESPACIO.md`
 - [ ] Pregunta C · La presión que tapa pases, si la A lo permite
 - [ ] Entrega
 
@@ -81,13 +81,16 @@ Carlos dio el visto bueno para medir 2025/26 y viajó. Una sesión coordinadora 
 - [x] Carril 1, simulador. En `main` con la fusión `94cfdd9`. Trae la tabla final real de 2025/26, la evolución por jornada de 2025/26 y 2026/27, la comprobación retrospectiva desde la jornada 13 de once temporadas y el pronóstico registrado de 2026/27. El preregistro es `6562028` y el corte es el 20 de septiembre de 2026, con 50 partidos. El informe está en `docs/INFORME_SIMULADOR.md`.
 - [x] Carril 2, vitrina. README en inglés con figura (`e6cff52`) y tres páginas: comparación de modelos, carrera por el título y pronóstico de 2026/27 (`c7a75fa`). Quedan ajustes menores con los datos reales, en curso.
 - [x] Carril 4, diseño, abierto a pedido de Carlos. Sistema visual, portada y estilo de las tres páginas (`3c81737` y `884a13c`).
-- [x] Carril 3, tracking, hasta la pregunta A. En `main` con la fusión `543257c`. La pregunta A terminó bien y la B está en curso, restringida a lo local.
+- [x] Carril 3, tracking, hasta la pregunta B. La A entró en la fusión `543257c` y la B en la que sigue a `3be01d9`. En la B, con más espacio delante, el poseedor pierde menos el balón y juega menos hacia atrás, y no remata más. El resultado no cambia al quedarse solo con las acciones de jugadores relevantes detectados. Es asociación y no efecto causal.
+- [x] Arreglo en producción. Streamlit Cloud dejaba en memoria la versión vieja de `app/comun.py` después de cada actualización, y la página del pronóstico fallaba. Desde `9b3e53a` la aplicación vuelve a cargar sus módulos si cambiaron en disco, así que no hace falta reiniciarla.
 
 **Lo que falta.**
 
 - Que Carlos lea `docs/INFORME_SIMULADOR.md` y los textos de la aplicación.
 - El cuaderno del capítulo 1.
-- La pregunta B del tracking. La C se decide después de la B.
+- La pregunta C del tracking y la entrega (un cuaderno por pregunta, `docs/INFORME_TRACKING.md` y el guion del video). Quedan para otra sesión, sin prisa.
+- Decisión para la C, tomada sin Carlos. Las «opciones de pase» de SkillCorner salen de un modelo del proveedor (`passing_option_score` mayor que 0,6), así que medirlas mediría en parte ese modelo. La C se hará con opciones definidas por nuestro control del campo sobre compañeros detectados a menos de 20 m del poseedor, y las de SkillCorner quedan como comprobación de sensibilidad.
+- El carril 3 leyó en la web el README de SkillCorner/opendata, la especificación de eventos dinámicos que ese README enlaza (un PDF fuera de GitHub, del 16 de febrero de 2025) y la licencia de LaurieOnTracking. Solo leyó documentación y no descargó datos. Quedan por confirmar la diferencia entre `direct_regain` e `indirect_regain` y el sentido de la zona de las acciones defensivas.
 - `resultados/prueba/meta.json` no trae `commit_del_codigo`. El código que corrió la prueba es `cd160ff`, y el archivo no se tocó.
 
 **Lo que necesita a Carlos.**
