@@ -57,8 +57,8 @@ Sigue `docs/ENCARGO_CLAUDE_CODE.md` y después `docs/ENCARGO_TRACKING.md`. Marca
 - [x] Paso 1 · Reglas de la liga y tabla
 - [x] Paso 2 · Referencias ingenuas
 - [x] Paso 3 · Dixon y Coles
-- [ ] Paso 4 · Validación hacia adelante
-- [ ] Paso 5 · Modelo bayesiano jerárquico, con PyMC y con Stan
+- [x] Paso 4 · Validación hacia adelante
+- [x] Paso 5 · Modelo bayesiano jerárquico, con PyMC y con Stan
 - [ ] Paso 6 · Simulación y pronóstico registrado de 2026/27
 - [ ] Paso 7 · Aplicación
 - [ ] Paso 8 · Cuaderno e informe
