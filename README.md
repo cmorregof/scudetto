@@ -3,7 +3,7 @@
 A season simulator for Serie A, and the first piece of a project that asks how a Scudetto is won.
 It compares a hierarchical Bayesian model (Baio and Blangiardo, 2010) with Dixon-Coles, two Elo ratings and a naive baseline of historical frequencies.
 Each model predicts every round using only the matches played before it. Settings were chosen on 2024/25, the models were measured once on 2025/26, and the 2026/27 forecast was registered before it ran.
-So far every model clearly beats the baseline. The 95 % interval of the main model overlaps with that of every other model, so on that measure they are tied.
+So far every model clearly beats the baseline. The 95 % interval of the main model overlaps with that of every other model except the baseline, so on that measure they are tied.
 A paired comparison on the same test matches is sharper, and in it Dixon-Coles scores slightly better than the hierarchical model, with an interval that only just excludes zero.
 
 ![Ranked probability score of each model with its 95 % interval, test season and validation season](docs/figuras/comparacion_modelos.png)
