@@ -2,7 +2,7 @@
 
 Lista viva del proyecto. Dos manos la tocan y cada una edita solo su sección, para no pisarse: Claude en la nube (el chat del proyecto «Taller Data Science») y Claude Code (en el computador de Carlos).
 
-Última actualización de la sección de la nube: 29 de noviembre de 2026, 06:40.
+Última actualización de la sección de la nube: 29 de noviembre de 2026, 09:50.
 
 ## Claude en la nube
 
@@ -15,13 +15,13 @@ Trabaja con autonomía en lo que sigue. Carlos lo autorizó el 28 de noviembre: 
 - [x] Tracking y control del campo
 - [x] Valor de la posesión
 - [x] Por qué fracasan los traspasos
-- [ ] Los fichajes del Liverpool, de 2012 a 2019
-- [ ] Apuestas y modelos de fuerza de equipos. Primera mitad hecha el 29 de noviembre
-- [ ] Entrenadores. Dos de tres secciones hechas el 29 de noviembre
+- [x] Los fichajes del Liverpool, de 2012 a 2019
+- [x] Apuestas y modelos de fuerza de equipos
+- [x] Entrenadores
 - [x] Ventaja de local
-- [ ] Trampas de la estadística. Tres de cuatro secciones hechas el 29 de noviembre
-- [ ] Apertura, Tottenham y cierre
-- [ ] Juntar todo en un solo documento del proyecto
+- [x] Trampas de la estadística
+- [x] Apertura, Tottenham y cierre
+- [x] Juntar todo en un solo documento del proyecto. Es `claude/notas-graham-completas.md`, ordenado por pieza del proyecto. Deja abiertas tres decisiones para la regla de recomendación: mínimo de minutos, tratamiento de la edad y candidatos de otras ligas
 
 ### Guía, capítulos 2 y 3
 
@@ -34,7 +34,7 @@ Trabaja con autonomía en lo que sigue. Carlos lo autorizó el 28 de noviembre: 
 
 - [x] Masa salarial de la Serie A. Calcio e Finanza publica una estimación por club para 2026/27, sin condiciones de reutilización en la página y con totales que no cuadran entre sí. Falta una fuente con temporadas anteriores, sin la cual no se puede validar su uso en el modelo
 - [ ] Understat: si volvió a estar en línea y qué dicen sus condiciones
-- [ ] Referencias históricas que cita Graham (experimento de 1962, artículo de 1997), antes de citarlas en la guía
+- [ ] Referencias históricas que cita Graham (experimento de 1962, artículo de 1997), antes de citarlas en la guía. Las fichas completas, tal como las da el libro, están en el bloque de apertura, Tottenham y cierre de las notas. Falta verificarlas contra la fuente
 
 ### Convocatorias y correos
 
