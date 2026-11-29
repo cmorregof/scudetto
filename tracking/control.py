@@ -5,8 +5,10 @@ Método: W. Spearman, «Beyond Expected Goals», MIT Sloan Sports Analytics Conf
 balón si el balón fuera hacia ese punto.
 
 Crédito. La estructura del cálculo, los parámetros por omisión y los atajos siguen a
-LaurieOnTracking (Laurie Shaw, Friends of Tracking, 2020), archivo
-`Metrica_PitchControl.py`, publicado con licencia MIT:
+LaurieOnTracking, de Friends of Tracking, archivo `Metrica_PitchControl.py`. Su README
+lo presenta como el código de Laurie, y su LICENSE es MIT con la nota
+«Copyright (c) 2021 Friends-of-Tracking-Data-FoTD» (leída el 29-nov-2026 en
+https://github.com/Friends-of-Tracking-Data-FoTD/LaurieOnTracking/blob/master/LICENSE).
 
     https://github.com/Friends-of-Tracking-Data-FoTD/LaurieOnTracking
 
@@ -14,8 +16,7 @@ El código de LaurieOnTracking no estaba en este computador y no se descargó. E
 versión se escribió a partir de la descripción del método en Spearman (2018) y de la
 estructura conocida de ese archivo, y se vectorizó sobre los puntos de una rejilla.
 No copia líneas de ese archivo. Si en el futuro se copia alguna, hay que agregar aquí
-la nota de copyright y el permiso de su LICENSE, como pide la licencia MIT; el texto
-exacto de esa nota está por confirmar, porque el LICENSE tampoco está en local.
+la nota de copyright y el texto del permiso MIT, como pide la licencia.
 `control_en_punto` repite el cálculo punto por punto, con el mismo bucle que usa
 LaurieOnTracking, y las pruebas comprueban que las dos versiones coinciden.
 
