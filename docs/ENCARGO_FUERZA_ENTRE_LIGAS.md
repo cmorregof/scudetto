@@ -47,6 +47,6 @@ Una búsqueda del 29 de noviembre revisó la organización openfootball en GitHu
 
 ## Decisiones que quedan para Carlos
 
-1. Si vale la pena buscar otra fuente para la Europa League de 2013/14 a 2019/20, o si el modelo entre ligas arranca en 2020/21.
+1. **Decidida el 29 de noviembre.** El modelo entre ligas arranca en 2020/21, que es desde cuando hay Europa League en la fuente. No se busca otra fuente para los años anteriores. Las temporadas previas de cada liga se pueden leer igual, para darle historia al modelo, pero la conexión entre países se estima desde 2020/21.
 2. Si lee las condiciones de football-data.co.uk para decidir sobre las cuotas.
 3. Qué ligas de segundo nivel entran en la primera versión. Con lo encontrado, las más completas son Austria, Países Bajos y Portugal.
