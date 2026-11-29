@@ -520,8 +520,14 @@ def pronostico(df: pd.DataFrame, temporada: str = TEMPORADA_EN_CURSO, crear: Cal
             "commit_previo": commit, "partidos_jugados": int(temp.jugado.sum()),
             "partidos_pendientes": int((~temp.jugado).sum()), "semilla": SEMILLA,
             "diagnosticos": modelo.posterior.diagnosticos,
-            "salvedad": "La fuente trae 50 partidos jugados de 2026/27, hasta el 20 de "
-                        "septiembre de 2026. El pronóstico no ve lo jugado después."}
+            "salvedad": f"La fuente trae {int(temp.jugado.sum())} partidos jugados de "
+                        f"{temporada}, hasta el {ultimo.date().isoformat()}. El pronóstico no "
+                        "ve lo jugado después.",
+            "nota_champions": "p_champions es la probabilidad de terminar entre los cuatro "
+                              "primeros. Un quinto puesto de Champions está por confirmar "
+                              "(docs/REGLAS.md).",
+            "nota_desempates": "Los partidos de desempate se simulan siempre, porque el "
+                               "simulador no sabe qué equipos jugarán una final europea."}
     (carpeta / "meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n")
 
 
