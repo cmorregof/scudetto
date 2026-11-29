@@ -10,7 +10,7 @@ A paired comparison on the same test matches is sharper, and in it Dixon-Coles s
 
 The figure is drawn by `herramientas/figura_readme.py` from `resultados/prueba/metricas.csv` and `resultados/validacion/metricas.csv`.
 
-**App link: pending deployment**
+**App: [scudetto.streamlit.app](https://scudetto.streamlit.app/)**
 
 This is a personal project by Carlos Manuel Orrego Franco. It began in the Data Science and Machine Learning Workshop at the Universidad Nacional de Colombia, Manizales campus. The project documents in `docs/` are written in Spanish.
 

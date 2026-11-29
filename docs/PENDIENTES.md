@@ -98,7 +98,7 @@ Carlos dio el visto bueno para medir 2025/26 y viajó. Una sesión coordinadora 
 
 - [ ] Elegir la licencia del repositorio
 - [ ] Crear y conectar la cuenta de Streamlit Community Cloud, cuando Claude Code lo pida
-- [ ] Desplegar `app/Inicio.py` desde `main` y pegar el enlace en `README.md`, donde dice «App link: pending deployment»
+- [x] Desplegar `app/Inicio.py` desde `main`. Hecho el 29 de noviembre en https://scudetto.streamlit.app/, y el enlace ya está en `README.md`
 - [ ] Grabar el video de tres minutos de la pieza de tracking
 - [ ] Decidir si la Champions se hace como simulación, reutilizando el simulador
 
