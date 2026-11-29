@@ -2,7 +2,7 @@
 
 Lista viva del proyecto. Dos manos la tocan y cada una edita solo su sección, para no pisarse: Claude en la nube (el chat del proyecto «Taller Data Science») y Claude Code (en el computador de Carlos).
 
-Última actualización de la sección de la nube: 29 de noviembre de 2026, 13:49.
+Última actualización de la sección de la nube: 29 de noviembre de 2026, 14:06.
 
 ## Claude en la nube
 
@@ -52,6 +52,12 @@ Carlos pidió incorporar a la estrategia el proceso de fichajes que describe Gra
 - [ ] Llave de Sportmonks. El `.env` de `proyectos/futbol/` en la carpeta del taller no contiene una llave: tiene el texto de un comando pegado. Sportmonks respondió 401. Falta comprobar el `.env` de `scudetto` y, si tampoco sirve, que Carlos copie la llave de nuevo. Después, una consulta para ver qué ligas y temporadas cubre el plan
 - [ ] Especificación, con qué cifra sale de qué dato
 - [ ] Prueba del método sobre la Serie A 2015/16, con datos hasta el invierno y revisión contra lo que pasó después
+
+### Entrenador del Milan (pedido por Carlos el 29 de noviembre, por llamada)
+
+- [x] Búsqueda de la línea de tiempo y de los datos disponibles. Diez tramos en tres ligas. La especificación y los pendientes están en `docs/ENCARGO_ENTRENADOR.md`, en espera de que Carlos diga cuándo se entrega
+- [ ] Verificar las fechas de los tramos antes de calcular
+- [ ] Comparte lector y tabla de alias con el encargo entre ligas. Conviene hacer esa parte común primero
 
 ### Fuentes por verificar
 
