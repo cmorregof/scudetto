@@ -21,16 +21,16 @@ MODELO_PRINCIPAL = "jerarquico"
 NOMBRES = {
     "jerarquico": "Hierarchical Bayesian",
     "dixon_coles": "Dixon-Coles",
-    "dixon_coles_local": "Dixon-Coles, home variant",
+    "dixon_coles_local": "Dixon-Coles with home variant",
     "elo": "Elo",
-    "elo_margen": "Elo, goal margin",
+    "elo_margen": "Elo with goal margin",
     "promedio": "Average of three models",
     "frecuencias": "Historical frequencies",
 }
 VARIANTES_LOCAL = {
-    "tendencia": "Dixon-Coles, home trend",
-    "sin_publico": "Dixon-Coles, no-crowd term",
-    "ambas": "Dixon-Coles, trend and no-crowd",
+    "tendencia": "Dixon-Coles with home trend",
+    "sin_publico": "Dixon-Coles with no-crowd term",
+    "ambas": "Dixon-Coles with trend and no-crowd term",
 }
 DESCRIPCIONES = {
     "jerarquico": "Baio and Blangiardo (2010). Goals are Poisson, with attack and defence "
@@ -207,3 +207,41 @@ def lectura_corta(inf: float, sup: float, menor_mejor: bool) -> str:
         return "tied"
     mejor = sup < 0 if menor_mejor else inf > 0
     return "better" if mejor else "worse"
+
+
+# ------------------------------------------------- piezas de las páginas de simulación
+
+RESALTADOS = [ROJO, AZUL, MORADO]
+EVENTOS = {"p_titulo": "Title", "p_champions": "Champions League places (top four)",
+           "p_descenso": "Relegation"}
+EVENTOS_CALIBRACION = {"titulo": "Title", "champions": "Champions League places (top four)",
+                       "descenso": "Relegation"}
+
+
+def fecha(f: str | None) -> str:
+    """'2026-09-21' -> '21 September 2026'."""
+    if not f:
+        return "to be confirmed"
+    t = pd.Timestamp(f)
+    return f"{t.day} {t:%B %Y}"
+
+
+def porcentaje(p: float) -> str:
+    """Probabilidad como porcentaje legible, sin redondear a cero lo que no es cero."""
+    if p <= 0:
+        return "0 %"
+    if p >= 1:
+        return "100 %"
+    if p < 0.001:
+        return "below 0.1 %"
+    if p > 0.999:
+        return "above 99.9 %"
+    return f"{100 * p:.1f} %"
+
+
+def lo_que_no_ve() -> None:
+    st.markdown(
+        "**What the model does not see.** It knows only match results. So it ignores injuries "
+        "and suspensions, January transfers, changes of coach and the extra load of European "
+        "fixtures. It also assumes that each team's strength stays the same for the rest of the season."
+    )
