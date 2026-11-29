@@ -1,0 +1,11 @@
+{
+ "cadenas": 4,
+ "calentamiento": 1000,
+ "muestras_por_cadena": 1000,
+ "filas_de_ajuste": 797,
+ "clubes": 21,
+ "rhat_maximo": 1.0052296978017425,
+ "ess_bulk_minimo": 1127.0890518416352,
+ "ess_tail_minimo": 1544.9504438013314,
+ "divergencias": 0
+}

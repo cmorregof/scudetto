@@ -1,0 +1,15 @@
+ambito,grupo,llegadas,funcionaron,tasa,ic95_bajo,ic95_alto
+"ajuste, 2014 a 2018",todas,797,157,0.197,0.1709,0.226
+"ajuste, 2014 a 2018",edad: hasta 20,162,11,0.0679,0.0383,0.1175
+"ajuste, 2014 a 2018",edad: 21 a 23,208,41,0.1971,0.1488,0.2565
+"ajuste, 2014 a 2018",edad: 24 a 26,157,42,0.2675,0.2044,0.3417
+"ajuste, 2014 a 2018",edad: 27 a 29,122,31,0.2541,0.1852,0.338
+"ajuste, 2014 a 2018",edad: 30 o más,123,32,0.2602,0.1907,0.3441
+"ajuste, 2014 a 2018",edad: sin dato,25,0,0.0,0.0,0.1332
+"ajuste, 2014 a 2018",origen: Serie A,330,77,0.2333,0.1909,0.2819
+"ajuste, 2014 a 2018",origen: otra liga grande,139,40,0.2878,0.219,0.3679
+"ajuste, 2014 a 2018","origen: Italia, otras categorías",104,4,0.0385,0.0151,0.0947
+"ajuste, 2014 a 2018","origen: extranjero, otras ligas",219,35,0.1598,0.1172,0.2142
+"ajuste, 2014 a 2018",origen: sin club,5,1,0.2,0.0362,0.6245
+"ajuste, 2014 a 2018",compra o libre,545,118,0.2165,0.184,0.253
+"ajuste, 2014 a 2018",cesión,252,39,0.1548,0.1153,0.2046

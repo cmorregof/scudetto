@@ -1,0 +1,361 @@
+temporada,club,nivel,tiene_tabla,suma_titularidades,partidos,usable,url,revision,fecha_revision,leida_utc
+2013–14,AC ChievoVerona,A,False,0,38,False,https://en.wikipedia.org/wiki/2013%E2%80%9314_AC_ChievoVerona_season,1388484103,2026-11-28T10:29:26Z,2026-11-29T22:00:11Z
+2013–14,AC Milan,A,True,420,38,True,https://en.wikipedia.org/wiki/2013%E2%80%9314_AC_Milan_season,1388295179,2026-11-27T13:10:00Z,2026-11-29T22:01:07Z
+2013–14,ACF Fiorentina,A,True,419,38,True,https://en.wikipedia.org/wiki/2013%E2%80%9314_ACF_Fiorentina_season,1388294432,2026-11-27T13:05:39Z,2026-11-29T22:00:11Z
+2013–14,AS Roma,A,True,424,38,True,https://en.wikipedia.org/wiki/2013%E2%80%9314_AS_Roma_season,1388295298,2026-11-27T13:10:40Z,2026-11-29T22:01:07Z
+2013–14,Atalanta BC,A,True,362,38,False,https://en.wikipedia.org/wiki/2013%E2%80%9314_Atalanta_BC_season,1388296083,2026-11-27T13:15:19Z,2026-11-29T22:00:11Z
+2013–14,Bologna FC 1909,A,True,132,38,False,https://en.wikipedia.org/wiki/2013%E2%80%9314_Bologna_FC_1909_season,1388297283,2026-11-27T13:21:49Z,2026-11-29T22:00:11Z
+2013–14,Cagliari Calcio,A,False,0,38,False,https://en.wikipedia.org/wiki/2013%E2%80%9314_Cagliari_Calcio_season,1388483724,2026-11-28T10:26:27Z,2026-11-29T22:00:11Z
+2013–14,Calcio Catania,A,False,0,38,False,https://en.wikipedia.org/wiki/2013%E2%80%9314_Calcio_Catania_season,1388484093,2026-11-28T10:29:24Z,2026-11-29T22:00:11Z
+2013–14,Hellas Verona FC,A,False,0,38,False,https://en.wikipedia.org/wiki/2013%E2%80%9314_Hellas_Verona_FC_season,1388296980,2026-11-27T13:20:10Z,2026-11-29T22:00:11Z
+2013–14,Inter Milan,A,True,417,38,True,https://en.wikipedia.org/wiki/2013%E2%80%9314_Inter_Milan_season,1388296053,2026-11-27T13:15:07Z,2026-11-29T22:00:11Z
+2013–14,Juventus FC,A,True,419,38,True,https://en.wikipedia.org/wiki/2013%E2%80%9314_Juventus_FC_season,1388295895,2026-11-27T13:14:08Z,2026-11-29T22:00:11Z
+2013–14,Parma FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2013%E2%80%9314_Parma_FC_season,1388299541,2026-11-27T13:37:02Z,2026-11-29T22:01:07Z
+2013–14,SS Lazio,A,False,0,38,False,https://en.wikipedia.org/wiki/2013%E2%80%9314_SS_Lazio_season,1388298198,2026-11-27T13:27:46Z,2026-11-29T22:00:11Z
+2013–14,SSC Napoli,A,True,417,38,True,https://en.wikipedia.org/wiki/2013%E2%80%9314_SSC_Napoli_season,1388295459,2026-11-27T13:11:39Z,2026-11-29T22:01:07Z
+2013–14,Torino FC,A,True,446,38,False,https://en.wikipedia.org/wiki/2013%E2%80%9314_Torino_FC_season,1388300156,2026-11-27T13:41:07Z,2026-11-29T22:01:07Z
+2013–14,US Sassuolo Calcio,A,False,0,38,False,https://en.wikipedia.org/wiki/2013%E2%80%9314_US_Sassuolo_Calcio_season,1388444747,2026-11-28T06:04:13Z,2026-11-29T22:01:07Z
+2013–14,Udinese Calcio,A,False,0,38,False,https://en.wikipedia.org/wiki/2013%E2%80%9314_Udinese_Calcio_season,1388296773,2026-11-27T13:18:59Z,2026-11-29T22:01:07Z
+2014–15,AC Cesena,A,True,417,38,True,https://en.wikipedia.org/wiki/2014%E2%80%9315_AC_Cesena_season,1388302675,2026-11-27T13:57:32Z,2026-11-29T21:28:06Z
+2014–15,AC ChievoVerona,A,True,418,38,True,https://en.wikipedia.org/wiki/2014%E2%80%9315_AC_ChievoVerona_season,1388302667,2026-11-27T13:57:29Z,2026-11-29T21:28:06Z
+2014–15,AC Milan,A,False,0,38,False,https://en.wikipedia.org/wiki/2014%E2%80%9315_AC_Milan_season,1388300971,2026-11-27T13:46:25Z,2026-11-29T21:28:06Z
+2014–15,ACF Fiorentina,A,True,418,38,True,https://en.wikipedia.org/wiki/2014%E2%80%9315_ACF_Fiorentina_season,1388302058,2026-11-27T13:53:18Z,2026-11-29T21:28:06Z
+2014–15,AS Roma,A,True,417,38,True,https://en.wikipedia.org/wiki/2014%E2%80%9315_AS_Roma_season,1388301377,2026-11-27T13:48:57Z,2026-11-29T21:28:13Z
+2014–15,Atalanta BC,A,True,418,38,True,https://en.wikipedia.org/wiki/2014%E2%80%9315_Atalanta_BC_season,1388302581,2026-11-27T13:56:55Z,2026-11-29T21:28:06Z
+2014–15,Cagliari Calcio,A,True,418,38,True,https://en.wikipedia.org/wiki/2014%E2%80%9315_Cagliari_Calcio_season,1388302586,2026-11-27T13:56:58Z,2026-11-29T21:28:06Z
+2014–15,Empoli FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2014%E2%80%9315_Empoli_FC_season,1388302661,2026-11-27T13:57:26Z,2026-11-29T21:28:06Z
+2014–15,Genoa CFC,A,True,418,38,True,https://en.wikipedia.org/wiki/2014%E2%80%9315_Genoa_CFC_season,1388302892,2026-11-27T13:58:56Z,2026-11-29T21:28:06Z
+2014–15,Hellas Verona FC,A,True,424,38,True,https://en.wikipedia.org/wiki/2014%E2%80%9315_Hellas_Verona_FC_season,1388302482,2026-11-27T13:56:13Z,2026-11-29T21:28:06Z
+2014–15,Inter Milan,A,True,418,38,True,https://en.wikipedia.org/wiki/2014%E2%80%9315_Inter_Milan_season,1388301963,2026-11-27T13:52:42Z,2026-11-29T21:28:06Z
+2014–15,Juventus FC,A,True,419,38,True,https://en.wikipedia.org/wiki/2014%E2%80%9315_Juventus_FC_season,1388301552,2026-11-27T13:50:06Z,2026-11-29T21:28:06Z
+2014–15,Parma FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2014%E2%80%9315_Parma_FC_season,1388302921,2026-11-27T13:59:06Z,2026-11-29T21:28:13Z
+2014–15,SS Lazio,A,True,426,38,True,https://en.wikipedia.org/wiki/2014%E2%80%9315_SS_Lazio_season,1388302386,2026-11-27T13:55:30Z,2026-11-29T21:28:06Z
+2014–15,SSC Napoli,A,True,418,38,True,https://en.wikipedia.org/wiki/2014%E2%80%9315_SSC_Napoli_season,1388302016,2026-11-27T13:53:02Z,2026-11-29T21:28:13Z
+2014–15,Torino FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2014%E2%80%9315_Torino_FC_season,1388301459,2026-11-27T13:49:30Z,2026-11-29T21:28:13Z
+2014–15,UC Sampdoria,A,True,431,38,False,https://en.wikipedia.org/wiki/2014%E2%80%9315_UC_Sampdoria_season,1388302932,2026-11-27T13:59:12Z,2026-11-29T21:28:13Z
+2014–15,US Città di Palermo,A,True,418,38,True,https://en.wikipedia.org/wiki/2014%E2%80%9315_US_Citt%C3%A0_di_Palermo_season,1388301401,2026-11-27T13:49:08Z,2026-11-29T21:28:13Z
+2014–15,US Sassuolo Calcio,A,True,420,38,True,https://en.wikipedia.org/wiki/2014%E2%80%9315_US_Sassuolo_Calcio_season,1388302897,2026-11-27T13:58:58Z,2026-11-29T21:28:13Z
+2014–15,Udinese Calcio,A,True,418,38,True,https://en.wikipedia.org/wiki/2014%E2%80%9315_Udinese_Calcio_season,1388302067,2026-11-27T13:53:21Z,2026-11-29T21:28:13Z
+2015–16,AC ChievoVerona,A,True,419,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_AC_ChievoVerona_season,1388309275,2026-11-27T14:39:01Z,2026-11-29T21:28:22Z
+2015–16,AC Milan,A,True,419,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_AC_Milan_season,1388307529,2026-11-27T14:28:20Z,2026-11-29T21:29:10Z
+2015–16,ACF Fiorentina,A,True,418,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_ACF_Fiorentina_season,1388308200,2026-11-27T14:32:58Z,2026-11-29T21:28:22Z
+2015–16,AS Roma,A,True,418,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_AS_Roma_season,1388308103,2026-11-27T14:32:22Z,2026-11-29T21:29:10Z
+2015–16,Atalanta BC,A,True,417,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_Atalanta_BC_season,1388308917,2026-11-27T14:37:06Z,2026-11-29T21:28:22Z
+2015–16,Bologna FC 1909,A,True,408,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_Bologna_FC_1909_season,1388308928,2026-11-27T14:37:09Z,2026-11-29T21:28:22Z
+2015–16,Carpi FC 1909,A,True,418,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_Carpi_FC_1909_season,1388309013,2026-11-27T14:37:39Z,2026-11-29T21:28:22Z
+2015–16,Empoli FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_Empoli_FC_season,1388309283,2026-11-27T14:39:05Z,2026-11-29T21:28:22Z
+2015–16,Frosinone Calcio,A,False,0,38,False,https://en.wikipedia.org/wiki/2015%E2%80%9316_Frosinone_Calcio_season,1388309445,2026-11-27T14:39:58Z,2026-11-29T21:28:22Z
+2015–16,Genoa CFC,A,True,417,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_Genoa_CFC_season,1388308987,2026-11-27T14:37:28Z,2026-11-29T21:28:22Z
+2015–16,Hellas Verona FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_Hellas_Verona_FC_season,1388308979,2026-11-27T14:37:25Z,2026-11-29T21:28:22Z
+2015–16,Inter Milan,A,True,418,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_Inter_Milan_season,1388308405,2026-11-27T14:34:06Z,2026-11-29T21:28:22Z
+2015–16,Juventus FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_Juventus_FC_season,1388308069,2026-11-27T14:32:06Z,2026-11-29T21:28:22Z
+2015–16,SS Lazio,A,True,418,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_SS_Lazio_season,1388308514,2026-11-27T14:34:43Z,2026-11-29T21:28:22Z
+2015–16,SSC Napoli,A,True,418,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_SSC_Napoli_season,1388308647,2026-11-27T14:35:29Z,2026-11-29T21:29:10Z
+2015–16,Torino FC,A,True,417,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_Torino_FC_season,1388309855,2026-11-27T14:42:17Z,2026-11-29T21:29:10Z
+2015–16,UC Sampdoria,A,True,417,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_UC_Sampdoria_season,1388308249,2026-11-27T14:33:14Z,2026-11-29T21:29:10Z
+2015–16,US Città di Palermo,A,True,418,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_US_Citt%C3%A0_di_Palermo_season,1388309621,2026-11-27T14:41:01Z,2026-11-29T21:29:10Z
+2015–16,US Sassuolo Calcio,A,True,418,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_US_Sassuolo_Calcio_season,1388309241,2026-11-27T14:38:53Z,2026-11-29T21:29:10Z
+2015–16,Udinese Calcio,A,True,420,38,True,https://en.wikipedia.org/wiki/2015%E2%80%9316_Udinese_Calcio_season,1388308658,2026-11-27T14:35:33Z,2026-11-29T21:29:10Z
+2016–17,AC ChievoVerona,A,True,420,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_AC_ChievoVerona_season,1388314561,2026-11-27T15:12:28Z,2026-11-29T21:30:09Z
+2016–17,AC Milan,A,True,418,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_AC_Milan_season,1388314669,2026-11-27T15:13:16Z,2026-11-29T21:30:14Z
+2016–17,ACF Fiorentina,A,True,418,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_ACF_Fiorentina_season,1388314363,2026-11-27T15:11:03Z,2026-11-29T21:30:09Z
+2016–17,AS Roma,A,True,418,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_AS_Roma_season,1388313557,2026-11-27T15:05:52Z,2026-11-29T21:30:14Z
+2016–17,Atalanta BC,A,True,418,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_Atalanta_BC_season,1388314543,2026-11-27T15:12:22Z,2026-11-29T21:30:09Z
+2016–17,Benevento Calcio,B,False,0,42,False,https://en.wikipedia.org/wiki/2016%E2%80%9317_Benevento_Calcio_season,1388491843,2026-11-28T11:39:48Z,2026-11-29T21:30:09Z
+2016–17,Bologna FC 1909,A,True,418,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_Bologna_FC_1909_season,1388314474,2026-11-27T15:11:53Z,2026-11-29T21:30:09Z
+2016–17,Cagliari Calcio,A,True,420,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_Cagliari_Calcio_season,1388314552,2026-11-27T15:12:25Z,2026-11-29T21:30:09Z
+2016–17,Delfino Pescara 1936,A,True,418,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_Delfino_Pescara_1936_season,1388315536,2026-11-27T15:18:58Z,2026-11-29T21:30:14Z
+2016–17,Empoli FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_Empoli_FC_season,1388314576,2026-11-27T15:12:34Z,2026-11-29T21:30:09Z
+2016–17,FC Crotone,A,True,418,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_FC_Crotone_season,1388314566,2026-11-27T15:12:31Z,2026-11-29T21:30:09Z
+2016–17,Genoa CFC,A,True,420,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_Genoa_CFC_season,1388314590,2026-11-27T15:12:41Z,2026-11-29T21:30:09Z
+2016–17,Inter Milan,A,True,417,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_Inter_Milan_season,1388314679,2026-11-27T15:13:20Z,2026-11-29T21:30:09Z
+2016–17,Juventus FC,A,True,419,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_Juventus_FC_season,1388313071,2026-11-27T15:02:52Z,2026-11-29T21:30:09Z
+2016–17,SS Lazio,A,True,417,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_SS_Lazio_season,1388314536,2026-11-27T15:12:18Z,2026-11-29T21:30:09Z
+2016–17,SSC Napoli,A,True,418,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_SSC_Napoli_season,1388314366,2026-11-27T15:11:07Z,2026-11-29T21:30:14Z
+2016–17,Torino FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_Torino_FC_season,1388314621,2026-11-27T15:12:52Z,2026-11-29T21:30:14Z
+2016–17,UC Sampdoria,A,True,418,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_UC_Sampdoria_season,1388314651,2026-11-27T15:13:10Z,2026-11-29T21:30:14Z
+2016–17,US Città di Palermo,A,True,417,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_US_Citt%C3%A0_di_Palermo_season,1388314693,2026-11-27T15:13:28Z,2026-11-29T21:30:14Z
+2016–17,US Sassuolo Calcio,A,True,418,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_US_Sassuolo_Calcio_season,1388314687,2026-11-27T15:13:24Z,2026-11-29T21:30:14Z
+2016–17,Udinese Calcio,A,True,418,38,True,https://en.wikipedia.org/wiki/2016%E2%80%9317_Udinese_Calcio_season,1388314610,2026-11-27T15:12:49Z,2026-11-29T21:30:14Z
+2016–17,Virtus Entella,B,False,0,42,False,https://en.wikipedia.org/wiki/2016%E2%80%9317_Virtus_Entella_season,1388315048,2026-11-27T15:15:55Z,2026-11-29T21:30:18Z
+2017–18,AC ChievoVerona,A,True,418,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_AC_ChievoVerona_season,1388446797,2026-11-28T06:21:17Z,2026-11-29T21:31:14Z
+2017–18,AC Milan,A,True,419,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_AC_Milan_season,1388446502,2026-11-28T06:19:24Z,2026-11-29T21:32:10Z
+2017–18,ACF Fiorentina,A,True,418,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_ACF_Fiorentina_season,1388446609,2026-11-28T06:20:09Z,2026-11-29T21:31:14Z
+2017–18,AS Roma,A,True,418,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_AS_Roma_season,1388446465,2026-11-28T06:19:09Z,2026-11-29T21:32:10Z
+2017–18,Atalanta BC,A,True,416,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_Atalanta_BC_season,1388446685,2026-11-28T06:20:42Z,2026-11-29T21:31:14Z
+2017–18,Benevento Calcio,A,True,418,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_Benevento_Calcio_season,1388446761,2026-11-28T06:21:03Z,2026-11-29T21:31:14Z
+2017–18,Bologna FC 1909,A,True,418,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_Bologna_FC_1909_season,1388446694,2026-11-28T06:20:45Z,2026-11-29T21:31:14Z
+2017–18,Cagliari Calcio,A,True,418,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_Cagliari_Calcio_season,1388446730,2026-11-28T06:20:54Z,2026-11-29T21:31:14Z
+2017–18,FC Crotone,A,True,418,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_FC_Crotone_season,1388446788,2026-11-28T06:21:14Z,2026-11-29T21:31:14Z
+2017–18,Genoa CFC,A,True,420,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_Genoa_CFC_season,1388448100,2026-11-28T06:29:44Z,2026-11-29T21:31:14Z
+2017–18,Hellas Verona FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_Hellas_Verona_FC_season,1388447038,2026-11-28T06:22:36Z,2026-11-29T21:31:14Z
+2017–18,Inter Milan,A,True,418,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_Inter_Milan_season,1388446750,2026-11-28T06:20:59Z,2026-11-29T21:31:14Z
+2017–18,Juventus FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_Juventus_FC_season,1388446556,2026-11-28T06:19:44Z,2026-11-29T21:31:14Z
+2017–18,Parma Calcio 1913,B,True,451,42,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_Parma_Calcio_1913_season,1388449303,2026-11-28T06:38:24Z,2026-11-29T21:32:10Z
+2017–18,SPAL,A,True,418,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_SPAL_season,1388447027,2026-11-28T06:22:32Z,2026-11-29T21:32:10Z
+2017–18,SS Lazio,A,True,411,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_SS_Lazio_season,1388446562,2026-11-28T06:19:48Z,2026-11-29T21:31:14Z
+2017–18,SSC Napoli,A,True,418,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_SSC_Napoli_season,1388446677,2026-11-28T06:20:39Z,2026-11-29T21:32:10Z
+2017–18,Torino FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_Torino_FC_season,1388446827,2026-11-28T06:21:28Z,2026-11-29T21:32:10Z
+2017–18,UC Sampdoria,A,True,418,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_UC_Sampdoria_season,1388447003,2026-11-28T06:22:24Z,2026-11-29T21:32:10Z
+2017–18,US Città di Palermo,B,True,580,42,False,https://en.wikipedia.org/wiki/2017%E2%80%9318_US_Citt%C3%A0_di_Palermo_season,1388475290,2026-11-28T09:21:22Z,2026-11-29T21:32:10Z
+2017–18,US Sassuolo Calcio,A,True,418,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_US_Sassuolo_Calcio_season,1388447011,2026-11-28T06:22:28Z,2026-11-29T21:32:10Z
+2017–18,Udinese Calcio,A,True,418,38,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_Udinese_Calcio_season,1388446812,2026-11-28T06:21:23Z,2026-11-29T21:32:10Z
+2018–19,AC ChievoVerona,A,True,418,38,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_AC_ChievoVerona_season,1388462686,2026-11-28T08:06:46Z,2026-11-29T21:33:10Z
+2018–19,AC Milan,A,True,419,38,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_AC_Milan_season,1388459521,2026-11-28T07:48:57Z,2026-11-29T21:33:15Z
+2018–19,ACF Fiorentina,A,True,418,38,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_ACF_Fiorentina_season,1388461495,2026-11-28T07:59:23Z,2026-11-29T21:33:10Z
+2018–19,AS Roma,A,True,417,38,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_AS_Roma_season,1388461130,2026-11-28T07:57:16Z,2026-11-29T21:33:15Z
+2018–19,Atalanta BC,A,True,417,38,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_Atalanta_BC_season,1388462050,2026-11-28T08:02:50Z,2026-11-29T21:33:10Z
+2018–19,Bologna FC 1909,A,True,417,38,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_Bologna_FC_1909_season,1388462116,2026-11-28T08:03:23Z,2026-11-29T21:33:10Z
+2018–19,Brescia Calcio,B,True,496,36,False,https://en.wikipedia.org/wiki/2018%E2%80%9319_Brescia_Calcio_season,1388468223,2026-11-28T08:37:34Z,2026-11-29T21:33:10Z
+2018–19,Cagliari Calcio,A,True,420,38,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_Cagliari_Calcio_season,1388462507,2026-11-28T08:06:07Z,2026-11-29T21:33:10Z
+2018–19,Empoli FC,A,True,341,38,False,https://en.wikipedia.org/wiki/2018%E2%80%9319_Empoli_FC_season,1388462917,2026-11-28T08:07:38Z,2026-11-29T21:33:10Z
+2018–19,Frosinone Calcio,A,True,341,38,False,https://en.wikipedia.org/wiki/2018%E2%80%9319_Frosinone_Calcio_season,1388462898,2026-11-28T08:07:35Z,2026-11-29T21:33:10Z
+2018–19,Genoa CFC,A,True,418,38,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_Genoa_CFC_season,1388462543,2026-11-28T08:06:17Z,2026-11-29T21:33:10Z
+2018–19,Hellas Verona FC,B,False,0,36,False,https://en.wikipedia.org/wiki/2018%E2%80%9319_Hellas_Verona_FC_season,1388477818,2026-11-28T09:39:03Z,2026-11-29T21:33:10Z
+2018–19,Inter Milan,A,True,418,38,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_Inter_Milan_season,1388460729,2026-11-28T07:55:12Z,2026-11-29T21:33:10Z
+2018–19,Juventus FC,A,True,408,38,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_Juventus_FC_season,1388460284,2026-11-28T07:52:52Z,2026-11-29T21:33:10Z
+2018–19,Parma Calcio 1913,A,True,418,38,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_Parma_Calcio_1913_season,1388460475,2026-11-28T07:53:56Z,2026-11-29T21:33:15Z
+2018–19,SPAL,A,True,352,38,False,https://en.wikipedia.org/wiki/2018%E2%80%9319_SPAL_season,1388462455,2026-11-28T08:05:48Z,2026-11-29T21:33:15Z
+2018–19,SS Lazio,A,True,418,38,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_SS_Lazio_season,1388461647,2026-11-28T08:00:22Z,2026-11-29T21:33:15Z
+2018–19,SSC Napoli,A,True,418,38,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_SSC_Napoli_season,1388461450,2026-11-28T07:59:04Z,2026-11-29T21:33:15Z
+2018–19,Torino FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_Torino_FC_season,1388462302,2026-11-28T08:04:41Z,2026-11-29T21:33:15Z
+2018–19,UC Sampdoria,A,True,418,38,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_UC_Sampdoria_season,1388461546,2026-11-28T07:59:46Z,2026-11-29T21:33:15Z
+2018–19,US Città di Palermo,B,True,503,36,False,https://en.wikipedia.org/wiki/2018%E2%80%9319_US_Citt%C3%A0_di_Palermo_season,1388464526,2026-11-28T08:12:39Z,2026-11-29T21:33:15Z
+2018–19,US Lecce,B,False,0,36,False,https://en.wikipedia.org/wiki/2018%E2%80%9319_US_Lecce_season,1388461841,2026-11-28T08:01:33Z,2026-11-29T21:33:15Z
+2018–19,US Sassuolo Calcio,A,True,418,38,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_US_Sassuolo_Calcio_season,1388462461,2026-11-28T08:05:50Z,2026-11-29T21:33:15Z
+2018–19,Udinese Calcio,A,True,417,38,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_Udinese_Calcio_season,1388461979,2026-11-28T08:02:27Z,2026-11-29T21:34:06Z
+2019–20,AC ChievoVerona,B,False,0,38,False,https://en.wikipedia.org/wiki/2019%E2%80%9320_AC_ChievoVerona_season,1388483528,2026-11-28T10:24:55Z,2026-11-29T21:36:06Z
+2019–20,AC Milan,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_AC_Milan_season,1388468021,2026-11-28T08:36:17Z,2026-11-29T21:37:10Z
+2019–20,ACF Fiorentina,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_ACF_Fiorentina_season,1388470632,2026-11-28T08:53:02Z,2026-11-29T21:36:06Z
+2019–20,AS Roma,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_AS_Roma_season,1388470527,2026-11-28T08:52:21Z,2026-11-29T21:37:10Z
+2019–20,Atalanta BC,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_Atalanta_BC_season,1388470758,2026-11-28T08:53:55Z,2026-11-29T21:36:06Z
+2019–20,Benevento Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2019%E2%80%9320_Benevento_Calcio_season,1388478349,2026-11-28T09:42:42Z,2026-11-29T21:36:06Z
+2019–20,Bologna FC 1909,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_Bologna_FC_1909_season,1388470934,2026-11-28T08:55:02Z,2026-11-29T21:36:06Z
+2019–20,Brescia Calcio,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_Brescia_Calcio_season,1388470332,2026-11-28T08:51:04Z,2026-11-29T21:36:06Z
+2019–20,Cagliari Calcio,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_Cagliari_Calcio_season,1388471690,2026-11-28T08:59:57Z,2026-11-29T21:36:06Z
+2019–20,FC Crotone,B,False,0,38,False,https://en.wikipedia.org/wiki/2019%E2%80%9320_FC_Crotone_season,1388481051,2026-11-28T10:03:27Z,2026-11-29T21:36:06Z
+2019–20,Frosinone Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2019%E2%80%9320_Frosinone_Calcio_season,1388483549,2026-11-28T10:25:05Z,2026-11-29T21:36:06Z
+2019–20,Genoa CFC,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_Genoa_CFC_season,1388471715,2026-11-28T09:00:07Z,2026-11-29T21:36:06Z
+2019–20,Hellas Verona FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_Hellas_Verona_FC_season,1388471969,2026-11-28T09:01:38Z,2026-11-29T21:36:06Z
+2019–20,Inter Milan,A,True,408,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_Inter_Milan_season,1388468707,2026-11-28T08:40:37Z,2026-11-29T21:36:06Z
+2019–20,Juventus FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_Juventus_FC_season,1388466991,2026-11-28T08:29:53Z,2026-11-29T21:37:10Z
+2019–20,Parma Calcio 1913,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_Parma_Calcio_1913_season,1388470871,2026-11-28T08:54:40Z,2026-11-29T21:37:10Z
+2019–20,SPAL,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_SPAL_season,1388471520,2026-11-28T08:58:45Z,2026-11-29T21:37:14Z
+2019–20,SS Lazio,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_SS_Lazio_season,1388470484,2026-11-28T08:52:04Z,2026-11-29T21:37:10Z
+2019–20,SSC Napoli,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_SSC_Napoli_season,1388470705,2026-11-28T08:53:31Z,2026-11-29T21:37:10Z
+2019–20,Spezia Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2019%E2%80%9320_Spezia_Calcio_season,1388483537,2026-11-28T10:24:57Z,2026-11-29T21:37:14Z
+2019–20,Torino FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_Torino_FC_season,1388471448,2026-11-28T08:58:17Z,2026-11-29T21:37:14Z
+2019–20,UC Sampdoria,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_UC_Sampdoria_season,1388471234,2026-11-28T08:56:56Z,2026-11-29T21:37:10Z
+2019–20,US Lecce,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_US_Lecce_season,1388471813,2026-11-28T09:00:42Z,2026-11-29T21:37:10Z
+2019–20,US Sassuolo Calcio,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_US_Sassuolo_Calcio_season,1388471790,2026-11-28T09:00:34Z,2026-11-29T21:37:14Z
+2019–20,Udinese Calcio,A,True,418,38,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_Udinese_Calcio_season,1388471488,2026-11-28T08:58:33Z,2026-11-29T21:37:14Z
+2020–21,AC ChievoVerona,B,False,0,38,False,https://en.wikipedia.org/wiki/2020%E2%80%9321_AC_ChievoVerona_season,1388483519,2026-11-28T10:24:52Z,2026-11-29T21:38:11Z
+2020–21,AC Milan,A,True,418,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_AC_Milan_season,1388477571,2026-11-28T09:37:43Z,2026-11-29T21:38:15Z
+2020–21,AC Monza,B,True,422,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_AC_Monza_season,1388481269,2026-11-28T10:05:23Z,2026-11-29T21:38:15Z
+2020–21,AC Pisa 1909,B,False,0,38,False,https://en.wikipedia.org/wiki/2020%E2%80%9321_AC_Pisa_1909_season,1388491664,2026-11-28T11:38:23Z,2026-11-29T21:39:10Z
+2020–21,ACF Fiorentina,A,True,415,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_ACF_Fiorentina_season,1388479831,2026-11-28T09:53:47Z,2026-11-29T21:38:11Z
+2020–21,AS Cittadella,B,False,0,38,False,https://en.wikipedia.org/wiki/2020%E2%80%9321_AS_Cittadella_season,1388483838,2026-11-28T10:27:23Z,2026-11-29T21:38:11Z
+2020–21,AS Roma,A,True,418,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_AS_Roma_season,1388478130,2026-11-28T09:41:01Z,2026-11-29T21:39:10Z
+2020–21,Atalanta BC,A,True,418,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_Atalanta_BC_season,1388477957,2026-11-28T09:39:50Z,2026-11-29T21:38:11Z
+2020–21,Benevento Calcio,A,False,0,38,False,https://en.wikipedia.org/wiki/2020%E2%80%9321_Benevento_Calcio_season,1388478359,2026-11-28T09:42:44Z,2026-11-29T21:38:11Z
+2020–21,Bologna FC 1909,A,True,418,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_Bologna_FC_1909_season,1388478752,2026-11-28T09:45:31Z,2026-11-29T21:38:11Z
+2020–21,Brescia Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2020%E2%80%9321_Brescia_Calcio_season,1388485471,2026-11-28T10:40:46Z,2026-11-29T21:38:11Z
+2020–21,Cagliari Calcio,A,True,418,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_Cagliari_Calcio_season,1388479782,2026-11-28T09:53:27Z,2026-11-29T21:38:11Z
+2020–21,Empoli FC,B,False,0,38,False,https://en.wikipedia.org/wiki/2020%E2%80%9321_Empoli_FC_season,1388481880,2026-11-28T10:10:46Z,2026-11-29T21:38:11Z
+2020–21,FC Crotone,A,True,417,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_FC_Crotone_season,1388480032,2026-11-28T09:55:39Z,2026-11-29T21:38:11Z
+2020–21,Frosinone Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2020%E2%80%9321_Frosinone_Calcio_season,1388490710,2026-11-28T11:29:20Z,2026-11-29T21:38:11Z
+2020–21,Genoa CFC,A,True,418,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_Genoa_CFC_season,1388480463,2026-11-28T09:59:17Z,2026-11-29T21:38:15Z
+2020–21,Hellas Verona FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_Hellas_Verona_FC_season,1388478397,2026-11-28T09:43:04Z,2026-11-29T21:38:15Z
+2020–21,Inter Milan,A,True,418,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_Inter_Milan_season,1388477614,2026-11-28T09:37:56Z,2026-11-29T21:38:15Z
+2020–21,Juventus FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_Juventus_FC_season,1388475569,2026-11-28T09:23:14Z,2026-11-29T21:38:15Z
+2020–21,LR Vicenza,B,False,0,38,False,https://en.wikipedia.org/wiki/2020%E2%80%9321_LR_Vicenza_season,1388507424,2026-11-28T13:57:42Z,2026-11-29T21:40:07Z
+2020–21,Parma Calcio 1913,A,True,416,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_Parma_Calcio_1913_season,1388479952,2026-11-28T09:54:48Z,2026-11-29T21:39:10Z
+2020–21,Reggina 1914,B,False,0,38,False,https://en.wikipedia.org/wiki/2020%E2%80%9321_Reggina_1914_season,1388481075,2026-11-28T10:03:38Z,2026-11-29T21:39:10Z
+2020–21,SPAL,B,True,413,38,False,https://en.wikipedia.org/wiki/2020%E2%80%9321_SPAL_season,1388481907,2026-11-28T10:11:01Z,2026-11-29T21:39:10Z
+2020–21,SS Lazio,A,True,418,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_SS_Lazio_season,1388477968,2026-11-28T09:39:53Z,2026-11-29T21:38:15Z
+2020–21,SSC Napoli,A,True,418,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_SSC_Napoli_season,1388477915,2026-11-28T09:39:32Z,2026-11-29T21:38:15Z
+2020–21,Spezia Calcio,A,True,418,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_Spezia_Calcio_season,1388480959,2026-11-28T10:02:35Z,2026-11-29T21:39:10Z
+2020–21,Torino FC,A,True,416,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_Torino_FC_season,1388480222,2026-11-28T09:57:18Z,2026-11-29T21:39:10Z
+2020–21,UC Sampdoria,A,True,418,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_UC_Sampdoria_season,1388480113,2026-11-28T09:56:20Z,2026-11-29T21:39:10Z
+2020–21,US Lecce,B,False,0,38,False,https://en.wikipedia.org/wiki/2020%E2%80%9321_US_Lecce_season,1388482641,2026-11-28T10:17:35Z,2026-11-29T21:38:15Z
+2020–21,US Salernitana 1919,B,False,0,38,False,https://en.wikipedia.org/wiki/2020%E2%80%9321_US_Salernitana_1919_season,1388482571,2026-11-28T10:16:54Z,2026-11-29T21:39:10Z
+2020–21,US Sassuolo Calcio,A,True,418,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_US_Sassuolo_Calcio_season,1388479143,2026-11-28T09:48:11Z,2026-11-29T21:39:10Z
+2020–21,Udinese Calcio,A,True,418,38,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_Udinese_Calcio_season,1388480218,2026-11-28T09:57:15Z,2026-11-29T21:39:10Z
+2020–21,Venezia FC,B,False,0,38,False,https://en.wikipedia.org/wiki/2020%E2%80%9321_Venezia_FC_season,1388483845,2026-11-28T10:27:25Z,2026-11-29T21:39:10Z
+2021–22,AC Milan,A,True,418,38,True,https://en.wikipedia.org/wiki/2021%E2%80%9322_AC_Milan_season,1388484218,2026-11-28T10:30:25Z,2026-11-29T21:41:07Z
+2021–22,AC Monza,B,True,418,38,True,https://en.wikipedia.org/wiki/2021%E2%80%9322_AC_Monza_season,1388486760,2026-11-28T10:52:17Z,2026-11-29T21:41:11Z
+2021–22,ACF Fiorentina,A,True,418,38,True,https://en.wikipedia.org/wiki/2021%E2%80%9322_ACF_Fiorentina_season,1388486029,2026-11-28T10:45:31Z,2026-11-29T21:41:07Z
+2021–22,AS Roma,A,True,419,38,True,https://en.wikipedia.org/wiki/2021%E2%80%9322_AS_Roma_season,1388485113,2026-11-28T10:37:56Z,2026-11-29T21:41:11Z
+2021–22,Ascoli Calcio 1898 FC,B,False,0,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_Ascoli_Calcio_1898_FC_season,1388490446,2026-11-28T11:26:55Z,2026-11-29T21:40:15Z
+2021–22,Atalanta BC,A,True,418,38,True,https://en.wikipedia.org/wiki/2021%E2%80%9322_Atalanta_BC_season,1388485573,2026-11-28T10:41:37Z,2026-11-29T21:40:15Z
+2021–22,Benevento Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_Benevento_Calcio_season,1388488310,2026-11-28T11:06:49Z,2026-11-29T21:40:15Z
+2021–22,Bologna FC 1909,A,True,413,38,True,https://en.wikipedia.org/wiki/2021%E2%80%9322_Bologna_FC_1909_season,1388486471,2026-11-28T10:49:46Z,2026-11-29T21:40:15Z
+2021–22,Brescia Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_Brescia_Calcio_season,1388490298,2026-11-28T11:25:36Z,2026-11-29T21:40:15Z
+2021–22,Cagliari Calcio,A,True,121,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_Cagliari_Calcio_season,1388486479,2026-11-28T10:49:50Z,2026-11-29T21:40:15Z
+2021–22,Como 1907,B,False,0,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_Como_1907_season,1388490466,2026-11-28T11:27:03Z,2026-11-29T21:40:15Z
+2021–22,Empoli FC,A,True,132,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_Empoli_FC_season,1388485131,2026-11-28T10:38:06Z,2026-11-29T21:41:07Z
+2021–22,Frosinone Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_Frosinone_Calcio_season,1388490528,2026-11-28T11:27:39Z,2026-11-29T21:41:07Z
+2021–22,Genoa CFC,A,True,132,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_Genoa_CFC_season,1388486484,2026-11-28T10:49:53Z,2026-11-29T21:41:07Z
+2021–22,Hellas Verona FC,A,True,187,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_Hellas_Verona_FC_season,1388486489,2026-11-28T10:49:56Z,2026-11-29T21:41:07Z
+2021–22,Inter Milan,A,True,417,38,True,https://en.wikipedia.org/wiki/2021%E2%80%9322_Inter_Milan_season,1388485122,2026-11-28T10:38:00Z,2026-11-29T21:41:07Z
+2021–22,Juventus FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2021%E2%80%9322_Juventus_FC_season,1388483810,2026-11-28T10:27:08Z,2026-11-29T21:41:07Z
+2021–22,Parma Calcio 1913,B,False,0,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_Parma_Calcio_1913_season,1388485784,2026-11-28T10:43:35Z,2026-11-29T21:41:11Z
+2021–22,Pisa SC,B,False,0,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_Pisa_SC_season,1388490442,2026-11-28T11:26:53Z,2026-11-29T21:41:11Z
+2021–22,Pordenone Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_Pordenone_Calcio_season,1388490462,2026-11-28T11:27:01Z,2026-11-29T21:41:11Z
+2021–22,Reggina 1914,B,True,22,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_Reggina_1914_season,1388487529,2026-11-28T10:59:07Z,2026-11-29T21:41:11Z
+2021–22,SS Lazio,A,True,418,38,True,https://en.wikipedia.org/wiki/2021%E2%80%9322_SS_Lazio_season,1388485374,2026-11-28T10:39:56Z,2026-11-29T21:41:07Z
+2021–22,SSC Napoli,A,True,418,38,True,https://en.wikipedia.org/wiki/2021%E2%80%9322_SSC_Napoli_season,1388484991,2026-11-28T10:36:56Z,2026-11-29T21:41:11Z
+2021–22,Spezia Calcio,A,True,86,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_Spezia_Calcio_season,1388486509,2026-11-28T10:50:06Z,2026-11-29T21:42:09Z
+2021–22,Torino FC,A,True,417,38,True,https://en.wikipedia.org/wiki/2021%E2%80%9322_Torino_FC_season,1388486494,2026-11-28T10:50:00Z,2026-11-29T21:42:09Z
+2021–22,UC Sampdoria,A,True,88,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_UC_Sampdoria_season,1388486511,2026-11-28T10:50:09Z,2026-11-29T21:41:11Z
+2021–22,US Alessandria Calcio 1912,B,False,0,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_US_Alessandria_Calcio_1912_season,1388491173,2026-11-28T11:33:41Z,2026-11-29T21:40:15Z
+2021–22,US Cremonese,B,False,0,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_US_Cremonese_season,1388490292,2026-11-28T11:25:33Z,2026-11-29T21:40:15Z
+2021–22,US Lecce,B,False,0,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_US_Lecce_season,1388490302,2026-11-28T11:25:38Z,2026-11-29T21:41:07Z
+2021–22,US Salernitana 1919,A,False,0,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_US_Salernitana_1919_season,1388486525,2026-11-28T10:50:16Z,2026-11-29T21:41:11Z
+2021–22,US Sassuolo Calcio,A,True,88,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_US_Sassuolo_Calcio_season,1388485842,2026-11-28T10:43:56Z,2026-11-29T21:42:09Z
+2021–22,Udinese Calcio,A,True,422,38,True,https://en.wikipedia.org/wiki/2021%E2%80%9322_Udinese_Calcio_season,1388486501,2026-11-28T10:50:03Z,2026-11-29T21:42:09Z
+2021–22,Venezia FC,A,True,184,38,False,https://en.wikipedia.org/wiki/2021%E2%80%9322_Venezia_FC_season,1388486520,2026-11-28T10:50:12Z,2026-11-29T21:42:09Z
+2022–23,AC Milan,A,True,418,38,True,https://en.wikipedia.org/wiki/2022%E2%80%9323_AC_Milan_season,1388490988,2026-11-28T11:31:49Z,2026-11-29T21:44:11Z
+2022–23,AC Monza,A,True,418,38,True,https://en.wikipedia.org/wiki/2022%E2%80%9323_AC_Monza_season,1388492970,2026-11-28T11:50:24Z,2026-11-29T21:44:11Z
+2022–23,AC Perugia Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_AC_Perugia_Calcio_season,1388497150,2026-11-28T12:26:07Z,2026-11-29T21:44:11Z
+2022–23,ACF Fiorentina,A,True,276,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_ACF_Fiorentina_season,1388492587,2026-11-28T11:46:43Z,2026-11-29T21:44:07Z
+2022–23,AS Cittadella,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_AS_Cittadella_season,1388494407,2026-11-28T12:01:03Z,2026-11-29T21:42:21Z
+2022–23,AS Roma,A,True,415,38,True,https://en.wikipedia.org/wiki/2022%E2%80%9323_AS_Roma_season,1388492238,2026-11-28T11:43:17Z,2026-11-29T21:44:15Z
+2022–23,Ascoli Calcio 1898 FC,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_Ascoli_Calcio_1898_FC_season,1388494609,2026-11-28T12:02:34Z,2026-11-29T21:42:21Z
+2022–23,Atalanta BC,A,True,411,38,True,https://en.wikipedia.org/wiki/2022%E2%80%9323_Atalanta_BC_season,1388492592,2026-11-28T11:46:47Z,2026-11-29T21:42:21Z
+2022–23,Benevento Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_Benevento_Calcio_season,1388493624,2026-11-28T11:55:46Z,2026-11-29T21:42:21Z
+2022–23,Bologna FC 1909,A,True,418,38,True,https://en.wikipedia.org/wiki/2022%E2%80%9323_Bologna_FC_1909_season,1388492876,2026-11-28T11:49:39Z,2026-11-29T21:42:21Z
+2022–23,Brescia Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_Brescia_Calcio_season,1388493750,2026-11-28T11:56:36Z,2026-11-29T21:42:21Z
+2022–23,Cagliari Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_Cagliari_Calcio_season,1388494109,2026-11-28T11:59:06Z,2026-11-29T21:42:21Z
+2022–23,Como 1907,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_Como_1907_season,1388494497,2026-11-28T12:01:36Z,2026-11-29T21:42:21Z
+2022–23,Cosenza Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_Cosenza_Calcio_season,1388494975,2026-11-28T12:05:52Z,2026-11-29T21:44:07Z
+2022–23,Empoli FC,A,True,424,38,True,https://en.wikipedia.org/wiki/2022%E2%80%9323_Empoli_FC_season,1388493229,2026-11-28T11:52:40Z,2026-11-29T21:44:07Z
+2022–23,FC Südtirol,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_FC_S%C3%BCdtirol_season,1388494360,2026-11-28T12:00:44Z,2026-11-29T21:44:15Z
+2022–23,Frosinone Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_Frosinone_Calcio_season,1388496469,2026-11-28T12:19:50Z,2026-11-29T21:44:07Z
+2022–23,Genoa CFC,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_Genoa_CFC_season,1388493672,2026-11-28T11:56:04Z,2026-11-29T21:44:07Z
+2022–23,Hellas Verona FC,A,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_Hellas_Verona_FC_season,1388493050,2026-11-28T11:51:03Z,2026-11-29T21:44:07Z
+2022–23,Inter Milan,A,True,418,38,True,https://en.wikipedia.org/wiki/2022%E2%80%9323_Inter_Milan_season,1388492224,2026-11-28T11:43:05Z,2026-11-29T21:44:07Z
+2022–23,Juventus FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2022%E2%80%9323_Juventus_FC_season,1388492078,2026-11-28T11:41:34Z,2026-11-29T21:44:07Z
+2022–23,Modena FC 2018,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_Modena_FC_2018_season,1388494419,2026-11-28T12:01:07Z,2026-11-29T21:44:11Z
+2022–23,Palermo FC,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_Palermo_FC_season,1388492987,2026-11-28T11:50:31Z,2026-11-29T21:44:11Z
+2022–23,Parma Calcio 1913,B,True,418,38,True,https://en.wikipedia.org/wiki/2022%E2%80%9323_Parma_Calcio_1913_season,1388493562,2026-11-28T11:55:15Z,2026-11-29T21:44:11Z
+2022–23,Pisa SC,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_Pisa_SC_season,1388494454,2026-11-28T12:01:21Z,2026-11-29T21:44:11Z
+2022–23,Reggina 1914,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_Reggina_1914_season,1388493931,2026-11-28T11:57:55Z,2026-11-29T21:44:15Z
+2022–23,SPAL,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_SPAL_season,1388494133,2026-11-28T11:59:14Z,2026-11-29T21:44:15Z
+2022–23,SS Lazio,A,True,419,38,True,https://en.wikipedia.org/wiki/2022%E2%80%9323_SS_Lazio_season,1388492515,2026-11-28T11:46:03Z,2026-11-29T21:44:11Z
+2022–23,SSC Bari,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_SSC_Bari_season,1388494398,2026-11-28T12:00:58Z,2026-11-29T21:42:21Z
+2022–23,SSC Napoli,A,True,418,38,True,https://en.wikipedia.org/wiki/2022%E2%80%9323_SSC_Napoli_season,1388492376,2026-11-28T11:44:35Z,2026-11-29T21:44:11Z
+2022–23,Spezia Calcio,A,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_Spezia_Calcio_season,1388493254,2026-11-28T11:52:58Z,2026-11-29T21:44:15Z
+2022–23,Ternana Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_Ternana_Calcio_season,1388497262,2026-11-28T12:27:21Z,2026-11-29T21:44:15Z
+2022–23,Torino FC,A,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_Torino_FC_season,1388492920,2026-11-28T11:50:02Z,2026-11-29T21:44:15Z
+2022–23,UC Sampdoria,A,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_UC_Sampdoria_season,1388492765,2026-11-28T11:48:31Z,2026-11-29T21:44:15Z
+2022–23,US Cremonese,A,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_US_Cremonese_season,1388493106,2026-11-28T11:51:28Z,2026-11-29T21:44:07Z
+2022–23,US Lecce,A,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_US_Lecce_season,1388493135,2026-11-28T11:51:41Z,2026-11-29T21:44:11Z
+2022–23,US Salernitana 1919,A,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_US_Salernitana_1919_season,1388493040,2026-11-28T11:50:58Z,2026-11-29T21:44:15Z
+2022–23,US Sassuolo Calcio,A,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_US_Sassuolo_Calcio_season,1388492980,2026-11-28T11:50:28Z,2026-11-29T21:44:15Z
+2022–23,Udinese Calcio,A,True,88,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_Udinese_Calcio_season,1388493003,2026-11-28T11:50:37Z,2026-11-29T21:44:15Z
+2022–23,Venezia FC,B,False,0,38,False,https://en.wikipedia.org/wiki/2022%E2%80%9323_Venezia_FC_season,1388493691,2026-11-28T11:56:13Z,2026-11-29T21:45:07Z
+2023–24,AC Milan,A,True,418,38,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_AC_Milan_season,1388498373,2026-11-28T12:38:52Z,2026-11-29T21:47:07Z
+2023–24,AC Monza,A,True,605,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_AC_Monza_season,1388500279,2026-11-28T12:53:58Z,2026-11-29T21:47:07Z
+2023–24,AC Reggiana 1919,B,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_AC_Reggiana_1919_season,1388503198,2026-11-28T13:17:44Z,2026-11-29T21:47:11Z
+2023–24,ACF Fiorentina,A,True,417,38,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_ACF_Fiorentina_season,1388498346,2026-11-28T12:38:36Z,2026-11-29T21:46:07Z
+2023–24,AS Cittadella,B,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_AS_Cittadella_season,1388503070,2026-11-28T13:16:29Z,2026-11-29T21:46:07Z
+2023–24,AS Roma,A,True,398,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_AS_Roma_season,1388498378,2026-11-28T12:38:56Z,2026-11-29T21:47:11Z
+2023–24,Ascoli Calcio 1898 FC,B,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Ascoli_Calcio_1898_FC_season,1388503037,2026-11-28T13:16:12Z,2026-11-29T21:45:15Z
+2023–24,Atalanta BC,A,True,418,38,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_Atalanta_BC_season,1388498341,2026-11-28T12:38:31Z,2026-11-29T21:45:15Z
+2023–24,Bologna FC 1909,A,True,418,38,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_Bologna_FC_1909_season,1388501222,2026-11-28T13:00:38Z,2026-11-29T21:45:15Z
+2023–24,Brescia Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Brescia_Calcio_season,1388503047,2026-11-28T13:16:17Z,2026-11-29T21:45:15Z
+2023–24,Cagliari Calcio,A,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Cagliari_Calcio_season,1388501690,2026-11-28T13:03:56Z,2026-11-29T21:45:15Z
+2023–24,Calcio Lecco 1912,B,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Calcio_Lecco_1912_season,1388503185,2026-11-28T13:17:35Z,2026-11-29T21:46:11Z
+2023–24,Como 1907,B,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Como_1907_season,1388503106,2026-11-28T13:16:49Z,2026-11-29T21:46:07Z
+2023–24,Cosenza Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Cosenza_Calcio_season,1388503110,2026-11-28T13:16:52Z,2026-11-29T21:46:07Z
+2023–24,Empoli FC,A,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Empoli_FC_season,1388501539,2026-11-28T13:02:56Z,2026-11-29T21:46:07Z
+2023–24,FC Südtirol,B,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_FC_S%C3%BCdtirol_season,1388503242,2026-11-28T13:18:09Z,2026-11-29T21:47:11Z
+2023–24,Feralpisalò,B,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Feralpisal%C3%B2_season,1388503136,2026-11-28T13:17:09Z,2026-11-29T21:46:07Z
+2023–24,Frosinone Calcio,A,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Frosinone_Calcio_season,1388502047,2026-11-28T13:06:48Z,2026-11-29T21:46:07Z
+2023–24,Genoa CFC,A,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Genoa_CFC_season,1388502061,2026-11-28T13:06:55Z,2026-11-29T21:46:11Z
+2023–24,Hellas Verona FC,A,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Hellas_Verona_FC_season,1388502001,2026-11-28T13:06:22Z,2026-11-29T21:46:11Z
+2023–24,Inter Milan,A,True,418,38,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_Inter_Milan_season,1388498354,2026-11-28T12:38:40Z,2026-11-29T21:46:11Z
+2023–24,Juventus FC,A,True,415,38,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_Juventus_FC_season,1388498361,2026-11-28T12:38:45Z,2026-11-29T21:46:11Z
+2023–24,Modena FC 2018,B,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Modena_FC_2018_season,1388503188,2026-11-28T13:17:38Z,2026-11-29T21:47:07Z
+2023–24,Palermo FC,B,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Palermo_FC_season,1388500798,2026-11-28T12:57:48Z,2026-11-29T21:47:07Z
+2023–24,Parma Calcio 1913,B,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Parma_Calcio_1913_season,1388503166,2026-11-28T13:17:23Z,2026-11-29T21:47:07Z
+2023–24,Pisa SC,B,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Pisa_SC_season,1388503191,2026-11-28T13:17:40Z,2026-11-29T21:47:07Z
+2023–24,SS Lazio,A,True,405,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_SS_Lazio_season,1388498368,2026-11-28T12:38:49Z,2026-11-29T21:46:11Z
+2023–24,SSC Bari,B,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_SSC_Bari_season,1388503043,2026-11-28T13:16:14Z,2026-11-29T21:45:15Z
+2023–24,SSC Napoli,A,True,418,38,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_SSC_Napoli_season,1388500734,2026-11-28T12:57:20Z,2026-11-29T21:47:07Z
+2023–24,Spezia Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Spezia_Calcio_season,1388503239,2026-11-28T13:18:06Z,2026-11-29T21:47:11Z
+2023–24,Ternana Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Ternana_Calcio_season,1388504618,2026-11-28T13:30:19Z,2026-11-29T21:47:11Z
+2023–24,Torino FC,A,True,443,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Torino_FC_season,1388501333,2026-11-28T13:01:24Z,2026-11-29T21:47:11Z
+2023–24,UC Sampdoria,B,True,410,38,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_UC_Sampdoria_season,1388503227,2026-11-28T13:18:01Z,2026-11-29T21:47:11Z
+2023–24,US Catanzaro 1929,B,True,418,38,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_US_Catanzaro_1929_season,1388503060,2026-11-28T13:16:22Z,2026-11-29T21:46:07Z
+2023–24,US Cremonese,B,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_US_Cremonese_season,1388503076,2026-11-28T13:16:31Z,2026-11-29T21:46:07Z
+2023–24,US Lecce,A,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_US_Lecce_season,1388502148,2026-11-28T13:07:45Z,2026-11-29T21:46:11Z
+2023–24,US Salernitana 1919,A,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_US_Salernitana_1919_season,1388501464,2026-11-28T13:02:22Z,2026-11-29T21:47:11Z
+2023–24,US Sassuolo Calcio,A,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_US_Sassuolo_Calcio_season,1388501160,2026-11-28T13:00:15Z,2026-11-29T21:47:11Z
+2023–24,Udinese Calcio,A,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Udinese_Calcio_season,1388501231,2026-11-28T13:00:41Z,2026-11-29T21:48:06Z
+2023–24,Venezia FC,B,False,0,38,False,https://en.wikipedia.org/wiki/2023%E2%80%9324_Venezia_FC_season,1388504330,2026-11-28T13:27:34Z,2026-11-29T21:48:06Z
+2024–25,AC Milan,A,True,417,38,True,https://en.wikipedia.org/wiki/2024%E2%80%9325_AC_Milan_season,1388505840,2026-11-28T13:42:01Z,2026-11-29T21:49:07Z
+2024–25,AC Monza,A,True,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_AC_Monza_season,1388506899,2026-11-28T13:52:17Z,2026-11-29T21:49:07Z
+2024–25,ACF Fiorentina,A,True,418,38,True,https://en.wikipedia.org/wiki/2024%E2%80%9325_ACF_Fiorentina_season,1388507029,2026-11-28T13:53:35Z,2026-11-29T21:48:19Z
+2024–25,AS Cittadella,B,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_AS_Cittadella_season,1388512087,2026-11-28T14:34:56Z,2026-11-29T21:48:15Z
+2024–25,AS Roma,A,True,427,38,True,https://en.wikipedia.org/wiki/2024%E2%80%9325_AS_Roma_season,1388507585,2026-11-28T13:59:06Z,2026-11-29T21:49:07Z
+2024–25,Atalanta BC,A,True,418,38,True,https://en.wikipedia.org/wiki/2024%E2%80%9325_Atalanta_BC_season,1388506781,2026-11-28T13:51:08Z,2026-11-29T21:48:15Z
+2024–25,Bologna FC 1909,A,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_Bologna_FC_1909_season,1388506801,2026-11-28T13:51:25Z,2026-11-29T21:48:15Z
+2024–25,Brescia Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_Brescia_Calcio_season,1388511045,2026-11-28T14:27:56Z,2026-11-29T21:48:15Z
+2024–25,Cagliari Calcio,A,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_Cagliari_Calcio_season,1388507712,2026-11-28T14:00:19Z,2026-11-29T21:48:15Z
+2024–25,Carrarese Calcio 1908,B,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_Carrarese_Calcio_1908_season,1388509621,2026-11-28T14:17:42Z,2026-11-29T21:48:15Z
+2024–25,Cesena FC,B,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_Cesena_FC_season,1388513424,2026-11-28T14:44:41Z,2026-11-29T21:48:15Z
+2024–25,Como 1907,A,True,431,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_Como_1907_season,1388506987,2026-11-28T13:53:07Z,2026-11-29T21:48:15Z
+2024–25,Empoli FC,A,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_Empoli_FC_season,1388508217,2026-11-28T14:05:17Z,2026-11-29T21:48:19Z
+2024–25,FC Südtirol,B,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_FC_S%C3%BCdtirol_season,1388510237,2026-11-28T14:22:31Z,2026-11-29T21:49:11Z
+2024–25,Frosinone Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_Frosinone_Calcio_season,1388509524,2026-11-28T14:16:56Z,2026-11-29T21:48:19Z
+2024–25,Genoa CFC,A,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_Genoa_CFC_season,1388507696,2026-11-28T14:00:13Z,2026-11-29T21:48:19Z
+2024–25,Hellas Verona FC,A,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_Hellas_Verona_FC_season,1388507328,2026-11-28T13:56:43Z,2026-11-29T21:48:19Z
+2024–25,Inter Milan,A,True,418,38,True,https://en.wikipedia.org/wiki/2024%E2%80%9325_Inter_Milan_season,1388506626,2026-11-28T13:49:37Z,2026-11-29T21:48:19Z
+2024–25,Juventus FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2024%E2%80%9325_Juventus_FC_season,1388506921,2026-11-28T13:52:28Z,2026-11-29T21:48:19Z
+2024–25,Palermo FC,B,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_Palermo_FC_season,1388509637,2026-11-28T14:17:53Z,2026-11-29T21:49:07Z
+2024–25,Parma Calcio 1913,A,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_Parma_Calcio_1913_season,1388507089,2026-11-28T13:54:07Z,2026-11-29T21:49:07Z
+2024–25,Pisa SC,B,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_Pisa_SC_season,1388513086,2026-11-28T14:42:11Z,2026-11-29T21:49:07Z
+2024–25,SS Juve Stabia,B,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_SS_Juve_Stabia_season,1388515131,2026-11-28T14:58:13Z,2026-11-29T21:48:19Z
+2024–25,SS Lazio,A,True,408,38,True,https://en.wikipedia.org/wiki/2024%E2%80%9325_SS_Lazio_season,1388507053,2026-11-28T13:53:48Z,2026-11-29T21:48:19Z
+2024–25,SSC Napoli,A,True,417,38,True,https://en.wikipedia.org/wiki/2024%E2%80%9325_SSC_Napoli_season,1388506972,2026-11-28T13:52:57Z,2026-11-29T21:49:07Z
+2024–25,Torino FC,A,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_Torino_FC_season,1388508294,2026-11-28T14:05:56Z,2026-11-29T21:49:11Z
+2024–25,UC Sampdoria,B,True,418,38,True,https://en.wikipedia.org/wiki/2024%E2%80%9325_UC_Sampdoria_season,1388516622,2026-11-28T15:10:26Z,2026-11-29T21:49:07Z
+2024–25,US Catanzaro 1929,B,True,418,38,True,https://en.wikipedia.org/wiki/2024%E2%80%9325_US_Catanzaro_1929_season,1388511751,2026-11-28T14:32:47Z,2026-11-29T21:48:15Z
+2024–25,US Cremonese,B,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_US_Cremonese_season,1388515764,2026-11-28T15:03:23Z,2026-11-29T21:48:15Z
+2024–25,US Lecce,A,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_US_Lecce_season,1388507706,2026-11-28T14:00:16Z,2026-11-29T21:48:19Z
+2024–25,US Salernitana 1919,B,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_US_Salernitana_1919_season,1388515067,2026-11-28T14:57:37Z,2026-11-29T21:49:07Z
+2024–25,US Sassuolo Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_US_Sassuolo_Calcio_season,1388509514,2026-11-28T14:16:48Z,2026-11-29T21:49:11Z
+2024–25,Udinese Calcio,A,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_Udinese_Calcio_season,1388507547,2026-11-28T13:58:48Z,2026-11-29T21:49:11Z
+2024–25,Venezia FC,A,False,0,38,False,https://en.wikipedia.org/wiki/2024%E2%80%9325_Venezia_FC_season,1388507319,2026-11-28T13:56:38Z,2026-11-29T21:49:11Z
+2025–26,AC Milan,A,True,418,38,True,https://en.wikipedia.org/wiki/2025%E2%80%9326_AC_Milan_season,1388513994,2026-11-28T14:48:51Z,2026-11-29T21:53:06Z
+2025–26,AC Monza,B,False,0,38,False,https://en.wikipedia.org/wiki/2025%E2%80%9326_AC_Monza_season,1388518001,2026-11-28T15:19:50Z,2026-11-29T21:53:06Z
+2025–26,AC Reggiana 1919,B,False,0,38,False,https://en.wikipedia.org/wiki/2025%E2%80%9326_AC_Reggiana_1919_season,1388517861,2026-11-28T15:19:02Z,2026-11-29T21:53:06Z
+2025–26,ACF Fiorentina,A,True,418,38,True,https://en.wikipedia.org/wiki/2025%E2%80%9326_ACF_Fiorentina_season,1388515287,2026-11-28T14:59:26Z,2026-11-29T21:52:07Z
+2025–26,AS Roma,A,True,418,38,True,https://en.wikipedia.org/wiki/2025%E2%80%9326_AS_Roma_season,1388515429,2026-11-28T15:00:28Z,2026-11-29T21:53:06Z
+2025–26,Atalanta BC,A,True,418,38,True,https://en.wikipedia.org/wiki/2025%E2%80%9326_Atalanta_BC_season,1388515299,2026-11-28T14:59:35Z,2026-11-29T21:51:07Z
+2025–26,Bologna FC 1909,A,False,0,38,False,https://en.wikipedia.org/wiki/2025%E2%80%9326_Bologna_FC_1909_season,1388515292,2026-11-28T14:59:31Z,2026-11-29T21:51:07Z
+2025–26,Cagliari Calcio,A,False,0,38,False,https://en.wikipedia.org/wiki/2025%E2%80%9326_Cagliari_Calcio_season,1388520093,2026-11-28T15:34:02Z,2026-11-29T21:51:07Z
+2025–26,Como 1907,A,True,419,38,True,https://en.wikipedia.org/wiki/2025%E2%80%9326_Como_1907_season,1388514100,2026-11-28T14:49:38Z,2026-11-29T21:51:07Z
+2025–26,Delfino Pescara 1936,B,False,0,38,False,https://en.wikipedia.org/wiki/2025%E2%80%9326_Delfino_Pescara_1936_season,1388518166,2026-11-28T15:20:59Z,2026-11-29T21:53:06Z
+2025–26,Empoli FC,B,True,418,38,True,https://en.wikipedia.org/wiki/2025%E2%80%9326_Empoli_FC_season,1388517870,2026-11-28T15:19:06Z,2026-11-29T21:52:07Z
+2025–26,FC Südtirol,B,False,0,38,False,https://en.wikipedia.org/wiki/2025%E2%80%9326_FC_S%C3%BCdtirol_season,1388517940,2026-11-28T15:19:27Z,2026-11-29T21:53:10Z
+2025–26,Frosinone Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2025%E2%80%9326_Frosinone_Calcio_season,1388518048,2026-11-28T15:20:08Z,2026-11-29T21:52:07Z
+2025–26,Hellas Verona FC,A,False,0,38,False,https://en.wikipedia.org/wiki/2025%E2%80%9326_Hellas_Verona_FC_season,1388515421,2026-11-28T15:00:24Z,2026-11-29T21:52:07Z
+2025–26,Inter Milan,A,True,417,38,True,https://en.wikipedia.org/wiki/2025%E2%80%9326_Inter_Milan_season,1388515322,2026-11-28T14:59:44Z,2026-11-29T21:52:07Z
+2025–26,Juventus FC,A,True,418,38,True,https://en.wikipedia.org/wiki/2025%E2%80%9326_Juventus_FC_season,1388515313,2026-11-28T14:59:39Z,2026-11-29T21:52:07Z
+2025–26,Modena FC 2018,B,False,0,38,False,https://en.wikipedia.org/wiki/2025%E2%80%9326_Modena_FC_2018_season,1388518080,2026-11-28T15:20:21Z,2026-11-29T21:53:06Z
+2025–26,Palermo FC,B,False,0,38,False,https://en.wikipedia.org/wiki/2025%E2%80%9326_Palermo_FC_season,1388516220,2026-11-28T15:07:31Z,2026-11-29T21:53:06Z
+2025–26,SS Juve Stabia,B,False,0,38,False,https://en.wikipedia.org/wiki/2025%E2%80%9326_SS_Juve_Stabia_season,1388517891,2026-11-28T15:19:15Z,2026-11-29T21:52:07Z
+2025–26,SS Lazio,A,True,418,38,True,https://en.wikipedia.org/wiki/2025%E2%80%9326_SS_Lazio_season,1388515275,2026-11-28T14:59:22Z,2026-11-29T21:52:07Z
+2025–26,SSC Bari,B,True,418,38,True,https://en.wikipedia.org/wiki/2025%E2%80%9326_SSC_Bari_season,1388518215,2026-11-28T15:21:20Z,2026-11-29T21:51:07Z
+2025–26,SSC Napoli,A,True,418,38,True,https://en.wikipedia.org/wiki/2025%E2%80%9326_SSC_Napoli_season,1388515271,2026-11-28T14:59:19Z,2026-11-29T21:53:06Z
+2025–26,Spezia Calcio,B,False,0,38,False,https://en.wikipedia.org/wiki/2025%E2%80%9326_Spezia_Calcio_season,1388518072,2026-11-28T15:20:19Z,2026-11-29T21:53:06Z
+2025–26,UC Sampdoria,B,True,415,38,True,https://en.wikipedia.org/wiki/2025%E2%80%9326_UC_Sampdoria_season,1388516690,2026-11-28T15:10:54Z,2026-11-29T21:53:06Z
+2025–26,US Avellino 1912,B,True,418,38,True,https://en.wikipedia.org/wiki/2025%E2%80%9326_US_Avellino_1912_season,1388517356,2026-11-28T15:15:33Z,2026-11-29T21:51:07Z
+2025–26,US Catanzaro 1929,B,True,418,38,True,https://en.wikipedia.org/wiki/2025%E2%80%9326_US_Catanzaro_1929_season,1388517879,2026-11-28T15:19:09Z,2026-11-29T21:51:07Z
+2025–26,US Cremonese,A,False,0,38,False,https://en.wikipedia.org/wiki/2025%E2%80%9326_US_Cremonese_season,1388516635,2026-11-28T15:10:30Z,2026-11-29T21:51:07Z
+2025–26,US Lecce,A,False,0,38,False,https://en.wikipedia.org/wiki/2025%E2%80%9326_US_Lecce_season,1388516904,2026-11-28T15:12:31Z,2026-11-29T21:52:07Z
+2025–26,Udinese Calcio,A,False,0,38,False,https://en.wikipedia.org/wiki/2025%E2%80%9326_Udinese_Calcio_season,1388522092,2026-11-28T15:50:24Z,2026-11-29T21:53:10Z
+2025–26,Venezia FC,B,False,0,38,False,https://en.wikipedia.org/wiki/2025%E2%80%9326_Venezia_FC_season,1388518222,2026-11-28T15:21:24Z,2026-11-29T21:53:10Z
