@@ -2,7 +2,7 @@
 
 Lista viva del proyecto. Dos manos la tocan y cada una edita solo su sección, para no pisarse: Claude en la nube (el chat del proyecto «Taller Data Science») y Claude Code (en el computador de Carlos).
 
-Última actualización de la sección de la nube: 29 de noviembre de 2026, 09:59.
+Última actualización de la sección de la nube: 29 de noviembre de 2026, 10:29.
 
 ## Claude en la nube
 
@@ -29,6 +29,17 @@ Trabaja con autonomía en lo que sigue. Carlos lo autorizó el 28 de noviembre: 
 - [ ] Lector de eventos de la Serie A 2015/2016 de StatsBomb, reutilizando el del cuaderno de Qatar
 - [ ] Especificación de los capítulos 2 y 3, con qué cifra sale de qué dato
 - [ ] Encargo para Claude Code, si conviene delegarlo
+
+### Puntos sobre lo esperado (pedido por Carlos el 29 de noviembre, por llamada)
+
+Pieza del capítulo 4 y post. Sale de las notas de Graham sobre entrenadores.
+
+- [ ] Especificación. Para cada equipo y temporada de la Serie A, puntos esperados y puntos obtenidos. El esperado de un partido es 3 por la probabilidad de ganar más 1 por la de empatar, y el de la temporada es la suma. Hay que fijar de antemano cuál esperado se usa: el de pretemporada, con la fuerza congelada antes de la jornada 1, o el de partido a partido, con la fuerza actualizada antes de cada jornada. Dan respuestas distintas y hay que reportar las dos
+- [ ] Percentil de cada temporada, simulando la temporada con las probabilidades de cada partido
+- [ ] Desviación típica de los puntos alrededor de lo esperado en la Serie A. Graham da unos 7,5 para la liga inglesa
+- [ ] Las temporadas más alejadas de lo esperado y qué pasó al año siguiente
+- [ ] Salvedad que debe ir escrita: el esperado es el del modelo, que solo ve marcadores. Para tener también el del mercado hacen falta cuotas, y queda por confirmar una fuente con condiciones claras
+- [ ] Encargo para Claude Code, cuando la especificación esté fija
 
 ### Fuentes por verificar
 
