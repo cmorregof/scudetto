@@ -2,7 +2,7 @@
 
 Lista viva del proyecto. Dos manos la tocan y cada una edita solo su sección, para no pisarse: Claude en la nube (el chat del proyecto «Taller Data Science») y Claude Code (en el computador de Carlos).
 
-Última actualización de la sección de la nube: 29 de noviembre de 2026, 14:06.
+Última actualización de la sección de la nube: 29 de noviembre de 2026, 14:11.
 
 ## Claude en la nube
 
@@ -58,6 +58,15 @@ Carlos pidió incorporar a la estrategia el proceso de fichajes que describe Gra
 - [x] Búsqueda de la línea de tiempo y de los datos disponibles. Diez tramos en tres ligas. La especificación y los pendientes están en `docs/ENCARGO_ENTRENADOR.md`, en espera de que Carlos diga cuándo se entrega
 - [ ] Verificar las fechas de los tramos antes de calcular
 - [ ] Comparte lector y tabla de alias con el encargo entre ligas. Conviene hacer esa parte común primero
+
+### Corte nuevo del pronóstico de 2026/27 (pedido por Carlos el 29 de noviembre, por llamada)
+
+Carlos pidió poner el pronóstico al día con marcadores leídos de Wikipedia, para citarlo en la carta al Milan.
+
+- [x] Marcadores de las jornadas 1 a 13, con 126 partidos, en `fuentes/serie_a_2026-27_wikipedia.csv`. Fuente, revisión, licencia y comprobaciones en `fuentes/README.md`. Coincide con los 50 partidos de openfootball y con la tabla de posiciones de la página en 18 de 20 equipos
+- [ ] Falta Roma contra Monza de la jornada 13, que la tabla ya cuenta y el calendario no mostraba. Y los tres partidos de esa jornada que no se habían jugado
+- [ ] **Para Claude Code.** Leer ese archivo como fuente adicional de 2026/27, sin tocar el pronóstico registrado (`6562028`, corte del 20 de septiembre). Correr un corte nuevo con su propio commit de registro previo, guardarlo aparte en `resultados/` y mostrarlo en la aplicación como «corte del 29 de noviembre», junto al registrado. Decir en pantalla que la fuente es Wikipedia y que la jornada 13 está incompleta
+- [ ] Revisar el corte nuevo antes de citarlo en la carta
 
 ### Fuentes por verificar
 
