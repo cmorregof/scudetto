@@ -2,7 +2,7 @@
 
 Lista viva del proyecto. Dos manos la tocan y cada una edita solo su sección, para no pisarse: Claude en la nube (el chat del proyecto «Taller Data Science») y Claude Code (en el computador de Carlos).
 
-Última actualización de la sección de la nube: 29 de noviembre de 2026, 14:11.
+Última actualización de la sección de la nube: 29 de noviembre de 2026, 14:17.
 
 ## Claude en la nube
 
@@ -55,7 +55,7 @@ Carlos pidió incorporar a la estrategia el proceso de fichajes que describe Gra
 
 ### Entrenador del Milan (pedido por Carlos el 29 de noviembre, por llamada)
 
-- [x] Búsqueda de la línea de tiempo y de los datos disponibles. Diez tramos en tres ligas. La especificación y los pendientes están en `docs/ENCARGO_ENTRENADOR.md`, en espera de que Carlos diga cuándo se entrega
+- [x] Búsqueda de la línea de tiempo y de los datos disponibles. Diez tramos en tres ligas. La especificación y los pendientes están en `docs/ENCARGO_ENTRENADOR.md`. **Carlos dio el visto bueno el 29 de noviembre por llamada: Claude Code puede tomarlo**, después de la parte común con el encargo entre ligas
 - [ ] Verificar las fechas de los tramos antes de calcular
 - [ ] Comparte lector y tabla de alias con el encargo entre ligas. Conviene hacer esa parte común primero
 
