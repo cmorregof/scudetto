@@ -155,20 +155,22 @@ def figura_deteccion() -> list[Path]:
 
 def figura_velocidades() -> list[Path]:
     """Distribución de la rapidez suavizada, en posiciones detectadas y extrapoladas."""
+    import json
+
     from tracking import velocidades
     estilo()
     FIGURAS.mkdir(parents=True, exist_ok=True)
     h = pd.read_csv(velocidades.HISTOGRAMA)
     h = h[h["tipo"] == "suavizada"].groupby(["posicion", "desde"])["n"].sum().reset_index()
     fig, ax = plt.subplots(figsize=(8, 4.2))
-    for pos, color, nombre in (("detectada", AZUL, "posiciones detectadas"),
-                               ("extrapolada", ROJO, "posiciones extrapoladas")):
+    for pos, color, nombre, dy in (("detectada", AZUL, "posiciones detectadas", 10),
+                                   ("extrapolada", ROJO, "posiciones extrapoladas", -16)):
         g = h[h["posicion"] == pos].sort_values("desde")
         frac = g["n"] / g["n"].sum()
         x = g["desde"] + 0.25
-        ax.plot(x, frac, color=color, lw=2, drawstyle="default")
-        k = int(np.argmax(frac.to_numpy()))
-        ax.annotate(nombre, (x.iloc[k], frac.iloc[k]), xytext=(8, 2), textcoords="offset points",
+        ax.plot(x, frac, color=color, lw=2)
+        k = int(np.searchsorted(x.to_numpy(), 6.0))
+        ax.annotate(nombre, (x.iloc[k], frac.iloc[k]), xytext=(6, dy), textcoords="offset points",
                     color=TINTA, fontsize=9)
     ax.axvline(velocidades.VMAX, color=GRIS, lw=1.2, ls="--")
     ax.annotate("umbral de 12 m/s", (velocidades.VMAX, 0.02), xytext=(4, 0),
@@ -177,7 +179,11 @@ def figura_velocidades() -> list[Path]:
     ax.set_xlim(0, 16)
     ax.set_xlabel("Rapidez suavizada (m/s)")
     ax.set_ylabel("Fracción de posiciones (escala log)")
-    ax.set_title("Los jugadores extrapolados se mueven más despacio", loc="left")
+    r = json.loads((SALIDA / "velocidades_resumen.json").read_text())
+    ax.set_title("Rapidez de los jugadores según la detección de su posición", loc="left", pad=20)
+    ax.text(0, 1.015, f"Por encima de 12 m/s quedan {r['suavizada_imposibles']} de "
+            f"{r['suavizada_n']:,} velocidades suavizadas.".replace(",", "."),
+            transform=ax.transAxes, fontsize=9, color=TINTA)
     fig.text(0.01, -0.02, NOTA_DATOS + " Savitzky y Golay, ventana de 0,7 s.", fontsize=8, color=GRIS)
     fig.tight_layout()
     ruta = FIGURAS / "velocidades_por_deteccion.png"
