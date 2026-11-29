@@ -96,9 +96,12 @@ def resultados_sinteticos(raiz: Path) -> None:
                              "frecuencia_observada": np.linspace(0.05, 0.95, 10), "n": 30, "evento": ev})
                for ev in ["titulo", "champions", "descenso"]]).to_csv(res / "calibracion.csv", index=False)
     (res / "meta.json").write_text(json.dumps({
-        "fecha_de_corte": "2026-09-21", "modelo": "jerarquico", "n_simulaciones": 10000,
+        "fecha_de_corte": "2026-09-21", "modelo": "Baio y Blangiardo (2010), versión mezcla",
+        "hiperparametros": {"version": "mezcla", "ventana": 1095}, "n_simulaciones": 10000,
         "commit_de_datos": "d" * 40, "commit_del_codigo": "e" * 40, "commit_previo": "f" * 40,
         "partidos_jugados": 50}))
+    pd.DataFrame({"temporada": ["2014-15", "2024-25"], "jornada": 13, "equipo": EQUIPOS[:2]}).to_csv(
+        res / "retrospectiva.csv", index=False)
 
 
 def copia_de_app(raiz: Path) -> Path:
@@ -229,3 +232,26 @@ def test_pronostico_sin_puestos_ni_calibracion(app_sintetica):
         (app_sintetica.parent.parent / "resultados" / nombre).unlink()
     at = correr(app_sintetica, "paginas/pronostico.py")
     assert sum("pending" in m.value for m in at.info) == 2
+
+
+def test_pronostico_rotulo_en_ingles_y_jornada_leida(app_sintetica):
+    texto = textos(correr(app_sintetica, "paginas/pronostico.py"))
+    assert "versión" not in texto
+    assert "Hierarchical Bayesian (Baio and Blangiardo, 2010), mixture version" in texto
+    assert "after round 13 of the seasons 2014/15 to 2024/25" in texto
+
+
+def test_franjas_de_puntos_ordenadas_por_mediana():
+    """La gráfica de puntos ordena por mediana y desempata por probabilidad de título."""
+    import sys
+    sys.path.insert(0, str(APP))
+    import estilo  # noqa: F401  (lo usa pronostico.franjas)
+    prob = pd.DataFrame({"equipo": ["A", "B", "C", "D"], "p_titulo": [0.1, 0.3, 0.0, 0.2],
+                         "p_champions": 0.5, "p_descenso": 0.0, "puntos_p05": 30, "puntos_p50": [44, 48, 40, 48],
+                         "puntos_p95": 70, "puntos_actuales": 5, "partidos_jugados": 5})
+    codigo = (APP / "paginas" / "pronostico.py").read_text()
+    espacio: dict = {"__file__": str(APP / "paginas" / "pronostico.py")}
+    exec(codigo.split("\nmeta = ")[0], espacio)  # solo las definiciones, sin la página
+    datos = espacio["franjas"](prob).to_dict()["datasets"]
+    filas = next(v for v in datos.values() if v and "_fila" in v[0])
+    assert [f["Team"] for f in sorted(filas, key=lambda f: f["_fila"])] == ["B", "D", "A", "C"]

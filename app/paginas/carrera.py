@@ -41,12 +41,13 @@ def grafica(df: pd.DataFrame, col: str, resaltados: list[str], titulo: str) -> a
 def tabla_final(evol: pd.DataFrame, final: pd.DataFrame, col: str, jornada: int) -> pd.DataFrame:
     en_jornada = evol[evol.jornada == jornada].set_index("equipo")[col]
     t = final.sort_values("puesto")
+    # La probabilidad va antes que los puntos para que se vea sin desplazar en un teléfono.
     return pd.DataFrame({
         "Final position": t.puesto.astype(int),
         "Team": t.equipo,
-        "Points": t.puntos.astype(int),
         f"Probability after round {jornada}": [comun.porcentaje(en_jornada[e]) if e in en_jornada.index
                                                else "not in the file" for e in t.equipo],
+        "Points": t.puntos.astype(int),
     })
 
 
@@ -63,9 +64,12 @@ def frase_desenlace(evol: pd.DataFrame, final: pd.DataFrame, col: str, jornada: 
     partes = [f"{e} ({comun.porcentaje(p[e])})" for e in quienes if e in p.index]
     if not partes:
         return None
-    sujeto = "team that" if len(quienes) == 1 else "teams that"
-    return (f"After round {jornada}, the model gave the {sujeto} {evento} these probabilities: "
-            f"{', '.join(partes[:-1]) + ' and ' + partes[-1] if len(partes) > 1 else partes[0]}.")
+    if col == "p_titulo" and quienes[0] in p.index:
+        e = quienes[0]
+        return (f"After round {jornada}, the model gave {e}, the eventual champion, a title "
+                f"probability of {comun.porcentaje(p[e])}.")
+    return (f"After round {jornada}, the model gave these probabilities to the teams that {evento}: "
+            f"{comun.lista(partes)}.")
 
 
 estilo.encabezado(
@@ -136,7 +140,9 @@ if es_prueba:
         if frase:
             estilo.destacado(escape(frase))
         st.dataframe(tabla_final(sub, final, col, jornada), hide_index=True, width="stretch",
-                     height=36 * len(final) + 40)
+                     height=36 * len(final) + 40,
+                     column_config={"Final position": st.column_config.NumberColumn("Pos.", width="small"),
+                                    "Points": st.column_config.NumberColumn("Points", width="small")})
         st.caption("Real final positions and points, read from `resultados/prueba/posicion_final.csv`.")
 
 comun.pie()
