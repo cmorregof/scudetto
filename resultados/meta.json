@@ -1,0 +1,28 @@
+{
+  "fecha_de_corte": "2026-09-20",
+  "criterio_de_corte": "incluye los partidos jugados hasta fecha_de_corte, inclusive",
+  "temporada": "2026-27",
+  "modelo": "Baio y Blangiardo (2010), versión mezcla, ventana de 1095 días, ajustado con Stan",
+  "hiperparametros": {
+    "version": "mezcla",
+    "ventana": 1095
+  },
+  "n_simulaciones": 10000,
+  "sorteos_de_la_posterior": 10000,
+  "commit_de_datos": "48954d163c312aa705efacb64f771267031fe6eb",
+  "commit_del_codigo": "65620288e32f3a7924741da736f8dddda7e310ee",
+  "commit_previo": "65620288e32f3a7924741da736f8dddda7e310ee",
+  "partidos_jugados": 50,
+  "partidos_pendientes": 330,
+  "semilla": 20261128,
+  "diagnosticos": {
+    "rhat_max": 1.00374,
+    "ess_bulk_min": 6199.58,
+    "ess_tail_min": 5731.48,
+    "divergencias": 0,
+    "sorteos": 10000
+  },
+  "salvedad": "La fuente trae 50 partidos jugados de 2026-27, hasta el 2026-09-20. El pronóstico no ve lo jugado después.",
+  "nota_champions": "p_champions es la probabilidad de terminar entre los cuatro primeros. Un quinto puesto de Champions está por confirmar (docs/REGLAS.md).",
+  "nota_desempates": "Los partidos de desempate se simulan siempre, porque el simulador no sabe qué equipos jugarán una final europea."
+}
