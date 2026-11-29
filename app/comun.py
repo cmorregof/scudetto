@@ -134,3 +134,76 @@ def pie() -> None:
         "Every number on this page is read from a file in `resultados/`. "
         "Probabilities are a statistical exercise, not a statement about any club."
     )
+
+
+# ------------------------------------------------------------------ cifras y lecturas
+
+def f4(x: float) -> str:
+    """Cuatro decimales y signo menos tipográfico. Si así un valor distinto de cero se vería
+    como cero, usa los decimales que hagan falta."""
+    texto = f"{x:.4f}"
+    for decimales in range(5, 9):
+        if x == 0 or float(texto) != 0:
+            break
+        texto = f"{x:.{decimales}f}"
+    return texto.replace("-", "−")
+
+
+def con_signo(x: float) -> str:
+    """Como f4, con el signo siempre a la vista y el signo menos tipográfico."""
+    texto = f4(abs(x))
+    if float(texto) == 0:
+        return texto
+    return ("+" if x > 0 else "−") + texto
+
+
+def lista(nombres: list[str]) -> str:
+    if len(nombres) <= 1:
+        return "".join(nombres)
+    return ", ".join(nombres[:-1]) + " and " + nombres[-1]
+
+
+def con_nombres(metricas: pd.DataFrame, hiper: dict | None) -> pd.DataFrame:
+    """Copia de metricas.csv con el nombre legible y el grupo de cada modelo."""
+    df = metricas.copy()
+    df["Model"] = [nombre(m, hiper) for m in df.modelo]
+    df["Group"] = [grupo(m) for m in df.modelo]
+    return df
+
+
+def veredicto(df: pd.DataFrame, inf: str, sup: str, menor_mejor: bool) -> str | None:
+    """Frase sobre el modelo principal, según si su intervalo se solapa con el de cada otro."""
+    if MODELO_PRINCIPAL not in set(df.modelo):
+        return None
+    p = df[df.modelo == MODELO_PRINCIPAL].iloc[0]
+    otros = df[df.modelo != MODELO_PRINCIPAL]
+    solapa = otros[(otros[inf] <= p[sup]) & (otros[sup] >= p[inf])]
+    mejor_que_el = otros[otros[sup] < p[inf]] if menor_mejor else otros[otros[inf] > p[sup]]
+    peor_que_el = otros[otros[inf] > p[sup]] if menor_mejor else otros[otros[sup] < p[inf]]
+    frases = []
+    if len(solapa):
+        frases.append(f"Its interval overlaps with those of {lista(list(solapa.Model))}, "
+                      "so on this measure they are tied.")
+    if len(peor_que_el):
+        frases.append(f"It does clearly better than {lista(list(peor_que_el.Model))}, "
+                      "because the intervals do not overlap.")
+    if len(mejor_que_el):
+        frases.append(f"{lista(list(mejor_que_el.Model))} clearly beat it, "
+                      "because the intervals do not overlap.")
+    return " ".join(frases)
+
+
+def lectura(inf: float, sup: float, menor_mejor: bool) -> str:
+    """Lectura de una diferencia pareada, modelo menos referencia, a partir de su intervalo."""
+    if inf <= 0 <= sup:
+        return "Tied: interval includes zero"
+    mejor = sup < 0 if menor_mejor else inf > 0
+    return "Better than the reference" if mejor else "Worse than the reference"
+
+
+def lectura_corta(inf: float, sup: float, menor_mejor: bool) -> str:
+    """La misma lectura en una palabra, para rotular una gráfica."""
+    if inf <= 0 <= sup:
+        return "tied"
+    mejor = sup < 0 if menor_mejor else inf > 0
+    return "better" if mejor else "worse"
