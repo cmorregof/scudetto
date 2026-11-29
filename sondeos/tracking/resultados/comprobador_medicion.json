@@ -1,0 +1,91 @@
+{
+ "semilla": 20261129,
+ "explicaciones_correctas": {
+  "desarrollo": {
+   "explicaciones": 15,
+   "explicaciones_aceptadas": 15,
+   "frases": 46,
+   "respaldadas": 46,
+   "contradice": 0,
+   "no_comprobable": 0,
+   "tasa_falsos_positivos": 0.0,
+   "cobertura": 1.0
+  },
+  "reserva": {
+   "explicaciones": 15,
+   "explicaciones_aceptadas": 14,
+   "frases": 45,
+   "respaldadas": 44,
+   "contradice": 0,
+   "no_comprobable": 1,
+   "tasa_falsos_positivos": 0.022222222222222223,
+   "cobertura": 0.9777777777777777
+  },
+  "todas": {
+   "explicaciones": 30,
+   "explicaciones_aceptadas": 29,
+   "frases": 91,
+   "respaldadas": 90,
+   "contradice": 0,
+   "no_comprobable": 1,
+   "tasa_falsos_positivos": 0.01098901098901099,
+   "cobertura": 0.989010989010989
+  }
+ },
+ "inyecciones_por_tipo": {
+  "numero": {
+   "inyectadas": 60,
+   "detectadas": 60,
+   "no_detectadas": 0,
+   "tasa_deteccion": 1.0,
+   "por_contradiccion": 59,
+   "por_no_comprobable": 1
+  },
+  "jugador": {
+   "inyectadas": 60,
+   "detectadas": 60,
+   "no_detectadas": 0,
+   "tasa_deteccion": 1.0,
+   "por_contradiccion": 35,
+   "por_no_comprobable": 25
+  },
+  "direccion": {
+   "inyectadas": 60,
+   "detectadas": 60,
+   "no_detectadas": 0,
+   "tasa_deteccion": 1.0,
+   "por_contradiccion": 60,
+   "por_no_comprobable": 0
+  },
+  "signo": {
+   "inyectadas": 45,
+   "detectadas": 45,
+   "no_detectadas": 0,
+   "tasa_deteccion": 1.0,
+   "por_contradiccion": 40,
+   "por_no_comprobable": 5
+  },
+  "anadida": {
+   "inyectadas": 60,
+   "detectadas": 60,
+   "no_detectadas": 0,
+   "tasa_deteccion": 1.0,
+   "por_contradiccion": 16,
+   "por_no_comprobable": 44
+  },
+  "intercambio": {
+   "inyectadas": 39,
+   "detectadas": 39,
+   "no_detectadas": 0,
+   "tasa_deteccion": 1.0,
+   "por_contradiccion": 39,
+   "por_no_comprobable": 0
+  }
+ },
+ "inyecciones_total": 324,
+ "no_detectadas_total": 0,
+ "tasa_global_no_detectadas": 0.0,
+ "tasa_no_detectadas_cinco_tipos_pedidos": 0.0,
+ "umbral_de_descarte": 0.1,
+ "supera_el_umbral": false
+}
