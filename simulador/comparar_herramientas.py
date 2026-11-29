@@ -24,6 +24,11 @@ causa estaba en el archivo de Stan: `ataque ~ normal(0, σ)` sobre un
 σ^−(T−1), que es la que usa PyMC. Se corrigió el archivo de Stan y se repitió con el
 mismo criterio. Los archivos de esa corrida llevan el sufijo `_8000_sin_corregir`.
 
+**Fechas corregidas.** Las tres corridas anteriores usaron el lector con el error de
+fechas de 2019/20 que se corrigió en el commit fb6a536. Esa ventana no tocaba esos
+partidos, pero la comparación se repitió igual con el lector corregido; su resultado es
+el que queda en los archivos con sufijo `_8000`.
+
 Uso:
     python -m simulador.comparar_herramientas [AAAA-MM-DD] [ventana]
 """
