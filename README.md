@@ -21,8 +21,8 @@ The project has three pieces, and each answers a different question.
 | Piece | What it is | Status |
 |---|---|---|
 | The simulator | Probability of the title, of the Champions League places and of relegation, with its uncertainty | Models built, validated on 2024/25 and measured once on 2025/26. The 2026/27 forecast is registered: the code was fixed in commit `6562028` before it ran, with matches up to 20 September 2026 |
-| The guide | Five chapters on Serie A event data | Not started |
-| The tracking | Work with tracking data for the Analytics Cup 2027 | In progress |
+| The guide | Five chapters on Serie A event data | Chapter 1, on how many points it takes, has its notebook in `cuadernos/01_cuantos_puntos_hacen_falta.ipynb` |
+| The tracking | Defensive pressure in broadcast tracking data, shaped as an Analytics Cup entry | Three questions answered, with a notebook each in `cuadernos/` and a report in `docs/INFORME_TRACKING.md`. It uses Australian A-League data and says nothing about Serie A |
 
 The full design is in `docs/DISENO.md`, and the simulator specification is in `docs/ESPECIFICACION_SIMULADOR.md`.
 
@@ -51,9 +51,14 @@ Match results come from [openfootball/italy](https://github.com/openfootball/ita
 
 The data are not stored in this repository. Point deductions are not in the source either, so a table computed from these matches alone can differ from the official one. The deductions, with their sources, are in `simulador/reglas/`, and `docs/REGLAS.md` explains them.
 
+## Tracking data
+
+The tracking piece uses [SkillCorner Open Data](https://github.com/SkillCorner/opendata), released under the MIT license by SkillCorner together with PySport for the Analytics Cup. Credit goes to SkillCorner and PySport. It holds 20 matches of the Australian A-League 2024/25, with tracking taken from the TV broadcast, and SkillCorner's dynamic events. The data are not stored in this repository, and `herramientas/bajar_tracking.sh` downloads them and checks the tracking files against fixed SHA-256 hashes. Pitch control follows Spearman (2018) and the structure of LaurieOnTracking by Friends of Tracking (MIT).
+
 ## Licenses
 
 - **Match data.** openfootball/italy, CC0 1.0.
+- **Tracking data.** SkillCorner Open Data, MIT, with credit to SkillCorner and PySport.
 - **Reference tables.** `pruebas/referencia/tablas_finales_wikipedia.csv` holds final Serie A tables taken from English Wikipedia, with a link to each revision. It is licensed CC BY-SA 4.0, which requires attribution and that derived work be shared under the same license.
 - **This repository.** The license has not been chosen yet.
 
