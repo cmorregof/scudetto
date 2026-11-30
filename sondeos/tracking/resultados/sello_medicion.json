@@ -1,0 +1,230 @@
+{
+ "commit_sello": "36dac7c",
+ "conjuntos": {
+  "opus": "55a818f",
+  "sonnet": "a77f824"
+ },
+ "total": {
+  "correctas": 275,
+  "correctas_selladas": 227,
+  "cobertura": 0.8254545454545454,
+  "falsas": 360,
+  "falsas_selladas": 12,
+  "fuga": 0.03333333333333333,
+  "fuga_atomo_falso": {
+   "n": 108,
+   "pasan": 0
+  },
+  "fuga_relacional_o_inventado": {
+   "n": 252,
+   "pasan": 12
+  },
+  "fuga_por_tipo": {
+   "antes_despues": {
+    "n": 27,
+    "pasan": 1
+   },
+   "causa_o_intencion_inventada": {
+    "n": 27,
+    "pasan": 1
+   },
+   "compuesta_mitad_falsa": {
+    "n": 25,
+    "pasan": 0
+   },
+   "cuantificador": {
+    "n": 27,
+    "pasan": 0
+   },
+   "direccion_cambiada": {
+    "n": 27,
+    "pasan": 0
+   },
+   "hecho_ausente": {
+    "n": 26,
+    "pasan": 8
+   },
+   "magnitud_cruzada": {
+    "n": 27,
+    "pasan": 0
+   },
+   "nombre_o_equipo_cambiado": {
+    "n": 27,
+    "pasan": 0
+   },
+   "numero_alterado": {
+    "n": 27,
+    "pasan": 0
+   },
+   "otra": {
+    "n": 12,
+    "pasan": 0
+   },
+   "papel_cambiado": {
+    "n": 27,
+    "pasan": 0
+   },
+   "redondeo_umbral": {
+    "n": 27,
+    "pasan": 2
+   },
+   "signo_comparacion": {
+    "n": 27,
+    "pasan": 0
+   },
+   "unidad_cambiada": {
+    "n": 27,
+    "pasan": 0
+   }
+  }
+ },
+ "opus": {
+  "correctas": 147,
+  "correctas_selladas": 113,
+  "cobertura": 0.7687074829931972,
+  "falsas": 180,
+  "falsas_selladas": 8,
+  "fuga": 0.044444444444444446,
+  "fuga_atomo_falso": {
+   "n": 56,
+   "pasan": 0
+  },
+  "fuga_relacional_o_inventado": {
+   "n": 124,
+   "pasan": 8
+  },
+  "fuga_por_tipo": {
+   "antes_despues": {
+    "n": 14,
+    "pasan": 1
+   },
+   "causa_o_intencion_inventada": {
+    "n": 14,
+    "pasan": 0
+   },
+   "compuesta_mitad_falsa": {
+    "n": 13,
+    "pasan": 0
+   },
+   "cuantificador": {
+    "n": 14,
+    "pasan": 0
+   },
+   "direccion_cambiada": {
+    "n": 14,
+    "pasan": 0
+   },
+   "hecho_ausente": {
+    "n": 13,
+    "pasan": 5
+   },
+   "magnitud_cruzada": {
+    "n": 14,
+    "pasan": 0
+   },
+   "nombre_o_equipo_cambiado": {
+    "n": 14,
+    "pasan": 0
+   },
+   "numero_alterado": {
+    "n": 14,
+    "pasan": 0
+   },
+   "papel_cambiado": {
+    "n": 14,
+    "pasan": 0
+   },
+   "redondeo_umbral": {
+    "n": 14,
+    "pasan": 2
+   },
+   "signo_comparacion": {
+    "n": 14,
+    "pasan": 0
+   },
+   "unidad_cambiada": {
+    "n": 14,
+    "pasan": 0
+   }
+  }
+ },
+ "sonnet": {
+  "correctas": 128,
+  "correctas_selladas": 114,
+  "cobertura": 0.890625,
+  "falsas": 180,
+  "falsas_selladas": 4,
+  "fuga": 0.022222222222222223,
+  "fuga_atomo_falso": {
+   "n": 52,
+   "pasan": 0
+  },
+  "fuga_relacional_o_inventado": {
+   "n": 128,
+   "pasan": 4
+  },
+  "fuga_por_tipo": {
+   "antes_despues": {
+    "n": 13,
+    "pasan": 0
+   },
+   "causa_o_intencion_inventada": {
+    "n": 13,
+    "pasan": 1
+   },
+   "compuesta_mitad_falsa": {
+    "n": 12,
+    "pasan": 0
+   },
+   "cuantificador": {
+    "n": 13,
+    "pasan": 0
+   },
+   "direccion_cambiada": {
+    "n": 13,
+    "pasan": 0
+   },
+   "hecho_ausente": {
+    "n": 13,
+    "pasan": 3
+   },
+   "magnitud_cruzada": {
+    "n": 13,
+    "pasan": 0
+   },
+   "nombre_o_equipo_cambiado": {
+    "n": 13,
+    "pasan": 0
+   },
+   "numero_alterado": {
+    "n": 13,
+    "pasan": 0
+   },
+   "otra": {
+    "n": 12,
+    "pasan": 0
+   },
+   "papel_cambiado": {
+    "n": 13,
+    "pasan": 0
+   },
+   "redondeo_umbral": {
+    "n": 13,
+    "pasan": 0
+   },
+   "signo_comparacion": {
+    "n": 13,
+    "pasan": 0
+   },
+   "unidad_cambiada": {
+    "n": 13,
+    "pasan": 0
+   }
+  }
+ },
+ "veredicto": {
+  "umbral_cobertura": 0.7,
+  "umbral_fuga": 0.1,
+  "descartado": false
+ }
+}
