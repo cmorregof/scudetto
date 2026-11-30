@@ -1,0 +1,47 @@
+[
+ {
+  "frase": "Ya en el minuto 90, J. Brillante (25) tiene el balón para Western Sydney a 76,4 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Su equipo controla el 42,1 % de la zona de 20 m que tiene enfrente.",
+  "campos": [
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor de Auckland FC más cercano es J. Bidois, a 8,22 m.",
+  "campos": [
+   "defensor.equipo",
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Desplazar a Bidois 2 m hacia la banda izquierda deja el control en 39,2 %, casi 3 puntos menos, y lo acerca a Brillante, a 7,1 m.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual",
+   "reduccion",
+   "cambio_distancia",
+   "poseedor.nombre",
+   "distancia_contrafactual_m"
+  ]
+ },
+ {
+  "frase": "Solo tres de las ocho direcciones dan una reducción.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

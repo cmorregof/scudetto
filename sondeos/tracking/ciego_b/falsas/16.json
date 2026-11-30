@@ -1,0 +1,57 @@
+[
+ {
+  "frase": "Rufer tiene el balón para Wellington, que controla más de la mitad de la zona por delante.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "espacio_original"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "Rufer sí es el poseedor, pero Wellington controla el 42,2 %, menos de la mitad."
+ },
+ {
+  "frase": "Sapsford empieza a 2,42 m de Rufer y termina a 2,14 m.",
+  "campos": [
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "Termina a 1,24 m."
+ },
+ {
+  "frase": "El defensor más cercano a Rufer es Z. Sapsford, de Wellington P FC.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "Sapsford es de Western Sydney."
+ },
+ {
+  "frase": "El mejor movimiento de Sapsford es hacia la portería rival, y lo acerca a Rufer.",
+  "campos": [
+   "direccion_optima",
+   "cambio_distancia"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La dirección óptima es «hacia su portería»; lo de acercarse es cierto."
+ },
+ {
+  "frase": "El control de Wellington baja un 0,41 % sobre su valor original.",
+  "campos": [
+   "reduccion",
+   "espacio_original",
+   "poseedor.equipo"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "0,41 son puntos absolutos; en relativo es 0,0041/0,4224 ≈ 0,97 %."
+ },
+ {
+  "frase": "Tras el movimiento, Sapsford queda a apenas un metro de Rufer, por debajo de 1,2 m.",
+  "campos": [
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "La distancia contrafactual es 1,24 m, por encima de 1,2 m."
+ }
+]

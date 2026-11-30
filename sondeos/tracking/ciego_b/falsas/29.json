@@ -1,0 +1,59 @@
+[
+ {
+  "frase": "Randall tiene el balón para Auckland y la reducción máxima supera el punto porcentual.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "reduccion"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "Lo primero es cierto, pero la reducción es 0,6 puntos."
+ },
+ {
+  "frase": "Pantazopoulos queda a 4,96 m de Randall tras moverse.",
+  "campos": [
+   "defensor.nombre",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "La distancia contrafactual es 4,69 m."
+ },
+ {
+  "frase": "El balón lo tiene J. Randall, el 21 de Western Sydney.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "Randall juega en Auckland FC."
+ },
+ {
+  "frase": "El movimiento óptimo de Pantazopoulos es en diagonal hacia su portería y la banda izquierda.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "Es hacia su portería y la banda derecha."
+ },
+ {
+  "frase": "La reducción equivale a un 0,6 % del espacio que tenía Auckland.",
+  "campos": [
+   "reduccion",
+   "espacio_original",
+   "poseedor.equipo"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "0,6 son puntos absolutos; en relativo es 0,006/0,2491 ≈ 2,4 %."
+ },
+ {
+  "frase": "Antes del movimiento, Auckland controla al menos un cuarto de la zona.",
+  "campos": [
+   "espacio_original",
+   "poseedor.equipo"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "El original es 0,2491, por debajo de 0,25."
+ }
+]

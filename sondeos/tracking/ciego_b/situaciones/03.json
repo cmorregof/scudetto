@@ -1,0 +1,38 @@
+{
+ "id": "2006363:9_419",
+ "partido": {
+  "match_id": 2006363,
+  "equipo_local": "Melbourne V FC",
+  "equipo_visitante": "CC Mariners"
+ },
+ "periodo": 1,
+ "minuto": 43,
+ "poseedor": {
+  "player_id": 50977,
+  "nombre": "J. Rawlins",
+  "dorsal": 22,
+  "equipo": "Melbourne V FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 34423,
+  "nombre": "Mikael Doka",
+  "dorsal": 10,
+  "equipo": "CC Mariners",
+  "detectado": true
+ },
+ "jugadores_detectados": 17,
+ "jugadores_extrapolados": 5,
+ "distancia_poseedor_defensor_m": 2.3,
+ "distancia_contrafactual_m": 1.37,
+ "distancia_poseedor_porteria_m": 54.96,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.2793,
+ "espacio_contrafactual": 0.2725,
+ "reduccion": 0.0067,
+ "direccion_optima": "hacia su portería",
+ "cambio_distancia": "se acerca al poseedor"
+}

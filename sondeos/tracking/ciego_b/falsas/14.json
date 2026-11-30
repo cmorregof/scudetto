@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "Con el movimiento de Gallegos, el control de Western United baja a 31,4 %.",
+  "campos": [
+   "defensor.nombre",
+   "espacio_contrafactual",
+   "poseedor.equipo"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "El contrafactual es 0,3237 (32,4 %)."
+ },
+ {
+  "frase": "El defensor más cercano a Ruhs es F. Gallegos, el número 24 de Auckland FC.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "Gallegos lleva el 28; el 24 es el dorsal de Ruhs."
+ },
+ {
+  "frase": "Gallegos reduce más el espacio moviéndose en diagonal hacia su portería y la banda izquierda.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La óptima es en diagonal hacia su portería y la banda derecha."
+ },
+ {
+  "frase": "La reducción del espacio de Western United es de 0,0063 puntos porcentuales.",
+  "campos": [
+   "reduccion",
+   "poseedor.equipo"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "0,0063 es una fracción de 0 a 1; en puntos porcentuales son 0,63."
+ },
+ {
+  "frase": "Tras el movimiento de Gallegos, Western United sigue por encima del 32,5 % de control.",
+  "campos": [
+   "espacio_contrafactual",
+   "poseedor.equipo"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "El contrafactual es 32,37 %, por debajo de 32,5 %."
+ },
+ {
+  "frase": "Western United controla el 66,8 % de la zona delante de Ruhs.",
+  "campos": [
+   "espacio_original",
+   "poseedor.equipo"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "66,8 es la distancia a la portería en metros; el control es 33,0 %."
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "frase": "Minuto 9: J. Courtney-Perkins, el 4 de Sydney FC, tiene la pelota a 62,1 m de la portería de Adelaide United.",
+  "campos": [
+   "minuto",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m",
+   "partido.equipo_visitante"
+  ]
+ },
+ {
+  "frase": "Sydney FC controla el 32,1 % de la zona de 20 m que tiene delante.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor más cercano es Z. Clough, de Adelaide, a 9,16 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Si Clough se mueve 2 m en diagonal hacia su portería y la banda derecha, el control de Sydney cae a 28,7 %: 3,5 puntos menos.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "poseedor.equipo",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "Con ese paso se acerca al poseedor, de 9,16 a 7,74 m; la mitad de las direcciones evaluadas reducen el espacio.",
+  "campos": [
+   "cambio_distancia",
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

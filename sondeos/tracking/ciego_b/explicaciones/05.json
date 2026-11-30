@@ -1,0 +1,43 @@
+[
+ {
+  "frase": "Minuto 5 del Auckland FC–Newcastle: el balón es de Newcastle, en los pies de E. Adams (7).",
+  "campos": [
+   "minuto",
+   "partido.equipo_local",
+   "partido.equipo_visitante",
+   "poseedor.equipo",
+   "poseedor.nombre",
+   "poseedor.dorsal"
+  ]
+ },
+ {
+  "frase": "Delante de él, en una zona de 20 m, Newcastle controla el 47,3 %.",
+  "campos": [
+   "radio_zona_m",
+   "poseedor.equipo",
+   "espacio_original"
+  ]
+ },
+ {
+  "frase": "G. May, el 10 de Auckland FC, es el defensor más cercano, a 2,46 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "La dirección que más recorta el espacio es hacia su portería: May se acerca a Adams hasta 1,75 m y el control de Newcastle cae a 46,4 %, 0,9 puntos menos.",
+  "campos": [
+   "direccion_optima",
+   "defensor.nombre",
+   "cambio_distancia",
+   "poseedor.nombre",
+   "distancia_contrafactual_m",
+   "poseedor.equipo",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ }
+]

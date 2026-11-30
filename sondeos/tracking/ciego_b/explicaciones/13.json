@@ -1,0 +1,50 @@
+[
+ {
+  "frase": "En el añadido de la primera parte (periodo 1, minuto 46), F. De Vries, dorsal 15 de Auckland FC, tiene el balón.",
+  "campos": [
+   "periodo",
+   "minuto",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo"
+  ]
+ },
+ {
+  "frase": "Está a 59,8 m de la portería que ataca y su equipo controla el 33,7 % de la zona de 20 m por delante.",
+  "campos": [
+   "distancia_poseedor_porteria_m",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor más cercano, V. Germain (98, Macarthur FC), está a 3,08 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "La mayor reducción llega moviendo a Germain 2 m en diagonal hacia su portería y la banda izquierda: el control de Auckland baja a 33,0 %, 0,67 puntos menos.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "poseedor.equipo",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "Con ese paso Germain se aleja un poco del poseedor, hasta 3,2 m; tres de las ocho direcciones reducen el espacio.",
+  "campos": [
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

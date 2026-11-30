@@ -1,0 +1,57 @@
+[
+ {
+  "frase": "May retrocede hacia su portería para tapar el pase largo de Bonetig, y así el control de Western Sydney baja a 46,2 %.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "espacio_contrafactual"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "El JSON no atribuye intención ni menciona pases; el movimiento es contrafactual."
+ },
+ {
+  "frase": "La acción del minuto 17 acaba en una pérdida de Western Sydney.",
+  "campos": [
+   "minuto",
+   "poseedor.equipo"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El JSON no describe el desenlace de la acción."
+ },
+ {
+  "frase": "Western Sydney controla el 47,2 % de la zona, y el defensor más cercano está a 8,61 m.",
+  "campos": [
+   "espacio_original",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "El 47,2 % es cierto, pero el defensor está a 6,18 m."
+ },
+ {
+  "frase": "Cuatro de las seis direcciones evaluadas reducen el espacio de Western Sydney.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "Se evaluaron 8 direcciones, no 6."
+ },
+ {
+  "frase": "El defensor que está más cerca de Bonetig es J. Bidois, de Auckland FC.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "El defensor más cercano es G. May."
+ },
+ {
+  "frase": "La reducción máxima aparece cuando May se mueve hacia la banda derecha.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La dirección óptima es «hacia su portería»."
+ }
+]

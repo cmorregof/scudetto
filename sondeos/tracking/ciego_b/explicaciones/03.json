@@ -1,0 +1,47 @@
+[
+ {
+  "frase": "Con el balón está J. Rawlins (22, Melbourne V FC), en el minuto 43 del partido ante CC Mariners.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "minuto",
+   "partido.equipo_visitante"
+  ]
+ },
+ {
+  "frase": "El modelo da a Melbourne V un 27,9 % de control en la zona de 20 m delante de él.",
+  "campos": [
+   "espacio_original",
+   "radio_zona_m",
+   "poseedor.equipo"
+  ]
+ },
+ {
+  "frase": "El defensor más cercano es Mikael Doka, de CC Mariners, a 2,3 m del poseedor.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Moverlo 2 m hacia su portería deja ese control en 27,3 %, unas siete décimas menos, y lo acerca a Rawlins hasta 1,37 m.",
+  "campos": [
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual",
+   "reduccion",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "poseedor.nombre"
+  ]
+ },
+ {
+  "frase": "La mitad de las ocho direcciones probadas reducen el espacio.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

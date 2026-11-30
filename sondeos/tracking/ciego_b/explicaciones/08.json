@@ -1,0 +1,48 @@
+[
+ {
+  "frase": "Brisbane FC, visitante ante Perth Glory, tiene el balón en el minuto 35 con H. Hore (13).",
+  "campos": [
+   "partido.equipo_visitante",
+   "partido.equipo_local",
+   "poseedor.equipo",
+   "minuto",
+   "poseedor.nombre",
+   "poseedor.dorsal"
+  ]
+ },
+ {
+  "frase": "El modelo le da a Brisbane un 28,6 % de control en la zona de 20 m delante de Hore.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m",
+   "poseedor.nombre"
+  ]
+ },
+ {
+  "frase": "N. Mileusnić, de Perth Glory, es el defensor más cercano, a 4,82 m; moverlo 2 m hacia la banda derecha lo deja a 2,99 m de Hore.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m",
+   "paso_m",
+   "direccion_optima",
+   "distancia_contrafactual_m",
+   "poseedor.nombre"
+  ]
+ },
+ {
+  "frase": "Ese es el movimiento que más reduce el espacio: el control baja a 28,1 %, una reducción de 0,48 puntos.",
+  "campos": [
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "Únicamente dos de las ocho direcciones reducen el espacio.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

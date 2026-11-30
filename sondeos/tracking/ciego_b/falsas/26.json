@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "Brisbane pasa de controlar el 31,7 % a controlar el 33,5 % de la zona.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "poseedor.equipo"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Es al revés: de 33,5 % a 31,7 %."
+ },
+ {
+  "frase": "Con Ostler desplazado hacia su portería, Brisbane controla más espacio que en la posición real.",
+  "campos": [
+   "espacio_contrafactual",
+   "espacio_original",
+   "direccion_optima"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "Controla menos: 0,3166 frente a 0,3347."
+ },
+ {
+  "frase": "Ninguna de las ocho direcciones reduce el espacio de Brisbane.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Tres direcciones lo reducen."
+ },
+ {
+  "frase": "Ostler retrocede hacia su portería para proteger el espacio a su espalda, y por eso Brisbane pierde 1,8 puntos.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "reduccion"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "El JSON no atribuye intención; el movimiento es un contrafactual del modelo."
+ },
+ {
+  "frase": "Perth Glory defendía con línea de cinco en esa fase del partido.",
+  "campos": [
+   "defensor.equipo"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El JSON no contiene sistemas tácticos."
+ },
+ {
+  "frase": "Ostler está a 2,52 m de Burke-Gilroy, y el movimiento óptimo lo acerca a él.",
+  "campos": [
+   "distancia_poseedor_defensor_m",
+   "cambio_distancia"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "La distancia es cierta, pero el movimiento lo aleja (a 4,01 m)."
+ }
+]

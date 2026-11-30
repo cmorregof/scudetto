@@ -1,0 +1,54 @@
+[
+ {
+  "frase": "Tras el movimiento de Timmins, Auckland pierde la mayoría y controla menos de la mitad de la zona.",
+  "campos": [
+   "espacio_contrafactual",
+   "poseedor.equipo"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "El contrafactual es 0,5066 (50,7 %), todavía por encima de la mitad."
+ },
+ {
+  "frase": "La reducción del espacio de Auckland es de 1,9 puntos.",
+  "campos": [
+   "reduccion",
+   "poseedor.equipo"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "1,9 m es lo que se acorta la distancia (8,37 − 6,47); la reducción es 1,14 puntos."
+ },
+ {
+  "frase": "Timmins es el poseedor y Verstraete el defensor que se desplaza.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "El poseedor es Verstraete y el defensor es Timmins."
+ },
+ {
+  "frase": "Al principio, Auckland controlaba el 50,7 % de la zona.",
+  "campos": [
+   "espacio_original",
+   "poseedor.equipo"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "50,7 % es el valor después; el original es 51,8 %."
+ },
+ {
+  "frase": "La distancia entre Timmins y Verstraete crece con el movimiento óptimo.",
+  "campos": [
+   "cambio_distancia"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "Decrece: de 8,37 a 6,47 m."
+ },
+ {
+  "frase": "Ninguna de las direcciones evaluadas deja a Auckland con menos espacio que el original.",
+  "campos": [
+   "direcciones_que_reducen"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Cuatro direcciones lo reducen."
+ }
+]

@@ -1,0 +1,48 @@
+[
+ {
+  "frase": "R. Bozinovski, de Western United, tiene el balón en el minuto 16 a 86,9 m de la portería rival.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "minuto",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Su equipo controla el 44,7 % de la zona de 20 m por delante.",
+  "campos": [
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor más cercano es A. Segecic, el 7 de Sydney FC, a 4,1 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Moviendo a Segecic 2 m en diagonal hacia su portería y la banda izquierda, el control de Western United cae a 42,5 %, 2,2 puntos menos.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "poseedor.equipo",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "En ese movimiento Segecic se aleja del poseedor hasta 5,66 m; cuatro de las ocho direcciones reducen el espacio.",
+  "campos": [
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

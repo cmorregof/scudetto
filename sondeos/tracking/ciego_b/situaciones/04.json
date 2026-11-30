@@ -1,0 +1,38 @@
+{
+ "id": "1927964:9_303",
+ "partido": {
+  "match_id": 1927964,
+  "equipo_local": "Western Sydney",
+  "equipo_visitante": "Wellington P FC"
+ },
+ "periodo": 1,
+ "minuto": 33,
+ "poseedor": {
+  "player_id": 13542,
+  "nombre": "B. Kraev",
+  "dorsal": 23,
+  "equipo": "Western Sydney",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 51028,
+  "nombre": "S. Sutton",
+  "dorsal": 19,
+  "equipo": "Wellington P FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 19,
+ "jugadores_extrapolados": 3,
+ "distancia_poseedor_defensor_m": 7.05,
+ "distancia_contrafactual_m": 7.16,
+ "distancia_poseedor_porteria_m": 47.69,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 3,
+ "espacio_original": 0.4761,
+ "espacio_contrafactual": 0.4651,
+ "reduccion": 0.011,
+ "direccion_optima": "hacia la banda izquierda",
+ "cambio_distancia": "se aleja del poseedor"
+}

@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "La reducción del espacio de CC Mariners es de 2,75 puntos.",
+  "campos": [
+   "reduccion",
+   "poseedor.equipo"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "2,75 es la distancia inicial en metros; la reducción es 1,56 puntos."
+ },
+ {
+  "frase": "El modelo calcula el espacio que controla Melbourne V FC delante de Sainsbury.",
+  "campos": [
+   "espacio_original",
+   "defensor.equipo",
+   "poseedor.nombre"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "El espacio es el de CC Mariners, el equipo del poseedor."
+ },
+ {
+  "frase": "Fornaroli estaba a 0,77 m de Sainsbury y el movimiento lo lleva a 2,75 m.",
+  "campos": [
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Es al revés: 2,75 m antes y 0,77 m después."
+ },
+ {
+  "frase": "El espacio contrafactual de CC Mariners supera al original.",
+  "campos": [
+   "espacio_contrafactual",
+   "espacio_original"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "0,471 es menor que 0,4867."
+ },
+ {
+  "frase": "Cada una de las ocho direcciones reduce el espacio de CC Mariners.",
+  "campos": [
+   "direcciones_evaluadas",
+   "direcciones_que_reducen"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Solo 4 de las 8."
+ },
+ {
+  "frase": "Fornaroli se pega a Sainsbury para robarle el balón, y por eso el espacio de CC Mariners baja 1,6 puntos.",
+  "campos": [
+   "defensor.nombre",
+   "cambio_distancia",
+   "reduccion"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "El JSON no atribuye intención de robo; el movimiento es contrafactual."
+ }
+]

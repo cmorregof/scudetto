@@ -1,0 +1,60 @@
+[
+ {
+  "frase": "Courtney-Perkins tiene el balón para Adelaide United.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "Courtney-Perkins juega en Sydney FC."
+ },
+ {
+  "frase": "El movimiento que más espacio quita es en diagonal hacia la portería rival y la banda derecha.",
+  "campos": [
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "Es en diagonal hacia su portería y la banda derecha."
+ },
+ {
+  "frase": "El movimiento de Clough le resta a Sydney FC un 3,5 % de su espacio original.",
+  "campos": [
+   "defensor.nombre",
+   "reduccion",
+   "espacio_original",
+   "poseedor.equipo"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "3,5 son puntos absolutos; en relativo es 0,0346/0,3211 ≈ 10,8 %."
+ },
+ {
+  "frase": "Tras el movimiento, Sydney FC controla menos del 28 % de la zona.",
+  "campos": [
+   "espacio_contrafactual",
+   "poseedor.equipo"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "El contrafactual es 0,2866 (28,7 %), por encima del 28 %."
+ },
+ {
+  "frase": "Clough reduce el espacio de Sydney FC en 7,74 puntos.",
+  "campos": [
+   "defensor.nombre",
+   "reduccion",
+   "poseedor.equipo"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "7,74 es la distancia contrafactual en metros; la reducción es 3,46 puntos."
+ },
+ {
+  "frase": "El modelo mueve a Courtney-Perkins 2 m en diagonal y mide cuánto espacio pierde Adelaide.",
+  "campos": [
+   "poseedor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "defensor.equipo"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "Se mueve al defensor (Clough) y se mide el espacio de Sydney FC, el equipo del poseedor."
+ }
+]

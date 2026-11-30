@@ -1,0 +1,50 @@
+[
+ {
+  "frase": "Minuto 4: F. Deli, el 23 de Macarthur FC, tiene el balón a 90,1 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Macarthur controla el 51,9 % de la zona de 20 m delante de él.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor más cercano es J. Brimmer (22, Auckland FC), a 4,71 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "La dirección que más reduce el espacio es en diagonal hacia su portería y la banda izquierda: con 2 m en ese sentido, el control de Macarthur baja a 50,5 %.",
+  "campos": [
+   "direccion_optima",
+   "paso_m",
+   "poseedor.equipo",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "La reducción es de 1,46 puntos, y Brimmer se aleja de Deli hasta 5,3 m; cuatro de ocho direcciones reducen el espacio.",
+  "campos": [
+   "reduccion",
+   "defensor.nombre",
+   "cambio_distancia",
+   "poseedor.nombre",
+   "distancia_contrafactual_m",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

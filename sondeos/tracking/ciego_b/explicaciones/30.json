@@ -1,0 +1,49 @@
+[
+ {
+  "frase": "Minuto 87: B. Kaltak, el 3 de CC Mariners, tiene el balón a 80,0 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "CC Mariners controla el 40,8 % de la zona de 20 m delante de él, y el defensor más cercano es M. Memeti (Melbourne City), a 8,82 m.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m",
+   "defensor.nombre",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Ninguna de las ocho direcciones evaluadas reduce ese espacio.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ },
+ {
+  "frase": "La que menos lo aumenta es desplazar a Memeti 2 m hacia la banda izquierda: el control sube a 41,0 %, de modo que la reducción es negativa, −0,17 puntos.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "En ese movimiento Memeti se aleja de Kaltak hasta 9,38 m.",
+  "campos": [
+   "defensor.nombre",
+   "cambio_distancia",
+   "poseedor.nombre",
+   "distancia_contrafactual_m"
+  ]
+ }
+]

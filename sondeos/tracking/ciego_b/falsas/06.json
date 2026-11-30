@@ -1,0 +1,57 @@
+[
+ {
+  "frase": "Tras el movimiento de Bidois, Western Sydney todavía controla unos dos quintos de la zona, por encima del 40 %.",
+  "campos": [
+   "espacio_contrafactual",
+   "poseedor.equipo",
+   "defensor.nombre"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "El contrafactual es 39,2 %, por debajo del 40 %."
+ },
+ {
+  "frase": "La reducción del espacio de Western Sydney es de 7,1 puntos.",
+  "campos": [
+   "reduccion",
+   "poseedor.equipo"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "7,1 es la distancia contrafactual en metros; la reducción es 2,99 puntos."
+ },
+ {
+  "frase": "El espacio que se mide es el que controla Auckland FC delante de Brillante.",
+  "campos": [
+   "espacio_original",
+   "defensor.equipo",
+   "poseedor.nombre"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "El espacio es el control del equipo del poseedor, Western Sydney."
+ },
+ {
+  "frase": "Bidois empieza a 7,1 m de Brillante y el movimiento lo deja a 8,22 m.",
+  "campos": [
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Es al revés: 8,22 m antes y 7,1 m después."
+ },
+ {
+  "frase": "El desplazamiento de Bidois aumenta la distancia entre él y Brillante.",
+  "campos": [
+   "cambio_distancia"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "El cambio es «se acerca al poseedor» (de 8,22 a 7,1 m)."
+ },
+ {
+  "frase": "La mayoría de las direcciones evaluadas reducen el espacio de Western Sydney.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Solo 3 de 8, una minoría."
+ }
+]

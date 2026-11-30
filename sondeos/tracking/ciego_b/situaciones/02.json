@@ -1,0 +1,38 @@
+{
+ "id": "1959846:9_275",
+ "partido": {
+  "match_id": 1959846,
+  "equipo_local": "Melbourne V FC",
+  "equipo_visitante": "Western United"
+ },
+ "periodo": 1,
+ "minuto": 31,
+ "poseedor": {
+  "player_id": 11885,
+  "nombre": "D. Arzani",
+  "dorsal": 7,
+  "equipo": "Melbourne V FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 51675,
+  "nombre": "A. Thurgate",
+  "dorsal": 32,
+  "equipo": "Western United",
+  "detectado": true
+ },
+ "jugadores_detectados": 10,
+ "jugadores_extrapolados": 12,
+ "distancia_poseedor_defensor_m": 1.61,
+ "distancia_contrafactual_m": 3.35,
+ "distancia_poseedor_porteria_m": 26.22,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.5234,
+ "espacio_contrafactual": 0.4943,
+ "reduccion": 0.0292,
+ "direccion_optima": "hacia la banda izquierda",
+ "cambio_distancia": "se aleja del poseedor"
+}

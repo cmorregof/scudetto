@@ -1,0 +1,62 @@
+[
+ {
+  "frase": "Auckland FC ya ganaba 1-0 cuando Adams tuvo el balón en el minuto 5.",
+  "campos": [
+   "partido.equipo_local",
+   "poseedor.nombre",
+   "minuto"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El JSON no tiene marcador."
+ },
+ {
+  "frase": "E. Adams tiene el balón para Newcastle, y tres de cada cuatro direcciones evaluadas reducen su espacio.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "Lo primero es cierto, pero reducen 3 de 8 direcciones, no 3 de cada 4."
+ },
+ {
+  "frase": "Con el desplazamiento de May, el control de Newcastle queda en 43,6 %.",
+  "campos": [
+   "defensor.nombre",
+   "espacio_contrafactual",
+   "poseedor.equipo"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "El contrafactual es 0,4636 (46,4 %)."
+ },
+ {
+  "frase": "El defensor más cercano a Adams es G. May, de Newcastle.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "May juega en Auckland FC; Newcastle es el equipo del poseedor."
+ },
+ {
+  "frase": "May reduce más el espacio de Newcastle desplazándose 2 m hacia la banda derecha.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "paso_m"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La dirección óptima es «hacia su portería»."
+ },
+ {
+  "frase": "El espacio de Newcastle se reduce un 0,9 % respecto al que tenía.",
+  "campos": [
+   "reduccion",
+   "espacio_original",
+   "poseedor.equipo"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "La caída es de 0,9 puntos absolutos; en relativo es 0,009/0,4726 ≈ 1,9 %."
+ }
+]

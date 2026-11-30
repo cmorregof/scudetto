@@ -1,0 +1,60 @@
+[
+ {
+  "frase": "El control de Western Sydney en la zona baja 7,05 puntos con el movimiento de Sutton.",
+  "campos": [
+   "reduccion",
+   "poseedor.equipo",
+   "defensor.nombre"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "7,05 es la distancia inicial en metros; la reducción es 1,1 puntos."
+ },
+ {
+  "frase": "Es Sutton quien tiene el balón, y Kraev, de Western Sydney, el defensor que se desplaza.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "poseedor.equipo"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "El poseedor es Kraev y el defensor que se mueve es Sutton."
+ },
+ {
+  "frase": "Western Sydney controlaba el 46,5 % de la zona y, tras mover a Sutton, pasa al 47,6 %.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "poseedor.equipo"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Es al revés: 47,6 % antes y 46,5 % después."
+ },
+ {
+  "frase": "Tras el desplazamiento, Sutton queda más cerca de Kraev que antes.",
+  "campos": [
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "Pasa de 7,05 a 7,16 m: se aleja."
+ },
+ {
+  "frase": "Ninguna dirección distinta de la banda izquierda reduce el espacio de Western Sydney.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direccion_optima"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Reducen el espacio 3 direcciones, no solo la óptima."
+ },
+ {
+  "frase": "Sutton se desplaza hacia la banda izquierda porque allí había un compañero de Kraev desmarcado.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "El JSON no habla de compañeros desmarcados ni de motivos; el desplazamiento es hipotético."
+ }
+]

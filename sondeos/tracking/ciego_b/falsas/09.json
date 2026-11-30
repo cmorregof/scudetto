@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "Cualquier movimiento de Bayliss reduce el espacio de Auckland.",
+  "campos": [
+   "direcciones_que_reducen",
+   "defensor.nombre"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Solo 4 de las 8 direcciones lo reducen."
+ },
+ {
+  "frase": "Bayliss se va hacia la banda izquierda porque Gallegos tiende a abrir el juego hacia ese lado.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "poseedor.nombre"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "El JSON no contiene tendencias de juego ni motivos."
+ },
+ {
+  "frase": "Gallegos acababa de entrar de cambio al inicio de la segunda parte.",
+  "campos": [
+   "poseedor.nombre",
+   "periodo",
+   "minuto"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El JSON no registra sustituciones."
+ },
+ {
+  "frase": "Bayliss está a 2,09 m de Gallegos y la dirección óptima lo acerca todavía más.",
+  "campos": [
+   "distancia_poseedor_defensor_m",
+   "cambio_distancia"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "La distancia es cierta, pero la dirección óptima lo aleja (a 3,87 m)."
+ },
+ {
+  "frase": "El espacio original de Auckland en la zona es del 44,8 %.",
+  "campos": [
+   "espacio_original",
+   "poseedor.equipo"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "Es 0,4748 (47,5 %)."
+ },
+ {
+  "frase": "El defensor más cercano es L. Bayliss, de Auckland FC.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "Bayliss es de Newcastle; Auckland FC es el equipo del poseedor."
+ }
+]

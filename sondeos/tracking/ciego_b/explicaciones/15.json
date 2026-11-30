@@ -1,0 +1,49 @@
+[
+ {
+  "frase": "Al minuto 2, N. Atkinson (Melbourne City, 13) tiene el balón a 42,9 m de la portería de Macarthur FC.",
+  "campos": [
+   "minuto",
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "poseedor.dorsal",
+   "distancia_poseedor_porteria_m",
+   "partido.equipo_visitante"
+  ]
+ },
+ {
+  "frase": "Melbourne City domina el 53,5 % de la zona de 20 m delante de él.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "L. Brattan, dorsal 26 de Macarthur, es el defensor de campo más cercano, a 6,66 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Moverlo 2 m hacia la banda derecha es lo que más espacio quita: el control queda en 51,6 %, casi 2 puntos menos.",
+  "campos": [
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "En esa dirección Brattan se aleja del poseedor, hasta 7,72 m; 21 de los 22 jugadores están detectados en el cuadro.",
+  "campos": [
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "jugadores_detectados",
+   "jugadores_extrapolados"
+  ]
+ }
+]

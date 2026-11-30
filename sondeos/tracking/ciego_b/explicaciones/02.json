@@ -1,0 +1,47 @@
+[
+ {
+  "frase": "Minuto 31, primera parte: D. Arzani, dorsal 7 del Melbourne V FC, tiene el balón a 26,2 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Su equipo domina el 52,3 % de la zona de 20 m por delante de él.",
+  "campos": [
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor más próximo, A. Thurgate (Western United), está a 1,61 m; desplazarlo 2 m hacia la banda izquierda es lo que más espacio quita, y el control baja a 49,4 %.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m",
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "Son casi 3 puntos menos (0,0292), y con ese movimiento Thurgate se aleja del poseedor hasta 3,35 m.",
+  "campos": [
+   "reduccion",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ]
+ },
+ {
+  "frase": "En ese cuadro solo 10 de los 22 jugadores están detectados; los otros 12 son extrapolados.",
+  "campos": [
+   "jugadores_detectados",
+   "jugadores_extrapolados"
+  ]
+ }
+]

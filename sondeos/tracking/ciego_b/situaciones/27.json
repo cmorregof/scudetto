@@ -1,0 +1,38 @@
+{
+ "id": "2013725:9_203",
+ "partido": {
+  "match_id": 2013725,
+  "equipo_local": "Western United",
+  "equipo_visitante": "Sydney FC"
+ },
+ "periodo": 1,
+ "minuto": 25,
+ "poseedor": {
+  "player_id": 51675,
+  "nombre": "A. Thurgate",
+  "dorsal": 32,
+  "equipo": "Western United",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 2858,
+  "nombre": "Douglas Costa",
+  "dorsal": 11,
+  "equipo": "Sydney FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 15,
+ "jugadores_extrapolados": 7,
+ "distancia_poseedor_defensor_m": 4.44,
+ "distancia_contrafactual_m": 4.25,
+ "distancia_poseedor_porteria_m": 53.28,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.4346,
+ "espacio_contrafactual": 0.4249,
+ "reduccion": 0.0097,
+ "direccion_optima": "en diagonal hacia su portería y la banda izquierda",
+ "cambio_distancia": "se acerca al poseedor"
+}

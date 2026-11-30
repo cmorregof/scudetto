@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "Douglas Costa está a 4,04 m de Thurgate antes del movimiento.",
+  "campos": [
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "La distancia inicial es 4,44 m."
+ },
+ {
+  "frase": "El defensor más cercano a Thurgate es Douglas Costa, el número 10 de Sydney FC.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "Douglas Costa lleva el 11."
+ },
+ {
+  "frase": "La mayor reducción se obtiene con Douglas Costa moviéndose hacia la banda izquierda.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La óptima es en diagonal hacia su portería y la banda izquierda, que es otra de las ocho direcciones."
+ },
+ {
+  "frase": "Douglas Costa le quita a Western United casi un 1 % de su espacio original.",
+  "campos": [
+   "defensor.nombre",
+   "reduccion",
+   "espacio_original"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "0,97 son puntos absolutos; en relativo es 0,0097/0,4346 ≈ 2,2 %."
+ },
+ {
+  "frase": "Tras el movimiento, el control de Western United no baja del 42,5 %.",
+  "campos": [
+   "espacio_contrafactual",
+   "poseedor.equipo"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "El contrafactual es 0,4249, justo por debajo de 0,425."
+ },
+ {
+  "frase": "Douglas Costa queda a 0,97 m de Thurgate tras el movimiento.",
+  "campos": [
+   "distancia_contrafactual_m",
+   "defensor.nombre"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "0,97 es la reducción en puntos; la distancia contrafactual es 4,25 m."
+ }
+]

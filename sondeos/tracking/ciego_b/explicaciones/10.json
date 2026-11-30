@@ -1,0 +1,48 @@
+[
+ {
+  "frase": "En el minuto 42, B. Kaltak (3) tiene el balón para CC Mariners a 80,1 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "CC Mariners controla el 51,7 % de la zona de 20 m por delante.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor más cercano es M. Memeti, de Melbourne City, a 8,73 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Ninguna de las ocho direcciones evaluadas reduce ese espacio: la menos desfavorable, 2 m hacia la banda izquierda, lo deja prácticamente igual (51,68 % frente a 51,67 %) y aleja a Memeti hasta 9,28 m.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas",
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual",
+   "espacio_original",
+   "cambio_distancia",
+   "defensor.nombre",
+   "distancia_contrafactual_m"
+  ]
+ },
+ {
+  "frase": "La reducción, redondeada a cuatro decimales, es cero.",
+  "campos": [
+   "reduccion"
+  ]
+ }
+]

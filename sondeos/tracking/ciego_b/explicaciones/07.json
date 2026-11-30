@@ -1,0 +1,47 @@
+[
+ {
+  "frase": "A. Bonetig, el 4 de Western Sydney, tiene la pelota en el minuto 17, a 82,1 m de la portería que ataca.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "minuto",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "El control de su equipo en la zona de 20 m por delante es del 47,2 %.",
+  "campos": [
+   "radio_zona_m",
+   "espacio_original"
+  ]
+ },
+ {
+  "frase": "G. May (Auckland FC) es el defensor más cercano, a 6,18 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "El modelo encuentra la mayor reducción moviendo a May 2 m hacia su portería: el control baja a 46,2 %, alrededor de un punto menos.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "En ese movimiento May se aleja del poseedor, hasta 6,61 m; cuatro de las ocho direcciones reducen el espacio.",
+  "campos": [
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

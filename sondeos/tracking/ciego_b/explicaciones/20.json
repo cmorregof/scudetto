@@ -1,0 +1,51 @@
+[
+ {
+  "frase": "L. Verstraete (6) tiene el balón para Auckland FC en el minuto 21 ante Macarthur FC, a 65,7 m de la portería que ataca.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "minuto",
+   "partido.equipo_visitante",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "El defensor más próximo es V. Germain, el 98 de Macarthur, a 8,12 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Auckland controla el 47,1 % de la zona de 20 m delante del poseedor.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "Cinco de las ocho direcciones evaluadas reducen ese espacio; la mayor reducción, 0,47 puntos, se da moviendo a Germain 2 m en diagonal hacia su portería y la banda izquierda.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas",
+   "reduccion",
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima"
+  ]
+ },
+ {
+  "frase": "Así, el control queda en 46,6 % y Germain se aleja de Verstraete hasta 9,99 m.",
+  "campos": [
+   "espacio_contrafactual",
+   "defensor.nombre",
+   "cambio_distancia",
+   "poseedor.nombre",
+   "distancia_contrafactual_m"
+  ]
+ }
+]

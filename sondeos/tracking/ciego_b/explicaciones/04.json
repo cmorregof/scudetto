@@ -1,0 +1,48 @@
+[
+ {
+  "frase": "B. Kraev, de Western Sydney, tiene el balón en el minuto 33 a 47,7 m de la portería rival.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "minuto",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Western Sydney controla el 47,6 % de los 20 m que tiene por delante.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor más próximo, S. Sutton (19, Wellington P FC), está a 7,05 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Si Sutton se corre 2 m hacia la banda izquierda, el control baja a 46,5 %, 1,1 puntos menos; la distancia apenas cambia, de 7,05 a 7,16 m, y se aleja ligeramente.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual",
+   "reduccion",
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m",
+   "cambio_distancia"
+  ]
+ },
+ {
+  "frase": "Tres de las ocho direcciones reducen el espacio.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

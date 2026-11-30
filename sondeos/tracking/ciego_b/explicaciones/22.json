@@ -1,0 +1,50 @@
+[
+ {
+  "frase": "En el minuto 18 el balón es de Newcastle: lo tiene C. Timmins (19), a 73,0 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "poseedor.equipo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Newcastle controla el 42,7 % de la zona de 20 m delante de él.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "J. Brimmer, el 22 de Auckland FC, es el defensor más cercano, a 6,18 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Si Brimmer se desplaza 2 m hacia su portería, se acerca a Timmins hasta 4,35 m y el control de Newcastle baja a 40,8 %, casi 2 puntos menos.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "cambio_distancia",
+   "poseedor.nombre",
+   "distancia_contrafactual_m",
+   "poseedor.equipo",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "Es la mayor reducción entre las ocho direcciones; cuatro de ellas reducen el espacio.",
+  "campos": [
+   "direcciones_evaluadas",
+   "direcciones_que_reducen"
+  ]
+ }
+]

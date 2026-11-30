@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "El control de Auckland en la zona aumenta cuando Sutton se mueve hacia su portería.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "direccion_optima"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "Disminuye: de 0,2449 a 0,2397."
+ },
+ {
+  "frase": "La mayoría de los jugadores del cuadro están detectados.",
+  "campos": [
+   "jugadores_detectados",
+   "jugadores_extrapolados"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Solo 9 de 22 están detectados; la mayoría (13) son extrapolados."
+ },
+ {
+  "frase": "Sutton se acerca a Toomey para cerrar el partido en el descuento.",
+  "campos": [
+   "defensor.nombre",
+   "cambio_distancia",
+   "minuto"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "El JSON no contiene intenciones ni el contexto del marcador."
+ },
+ {
+  "frase": "En el minuto 92 Auckland FC perdía por un gol.",
+  "campos": [
+   "minuto",
+   "poseedor.equipo"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El JSON no contiene el marcador."
+ },
+ {
+  "frase": "Toomey tiene el balón a 59,8 m de la portería, y Sutton empieza a 3,69 m de él.",
+  "campos": [
+   "distancia_poseedor_porteria_m",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "La primera parte es cierta, pero la distancia inicial es 4,3 m (3,69 m es la final)."
+ },
+ {
+  "frase": "El control original de Auckland en la zona es de 25,4 %.",
+  "campos": [
+   "espacio_original",
+   "poseedor.equipo"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "Es 0,2449 (24,5 %)."
+ }
+]

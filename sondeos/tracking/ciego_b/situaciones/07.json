@@ -1,0 +1,38 @@
+{
+ "id": "1986691:9_132",
+ "partido": {
+  "match_id": 1986691,
+  "equipo_local": "Western Sydney",
+  "equipo_visitante": "Auckland FC"
+ },
+ "periodo": 1,
+ "minuto": 17,
+ "poseedor": {
+  "player_id": 560990,
+  "nombre": "A. Bonetig",
+  "dorsal": 4,
+  "equipo": "Western Sydney",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 38673,
+  "nombre": "G. May",
+  "dorsal": 10,
+  "equipo": "Auckland FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 17,
+ "jugadores_extrapolados": 5,
+ "distancia_poseedor_defensor_m": 6.18,
+ "distancia_contrafactual_m": 6.61,
+ "distancia_poseedor_porteria_m": 82.09,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.472,
+ "espacio_contrafactual": 0.4618,
+ "reduccion": 0.0102,
+ "direccion_optima": "hacia su portería",
+ "cambio_distancia": "se aleja del poseedor"
+}

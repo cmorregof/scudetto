@@ -1,0 +1,49 @@
+[
+ {
+  "frase": "M. Ruhs (24) tiene el balón para Western United en el minuto 16 del partido contra Auckland FC.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "minuto",
+   "partido.equipo_visitante"
+  ]
+ },
+ {
+  "frase": "Su equipo controla el 33,0 % de los 20 m que tiene por delante, y la portería que ataca le queda a 66,8 m.",
+  "campos": [
+   "espacio_original",
+   "radio_zona_m",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "El defensor más próximo es F. Gallegos, de Auckland FC, a 2,6 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Desplazado 2 m en diagonal hacia su portería y la banda derecha, Gallegos se aleja de Ruhs hasta 3,92 m y el control de Western United baja a 32,4 %.",
+  "campos": [
+   "paso_m",
+   "direccion_optima",
+   "defensor.nombre",
+   "cambio_distancia",
+   "poseedor.nombre",
+   "distancia_contrafactual_m",
+   "poseedor.equipo",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "La reducción es de 0,63 puntos; cuatro de las ocho direcciones reducen el espacio.",
+  "campos": [
+   "reduccion",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

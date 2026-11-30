@@ -1,0 +1,57 @@
+[
+ {
+  "frase": "Germain se aleja de Verstraete porque prefiere proteger el espacio a su espalda antes que presionar.",
+  "campos": [
+   "defensor.nombre",
+   "cambio_distancia"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "El JSON no contiene preferencias ni motivos; el alejamiento es efecto del contrafactual."
+ },
+ {
+  "frase": "Germain recibió una tarjeta amarilla en esta acción del minuto 21.",
+  "campos": [
+   "defensor.nombre",
+   "minuto"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El JSON no registra tarjetas."
+ },
+ {
+  "frase": "Cinco de las ocho direcciones reducen el espacio, y tras el movimiento Germain se queda a menos de 9 m de Verstraete.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "Lo primero es cierto, pero la distancia contrafactual es 9,99 m."
+ },
+ {
+  "frase": "El control de Auckland queda en 46,2 % tras el movimiento.",
+  "campos": [
+   "espacio_contrafactual",
+   "poseedor.equipo"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "El contrafactual es 0,4662 (46,6 %)."
+ },
+ {
+  "frase": "Verstraete tiene el balón para Macarthur FC.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "Verstraete juega en Auckland FC."
+ },
+ {
+  "frase": "La reducción máxima se da con Germain moviéndose en diagonal hacia la portería rival y la banda izquierda.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La óptima es en diagonal hacia su portería y la banda izquierda."
+ }
+]

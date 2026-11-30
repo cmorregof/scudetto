@@ -1,0 +1,38 @@
+{
+ "id": "2006229:9_18",
+ "partido": {
+  "match_id": 2006229,
+  "equipo_local": "Melbourne City",
+  "equipo_visitante": "Macarthur FC"
+ },
+ "periodo": 1,
+ "minuto": 2,
+ "poseedor": {
+  "player_id": 104563,
+  "nombre": "N. Atkinson",
+  "dorsal": 13,
+  "equipo": "Melbourne City",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 51044,
+  "nombre": "L. Brattan",
+  "dorsal": 26,
+  "equipo": "Macarthur FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 21,
+ "jugadores_extrapolados": 1,
+ "distancia_poseedor_defensor_m": 6.66,
+ "distancia_contrafactual_m": 7.72,
+ "distancia_poseedor_porteria_m": 42.85,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.5352,
+ "espacio_contrafactual": 0.5161,
+ "reduccion": 0.0191,
+ "direccion_optima": "hacia la banda derecha",
+ "cambio_distancia": "se aleja del poseedor"
+}

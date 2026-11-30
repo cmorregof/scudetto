@@ -1,0 +1,60 @@
+[
+ {
+  "frase": "Antes del movimiento, Cáceres estaba a 1,49 m de Alagich.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "La distancia inicial es 1,94 m, no 1,49 m (dígitos transpuestos)."
+ },
+ {
+  "frase": "El balón lo tiene E. Alagich, de Sydney FC, y el defensor más cercano es A. Cáceres.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "defensor.nombre"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "Alagich juega en Adelaide United; Sydney FC es el equipo de Cáceres."
+ },
+ {
+  "frase": "El desplazamiento que más espacio le quita a Adelaide es el de Cáceres 2 m hacia la portería rival.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La dirección óptima es «hacia su portería», no hacia la portería rival."
+ },
+ {
+  "frase": "Con el movimiento de Cáceres, el control de Adelaide en la zona cae un 0,73 % respecto a su valor original.",
+  "campos": [
+   "defensor.nombre",
+   "reduccion",
+   "espacio_original"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "0,0073 es una caída absoluta de 0,73 puntos; en términos relativos es 0,0073/0,4014 ≈ 1,8 %, no 0,73 %."
+ },
+ {
+  "frase": "Tras el movimiento, Adelaide sigue controlando más del 40 % de la zona.",
+  "campos": [
+   "espacio_contrafactual",
+   "poseedor.equipo"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "El espacio contrafactual es 0,3942 (39,4 %), por debajo del 40 %; solo el original (40,1 %) lo supera."
+ },
+ {
+  "frase": "La reducción del espacio de Adelaide es de 1,94 puntos.",
+  "campos": [
+   "reduccion",
+   "poseedor.equipo"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "1,94 es la distancia en metros entre poseedor y defensor; la reducción es de 0,73 puntos."
+ }
+]

@@ -1,0 +1,60 @@
+[
+ {
+  "frase": "El movimiento de Mileusnić le quita a Brisbane el 0,48 % del espacio que tenía.",
+  "campos": [
+   "defensor.nombre",
+   "reduccion",
+   "espacio_original",
+   "poseedor.equipo"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "0,48 son puntos absolutos; en relativo es 0,0048/0,2857 ≈ 1,7 %."
+ },
+ {
+  "frase": "Con el movimiento de Mileusnić, el control de Brisbane cae por debajo del 28 %.",
+  "campos": [
+   "espacio_contrafactual",
+   "poseedor.equipo"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "El contrafactual es 0,281 (28,1 %), no por debajo del 28 %."
+ },
+ {
+  "frase": "La reducción del espacio de Brisbane es de 2 puntos.",
+  "campos": [
+   "reduccion",
+   "poseedor.equipo"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "2 es el número de direcciones que reducen (y el paso en metros); la reducción es 0,48 puntos."
+ },
+ {
+  "frase": "Mileusnić, de Perth Glory, tiene el balón y H. Hore es el defensor que se desplaza.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "defensor.equipo"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "Hore es el poseedor y Mileusnić el defensor."
+ },
+ {
+  "frase": "Antes de moverse, Mileusnić estaba a 2,99 m de Hore.",
+  "campos": [
+   "distancia_poseedor_defensor_m",
+   "defensor.nombre"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "2,99 m es la distancia después del movimiento; antes era 4,82 m."
+ },
+ {
+  "frase": "Tras el desplazamiento hacia la banda derecha, Mileusnić queda más lejos de Hore que al principio.",
+  "campos": [
+   "direccion_optima",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "Se acerca: de 4,82 a 2,99 m."
+ }
+]

@@ -1,0 +1,59 @@
+[
+ {
+  "frase": "Mikael Doka es el defensor más cercano, a 2,3 m, y en la dirección óptima se aleja de Rawlins.",
+  "campos": [
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m",
+   "cambio_distancia",
+   "poseedor.nombre"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "La primera mitad es cierta, pero en la dirección óptima Doka se acerca (de 2,3 a 1,37 m)."
+ },
+ {
+  "frase": "Rawlins está a 45,96 m de la portería que ataca.",
+  "campos": [
+   "poseedor.nombre",
+   "distancia_poseedor_porteria_m"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "La distancia a la portería es 54,96 m."
+ },
+ {
+  "frase": "El poseedor, J. Rawlins, juega en CC Mariners.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "Rawlins es de Melbourne V FC; CC Mariners es el equipo del defensor."
+ },
+ {
+  "frase": "La dirección que más espacio quita es mover a Doka hacia la portería rival.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La dirección óptima es «hacia su portería»."
+ },
+ {
+  "frase": "La zona que se evalúa delante de Rawlins mide 20 m².",
+  "campos": [
+   "radio_zona_m",
+   "poseedor.nombre"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "radio_zona_m es 20 m de longitud (radio/alcance), no un área de 20 m²."
+ },
+ {
+  "frase": "Con el movimiento de Doka, el control de Melbourne V baja del 27 %.",
+  "campos": [
+   "espacio_contrafactual",
+   "defensor.nombre",
+   "poseedor.equipo"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "El contrafactual es 0,2725 (27,25 %), que no está por debajo del 27 %."
+ }
+]

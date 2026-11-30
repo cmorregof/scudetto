@@ -1,0 +1,38 @@
+{
+ "id": "1959846:9_594",
+ "partido": {
+  "match_id": 1959846,
+  "equipo_local": "Melbourne V FC",
+  "equipo_visitante": "Western United"
+ },
+ "periodo": 2,
+ "minuto": 66,
+ "poseedor": {
+  "player_id": 50955,
+  "nombre": "N. Velupillay",
+  "dorsal": 17,
+  "equipo": "Melbourne V FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 811052,
+  "nombre": "L. Vickery",
+  "dorsal": 37,
+  "equipo": "Western United",
+  "detectado": true
+ },
+ "jugadores_detectados": 21,
+ "jugadores_extrapolados": 1,
+ "distancia_poseedor_defensor_m": 3.8,
+ "distancia_contrafactual_m": 2.57,
+ "distancia_poseedor_porteria_m": 79.54,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 3,
+ "espacio_original": 0.4716,
+ "espacio_contrafactual": 0.4592,
+ "reduccion": 0.0124,
+ "direccion_optima": "hacia su portería",
+ "cambio_distancia": "se acerca al poseedor"
+}

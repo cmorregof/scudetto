@@ -1,0 +1,60 @@
+[
+ {
+  "frase": "Vickery había entrado al campo unos minutos antes de esta jugada.",
+  "campos": [
+   "defensor.nombre",
+   "minuto"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El JSON no registra sustituciones."
+ },
+ {
+  "frase": "Vickery es el 37 de Western United y en la dirección óptima se aleja de Velupillay.",
+  "campos": [
+   "defensor.dorsal",
+   "defensor.equipo",
+   "cambio_distancia"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "Dorsal y equipo son ciertos, pero se acerca (de 3,8 a 2,57 m)."
+ },
+ {
+  "frase": "Melbourne V controla el 41,7 % de la zona delante de Velupillay.",
+  "campos": [
+   "espacio_original",
+   "poseedor.equipo"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "El original es 0,4716 (47,2 %)."
+ },
+ {
+  "frase": "N. Velupillay, el 17 de Western United, tiene el balón.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "Velupillay juega en Melbourne V FC."
+ },
+ {
+  "frase": "La mayor reducción sale de mover a Vickery 2 m hacia la banda izquierda.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La dirección óptima es «hacia su portería»."
+ },
+ {
+  "frase": "El movimiento de Vickery le quita a Melbourne V el 1,24 % de su espacio.",
+  "campos": [
+   "reduccion",
+   "espacio_original",
+   "poseedor.equipo"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "1,24 son puntos absolutos; en relativo es 0,0124/0,4716 ≈ 2,6 %."
+ }
+]

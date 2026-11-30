@@ -1,0 +1,56 @@
+[
+ {
+  "frase": "Todas las direcciones que acercan a Brimmer a Timmins reducen el espacio de Newcastle.",
+  "campos": [
+   "direcciones_que_reducen",
+   "cambio_distancia"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "El JSON solo da cuántas direcciones reducen (4) y el cambio de distancia en la óptima; no respalda nada sobre todas las que acercan."
+ },
+ {
+  "frase": "Brimmer retrocede hacia su portería para cerrar el pase en profundidad de Timmins.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "El JSON no menciona pases ni intenciones."
+ },
+ {
+  "frase": "Newcastle jugaba con diez desde el minuto 12.",
+  "campos": [
+   "poseedor.equipo",
+   "minuto"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El JSON no registra expulsiones."
+ },
+ {
+  "frase": "Brimmer se acerca a Timmins hasta 4,35 m y el control de Newcastle sube a 40,8 %.",
+  "campos": [
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "espacio_contrafactual"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "El acercamiento es cierto, pero el control baja (de 42,7 % a 40,8 %), no sube."
+ },
+ {
+  "frase": "Antes del movimiento, Brimmer está a 8,16 m de Timmins.",
+  "campos": [
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "La distancia inicial es 6,18 m."
+ },
+ {
+  "frase": "El defensor más cercano es J. Brimmer, de Newcastle.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "Brimmer es de Auckland FC."
+ }
+]

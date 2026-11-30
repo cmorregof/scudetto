@@ -1,0 +1,38 @@
+{
+ "id": "1996435:9_114",
+ "partido": {
+  "match_id": 1996435,
+  "equipo_local": "Sydney FC",
+  "equipo_visitante": "Adelaide United"
+ },
+ "periodo": 1,
+ "minuto": 9,
+ "poseedor": {
+  "player_id": 51000,
+  "nombre": "J. Courtney-Perkins",
+  "dorsal": 4,
+  "equipo": "Sydney FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 42513,
+  "nombre": "Z. Clough",
+  "dorsal": 10,
+  "equipo": "Adelaide United",
+  "detectado": true
+ },
+ "jugadores_detectados": 19,
+ "jugadores_extrapolados": 3,
+ "distancia_poseedor_defensor_m": 9.16,
+ "distancia_contrafactual_m": 7.74,
+ "distancia_poseedor_porteria_m": 62.1,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.3211,
+ "espacio_contrafactual": 0.2866,
+ "reduccion": 0.0346,
+ "direccion_optima": "en diagonal hacia su portería y la banda derecha",
+ "cambio_distancia": "se acerca al poseedor"
+}

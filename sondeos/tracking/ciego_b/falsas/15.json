@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "Brattan es quien tiene el balón, y el espacio medido es el de Macarthur FC.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "espacio_original"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "El poseedor es Atkinson y el espacio es el de Melbourne City."
+ },
+ {
+  "frase": "El control de Melbourne City pasa de 51,6 % a 53,5 % con el movimiento de Brattan.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "poseedor.equipo"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Es al revés: baja de 53,5 % a 51,6 %."
+ },
+ {
+  "frase": "La dirección óptima acerca a Brattan a Atkinson.",
+  "campos": [
+   "direccion_optima",
+   "cambio_distancia"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "Lo aleja: de 6,66 a 7,72 m."
+ },
+ {
+  "frase": "Las ocho direcciones evaluadas reducen el espacio de Melbourne City.",
+  "campos": [
+   "direcciones_evaluadas",
+   "direcciones_que_reducen"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Lo reducen solo 4 de las 8."
+ },
+ {
+  "frase": "Brattan se abre hacia la banda derecha siguiendo el desmarque de un extremo de Melbourne City.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "El JSON no menciona desmarques; el movimiento es contrafactual."
+ },
+ {
+  "frase": "A los dos minutos, Melbourne City ya había tenido una ocasión clara.",
+  "campos": [
+   "minuto",
+   "poseedor.equipo"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El JSON no registra ocasiones."
+ }
+]

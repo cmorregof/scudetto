@@ -1,0 +1,51 @@
+[
+ {
+  "frase": "Arranque de la segunda parte, minuto 46: F. Gallegos, de Auckland FC, tiene el balón a 41,9 m de la portería de Newcastle.",
+  "campos": [
+   "periodo",
+   "minuto",
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m",
+   "partido.equipo_visitante"
+  ]
+ },
+ {
+  "frase": "Auckland controla el 47,5 % de la zona de 20 m frente a él.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "L. Bayliss (37, Newcastle) es el defensor más cercano, a 2,09 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Mover a Bayliss 2 m hacia la banda izquierda lo aleja de Gallegos, hasta 3,87 m, y baja el control de Auckland a 46,0 %: 1,5 puntos.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "cambio_distancia",
+   "poseedor.nombre",
+   "distancia_contrafactual_m",
+   "poseedor.equipo",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "Hay cuatro direcciones, de ocho, que reducen el espacio.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "frase": "R. Teague, de Melbourne V FC, tiene el balón en el minuto 64 a 25,1 m de la portería rival.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "minuto",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "El defensor más cercano es N. Botić (19, Western United), a 5,69 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Melbourne V controla el 30,4 % de la zona de 20 m por delante de Teague.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m",
+   "poseedor.nombre"
+  ]
+ },
+ {
+  "frase": "Desplazar a Botić 2 m en diagonal hacia su portería y la banda derecha es lo que más reduce ese control, hasta 29,9 %: medio punto menos.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "La distancia entre ambos casi no varía (de 5,69 a 5,75 m; Botić se aleja levemente), y cuatro de las ocho direcciones reducen el espacio.",
+  "campos": [
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m",
+   "defensor.nombre",
+   "cambio_distancia",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

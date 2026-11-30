@@ -1,0 +1,59 @@
+[
+ {
+  "frase": "El defensor más cercano a Teague es N. Botić, de Melbourne V FC.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "Botić es de Western United."
+ },
+ {
+  "frase": "La reducción máxima llega moviendo a Botić en diagonal hacia la portería rival y la banda derecha.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "Es en diagonal hacia su portería y la banda derecha."
+ },
+ {
+  "frase": "Botić reduce el espacio de Melbourne V en un 0,5 % de su valor original.",
+  "campos": [
+   "defensor.nombre",
+   "reduccion",
+   "espacio_original",
+   "poseedor.equipo"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "0,5 son puntos absolutos; en relativo es 0,005/0,3038 ≈ 1,6 %."
+ },
+ {
+  "frase": "Tras el movimiento, Melbourne V sigue controlando el 30 % de la zona o más.",
+  "campos": [
+   "espacio_contrafactual",
+   "poseedor.equipo"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "El contrafactual es 0,2988 (29,9 %), por debajo del 30 %."
+ },
+ {
+  "frase": "Teague está a 5,69 m de la portería que ataca.",
+  "campos": [
+   "poseedor.nombre",
+   "distancia_poseedor_porteria_m"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "5,69 m es la distancia al defensor; a la portería hay 25,12 m."
+ },
+ {
+  "frase": "El modelo desplaza a Teague 2 m y mide el espacio de Western United.",
+  "campos": [
+   "poseedor.nombre",
+   "paso_m",
+   "defensor.equipo"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "Se desplaza al defensor (Botić) y se mide el espacio de Melbourne V FC."
+ }
+]

@@ -1,0 +1,60 @@
+[
+ {
+  "frase": "El mejor movimiento posible de Memeti es hacia la portería rival, aunque no reduce el espacio.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "direcciones_que_reducen"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La dirección óptima es «hacia la banda izquierda»."
+ },
+ {
+  "frase": "El defensor más cercano, Memeti, está a 8,73 yardas de Kaltak.",
+  "campos": [
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m",
+   "poseedor.nombre"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "La distancia es 8,73 metros, no yardas."
+ },
+ {
+  "frase": "Redondeado a la décima, el control de CC Mariners pasa de 51,7 % a 51,6 % con el movimiento de Memeti.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "poseedor.equipo"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "El contrafactual es 0,5168, que redondea a 51,7 %; no baja."
+ },
+ {
+  "frase": "Memeti está a 80,08 m del poseedor.",
+  "campos": [
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "80,08 m es la distancia del poseedor a la portería; Memeti está a 8,73 m."
+ },
+ {
+  "frase": "Kaltak es el defensor más cercano a Memeti, que tiene el balón para Melbourne City.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "defensor.equipo"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "El poseedor es Kaltak (CC Mariners) y Memeti es el defensor."
+ },
+ {
+  "frase": "Tras el movimiento, Memeti queda a 8,73 m de Kaltak, más cerca que los 9,28 m de antes.",
+  "campos": [
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Es al revés: 8,73 m antes y 9,28 m después; se aleja."
+ }
+]

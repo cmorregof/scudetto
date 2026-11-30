@@ -1,0 +1,44 @@
+[
+ {
+  "frase": "Al comenzar la segunda parte, minuto 46, T. Sainsbury tiene el balón para CC Mariners, a 37,0 m de la portería que ataca.",
+  "campos": [
+   "periodo",
+   "minuto",
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "CC Mariners controla el 48,7 % de la zona de 20 m delante de él, y el defensor más cercano es B. Fornaroli (10, Melbourne V FC), a 2,75 m.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m",
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "El movimiento que más reduce ese espacio es en diagonal hacia su portería y la banda izquierda: Fornaroli se acerca hasta 0,77 m de Sainsbury.",
+  "campos": [
+   "direccion_optima",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "poseedor.nombre"
+  ]
+ },
+ {
+  "frase": "Con él, el control de CC Mariners cae a 47,1 %, 1,6 puntos menos; cuatro de las ocho direcciones evaluadas producen alguna reducción.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_contrafactual",
+   "reduccion",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

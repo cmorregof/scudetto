@@ -1,0 +1,51 @@
+[
+ {
+  "frase": "Minuto 71: L. Verstraete, el 6 de Auckland FC, tiene el balón a 30,8 m de la portería de Newcastle.",
+  "campos": [
+   "minuto",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m",
+   "partido.equipo_visitante"
+  ]
+ },
+ {
+  "frase": "Auckland controla el 51,8 % de la zona de 20 m que tiene delante.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor más cercano es C. Timmins (19, Newcastle), a 8,37 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "La dirección que más reduce el espacio es en diagonal hacia la portería rival y la banda izquierda; con ese paso de 2 m Timmins se acerca a 6,47 m de Verstraete.",
+  "campos": [
+   "direccion_optima",
+   "paso_m",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "poseedor.nombre"
+  ]
+ },
+ {
+  "frase": "El control de Auckland baja entonces a 50,7 %, 1,1 puntos menos; la mitad de las direcciones evaluadas reducen el espacio.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_contrafactual",
+   "reduccion",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

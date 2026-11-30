@@ -1,0 +1,38 @@
+{
+ "id": "1899585:9_910",
+ "partido": {
+  "match_id": 1899585,
+  "equipo_local": "Auckland FC",
+  "equipo_visitante": "Wellington P FC"
+ },
+ "periodo": 2,
+ "minuto": 92,
+ "poseedor": {
+  "player_id": 965684,
+  "nombre": "L. Toomey",
+  "dorsal": 8,
+  "equipo": "Auckland FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 51028,
+  "nombre": "S. Sutton",
+  "dorsal": 19,
+  "equipo": "Wellington P FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 9,
+ "jugadores_extrapolados": 13,
+ "distancia_poseedor_defensor_m": 4.3,
+ "distancia_contrafactual_m": 3.69,
+ "distancia_poseedor_porteria_m": 59.82,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 3,
+ "espacio_original": 0.2449,
+ "espacio_contrafactual": 0.2397,
+ "reduccion": 0.0052,
+ "direccion_optima": "hacia su portería",
+ "cambio_distancia": "se acerca al poseedor"
+}

@@ -1,0 +1,52 @@
+[
+ {
+  "frase": "B. Vriends, el 3 de Adelaide United, tiene el balón en el minuto 35, a 62,6 m de la portería de Western United.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "minuto",
+   "distancia_poseedor_porteria_m",
+   "partido.equipo_local"
+  ]
+ },
+ {
+  "frase": "Adelaide controla el 38,6 % de la zona de 20 m delante de él.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor de campo más cercano es N. Botić (Western United), a 9,32 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Si Botić se mueve 2 m en diagonal hacia la portería rival y la banda izquierda, se acerca a Vriends hasta 7,37 m y el control de Adelaide baja a 37,1 %, unos 1,5 puntos menos.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "cambio_distancia",
+   "poseedor.nombre",
+   "distancia_contrafactual_m",
+   "poseedor.equipo",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "Tres de las ocho direcciones reducen el espacio; en el cuadro hay 12 jugadores detectados y 10 extrapolados.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas",
+   "jugadores_detectados",
+   "jugadores_extrapolados"
+  ]
+ }
+]

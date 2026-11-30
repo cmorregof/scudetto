@@ -1,0 +1,62 @@
+[
+ {
+  "frase": "A. Thurgate tiene el balón y D. Arzani es el defensor más cercano, a 1,61 m.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "El poseedor es Arzani (Melbourne V FC) y el defensor es Thurgate (Western United)."
+ },
+ {
+  "frase": "Antes del movimiento Thurgate estaba a 3,35 m de Arzani y, tras él, queda a 1,61 m.",
+  "campos": [
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m",
+   "defensor.nombre",
+   "poseedor.nombre"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Es al revés: 1,61 m antes y 3,35 m después."
+ },
+ {
+  "frase": "El control de Melbourne V FC en la zona es mayor después del movimiento de Thurgate que antes.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "poseedor.equipo"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "Baja de 0,5234 a 0,4943; es menor después."
+ },
+ {
+  "frase": "Todas las direcciones evaluadas reducen el espacio de Melbourne V FC.",
+  "campos": [
+   "direcciones_evaluadas",
+   "direcciones_que_reducen"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Solo 4 de las 8 direcciones lo reducen."
+ },
+ {
+  "frase": "Thurgate se abre hacia la banda izquierda para cortar la línea de pase hacia el extremo, y por eso el control de Melbourne cae a 49,4 %.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "espacio_contrafactual"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "El JSON no contiene intenciones ni líneas de pase; el movimiento es un contrafactual del modelo."
+ },
+ {
+  "frase": "La jugada del minuto 31 terminó en un disparo de Arzani desde 26,2 m.",
+  "campos": [
+   "minuto",
+   "poseedor.nombre",
+   "distancia_poseedor_porteria_m"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El JSON no dice cómo terminó la jugada; 26,2 m es solo la distancia a la portería en ese cuadro."
+ }
+]

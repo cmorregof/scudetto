@@ -1,0 +1,56 @@
+[
+ {
+  "frase": "Tras moverse hacia la banda izquierda, Rufer está más cerca de Kraev que antes.",
+  "campos": [
+   "direccion_optima",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "Se aleja: de 2,68 a 4,46 m."
+ },
+ {
+  "frase": "Todos los jugadores del cuadro aparecen detectados por el tracking.",
+  "campos": [
+   "jugadores_detectados"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Solo 12 están detectados; 10 son extrapolados."
+ },
+ {
+  "frase": "La reducción es tan pequeña porque Kraev ya estaba presionado por dos rivales.",
+  "campos": [
+   "reduccion",
+   "poseedor.nombre"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "El JSON no explica la causa ni cuenta rivales presionando."
+ },
+ {
+  "frase": "En el minuto 51 el partido estaba empatado.",
+  "campos": [
+   "minuto"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El JSON no contiene el marcador."
+ },
+ {
+  "frase": "Kraev tiene el balón a 30,8 m de la portería, y el movimiento óptimo de Rufer le quita más de un punto de espacio a Western Sydney.",
+  "campos": [
+   "distancia_poseedor_porteria_m",
+   "reduccion",
+   "defensor.nombre",
+   "poseedor.equipo"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "La distancia es cierta, pero la reducción es 0,11 puntos."
+ },
+ {
+  "frase": "Rufer está a 2,86 m de Kraev antes del movimiento.",
+  "campos": [
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "La distancia inicial es 2,68 m."
+ }
+]

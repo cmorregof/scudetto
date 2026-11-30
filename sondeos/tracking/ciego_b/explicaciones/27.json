@@ -1,0 +1,49 @@
+[
+ {
+  "frase": "En el minuto 25, A. Thurgate (32) tiene el balón para Western United frente a Sydney FC.",
+  "campos": [
+   "minuto",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "partido.equipo_visitante"
+  ]
+ },
+ {
+  "frase": "Está a 53,3 m de la portería que ataca y su equipo controla el 43,5 % de la zona de 20 m delante de él.",
+  "campos": [
+   "distancia_poseedor_porteria_m",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor más cercano es Douglas Costa, el 11 de Sydney FC, a 4,44 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Moverlo 2 m en diagonal hacia su portería y la banda izquierda lo acerca un poco a Thurgate (4,25 m) y baja el control de Western United a 42,5 %.",
+  "campos": [
+   "paso_m",
+   "direccion_optima",
+   "cambio_distancia",
+   "poseedor.nombre",
+   "distancia_contrafactual_m",
+   "poseedor.equipo",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "La reducción es de casi un punto, 0,97; la mitad de las direcciones evaluadas reducen el espacio.",
+  "campos": [
+   "reduccion",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

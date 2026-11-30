@@ -1,0 +1,50 @@
+[
+ {
+  "frase": "Minuto 34: J. Randall, el 21 de Auckland FC, tiene el balón a 43,0 m de la portería de Western Sydney.",
+  "campos": [
+   "minuto",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m",
+   "partido.equipo_local"
+  ]
+ },
+ {
+  "frase": "Auckland controla el 24,9 % de la zona de 20 m delante de él.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor más cercano es A. Pantazopoulos (22, Western Sydney), a 3,06 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "El movimiento que más espacio quita, 2 m en diagonal hacia su portería y la banda derecha, aleja a Pantazopoulos hasta 4,69 m y deja el control de Auckland en 24,3 %.",
+  "campos": [
+   "paso_m",
+   "direccion_optima",
+   "cambio_distancia",
+   "defensor.nombre",
+   "distancia_contrafactual_m",
+   "poseedor.equipo",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "La reducción es de 0,6 puntos; tres de las ocho direcciones reducen el espacio.",
+  "campos": [
+   "reduccion",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]
