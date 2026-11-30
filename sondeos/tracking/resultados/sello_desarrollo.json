@@ -1,0 +1,148 @@
+{
+ "aviso": "Cifras de DESARROLLO. El sello se construyó mirando este conjunto. No son la medición.",
+ "conjunto": "sondeo-3-ciego, commit 5885217, redactor Claude Opus 5.5",
+ "correctas": 131,
+ "correctas_selladas": 130,
+ "cobertura": 0.9923664122137404,
+ "falsas": 180,
+ "falsas_selladas": 0,
+ "fuga": 0.0,
+ "fuga_tipos_con_atomo_falso": {
+  "n": 83,
+  "pasan": 0
+ },
+ "fuga_tipos_relacionales_o_inventados": {
+  "n": 97,
+  "pasan": 0
+ },
+ "fuga_por_tipo": {
+  "antes_despues": {
+   "n": 9,
+   "pasan": 0
+  },
+  "aritmetica_falsa": {
+   "n": 1,
+   "pasan": 0
+  },
+  "cambio_distancia_invertido": {
+   "n": 15,
+   "pasan": 0
+  },
+  "causa_inventada": {
+   "n": 8,
+   "pasan": 0
+  },
+  "cifras_intercambiadas": {
+   "n": 1,
+   "pasan": 0
+  },
+  "compuesta_mitad_falsa": {
+   "n": 5,
+   "pasan": 0
+  },
+  "consejo_inventado": {
+   "n": 1,
+   "pasan": 0
+  },
+  "cuantificador": {
+   "n": 12,
+   "pasan": 0
+  },
+  "direccion_cambiada": {
+   "n": 12,
+   "pasan": 0
+  },
+  "dorsal_cruzado": {
+   "n": 5,
+   "pasan": 0
+  },
+  "equipo_cambiado": {
+   "n": 11,
+   "pasan": 0
+  },
+  "equipo_local_cambiado": {
+   "n": 7,
+   "pasan": 0
+  },
+  "espacio_de_quien": {
+   "n": 6,
+   "pasan": 0
+  },
+  "generalizacion": {
+   "n": 3,
+   "pasan": 0
+  },
+  "hecho_ausente": {
+   "n": 3,
+   "pasan": 0
+  },
+  "intencion_inventada": {
+   "n": 4,
+   "pasan": 0
+  },
+  "magnitud_cruzada": {
+   "n": 14,
+   "pasan": 0
+  },
+  "minuto_cruzado": {
+   "n": 1,
+   "pasan": 0
+  },
+  "negacion": {
+   "n": 1,
+   "pasan": 0
+  },
+  "numero_alterado": {
+   "n": 2,
+   "pasan": 0
+  },
+  "papel_cambiado": {
+   "n": 8,
+   "pasan": 0
+  },
+  "periodo_cambiado": {
+   "n": 2,
+   "pasan": 0
+  },
+  "redondeo_umbral": {
+   "n": 17,
+   "pasan": 0
+  },
+  "referencia_cambiada": {
+   "n": 2,
+   "pasan": 0
+  },
+  "relativo_absoluto": {
+   "n": 10,
+   "pasan": 0
+  },
+  "signo_comparacion": {
+   "n": 6,
+   "pasan": 0
+  },
+  "unidad_cambiada": {
+   "n": 13,
+   "pasan": 0
+  },
+  "valoracion_inventada": {
+   "n": 1,
+   "pasan": 0
+  }
+ },
+ "falsas_que_se_cuelan": [],
+ "motivos_de_rechazo_de_correctas": {
+  "campo declarado que la frase no usa": 2,
+  "número que no coincide con ningún campo declarado": 1
+ },
+ "correctas_rechazadas": [
+  {
+   "situacion": "02",
+   "frase": "Ese movimiento lo aleja de O'Shea hasta 5,61 m, y es la mejor de las 3 direcciones, de 8, que recortan el espacio.",
+   "motivos": [
+    "número que no coincide con ningún campo declarado: «3»",
+    "campo declarado que la frase no usa: direcciones_que_reducen",
+    "campo declarado que la frase no usa: direccion_optima"
+   ]
+  }
+ ]
+}
