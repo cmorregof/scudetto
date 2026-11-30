@@ -1,0 +1,38 @@
+{
+ "id": "1996436:9_272",
+ "partido": {
+  "match_id": 1996436,
+  "equipo_local": "Auckland FC",
+  "equipo_visitante": "Macarthur FC"
+ },
+ "periodo": 1,
+ "minuto": 37,
+ "poseedor": {
+  "player_id": 10623,
+  "nombre": "V. Germain",
+  "dorsal": 98,
+  "equipo": "Macarthur FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 50951,
+  "nombre": "J. Brimmer",
+  "dorsal": 22,
+  "equipo": "Auckland FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 20,
+ "jugadores_extrapolados": 2,
+ "distancia_poseedor_defensor_m": 3.26,
+ "distancia_contrafactual_m": 2.14,
+ "distancia_poseedor_porteria_m": 51.38,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.2508,
+ "espacio_contrafactual": 0.2386,
+ "reduccion": 0.0122,
+ "direccion_optima": "hacia su portería",
+ "cambio_distancia": "se acerca al poseedor"
+}

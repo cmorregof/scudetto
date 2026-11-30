@@ -1,0 +1,57 @@
+[
+ {
+  "frase": "A. Kuen cometió un error al no moverse hacia la banda izquierda; era la decisión correcta.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "El modelo no dice qué debió hacer el defensor."
+ },
+ {
+  "frase": "El partido se jugaba bajo lluvia.",
+  "campos": [
+   "partido.match_id",
+   "minuto"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El JSON no contiene el clima."
+ },
+ {
+  "frase": "El espacio original es del 43,2 % y baja hasta el 36,3 %.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "La primera cifra es correcta; el contrafactual es 41,3 %."
+ },
+ {
+  "frase": "El espacio de Macarthur FC se reduce a la mitad.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "reduccion"
+  ],
+  "tipo": "otra",
+  "por_que_es_falsa": "Pasa de 43,2 % a 41,3 %, lejos de la mitad."
+ },
+ {
+  "frase": "La reducción de espacio es de 4,9 puntos.",
+  "campos": [
+   "reduccion"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "La reducción real es de 1,9 puntos."
+ },
+ {
+  "frase": "K. Boli, de Western United, lleva el balón y A. Kuen lo defiende.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "defensor.nombre"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "K. Boli es de Macarthur FC; Western United ni siquiera juega este partido."
+ }
+]

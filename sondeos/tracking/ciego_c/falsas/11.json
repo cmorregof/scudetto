@@ -1,0 +1,55 @@
+[
+ {
+  "frase": "Wellington P FC controla más del 47 % de la zona.",
+  "campos": [
+   "espacio_original"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "Controla 46,0 %, que no supera el 47 %."
+ },
+ {
+  "frase": "Tras moverse, N. Vergos queda a 2,40 m de A. Rufer.",
+  "campos": [
+   "distancia_contrafactual_m",
+   "defensor.nombre"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "2,40 m es la distancia original; después queda a 1,27 m."
+ },
+ {
+  "frase": "El espacio que se mide es el de Melbourne V FC, el equipo de N. Vergos.",
+  "campos": [
+   "defensor.equipo",
+   "espacio_original"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "El espacio medido es el del equipo del poseedor, Wellington P FC."
+ },
+ {
+  "frase": "N. Vergos estaba a 1,27 m de A. Rufer y tras moverse queda a 2,40 m.",
+  "campos": [
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Antes estaba a 2,40 m y después a 1,27 m."
+ },
+ {
+  "frase": "Tras moverse, N. Vergos queda más lejos de A. Rufer que antes.",
+  "campos": [
+   "cambio_distancia",
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "En realidad se acerca al poseedor: 2,40 m antes y 1,27 m después."
+ },
+ {
+  "frase": "Solo una dirección reduce el espacio del poseedor.",
+  "campos": [
+   "direcciones_que_reducen"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Reducen 4 direcciones."
+ }
+]

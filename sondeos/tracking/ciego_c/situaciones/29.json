@@ -1,0 +1,38 @@
+{
+ "id": "1953632:9_222",
+ "partido": {
+  "match_id": 1953632,
+  "equipo_local": "CC Mariners",
+  "equipo_visitante": "Melbourne City"
+ },
+ "periodo": 1,
+ "minuto": 27,
+ "poseedor": {
+  "player_id": 771861,
+  "nombre": "Z. Schreiber",
+  "dorsal": 19,
+  "equipo": "Melbourne City",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 29856,
+  "nombre": "A. McCalmont",
+  "dorsal": 8,
+  "equipo": "CC Mariners",
+  "detectado": true
+ },
+ "jugadores_detectados": 19,
+ "jugadores_extrapolados": 3,
+ "distancia_poseedor_defensor_m": 2.82,
+ "distancia_contrafactual_m": 4.73,
+ "distancia_poseedor_porteria_m": 53.02,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.3532,
+ "espacio_contrafactual": 0.3333,
+ "reduccion": 0.0199,
+ "direccion_optima": "en diagonal hacia su portería y la banda derecha",
+ "cambio_distancia": "se aleja del poseedor"
+}

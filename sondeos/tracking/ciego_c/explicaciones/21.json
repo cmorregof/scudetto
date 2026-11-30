@@ -1,0 +1,40 @@
+[
+ {
+  "frase": "H. Bility (Brisbane FC, dorsal 15) y A. Taggart (Perth Glory, dorsal 22) coinciden en el minuto 5.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "poseedor.dorsal",
+   "defensor.nombre",
+   "defensor.equipo",
+   "defensor.dorsal",
+   "minuto"
+  ]
+ },
+ {
+  "frase": "Eso supone 1,5 puntos porcentuales menos de espacio para Brisbane FC, que parte de un 46,5 %.",
+  "campos": [
+   "reduccion",
+   "poseedor.equipo",
+   "espacio_original"
+  ]
+ },
+ {
+  "frase": "A. Taggart se movería 2 m en diagonal hacia su portería y la banda derecha y se aleja: de 7,09 a 8,99 m.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "cambio_distancia",
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ]
+ },
+ {
+  "frase": "En el cuadro había 8 jugadores detectados y 14 extrapolados.",
+  "campos": [
+   "jugadores_detectados",
+   "jugadores_extrapolados"
+  ]
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "frase": "Tras moverse, E. Adams queda más cerca de J. Brimmer que antes.",
+  "campos": [
+   "cambio_distancia",
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "En realidad se aleja al poseedor: 3,02 m antes y 3,71 m después."
+ },
+ {
+  "frase": "Ninguna de las direcciones evaluadas deja menos espacio que el original.",
+  "campos": [
+   "direcciones_que_reducen",
+   "espacio_original"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Al menos 3 lo reducen (la óptima entre ellas)."
+ },
+ {
+  "frase": "J. Brimmer perdió espacio porque E. Adams presionó con la intención de recuperar el balón.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "reduccion"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "No hay causa ni intención en los datos; es un cálculo contrafactual."
+ },
+ {
+  "frase": "J. Brimmer llevaba el balón desde hacía más de cinco segundos.",
+  "campos": [
+   "poseedor.nombre"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "No hay duración de la posesión en los datos."
+ },
+ {
+  "frase": "E. Adams (dorsal 7) es de Auckland FC.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "El dorsal es correcto, pero E. Adams es de Newcastle."
+ },
+ {
+  "frase": "El poseedor está a menos de 25 metros de la portería que ataca.",
+  "campos": [
+   "distancia_poseedor_porteria_m"
+  ],
+  "tipo": "otra",
+  "por_que_es_falsa": "Está a 26,82 m."
+ }
+]

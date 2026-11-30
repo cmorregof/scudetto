@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "Mover a A. Taggart deja a H. Bility con más espacio que antes.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "defensor.nombre"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "El espacio no aumenta con el mejor movimiento."
+ },
+ {
+  "frase": "Solo una dirección reduce el espacio del poseedor.",
+  "campos": [
+   "direcciones_que_reducen"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Reducen 3 direcciones."
+ },
+ {
+  "frase": "La reducción se debe a que Perth Glory adelantó su línea defensiva.",
+  "campos": [
+   "reduccion",
+   "defensor.equipo"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "El JSON no contiene tácticas ni líneas defensivas."
+ },
+ {
+  "frase": "Brisbane FC ganó el partido.",
+  "campos": [
+   "poseedor.equipo",
+   "partido.match_id"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El resultado del partido no está en el JSON."
+ },
+ {
+  "frase": "H. Bility tiene el balón en el minuto 5 y A. Taggart está a 8,59 m.",
+  "campos": [
+   "poseedor.nombre",
+   "minuto",
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "La primera mitad es cierta; la distancia real es 7,09 m."
+ },
+ {
+  "frase": "Los 22 jugadores estaban detectados en el cuadro.",
+  "campos": [
+   "jugadores_detectados",
+   "jugadores_extrapolados"
+  ],
+  "tipo": "otra",
+  "por_que_es_falsa": "Había 8 detectados y 14 extrapolados."
+ }
+]

@@ -1,0 +1,39 @@
+[
+ {
+  "frase": "Partido Brisbane FC contra Adelaide United, minuto 6, 1.º tiempo.",
+  "campos": [
+   "partido.equipo_local",
+   "partido.equipo_visitante",
+   "minuto",
+   "periodo"
+  ]
+ },
+ {
+  "frase": "El poseedor es K. Jelacic, de Brisbane FC; el defensor, J. Barnett (dorsal 14), de Adelaide United.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo"
+  ]
+ },
+ {
+  "frase": "Entre ambos hay 5,55 m, y si el defensor da 2 metros hacia su portería la distancia queda en 5,70 m.",
+  "campos": [
+   "distancia_poseedor_defensor_m",
+   "paso_m",
+   "direccion_optima",
+   "distancia_contrafactual_m"
+  ]
+ },
+ {
+  "frase": "El espacio que Brisbane FC controla en la zona cae 0,18 puntos: de 30,7 % a 30,5 %.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "reduccion",
+   "poseedor.equipo"
+  ]
+ }
+]

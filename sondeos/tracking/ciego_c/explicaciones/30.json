@@ -1,0 +1,44 @@
+[
+ {
+  "frase": "En el minuto 38 del primer tiempo, D. Hall (Auckland FC) tenía el balón y T. Payne, de Wellington P FC, era el defensor.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "defensor.nombre",
+   "defensor.equipo"
+  ]
+ },
+ {
+  "frase": "Los dos estaban a 2,91 m uno del otro.",
+  "campos": [
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "El espacio que Auckland FC controla en la zona cae 1,1 puntos: de 60,9 % a 59,8 %.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "reduccion",
+   "poseedor.equipo"
+  ]
+ },
+ {
+  "frase": "De las 8 direcciones evaluadas, la que deja menos espacio consiste en mover a T. Payne en diagonal hacia su portería y la banda izquierda; con ese movimiento T. Payne se aleja y pasa a estar a 4,62 m.",
+  "campos": [
+   "direcciones_evaluadas",
+   "direccion_optima",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ]
+ },
+ {
+  "frase": "El poseedor estaba a 72,13 m de la portería que ataca.",
+  "campos": [
+   "distancia_poseedor_porteria_m"
+  ]
+ }
+]

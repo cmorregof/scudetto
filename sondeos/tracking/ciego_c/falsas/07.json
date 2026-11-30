@@ -1,0 +1,60 @@
+[
+ {
+  "frase": "El espacio contrafactual es mayor que el original.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "El contrafactual (29,1 %) no es mayor que el original (30,0 %)."
+ },
+ {
+  "frase": "Más de la mitad de las direcciones reducen el espacio.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Reducen 4 de 8, la mitad o menos."
+ },
+ {
+  "frase": "L. Gillion se mueve en diagonal hacia su portería y la banda derecha para cerrar la línea de pase de K. Grozos.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "poseedor.nombre"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "El JSON no da ninguna intención ni línea de pase."
+ },
+ {
+  "frase": "El marcador estaba empatado a cero en el minuto 80.",
+  "campos": [
+   "minuto",
+   "partido.equipo_local",
+   "partido.equipo_visitante"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El marcador no aparece en el JSON."
+ },
+ {
+  "frase": "Reducen 4 de 8 direcciones y L. Gillion se acerca al poseedor.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas",
+   "cambio_distancia"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "El conteo es correcto; en realidad L. Gillion se aleja al poseedor."
+ },
+ {
+  "frase": "El espacio de Newcastle se reduce a la mitad.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "reduccion"
+  ],
+  "tipo": "otra",
+  "por_que_es_falsa": "Pasa de 30,0 % a 29,1 %, lejos de la mitad."
+ }
+]

@@ -1,0 +1,55 @@
+[
+ {
+  "frase": "El espacio contrafactual es mayor que el original.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "El contrafactual (23,9 %) no es mayor que el original (25,1 %)."
+ },
+ {
+  "frase": "Ninguna de las direcciones evaluadas deja menos espacio que el original.",
+  "campos": [
+   "direcciones_que_reducen",
+   "espacio_original"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Al menos 4 lo reducen (la óptima entre ellas)."
+ },
+ {
+  "frase": "V. Germain retuvo el balón a propósito para atraer la presión de J. Brimmer.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "No hay intención del poseedor en los datos."
+ },
+ {
+  "frase": "Tras esta jugada V. Germain dio un pase que acabó en tiro de Macarthur FC.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El JSON no dice qué ocurrió después de la jugada."
+ },
+ {
+  "frase": "El defensor es J. Brimmer y se mueve hacia la portería rival.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "J. Brimmer es el defensor, pero la dirección óptima es hacia su portería."
+ },
+ {
+  "frase": "El poseedor está a menos de 25 metros de la portería que ataca.",
+  "campos": [
+   "distancia_poseedor_porteria_m"
+  ],
+  "tipo": "otra",
+  "por_que_es_falsa": "Está a 51,38 m."
+ }
+]

@@ -1,0 +1,61 @@
+[
+ {
+  "frase": "D. Hall es el defensor y se mueve en diagonal hacia su portería y la banda izquierda; T. Payne es el poseedor.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "D. Hall tiene el balón y T. Payne es quien se mueve."
+ },
+ {
+  "frase": "El espacio de Auckland FC pasa del 59,8 % al 60,9 % tras el movimiento.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "poseedor.equipo"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Es al revés: de 60,9 % antes a 59,8 % después."
+ },
+ {
+  "frase": "Mover a T. Payne deja a D. Hall con más espacio que antes.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "defensor.nombre"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "El espacio no aumenta con el mejor movimiento."
+ },
+ {
+  "frase": "Las 8 direcciones evaluadas dejan menos espacio que el original.",
+  "campos": [
+   "direcciones_evaluadas",
+   "direcciones_que_reducen"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Solo 4 de 8 reducen."
+ },
+ {
+  "frase": "T. Payne se mueve en diagonal hacia su portería y la banda izquierda para cerrar la línea de pase de D. Hall.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "poseedor.nombre"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "El JSON no da ninguna intención ni línea de pase."
+ },
+ {
+  "frase": "El marcador estaba empatado a cero en el minuto 38.",
+  "campos": [
+   "minuto",
+   "partido.equipo_local",
+   "partido.equipo_visitante"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El marcador no aparece en el JSON."
+ }
+]

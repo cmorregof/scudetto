@@ -1,0 +1,38 @@
+{
+ "id": "1959846:9_848",
+ "partido": {
+  "match_id": 1959846,
+  "equipo_local": "Melbourne V FC",
+  "equipo_visitante": "Western United"
+ },
+ "periodo": 2,
+ "minuto": 93,
+ "poseedor": {
+  "player_id": 50977,
+  "nombre": "J. Rawlins",
+  "dorsal": 22,
+  "equipo": "Melbourne V FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 26994,
+  "nombre": "H. Ibusuki",
+  "dorsal": 9,
+  "equipo": "Western United",
+  "detectado": true
+ },
+ "jugadores_detectados": 18,
+ "jugadores_extrapolados": 4,
+ "distancia_poseedor_defensor_m": 8.27,
+ "distancia_contrafactual_m": 6.97,
+ "distancia_poseedor_porteria_m": 54.28,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 3,
+ "espacio_original": 0.3965,
+ "espacio_contrafactual": 0.384,
+ "reduccion": 0.0124,
+ "direccion_optima": "en diagonal hacia la portería rival y la banda izquierda",
+ "cambio_distancia": "se acerca al poseedor"
+}

@@ -1,0 +1,56 @@
+[
+ {
+  "frase": "L. Rogerson retuvo el balón a propósito para atraer la presión de A. McCalmont.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "No hay intención del poseedor en los datos."
+ },
+ {
+  "frase": "Tras esta jugada L. Rogerson dio un pase que acabó en tiro de Auckland FC.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El JSON no dice qué ocurrió después de la jugada."
+ },
+ {
+  "frase": "El defensor es A. McCalmont y se mueve hacia la banda izquierda.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "A. McCalmont es el defensor, pero la dirección óptima es hacia la banda derecha."
+ },
+ {
+  "frase": "La jugada ocurre en el segundo tiempo, minuto 43.",
+  "campos": [
+   "periodo",
+   "minuto"
+  ],
+  "tipo": "otra",
+  "por_que_es_falsa": "Fue en el primer tiempo."
+ },
+ {
+  "frase": "La jugada ocurre en el minuto 39, con L. Rogerson en posesión.",
+  "campos": [
+   "minuto",
+   "poseedor.nombre"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "El minuto real es 43, no 39."
+ },
+ {
+  "frase": "L. Rogerson juega en CC Mariners y es quien tiene el balón.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "L. Rogerson juega en Auckland FC, no en CC Mariners."
+ }
+]

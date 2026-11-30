@@ -1,0 +1,38 @@
+{
+ "id": "2006229:9_494",
+ "partido": {
+  "match_id": 2006229,
+  "equipo_local": "Melbourne City",
+  "equipo_visitante": "Macarthur FC"
+ },
+ "periodo": 2,
+ "minuto": 49,
+ "poseedor": {
+  "player_id": 5805,
+  "nombre": "K. Boli",
+  "dorsal": 39,
+  "equipo": "Macarthur FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 26095,
+  "nombre": "A. Kuen",
+  "dorsal": 30,
+  "equipo": "Melbourne City",
+  "detectado": true
+ },
+ "jugadores_detectados": 20,
+ "jugadores_extrapolados": 2,
+ "distancia_poseedor_defensor_m": 7.99,
+ "distancia_contrafactual_m": 7.57,
+ "distancia_poseedor_porteria_m": 68.18,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 3,
+ "espacio_original": 0.4323,
+ "espacio_contrafactual": 0.413,
+ "reduccion": 0.0193,
+ "direccion_optima": "hacia la banda izquierda",
+ "cambio_distancia": "se acerca al poseedor"
+}

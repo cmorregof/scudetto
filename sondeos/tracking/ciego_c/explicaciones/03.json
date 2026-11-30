@@ -1,0 +1,41 @@
+[
+ {
+  "frase": "A. Faisal (Perth Glory, dorsal 21) y B. Warland (Brisbane FC, dorsal 4) coinciden en el minuto 10.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "poseedor.dorsal",
+   "defensor.nombre",
+   "defensor.equipo",
+   "defensor.dorsal",
+   "minuto"
+  ]
+ },
+ {
+  "frase": "El equipo de A. Faisal controlaba el 53,7 % de la zona y, tras el movimiento, queda en el 46,2 %, es decir 7,5 puntos menos.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "reduccion",
+   "poseedor.nombre"
+  ]
+ },
+ {
+  "frase": "B. Warland se movería 2 m en diagonal hacia su portería y la banda izquierda y se aleja: de 4,43 a 5,07 m.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "cambio_distancia",
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ]
+ },
+ {
+  "frase": "En el cuadro había 14 jugadores detectados y 8 extrapolados.",
+  "campos": [
+   "jugadores_detectados",
+   "jugadores_extrapolados"
+  ]
+ }
+]

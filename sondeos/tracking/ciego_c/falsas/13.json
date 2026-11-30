@@ -1,0 +1,55 @@
+[
+ {
+  "frase": "A. Walatee reduce más el espacio si se mueve hacia la banda derecha.",
+  "campos": [
+   "direccion_optima",
+   "defensor.nombre"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La óptima es hacia su portería; hacia la banda derecha no es la mínima."
+ },
+ {
+  "frase": "El espacio original de Sydney FC vale 36,8 en la escala de 0 a 1.",
+  "campos": [
+   "espacio_original"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "En esa escala vale 0,3682; 36,8 es el porcentaje."
+ },
+ {
+  "frase": "A. Walatee está a menos de 1 metro de T. Quintal antes de moverse.",
+  "campos": [
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "La distancia es 1,23 m, que no es menor que ese umbral."
+ },
+ {
+  "frase": "La reducción de espacio es del 32,5 %.",
+  "campos": [
+   "reduccion",
+   "espacio_contrafactual"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "32,5 % es el espacio contrafactual; la reducción es 4,35 puntos."
+ },
+ {
+  "frase": "A. Walatee tiene el balón y T. Quintal es quien se mueve 2 metros.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "paso_m"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "El poseedor es T. Quintal; el que se mueve es A. Walatee."
+ },
+ {
+  "frase": "A. Walatee estaba a 0,87 m de T. Quintal y tras moverse queda a 1,23 m.",
+  "campos": [
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Antes estaba a 1,23 m y después a 0,87 m."
+ }
+]

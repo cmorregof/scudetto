@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "A. Bugarija tiene el balón y H. Bility es quien se mueve 2 metros.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "paso_m"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "El poseedor es H. Bility; el que se mueve es A. Bugarija."
+ },
+ {
+  "frase": "Tras el desplazamiento de A. Bugarija el espacio sube hasta 0,5527, desde 0,5396.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "defensor.nombre"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Antes era 0,5527 y después 0,5396."
+ },
+ {
+  "frase": "El espacio contrafactual es mayor que el original.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "El contrafactual (54,0 %) no es mayor que el original (55,3 %)."
+ },
+ {
+  "frase": "Ninguna de las direcciones evaluadas deja menos espacio que el original.",
+  "campos": [
+   "direcciones_que_reducen",
+   "espacio_original"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Al menos 4 lo reducen (la óptima entre ellas)."
+ },
+ {
+  "frase": "H. Bility retuvo el balón a propósito para atraer la presión de A. Bugarija.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "No hay intención del poseedor en los datos."
+ },
+ {
+  "frase": "Tras esta jugada H. Bility dio un pase que acabó en tiro de Brisbane FC.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El JSON no dice qué ocurrió después de la jugada."
+ }
+]

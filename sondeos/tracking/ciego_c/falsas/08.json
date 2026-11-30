@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "C. Hollman estaba a 3,43 metros de B. Vriends antes de moverse.",
+  "campos": [
+   "distancia_poseedor_defensor_m",
+   "defensor.nombre",
+   "poseedor.nombre"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "La distancia original es 1,93 m, no 3,43."
+ },
+ {
+  "frase": "B. Vriends, de Western United, lleva el balón y C. Hollman lo defiende.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "defensor.nombre"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "B. Vriends es de Adelaide United; Western United ni siquiera juega este partido."
+ },
+ {
+  "frase": "El mínimo de espacio, 61,1 %, sale al mover a C. Hollman en diagonal hacia su portería y la banda derecha.",
+  "campos": [
+   "espacio_contrafactual",
+   "direccion_optima",
+   "defensor.nombre"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "El 61,1 % sale en la dirección en diagonal hacia su portería y la banda izquierda."
+ },
+ {
+  "frase": "C. Hollman se desplaza 2 centímetros en la dirección óptima.",
+  "campos": [
+   "paso_m",
+   "direccion_optima"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "El paso es de 2 metros."
+ },
+ {
+  "frase": "Adelaide United controla más del 63 % de la zona.",
+  "campos": [
+   "espacio_original"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "Controla 62,75 %, que no supera el 63 %."
+ },
+ {
+  "frase": "La zona analizada tiene un radio de 4 metros.",
+  "campos": [
+   "radio_zona_m",
+   "direcciones_que_reducen"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "El radio es de 20 m; 4 es el número de direcciones que reducen."
+ }
+]

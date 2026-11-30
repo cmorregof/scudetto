@@ -1,0 +1,38 @@
+{
+ "id": "2011166:9_561",
+ "partido": {
+  "match_id": 2011166,
+  "equipo_local": "Wellington P FC",
+  "equipo_visitante": "Melbourne V FC"
+ },
+ "periodo": 2,
+ "minuto": 62,
+ "poseedor": {
+  "player_id": 51015,
+  "nombre": "A. Rufer",
+  "dorsal": 14,
+  "equipo": "Wellington P FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 29075,
+  "nombre": "N. Vergos",
+  "dorsal": 9,
+  "equipo": "Melbourne V FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 18,
+ "jugadores_extrapolados": 4,
+ "distancia_poseedor_defensor_m": 2.4,
+ "distancia_contrafactual_m": 1.27,
+ "distancia_poseedor_porteria_m": 33.35,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.4601,
+ "espacio_contrafactual": 0.4537,
+ "reduccion": 0.0064,
+ "direccion_optima": "en diagonal hacia su portería y la banda izquierda",
+ "cambio_distancia": "se acerca al poseedor"
+}

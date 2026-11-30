@@ -1,0 +1,54 @@
+[
+ {
+  "frase": "La reducción de espacio es de 5,0 puntos.",
+  "campos": [
+   "reduccion"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "La reducción real es de 2,0 puntos."
+ },
+ {
+  "frase": "Z. Schreiber, de Western United, lleva el balón y A. McCalmont lo defiende.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "defensor.nombre"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "Z. Schreiber es de Melbourne City; Western United ni siquiera juega este partido."
+ },
+ {
+  "frase": "La dirección que deja menos espacio es en diagonal hacia su portería y la banda izquierda.",
+  "campos": [
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La dirección óptima es en diagonal hacia su portería y la banda derecha, no en diagonal hacia su portería y la banda izquierda."
+ },
+ {
+  "frase": "A. McCalmont se desplaza 2 centímetros en la dirección óptima.",
+  "campos": [
+   "paso_m",
+   "direccion_optima"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "El paso es de 2 metros."
+ },
+ {
+  "frase": "Melbourne City controla más del 36 % de la zona.",
+  "campos": [
+   "espacio_original"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "Controla 35,3 %, que no supera el 36 %."
+ },
+ {
+  "frase": "A. McCalmont se mueve 8 metros en diagonal hacia su portería y la banda derecha.",
+  "campos": [
+   "paso_m",
+   "direccion_optima"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "El paso es de 2 m; 8 es el número de direcciones evaluadas."
+ }
+]

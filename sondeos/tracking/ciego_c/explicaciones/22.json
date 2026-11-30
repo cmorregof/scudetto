@@ -1,0 +1,43 @@
+[
+ {
+  "frase": "Minuto 25, primer tiempo: N. Botić tiene el balón para Western United.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.equipo"
+  ]
+ },
+ {
+  "frase": "Al probar 8 direcciones para D. Pierias, 4 de ellas dejan menos espacio que el original; la que más lo baja consiste en moverse en diagonal hacia su portería y la banda izquierda.",
+  "campos": [
+   "direcciones_evaluadas",
+   "direcciones_que_reducen",
+   "defensor.nombre",
+   "direccion_optima"
+  ]
+ },
+ {
+  "frase": "Eso supone 4,05 puntos porcentuales menos de espacio para Western United, que parte de un 27,7 %.",
+  "campos": [
+   "reduccion",
+   "poseedor.equipo",
+   "espacio_original"
+  ]
+ },
+ {
+  "frase": "D. Pierias pasa de 0,62 a 2,62 m del poseedor, o sea que se aleja.",
+  "campos": [
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m",
+   "cambio_distancia"
+  ]
+ },
+ {
+  "frase": "El poseedor estaba a 31,76 m de la portería que ataca.",
+  "campos": [
+   "distancia_poseedor_porteria_m"
+  ]
+ }
+]

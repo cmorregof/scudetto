@@ -1,0 +1,37 @@
+[
+ {
+  "frase": "En el minuto 44 del primer tiempo, S. Mauk (Adelaide United) tenía el balón y C. Hollman, de Sydney FC, era el defensor.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "defensor.nombre",
+   "defensor.equipo"
+  ]
+ },
+ {
+  "frase": "Los dos estaban a 2,46 m uno del otro.",
+  "campos": [
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Eso supone 0,99 puntos porcentuales menos de espacio para Adelaide United, que parte de un 32,6 %.",
+  "campos": [
+   "reduccion",
+   "poseedor.equipo",
+   "espacio_original"
+  ]
+ },
+ {
+  "frase": "De las 8 direcciones evaluadas, la que deja menos espacio consiste en mover a C. Hollman hacia su portería; con ese movimiento C. Hollman se aleja y pasa a estar a 4,42 m.",
+  "campos": [
+   "direcciones_evaluadas",
+   "direccion_optima",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ]
+ }
+]

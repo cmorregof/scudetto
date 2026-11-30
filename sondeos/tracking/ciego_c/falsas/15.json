@@ -1,0 +1,54 @@
+[
+ {
+  "frase": "Western Sydney controlaba el 24,6 % de la zona antes del movimiento.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "El espacio original es 20,6 %, no 24,6 %."
+ },
+ {
+  "frase": "Z. Sapsford juega en Auckland FC y es quien tiene el balón.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "Z. Sapsford juega en Western Sydney, no en Auckland FC."
+ },
+ {
+  "frase": "La dirección que deja menos espacio es en diagonal hacia su portería y la banda izquierda.",
+  "campos": [
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La dirección óptima es en diagonal hacia su portería y la banda derecha, no en diagonal hacia su portería y la banda izquierda."
+ },
+ {
+  "frase": "El movimiento reduce el espacio un 3,9 % en términos relativos respecto al original.",
+  "campos": [
+   "reduccion",
+   "espacio_original"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "3,9 son puntos absolutos; en relativo la caída es de 18,8 %."
+ },
+ {
+  "frase": "El espacio contrafactual queda por debajo del 16 %.",
+  "campos": [
+   "espacio_contrafactual"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "Es 16,7 %, por encima de 16 %."
+ },
+ {
+  "frase": "Western Sydney controlaba el 3,9 % de la zona antes del movimiento.",
+  "campos": [
+   "espacio_original",
+   "reduccion"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "Ese valor es la reducción en puntos; el espacio original es 20,6 %."
+ }
+]

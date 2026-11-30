@@ -1,0 +1,56 @@
+[
+ {
+  "frase": "El espacio original es del 50,4 % y baja hasta el 45,4 %.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "La primera cifra es correcta; el contrafactual es 50,4 %."
+ },
+ {
+  "frase": "El espacio de Western United se reduce a la mitad.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "reduccion"
+  ],
+  "tipo": "otra",
+  "por_que_es_falsa": "Pasa de 50,4 % a 50,4 %, lejos de la mitad."
+ },
+ {
+  "frase": "La reducción de espacio es de 3,0 puntos.",
+  "campos": [
+   "reduccion"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "La reducción real es de 0,00 puntos."
+ },
+ {
+  "frase": "D. Leonard, de Melbourne V FC, lleva el balón y A. Segecic lo defiende.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "defensor.nombre"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "D. Leonard es de Western United; Melbourne V FC ni siquiera juega este partido."
+ },
+ {
+  "frase": "La dirección que deja menos espacio es en diagonal hacia su portería y la banda derecha.",
+  "campos": [
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La dirección óptima es en diagonal hacia su portería y la banda izquierda, no en diagonal hacia su portería y la banda derecha."
+ },
+ {
+  "frase": "A. Segecic se desplaza 2 centímetros en la dirección óptima.",
+  "campos": [
+   "paso_m",
+   "direccion_optima"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "El paso es de 2 metros."
+ }
+]

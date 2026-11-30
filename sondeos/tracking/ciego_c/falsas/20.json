@@ -1,0 +1,57 @@
+[
+ {
+  "frase": "El mínimo de espacio, 29,8 %, sale al mover a L. Mauragis hacia la portería rival.",
+  "campos": [
+   "espacio_contrafactual",
+   "direccion_optima",
+   "defensor.nombre"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "El 29,8 % sale en la dirección hacia su portería."
+ },
+ {
+  "frase": "L. Mauragis se desplaza 2 centímetros en la dirección óptima.",
+  "campos": [
+   "paso_m",
+   "direccion_optima"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "El paso es de 2 metros."
+ },
+ {
+  "frase": "Melbourne City controla más del 36 % de la zona.",
+  "campos": [
+   "espacio_original"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "Controla 35,3 %, que no supera el 36 %."
+ },
+ {
+  "frase": "La zona analizada tiene un radio de 4 metros.",
+  "campos": [
+   "radio_zona_m",
+   "direcciones_que_reducen"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "El radio es de 20 m; 4 es el número de direcciones que reducen."
+ },
+ {
+  "frase": "El espacio que se mide es el de CC Mariners, el equipo de L. Mauragis.",
+  "campos": [
+   "defensor.equipo",
+   "espacio_original"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "El espacio medido es el del equipo del poseedor, Melbourne City."
+ },
+ {
+  "frase": "El espacio de Melbourne City pasa del 29,8 % al 35,3 % tras el movimiento.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "poseedor.equipo"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Es al revés: de 35,3 % antes a 29,8 % después."
+ }
+]

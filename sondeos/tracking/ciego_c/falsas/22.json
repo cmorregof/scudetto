@@ -1,0 +1,54 @@
+[
+ {
+  "frase": "6 de las 8 direcciones evaluadas dejan menos espacio que el original.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "Reducen 4 direcciones, no 6."
+ },
+ {
+  "frase": "En este partido Adelaide United figura como local y Western United como visitante.",
+  "campos": [
+   "partido.equipo_local",
+   "partido.equipo_visitante"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "El local es Western United y el visitante Adelaide United."
+ },
+ {
+  "frase": "El mínimo de espacio, 23,7 %, sale al mover a D. Pierias en diagonal hacia su portería y la banda derecha.",
+  "campos": [
+   "espacio_contrafactual",
+   "direccion_optima",
+   "defensor.nombre"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "El 23,7 % sale en la dirección en diagonal hacia su portería y la banda izquierda."
+ },
+ {
+  "frase": "El espacio original de Western United vale 27,7 en la escala de 0 a 1.",
+  "campos": [
+   "espacio_original"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "En esa escala vale 0,2770; 27,7 es el porcentaje."
+ },
+ {
+  "frase": "D. Pierias está a menos de 0,5 metros de N. Botić antes de moverse.",
+  "campos": [
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "La distancia es 0,62 m, que no es menor que ese umbral."
+ },
+ {
+  "frase": "N. Botić está a 0,62 metros de la portería que ataca.",
+  "campos": [
+   "distancia_poseedor_porteria_m"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "A la portería hay 31,76 m; 0,62 m es la distancia al defensor."
+ }
+]

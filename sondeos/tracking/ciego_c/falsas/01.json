@@ -1,0 +1,54 @@
+[
+ {
+  "frase": "La jugada ocurre en el minuto 49, con B. Garuccio en posesión.",
+  "campos": [
+   "minuto",
+   "poseedor.nombre"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "El minuto real es 53, no 49."
+ },
+ {
+  "frase": "En este partido Western United figura como local y Melbourne V FC como visitante.",
+  "campos": [
+   "partido.equipo_local",
+   "partido.equipo_visitante"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "El local es Melbourne V FC y el visitante Western United."
+ },
+ {
+  "frase": "D. Arzani reduce más el espacio si se mueve en diagonal hacia la portería rival y la banda izquierda.",
+  "campos": [
+   "direccion_optima",
+   "defensor.nombre"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La óptima es en diagonal hacia su portería y la banda derecha; en diagonal hacia la portería rival y la banda izquierda no es la mínima."
+ },
+ {
+  "frase": "El espacio original de Western United vale 31,6 en la escala de 0 a 1.",
+  "campos": [
+   "espacio_original"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "En esa escala vale 0,3164; 31,6 es el porcentaje."
+ },
+ {
+  "frase": "D. Arzani está a menos de 8 metros de B. Garuccio antes de moverse.",
+  "campos": [
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "La distancia es 8,57 m, que no es menor que ese umbral."
+ },
+ {
+  "frase": "La reducción de espacio es del 29,5 %.",
+  "campos": [
+   "reduccion",
+   "espacio_contrafactual"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "29,5 % es el espacio contrafactual; la reducción es 2,1 puntos."
+ }
+]

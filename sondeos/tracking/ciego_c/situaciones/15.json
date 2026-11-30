@@ -1,0 +1,38 @@
+{
+ "id": "1986691:9_128",
+ "partido": {
+  "match_id": 1986691,
+  "equipo_local": "Western Sydney",
+  "equipo_visitante": "Auckland FC"
+ },
+ "periodo": 1,
+ "minuto": 15,
+ "poseedor": {
+  "player_id": 795526,
+  "nombre": "Z. Sapsford",
+  "dorsal": 7,
+  "equipo": "Western Sydney",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 31147,
+  "nombre": "T. Smith",
+  "dorsal": 5,
+  "equipo": "Auckland FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 16,
+ "jugadores_extrapolados": 6,
+ "distancia_poseedor_defensor_m": 2.53,
+ "distancia_contrafactual_m": 4.25,
+ "distancia_poseedor_porteria_m": 61.28,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 3,
+ "espacio_original": 0.2058,
+ "espacio_contrafactual": 0.1672,
+ "reduccion": 0.0387,
+ "direccion_optima": "en diagonal hacia su portería y la banda derecha",
+ "cambio_distancia": "se aleja del poseedor"
+}

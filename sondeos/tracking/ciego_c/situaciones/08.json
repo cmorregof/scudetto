@@ -1,0 +1,38 @@
+{
+ "id": "1996435:9_473",
+ "partido": {
+  "match_id": 1996435,
+  "equipo_local": "Sydney FC",
+  "equipo_visitante": "Adelaide United"
+ },
+ "periodo": 1,
+ "minuto": 41,
+ "poseedor": {
+  "player_id": 26766,
+  "nombre": "B. Vriends",
+  "dorsal": 3,
+  "equipo": "Adelaide United",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 133852,
+  "nombre": "C. Hollman",
+  "dorsal": 6,
+  "equipo": "Sydney FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 19,
+ "jugadores_extrapolados": 3,
+ "distancia_poseedor_defensor_m": 1.93,
+ "distancia_contrafactual_m": 3.88,
+ "distancia_poseedor_porteria_m": 87.53,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.6275,
+ "espacio_contrafactual": 0.6106,
+ "reduccion": 0.0169,
+ "direccion_optima": "en diagonal hacia su portería y la banda izquierda",
+ "cambio_distancia": "se aleja del poseedor"
+}

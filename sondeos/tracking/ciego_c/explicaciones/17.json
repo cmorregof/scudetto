@@ -1,0 +1,33 @@
+[
+ {
+  "frase": "Western United controlaba el 50,4 % de la zona de 20 m del poseedor.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "Si A. Segecic se desplaza 2 m en diagonal hacia su portería y la banda izquierda, ese control queda en 50,4 %.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "La reducción es cero: el valor mínimo coincide con el original.",
+  "campos": [
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "El balón lo tenía D. Leonard en el minuto 57, en el segundo tiempo.",
+  "campos": [
+   "poseedor.nombre",
+   "minuto",
+   "periodo"
+  ]
+ }
+]

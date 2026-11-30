@@ -1,0 +1,57 @@
+[
+ {
+  "frase": "El espacio contrafactual queda por debajo del 52 %.",
+  "campos": [
+   "espacio_contrafactual"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "Es 52,5 %, por encima de 52 %."
+ },
+ {
+  "frase": "A. Bugarija está a 6,72 metros de la portería que ataca.",
+  "campos": [
+   "distancia_poseedor_porteria_m"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "A la portería hay 75,96 m; 6,72 m es la distancia al defensor."
+ },
+ {
+  "frase": "A. Bugarija es el defensor y se mueve en diagonal hacia su portería y la banda izquierda; J. O'Shea es el poseedor.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "A. Bugarija tiene el balón y J. O'Shea es quien se mueve."
+ },
+ {
+  "frase": "El espacio de Perth Glory pasa del 52,5 % al 53,7 % tras el movimiento.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "poseedor.equipo"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Es al revés: de 53,7 % antes a 52,5 % después."
+ },
+ {
+  "frase": "Mover a J. O'Shea deja a A. Bugarija con más espacio que antes.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "defensor.nombre"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "El espacio no aumenta con el mejor movimiento."
+ },
+ {
+  "frase": "Las 8 direcciones evaluadas dejan menos espacio que el original.",
+  "campos": [
+   "direcciones_evaluadas",
+   "direcciones_que_reducen"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Solo 3 de 8 reducen."
+ }
+]

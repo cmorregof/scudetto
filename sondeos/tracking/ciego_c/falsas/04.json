@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "P. Klimala está a menos de 7 metros de P. Kikianis antes de moverse.",
+  "campos": [
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "La distancia es 7,25 m, que no es menor que ese umbral."
+ },
+ {
+  "frase": "Adelaide United controlaba el 0,09 % de la zona antes del movimiento.",
+  "campos": [
+   "espacio_original",
+   "reduccion"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "Ese valor es la reducción en puntos; el espacio original es 51,2 %."
+ },
+ {
+  "frase": "P. Klimala tiene el balón y P. Kikianis es quien se mueve 2 metros.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "paso_m"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "El poseedor es P. Kikianis; el que se mueve es P. Klimala."
+ },
+ {
+  "frase": "Tras el desplazamiento de P. Klimala el espacio sube hasta 0,5117, desde 0,5108.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "defensor.nombre"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Antes era 0,5117 y después 0,5108."
+ },
+ {
+  "frase": "El espacio contrafactual es mayor que el original.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "El contrafactual (51,1 %) no es mayor que el original (51,2 %)."
+ },
+ {
+  "frase": "P. Klimala baja el espacio de Adelaide United sin importar hacia dónde se mueva.",
+  "campos": [
+   "defensor.nombre",
+   "direcciones_que_reducen",
+   "reduccion"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Solo 1 de 8 direcciones reducen."
+ }
+]

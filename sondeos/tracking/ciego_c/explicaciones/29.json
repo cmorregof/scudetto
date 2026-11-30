@@ -1,0 +1,33 @@
+[
+ {
+  "frase": "A. McCalmont, de CC Mariners, es el defensor en la acción del minuto 27, con Z. Schreiber como poseedor.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "minuto",
+   "poseedor.nombre"
+  ]
+ },
+ {
+  "frase": "Hay unos 3 m entre ellos.",
+  "campos": [
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Melbourne City controla alrededor del 35 % de la zona y bajaría a alrededor del 33 %.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "La caída es de unos 2,0 puntos moviendo al defensor 2 m en diagonal hacia su portería y la banda derecha.",
+  "campos": [
+   "reduccion",
+   "paso_m",
+   "direccion_optima"
+  ]
+ }
+]

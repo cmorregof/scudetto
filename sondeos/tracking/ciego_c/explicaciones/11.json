@@ -1,0 +1,38 @@
+[
+ {
+  "frase": "Minuto 62, segundo tiempo: A. Rufer tiene el balón para Wellington P FC.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.equipo"
+  ]
+ },
+ {
+  "frase": "Al probar 8 direcciones para N. Vergos, 4 de ellas dejan menos espacio que el original; la que más lo baja consiste en moverse en diagonal hacia su portería y la banda izquierda.",
+  "campos": [
+   "direcciones_evaluadas",
+   "direcciones_que_reducen",
+   "defensor.nombre",
+   "direccion_optima"
+  ]
+ },
+ {
+  "frase": "En fracción, el control de Wellington P FC pasa de 0,4601 a 0,4537; la reducción es de 0,0064.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "reduccion",
+   "poseedor.equipo"
+  ]
+ },
+ {
+  "frase": "N. Vergos pasa de 2,40 a 1,27 m del poseedor, o sea que se acerca.",
+  "campos": [
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m",
+   "cambio_distancia"
+  ]
+ }
+]

@@ -1,0 +1,55 @@
+[
+ {
+  "frase": "A. Thurgate está a menos de 3 metros de N. Moreno antes de moverse.",
+  "campos": [
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "La distancia es 3,72 m, que no es menor que ese umbral."
+ },
+ {
+  "frase": "La reducción de espacio es del 44,5 %.",
+  "campos": [
+   "reduccion",
+   "espacio_contrafactual"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "44,5 % es el espacio contrafactual; la reducción es 0,49 puntos."
+ },
+ {
+  "frase": "A. Thurgate tiene el balón y N. Moreno es quien se mueve 2 metros.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "paso_m"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "El poseedor es N. Moreno; el que se mueve es A. Thurgate."
+ },
+ {
+  "frase": "A. Thurgate estaba a 4,42 m de N. Moreno y tras moverse queda a 3,72 m.",
+  "campos": [
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Antes estaba a 3,72 m y después a 4,42 m."
+ },
+ {
+  "frase": "El espacio contrafactual es mayor que el original.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "El contrafactual (44,5 %) no es mayor que el original (45,0 %)."
+ },
+ {
+  "frase": "Solo una dirección reduce el espacio del poseedor.",
+  "campos": [
+   "direcciones_que_reducen"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Reducen 3 direcciones."
+ }
+]

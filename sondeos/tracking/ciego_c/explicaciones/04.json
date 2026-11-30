@@ -1,0 +1,39 @@
+[
+ {
+  "frase": "Partido Sydney FC contra Adelaide United, minuto 72, 2.º tiempo.",
+  "campos": [
+   "partido.equipo_local",
+   "partido.equipo_visitante",
+   "minuto",
+   "periodo"
+  ]
+ },
+ {
+  "frase": "El poseedor es P. Kikianis, de Adelaide United; el defensor, P. Klimala (dorsal 9), de Sydney FC.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo"
+  ]
+ },
+ {
+  "frase": "Entre ambos hay 7,25 m, y si el defensor da 2 metros hacia la banda derecha la distancia queda en 7,06 m.",
+  "campos": [
+   "distancia_poseedor_defensor_m",
+   "paso_m",
+   "direccion_optima",
+   "distancia_contrafactual_m"
+  ]
+ },
+ {
+  "frase": "El espacio que Adelaide United controla en la zona cae 0,09 puntos: de 51,2 % a 51,1 %.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "reduccion",
+   "poseedor.equipo"
+  ]
+ }
+]

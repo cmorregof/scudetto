@@ -1,0 +1,36 @@
+[
+ {
+  "frase": "Minuto 57, segundo tiempo: N. Atkinson tiene el balón para Melbourne City.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.equipo"
+  ]
+ },
+ {
+  "frase": "Al probar 8 direcciones para L. Mauragis, 4 de ellas dejan menos espacio que el original; la que más lo baja consiste en moverse hacia su portería.",
+  "campos": [
+   "direcciones_evaluadas",
+   "direcciones_que_reducen",
+   "defensor.nombre",
+   "direccion_optima"
+  ]
+ },
+ {
+  "frase": "El espacio del poseedor baja de 35,3 % a 29,8 %.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "L. Mauragis pasa de 4,50 a 6,32 m del poseedor, o sea que se aleja.",
+  "campos": [
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m",
+   "cambio_distancia"
+  ]
+ }
+]

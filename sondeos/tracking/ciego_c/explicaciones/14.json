@@ -1,0 +1,43 @@
+[
+ {
+  "frase": "E. Adams (Newcastle) deja el menor espacio a J. Brimmer moviéndose 2 m en diagonal hacia su portería y la banda derecha.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "poseedor.nombre",
+   "paso_m",
+   "direccion_optima"
+  ]
+ },
+ {
+  "frase": "En fracción, el espacio pasa de 0,2949 a 0,2404.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "La jugada es del minuto 39 (primer tiempo), con J. Brimmer como poseedor de Auckland FC.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.equipo"
+  ]
+ },
+ {
+  "frase": "J. Brimmer y E. Adams estaban a 3,02 m y quedarían a 3,71 m.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ]
+ },
+ {
+  "frase": "El poseedor estaba a 26,82 m de la portería que ataca.",
+  "campos": [
+   "distancia_poseedor_porteria_m"
+  ]
+ }
+]

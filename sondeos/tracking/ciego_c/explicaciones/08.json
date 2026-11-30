@@ -1,0 +1,33 @@
+[
+ {
+  "frase": "Adelaide United controlaba el 62,75 % de la zona de 20 m del poseedor.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "Si C. Hollman se desplaza 2 m en diagonal hacia su portería y la banda izquierda, ese control cae a 61,1 %.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "La caída es de 1,7 puntos.",
+  "campos": [
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "El balón lo tenía B. Vriends en el minuto 41, en el primer tiempo.",
+  "campos": [
+   "poseedor.nombre",
+   "minuto",
+   "periodo"
+  ]
+ }
+]

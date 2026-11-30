@@ -1,0 +1,37 @@
+[
+ {
+  "frase": "A. Bugarija (Perth Glory) deja el menor espacio a H. Bility moviéndose 2 m en diagonal hacia su portería y la banda derecha.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "poseedor.nombre",
+   "paso_m",
+   "direccion_optima"
+  ]
+ },
+ {
+  "frase": "En fracción, el espacio pasa de 0,5527 a 0,5396.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "La jugada es del minuto 36 (primer tiempo), con H. Bility como poseedor de Brisbane FC.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.equipo"
+  ]
+ },
+ {
+  "frase": "H. Bility y A. Bugarija estaban a 7,48 m y quedarían a 6,55 m.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ]
+ }
+]

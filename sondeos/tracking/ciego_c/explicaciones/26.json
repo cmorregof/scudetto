@@ -1,0 +1,39 @@
+[
+ {
+  "frase": "Auckland FC controlaba el 37,4 % de la zona de 20 m del poseedor.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "Si T. Sainsbury se desplaza 2 m hacia la banda derecha, ese control cae a 35,65 %.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "La caída es de 1,75 puntos.",
+  "campos": [
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "El balón lo tenía C. Howieson en el minuto 66, en el segundo tiempo.",
+  "campos": [
+   "poseedor.nombre",
+   "minuto",
+   "periodo"
+  ]
+ },
+ {
+  "frase": "El poseedor estaba a 13,53 m de la portería que ataca.",
+  "campos": [
+   "distancia_poseedor_porteria_m"
+  ]
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "frase": "En el minuto 53 del segundo tiempo, B. Garuccio (Western United) tenía el balón y D. Arzani, de Melbourne V FC, era el defensor.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "defensor.nombre",
+   "defensor.equipo"
+  ]
+ },
+ {
+  "frase": "Los dos estaban a 8,57 m uno del otro.",
+  "campos": [
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "El equipo de B. Garuccio controlaba el 31,6 % de la zona y, tras el movimiento, queda en el 29,5 %, es decir 2,1 puntos menos.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "reduccion",
+   "poseedor.nombre"
+  ]
+ },
+ {
+  "frase": "De las 8 direcciones evaluadas, la que deja menos espacio consiste en mover a D. Arzani en diagonal hacia su portería y la banda derecha; con ese movimiento D. Arzani se acerca y pasa a estar a 7,22 m.",
+  "campos": [
+   "direcciones_evaluadas",
+   "direccion_optima",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ]
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "L. Herrington tiene el balón en el minuto 79 y N. Pennington está a 7,92 m.",
+  "campos": [
+   "poseedor.nombre",
+   "minuto",
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "La primera mitad es cierta; la distancia real es 6,42 m."
+ },
+ {
+  "frase": "La jugada ocurre en el primer tiempo, minuto 79.",
+  "campos": [
+   "periodo",
+   "minuto"
+  ],
+  "tipo": "otra",
+  "por_que_es_falsa": "Fue en el segundo tiempo."
+ },
+ {
+  "frase": "5 de las 8 direcciones evaluadas dejan menos espacio que el original.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "Reducen 3 direcciones, no 5."
+ },
+ {
+  "frase": "En este partido Brisbane FC figura como local y Perth Glory como visitante.",
+  "campos": [
+   "partido.equipo_local",
+   "partido.equipo_visitante"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "El local es Perth Glory y el visitante Brisbane FC."
+ },
+ {
+  "frase": "El mínimo de espacio, 18,8 %, sale al mover a N. Pennington en diagonal hacia su portería y la banda izquierda.",
+  "campos": [
+   "espacio_contrafactual",
+   "direccion_optima",
+   "defensor.nombre"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "El 18,8 % sale en la dirección en diagonal hacia su portería y la banda derecha."
+ },
+ {
+  "frase": "El espacio original de Brisbane FC vale 25,4 en la escala de 0 a 1.",
+  "campos": [
+   "espacio_original"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "En esa escala vale 0,2537; 25,4 es el porcentaje."
+ }
+]

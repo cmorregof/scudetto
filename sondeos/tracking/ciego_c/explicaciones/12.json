@@ -1,0 +1,41 @@
+[
+ {
+  "frase": "L. Rogerson (Auckland FC, dorsal 27) y A. McCalmont (CC Mariners, dorsal 8) coinciden en el minuto 43.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "poseedor.dorsal",
+   "defensor.nombre",
+   "defensor.equipo",
+   "defensor.dorsal",
+   "minuto"
+  ]
+ },
+ {
+  "frase": "El espacio que Auckland FC controla en la zona cae 0,39 puntos: de 40,9 % a 40,5 %.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "reduccion",
+   "poseedor.equipo"
+  ]
+ },
+ {
+  "frase": "A. McCalmont se movería 2 m hacia la banda derecha y se aleja: de 0,86 a 2,05 m.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "cambio_distancia",
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ]
+ },
+ {
+  "frase": "En el cuadro había 15 jugadores detectados y 7 extrapolados.",
+  "campos": [
+   "jugadores_detectados",
+   "jugadores_extrapolados"
+  ]
+ }
+]

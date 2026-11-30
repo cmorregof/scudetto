@@ -1,0 +1,37 @@
+[
+ {
+  "frase": "L. Gillion (Auckland FC) deja el menor espacio a K. Grozos moviéndose 2 m en diagonal hacia su portería y la banda derecha.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "poseedor.nombre",
+   "paso_m",
+   "direccion_optima"
+  ]
+ },
+ {
+  "frase": "En fracción, el espacio pasa de 0,2996 a 0,2910.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "La jugada es del minuto 80 (segundo tiempo), con K. Grozos como poseedor de Newcastle.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.equipo"
+  ]
+ },
+ {
+  "frase": "K. Grozos y L. Gillion estaban a 4,01 m y quedarían a 6,01 m.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ]
+ }
+]

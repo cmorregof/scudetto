@@ -1,0 +1,56 @@
+[
+ {
+  "frase": "La dirección que deja menos espacio es en diagonal hacia su portería y la banda derecha.",
+  "campos": [
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La dirección óptima es en diagonal hacia su portería y la banda izquierda, no en diagonal hacia su portería y la banda derecha."
+ },
+ {
+  "frase": "El movimiento reduce el espacio un 0,64 % en términos relativos respecto al original.",
+  "campos": [
+   "reduccion",
+   "espacio_original"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "0,64 son puntos absolutos; en relativo la caída es de 1,6 %."
+ },
+ {
+  "frase": "El espacio contrafactual queda por debajo del 39 %.",
+  "campos": [
+   "espacio_contrafactual"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "Es 39,4 %, por encima de 39 %."
+ },
+ {
+  "frase": "Adelaide United controlaba el 0,64 % de la zona antes del movimiento.",
+  "campos": [
+   "espacio_original",
+   "reduccion"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "Ese valor es la reducción en puntos; el espacio original es 40,0 %."
+ },
+ {
+  "frase": "E. Alagich es el defensor y se mueve en diagonal hacia su portería y la banda izquierda; A. Thurgate es el poseedor.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "E. Alagich tiene el balón y A. Thurgate es quien se mueve."
+ },
+ {
+  "frase": "Tras el desplazamiento de A. Thurgate el espacio sube hasta 0,4001, desde 0,3937.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "defensor.nombre"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Antes era 0,4001 y después 0,3937."
+ }
+]

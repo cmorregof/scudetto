@@ -1,0 +1,38 @@
+{
+ "id": "1925299:9_107",
+ "partido": {
+  "match_id": 1925299,
+  "equipo_local": "Brisbane FC",
+  "equipo_visitante": "Perth Glory"
+ },
+ "periodo": 1,
+ "minuto": 10,
+ "poseedor": {
+  "player_id": 966114,
+  "nombre": "A. Faisal",
+  "dorsal": 21,
+  "equipo": "Perth Glory",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 51050,
+  "nombre": "B. Warland",
+  "dorsal": 4,
+  "equipo": "Brisbane FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 14,
+ "jugadores_extrapolados": 8,
+ "distancia_poseedor_defensor_m": 4.43,
+ "distancia_contrafactual_m": 5.07,
+ "distancia_poseedor_porteria_m": 31.31,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.5371,
+ "espacio_contrafactual": 0.4618,
+ "reduccion": 0.0753,
+ "direccion_optima": "en diagonal hacia su portería y la banda izquierda",
+ "cambio_distancia": "se aleja del poseedor"
+}

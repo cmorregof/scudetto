@@ -1,0 +1,38 @@
+[
+ {
+  "frase": "En el minuto 37 del primer tiempo, V. Germain (Macarthur FC) tenía el balón y J. Brimmer, de Auckland FC, era el defensor.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "defensor.nombre",
+   "defensor.equipo"
+  ]
+ },
+ {
+  "frase": "Los dos estaban a 3,26 m uno del otro.",
+  "campos": [
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "En fracción, el control de Macarthur FC pasa de 0,2508 a 0,2386; la reducción es de 0,0122.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "reduccion",
+   "poseedor.equipo"
+  ]
+ },
+ {
+  "frase": "De las 8 direcciones evaluadas, la que deja menos espacio consiste en mover a J. Brimmer hacia su portería; con ese movimiento J. Brimmer se acerca y pasa a estar a 2,14 m.",
+  "campos": [
+   "direcciones_evaluadas",
+   "direccion_optima",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ]
+ }
+]

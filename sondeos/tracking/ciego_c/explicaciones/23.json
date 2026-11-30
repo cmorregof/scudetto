@@ -1,0 +1,41 @@
+[
+ {
+  "frase": "H. Sawyer (Macarthur FC, dorsal 28) y L. Verstraete (Auckland FC, dorsal 6) coinciden en el minuto 89.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "poseedor.dorsal",
+   "defensor.nombre",
+   "defensor.equipo",
+   "defensor.dorsal",
+   "minuto"
+  ]
+ },
+ {
+  "frase": "El equipo de H. Sawyer controlaba el 26,85 % de la zona y, tras el movimiento, queda en el 26,1 %, es decir 0,74 puntos menos.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "reduccion",
+   "poseedor.nombre"
+  ]
+ },
+ {
+  "frase": "L. Verstraete se movería 2 m hacia la banda derecha y se aleja: de 2,00 a 3,86 m.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "cambio_distancia",
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ]
+ },
+ {
+  "frase": "En el cuadro había 18 jugadores detectados y 4 extrapolados.",
+  "campos": [
+   "jugadores_detectados",
+   "jugadores_extrapolados"
+  ]
+ }
+]

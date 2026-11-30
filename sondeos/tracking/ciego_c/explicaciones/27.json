@@ -1,0 +1,37 @@
+[
+ {
+  "frase": "A. Thurgate (Western United) deja el menor espacio a E. Alagich moviéndose 2 m en diagonal hacia su portería y la banda izquierda.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "poseedor.nombre",
+   "paso_m",
+   "direccion_optima"
+  ]
+ },
+ {
+  "frase": "En fracción, el espacio pasa de 0,4001 a 0,3937.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "La jugada es del minuto 37 (primer tiempo), con E. Alagich como poseedor de Adelaide United.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.equipo"
+  ]
+ },
+ {
+  "frase": "E. Alagich y A. Thurgate estaban a 2,83 m y quedarían a 4,44 m.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ]
+ }
+]

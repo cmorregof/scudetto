@@ -1,0 +1,39 @@
+[
+ {
+  "frase": "Western United controlaba el 38,6 % de la zona de 20 m del poseedor.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "Si H. Sakai se desplaza 2 m hacia la portería rival, ese control cae a 37,7 %.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "La caída es de 0,84 puntos.",
+  "campos": [
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "El balón lo tenía A. Thurgate en el minuto 47, en el primer tiempo.",
+  "campos": [
+   "poseedor.nombre",
+   "minuto",
+   "periodo"
+  ]
+ },
+ {
+  "frase": "El poseedor estaba a 32,56 m de la portería que ataca.",
+  "campos": [
+   "distancia_poseedor_porteria_m"
+  ]
+ }
+]

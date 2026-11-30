@@ -1,0 +1,55 @@
+[
+ {
+  "frase": "El defensor es J. Barnett y se mueve hacia la portería rival.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "J. Barnett es el defensor, pero la dirección óptima es hacia su portería."
+ },
+ {
+  "frase": "El poseedor está a menos de 25 metros de la portería que ataca.",
+  "campos": [
+   "distancia_poseedor_porteria_m"
+  ],
+  "tipo": "otra",
+  "por_que_es_falsa": "Está a 30,33 m."
+ },
+ {
+  "frase": "La jugada ocurre en el minuto 10, con K. Jelacic en posesión.",
+  "campos": [
+   "minuto",
+   "poseedor.nombre"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "El minuto real es 6, no 10."
+ },
+ {
+  "frase": "K. Jelacic juega en Adelaide United y es quien tiene el balón.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "K. Jelacic juega en Brisbane FC, no en Adelaide United."
+ },
+ {
+  "frase": "J. Barnett reduce más el espacio si se mueve hacia la banda derecha.",
+  "campos": [
+   "direccion_optima",
+   "defensor.nombre"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La óptima es hacia su portería; hacia la banda derecha no es la mínima."
+ },
+ {
+  "frase": "El movimiento reduce el espacio un 0,18 % en términos relativos respecto al original.",
+  "campos": [
+   "reduccion",
+   "espacio_original"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "0,18 son puntos absolutos; en relativo la caída es de 0,6 %."
+ }
+]

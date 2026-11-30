@@ -1,0 +1,33 @@
+[
+ {
+  "frase": "H. Ibusuki, de Western United, es el defensor en la acción del minuto 93, con J. Rawlins como poseedor.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "minuto",
+   "poseedor.nombre"
+  ]
+ },
+ {
+  "frase": "Hay unos 8 m entre ellos.",
+  "campos": [
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Melbourne V FC controla alrededor del 40 % de la zona y bajaría a alrededor del 38 %.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "La caída es de unos 1,2 puntos moviendo al defensor 2 m en diagonal hacia la portería rival y la banda izquierda.",
+  "campos": [
+   "reduccion",
+   "paso_m",
+   "direccion_optima"
+  ]
+ }
+]

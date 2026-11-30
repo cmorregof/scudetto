@@ -1,0 +1,60 @@
+[
+ {
+  "frase": "C. Hollman se mueve hacia su portería para cerrar la línea de pase de S. Mauk.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "poseedor.nombre"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "El JSON no da ninguna intención ni línea de pase."
+ },
+ {
+  "frase": "El marcador estaba empatado a cero en el minuto 44.",
+  "campos": [
+   "minuto",
+   "partido.equipo_local",
+   "partido.equipo_visitante"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El marcador no aparece en el JSON."
+ },
+ {
+  "frase": "Reducen 4 de 8 direcciones y C. Hollman se acerca al poseedor.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas",
+   "cambio_distancia"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "El conteo es correcto; en realidad C. Hollman se aleja al poseedor."
+ },
+ {
+  "frase": "El espacio de Adelaide United se reduce a la mitad.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "reduccion"
+  ],
+  "tipo": "otra",
+  "por_que_es_falsa": "Pasa de 32,6 % a 31,6 %, lejos de la mitad."
+ },
+ {
+  "frase": "Adelaide United controlaba el 36,6 % de la zona antes del movimiento.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "El espacio original es 32,6 %, no 36,6 %."
+ },
+ {
+  "frase": "En este partido Adelaide United figura como local y Sydney FC como visitante.",
+  "campos": [
+   "partido.equipo_local",
+   "partido.equipo_visitante"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "El local es Sydney FC y el visitante Adelaide United."
+ }
+]

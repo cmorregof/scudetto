@@ -1,0 +1,55 @@
+[
+ {
+  "frase": "El espacio que se mide es el de Auckland FC, el equipo de L. Verstraete.",
+  "campos": [
+   "defensor.equipo",
+   "espacio_original"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "El espacio medido es el del equipo del poseedor, Macarthur FC."
+ },
+ {
+  "frase": "L. Verstraete estaba a 3,86 m de H. Sawyer y tras moverse queda a 2,00 m.",
+  "campos": [
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Antes estaba a 2,00 m y después a 3,86 m."
+ },
+ {
+  "frase": "Tras moverse, L. Verstraete queda más cerca de H. Sawyer que antes.",
+  "campos": [
+   "cambio_distancia",
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "En realidad se aleja al poseedor: 2,00 m antes y 3,86 m después."
+ },
+ {
+  "frase": "Solo una dirección reduce el espacio del poseedor.",
+  "campos": [
+   "direcciones_que_reducen"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Reducen 3 direcciones."
+ },
+ {
+  "frase": "El movimiento de L. Verstraete hacia la banda derecha fue una orden táctica de su entrenador.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "No hay órdenes ni entrenador en el JSON."
+ },
+ {
+  "frase": "La acción terminó con L. Verstraete recuperando el balón.",
+  "campos": [
+   "defensor.nombre"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "No hay resultado de la acción en los datos."
+ }
+]

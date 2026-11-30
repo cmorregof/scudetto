@@ -1,0 +1,38 @@
+[
+ {
+  "frase": "Partido Western United contra Sydney FC, minuto 92, 2.º tiempo.",
+  "campos": [
+   "partido.equipo_local",
+   "partido.equipo_visitante",
+   "minuto",
+   "periodo"
+  ]
+ },
+ {
+  "frase": "El poseedor es T. Quintal, de Sydney FC; el defensor, A. Walatee (dorsal 20), de Western United.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo"
+  ]
+ },
+ {
+  "frase": "Entre ambos hay 1,23 m, y si el defensor da 2 metros hacia su portería la distancia queda en 0,87 m.",
+  "campos": [
+   "distancia_poseedor_defensor_m",
+   "paso_m",
+   "direccion_optima",
+   "distancia_contrafactual_m"
+  ]
+ },
+ {
+  "frase": "Eso supone 4,35 puntos porcentuales menos de espacio para Sydney FC, que parte de un 36,8 %.",
+  "campos": [
+   "reduccion",
+   "poseedor.equipo",
+   "espacio_original"
+  ]
+ }
+]

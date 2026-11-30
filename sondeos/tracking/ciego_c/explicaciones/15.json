@@ -1,0 +1,39 @@
+[
+ {
+  "frase": "Partido Western Sydney contra Auckland FC, minuto 15, 1.º tiempo.",
+  "campos": [
+   "partido.equipo_local",
+   "partido.equipo_visitante",
+   "minuto",
+   "periodo"
+  ]
+ },
+ {
+  "frase": "El poseedor es Z. Sapsford, de Western Sydney; el defensor, T. Smith (dorsal 5), de Auckland FC.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo"
+  ]
+ },
+ {
+  "frase": "Entre ambos hay 2,53 m, y si el defensor da 2 metros en diagonal hacia su portería y la banda derecha la distancia queda en 4,25 m.",
+  "campos": [
+   "distancia_poseedor_defensor_m",
+   "paso_m",
+   "direccion_optima",
+   "distancia_contrafactual_m"
+  ]
+ },
+ {
+  "frase": "El equipo de Z. Sapsford controlaba el 20,6 % de la zona y, tras el movimiento, queda en el 16,7 %, es decir 3,9 puntos menos.",
+  "campos": [
+   "espacio_original",
+   "espacio_contrafactual",
+   "reduccion",
+   "poseedor.nombre"
+  ]
+ }
+]

@@ -1,0 +1,38 @@
+{
+ "id": "1925299:9_310",
+ "partido": {
+  "match_id": 1925299,
+  "equipo_local": "Brisbane FC",
+  "equipo_visitante": "Perth Glory"
+ },
+ "periodo": 1,
+ "minuto": 36,
+ "poseedor": {
+  "player_id": 69111,
+  "nombre": "H. Bility",
+  "dorsal": 15,
+  "equipo": "Brisbane FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 966112,
+  "nombre": "A. Bugarija",
+  "dorsal": 16,
+  "equipo": "Perth Glory",
+  "detectado": true
+ },
+ "jugadores_detectados": 12,
+ "jugadores_extrapolados": 10,
+ "distancia_poseedor_defensor_m": 7.48,
+ "distancia_contrafactual_m": 6.55,
+ "distancia_poseedor_porteria_m": 97.55,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.5527,
+ "espacio_contrafactual": 0.5396,
+ "reduccion": 0.0131,
+ "direccion_optima": "en diagonal hacia su portería y la banda derecha",
+ "cambio_distancia": "se acerca al poseedor"
+}

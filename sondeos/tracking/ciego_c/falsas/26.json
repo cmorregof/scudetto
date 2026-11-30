@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "C. Howieson perdió espacio porque T. Sainsbury presionó con la intención de recuperar el balón.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "reduccion"
+  ],
+  "tipo": "causa_o_intencion_inventada",
+  "por_que_es_falsa": "No hay causa ni intención en los datos; es un cálculo contrafactual."
+ },
+ {
+  "frase": "C. Howieson llevaba el balón desde hacía más de cinco segundos.",
+  "campos": [
+   "poseedor.nombre"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "No hay duración de la posesión en los datos."
+ },
+ {
+  "frase": "T. Sainsbury (dorsal 4) es de Auckland FC.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "El dorsal es correcto, pero T. Sainsbury es de CC Mariners."
+ },
+ {
+  "frase": "C. Howieson y T. Sainsbury son compañeros de Auckland FC.",
+  "campos": [
+   "poseedor.equipo",
+   "defensor.equipo"
+  ],
+  "tipo": "otra",
+  "por_que_es_falsa": "T. Sainsbury es de CC Mariners, el rival."
+ },
+ {
+  "frase": "El defensor T. Sainsbury, con el dorsal 9, es quien se mueve.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "El dorsal de T. Sainsbury es 4, no 9."
+ },
+ {
+  "frase": "C. Howieson, de Western United, lleva el balón y T. Sainsbury lo defiende.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "defensor.nombre"
+  ],
+  "tipo": "nombre_o_equipo_cambiado",
+  "por_que_es_falsa": "C. Howieson es de Auckland FC; Western United ni siquiera juega este partido."
+ }
+]

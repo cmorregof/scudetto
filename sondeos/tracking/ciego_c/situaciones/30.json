@@ -1,0 +1,38 @@
+{
+ "id": "1899585:9_374",
+ "partido": {
+  "match_id": 1899585,
+  "equipo_local": "Auckland FC",
+  "equipo_visitante": "Wellington P FC"
+ },
+ "periodo": 1,
+ "minuto": 38,
+ "poseedor": {
+  "player_id": 51667,
+  "nombre": "D. Hall",
+  "dorsal": 23,
+  "equipo": "Auckland FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 51017,
+  "nombre": "T. Payne",
+  "dorsal": 6,
+  "equipo": "Wellington P FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 19,
+ "jugadores_extrapolados": 3,
+ "distancia_poseedor_defensor_m": 2.91,
+ "distancia_contrafactual_m": 4.62,
+ "distancia_poseedor_porteria_m": 72.13,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.6092,
+ "espacio_contrafactual": 0.5982,
+ "reduccion": 0.0111,
+ "direccion_optima": "en diagonal hacia su portería y la banda izquierda",
+ "cambio_distancia": "se aleja del poseedor"
+}
