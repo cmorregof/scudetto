@@ -1,0 +1,39 @@
+{
+ "muestra": 29,
+ "id": "2015213:9_550",
+ "partido": {
+  "match_id": 2015213,
+  "equipo_local": "Western United",
+  "equipo_visitante": "Auckland FC"
+ },
+ "periodo": 2,
+ "minuto": 56,
+ "poseedor": {
+  "player_id": 795527,
+  "nombre": "M. Grimaldi",
+  "dorsal": 10,
+  "equipo": "Western United",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 133501,
+  "nombre": "L. Rogerson",
+  "dorsal": 27,
+  "equipo": "Auckland FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 18,
+ "jugadores_extrapolados": 4,
+ "distancia_poseedor_defensor_m": 1.34,
+ "distancia_contrafactual_m": 3.34,
+ "distancia_poseedor_porteria_m": 22.37,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.2021,
+ "espacio_contrafactual": 0.1937,
+ "reduccion": 0.0084,
+ "direccion_optima": "en diagonal hacia su portería y la banda derecha",
+ "cambio_distancia": "se aleja del poseedor"
+}

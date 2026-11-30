@@ -1,0 +1,49 @@
+[
+ {
+  "frase": "L. Thomas, dorsal 20 de Western Sydney, tiene el balón en el minuto 24 del primer tiempo, a 101,43 m de la portería que ataca.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "minuto",
+   "periodo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "En la zona de 20 m delante de él, su equipo controla el 70,3 %.",
+  "campos": [
+   "radio_zona_m",
+   "espacio_original"
+  ]
+ },
+ {
+  "frase": "J. Randall (Auckland FC, 21) es el defensor, a 6,36 m; desplazado 2 m en diagonal hacia su portería y la banda izquierda, se aleja hasta 8,36 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "defensor.dorsal",
+   "distancia_poseedor_defensor_m",
+   "paso_m",
+   "direccion_optima",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ]
+ },
+ {
+  "frase": "Con ese desplazamiento el control queda en 69,4 %, casi un punto menos (0,93).",
+  "campos": [
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "Cinco de las ocho direcciones evaluadas reducen el espacio, y el cuadro tiene 14 jugadores detectados y 8 extrapolados.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas",
+   "jugadores_detectados",
+   "jugadores_extrapolados"
+  ]
+ }
+]

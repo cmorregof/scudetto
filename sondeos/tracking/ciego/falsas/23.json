@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "Goodwin se acerca 2 m a Shaw.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "paso_m",
+   "cambio_distancia"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "2 m es el paso; la distancia baja solo de 5,59 a 5,32 m."
+ },
+ {
+  "frase": "Goodwin juega para Sydney FC.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.equipo"
+  ],
+  "tipo": "equipo_cambiado",
+  "por_que_es_falsa": "Goodwin es de Adelaide United."
+ },
+ {
+  "frase": "La diagonal hacia la portería rival y la banda derecha es la que más reduce el espacio.",
+  "campos": [
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "Es la diagonal hacia su portería y la banda derecha."
+ },
+ {
+  "frase": "El espacio de Shaw sube al 37,6 % tras el movimiento.",
+  "campos": [
+   "poseedor.nombre",
+   "espacio_contrafactual"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "Baja de 38,7 % a 37,6 %."
+ },
+ {
+  "frase": "Shaw está a 84,19 m de su propia portería.",
+  "campos": [
+   "poseedor.nombre",
+   "distancia_poseedor_porteria_m"
+  ],
+  "tipo": "referencia_cambiada",
+  "por_que_es_falsa": "84,19 m es la distancia a la portería que ataca."
+ },
+ {
+  "frase": "Goodwin se mueve en diagonal para empujar a Shaw hacia la banda.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "poseedor.nombre"
+  ],
+  "tipo": "intencion_inventada",
+  "por_que_es_falsa": "El JSON no recoge intenciones."
+ }
+]

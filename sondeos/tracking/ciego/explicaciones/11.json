@@ -1,0 +1,41 @@
+[
+ {
+  "frase": "S. Wootton, el 4 de Wellington P FC, tiene el balón en el minuto 28 de la primera parte.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "minuto",
+   "periodo"
+  ]
+ },
+ {
+  "frase": "Está a 81,51 m de la portería que ataca y su equipo controla el 49,4 % de los 20 m que tiene delante.",
+  "campos": [
+   "distancia_poseedor_porteria_m",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor es N. Vergos (Melbourne V FC, 9), a 8,32 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "defensor.dorsal",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "En diagonal hacia su portería y la banda izquierda, con un paso de 2 m, Vergos se aleja a 10,11 m y el control cae a 48,2 %, una reducción de 1,2 puntos.",
+  "campos": [
+   "direccion_optima",
+   "paso_m",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ }
+]

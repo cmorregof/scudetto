@@ -1,0 +1,44 @@
+[
+ {
+  "frase": "Minuto 51 del segundo tiempo: C. Theoharous (7) tiene el balón para CC Mariners, a 48,99 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "El defensor es J. Brimmer, el 22 de Auckland FC, a solo 0,1 m de él.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "CC Mariners controla el 28,4 % de la zona de avance; si Brimmer se desplaza 2 m en diagonal hacia su portería y la banda izquierda, baja a 27,4 %.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "Es 1 punto menos, y Brimmer se aleja hasta 2,09 m; cuatro de las ocho direcciones reducen el espacio.",
+  "campos": [
+   "reduccion",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

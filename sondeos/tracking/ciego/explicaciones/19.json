@@ -1,0 +1,50 @@
+[
+ {
+  "frase": "En el minuto 15 del primer tiempo, H. Bility (15) tiene el balón para Brisbane FC, a 68,23 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Brisbane FC controla el 55,1 % de la zona de 20 m delante de él.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor es A. Taggart (Perth Glory, 22), a 8,33 m; con 2 m hacia la banda derecha queda a 8,28 m, así que se acerca muy poco.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "defensor.dorsal",
+   "distancia_poseedor_defensor_m",
+   "paso_m",
+   "direccion_optima",
+   "distancia_contrafactual_m",
+   "cambio_distancia"
+  ]
+ },
+ {
+  "frase": "Con ese movimiento el control baja a 52,5 %, 2,6 puntos menos; 3 de las 8 direcciones lo reducen.",
+  "campos": [
+   "espacio_contrafactual",
+   "reduccion",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ },
+ {
+  "frase": "En el cuadro hay 7 jugadores detectados y 15 extrapolados.",
+  "campos": [
+   "jugadores_detectados",
+   "jugadores_extrapolados"
+  ]
+ }
+]

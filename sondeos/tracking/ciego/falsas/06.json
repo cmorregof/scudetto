@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "Makrillos se mueve hacia la banda derecha.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La dirección óptima es hacia la banda izquierda."
+ },
+ {
+  "frase": "Después del movimiento, Behich queda a 4,51 m del defensor.",
+  "campos": [
+   "poseedor.nombre",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "4,51 m es la distancia antes; después es 5,38 m."
+ },
+ {
+  "frase": "Con el paso de Makrillos, Melbourne City gana 1,8 puntos de control.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.equipo",
+   "reduccion"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "Los pierde: el control baja de 46,3 % a 44,5 %."
+ },
+ {
+  "frase": "La reducción de 1,8 puntos supone casi un 10 % del espacio original.",
+  "campos": [
+   "reduccion",
+   "espacio_original"
+  ],
+  "tipo": "relativo_absoluto",
+  "por_que_es_falsa": "En relativo es 0,018/0,4634 ≈ 3,9 %."
+ },
+ {
+  "frase": "Macarthur FC era el equipo local.",
+  "campos": [
+   "defensor.equipo",
+   "partido.equipo_local"
+  ],
+  "tipo": "equipo_local_cambiado",
+  "por_que_es_falsa": "equipo_local = Melbourne City."
+ },
+ {
+  "frase": "Makrillos se abre a la banda para tapar el centro que Behich iba a poner.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "poseedor.nombre"
+  ],
+  "tipo": "intencion_inventada",
+  "por_que_es_falsa": "El JSON no habla de centros ni de intenciones."
+ }
+]

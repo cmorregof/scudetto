@@ -1,0 +1,60 @@
+[
+ {
+  "frase": "Pierias es el defensor de Sydney FC que se desplaza 2 m.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.equipo",
+   "paso_m"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "Pierias es el poseedor (Adelaide United); el que se mueve es Klimala."
+ },
+ {
+  "frase": "Al dar el paso hacia su portería, Klimala se aleja de Pierias hasta 7,27 m.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "cambio_distancia",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "cambio_distancia_invertido",
+  "por_que_es_falsa": "Se acerca: pasa de 7,27 a 6,33 m."
+ },
+ {
+  "frase": "La reducción del espacio es de 29,9 puntos.",
+  "campos": [
+   "reduccion"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "reduccion = 0,0299, es decir 2,99 puntos."
+ },
+ {
+  "frase": "El espacio de Adelaide United pasa del 45,3 % al 42,4 %, una caída de casi 7 puntos.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "espacio_contrafactual",
+   "reduccion"
+  ],
+  "tipo": "aritmetica_falsa",
+  "por_que_es_falsa": "Los dos porcentajes son correctos, pero la diferencia es de unos 3 puntos."
+ },
+ {
+  "frase": "Klimala se movió hacia atrás para proteger la espalda de su defensa.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "causa_inventada",
+  "por_que_es_falsa": "El JSON no dice que se moviera ni por qué; es un movimiento hipotético del modelo."
+ },
+ {
+  "frase": "Sydney FC jugaba como visitante en este partido.",
+  "campos": [
+   "defensor.equipo",
+   "partido.equipo_visitante"
+  ],
+  "tipo": "equipo_local_cambiado",
+  "por_que_es_falsa": "equipo_local = Sydney FC."
+ }
+]

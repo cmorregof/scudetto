@@ -1,0 +1,59 @@
+[
+ {
+  "frase": "Mauragis juega en Auckland FC, el equipo local.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "partido.equipo_local"
+  ],
+  "tipo": "equipo_cambiado",
+  "por_que_es_falsa": "Mauragis es de CC Mariners; Auckland FC es el local, pero es el equipo del defensor."
+ },
+ {
+  "frase": "Tras el movimiento, CC Mariners controla menos de una cuarta parte de la zona.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_contrafactual"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "espacio_contrafactual = 0,2772, más de 25 %."
+ },
+ {
+  "frase": "Elliott tendría que acercarse a Mauragis para reducirle el espacio.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "cambio_distancia"
+  ],
+  "tipo": "consejo_inventado",
+  "por_que_es_falsa": "El JSON no da consejos, y la dirección óptima lo aleja del poseedor."
+ },
+ {
+  "frase": "Mauragis está a 7,23 m de Elliott antes del movimiento.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Antes está a 5,24 m; 7,23 m es después."
+ },
+ {
+  "frase": "Con el partido todavía en la primera mitad, Mauragis tiene el balón.",
+  "campos": [
+   "periodo",
+   "poseedor.nombre"
+  ],
+  "tipo": "periodo_cambiado",
+  "por_que_es_falsa": "periodo = 2, minuto 86."
+ },
+ {
+  "frase": "Seis de las ocho direcciones reducen el espacio.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "direcciones_que_reducen = 4."
+ }
+]

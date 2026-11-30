@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "Yull, que tiene el balón para Adelaide United, ve cómo Cáceres le recorta el espacio.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "poseedor.nombre"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "El poseedor es Cáceres (Sydney FC); Yull es el defensor que se mueve."
+ },
+ {
+  "frase": "La reducción del espacio de Cáceres es de 3,6 puntos porcentuales.",
+  "campos": [
+   "reduccion",
+   "poseedor.nombre"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "reduccion = 0,0036, es decir 0,36 puntos, no 3,6."
+ },
+ {
+  "frase": "Moverse hacia la portería rival es lo que más reduce el espacio de Cáceres.",
+  "campos": [
+   "direccion_optima",
+   "poseedor.nombre"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La dirección óptima es en diagonal hacia su portería y la banda izquierda."
+ },
+ {
+  "frase": "Ninguna de las ocho direcciones reduce el espacio del poseedor.",
+  "campos": [
+   "direcciones_evaluadas",
+   "direcciones_que_reducen"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "direcciones_que_reducen = 3."
+ },
+ {
+  "frase": "Yull se acerca al poseedor con su movimiento y queda a 5,17 m.",
+  "campos": [
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "La distancia final 5,17 m es cierta, pero cambio_distancia dice que se aleja (de 3,47 a 5,17 m)."
+ },
+ {
+  "frase": "Cáceres está a 3,47 m de la portería rival.",
+  "campos": [
+   "poseedor.nombre",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "3,47 m es la distancia al defensor; a la portería hay 56,98 m."
+ }
+]

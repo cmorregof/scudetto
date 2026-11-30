@@ -1,0 +1,43 @@
+[
+ {
+  "frase": "T. Imai, el 6 de Western United, tiene el balón en el minuto 12 del primer tiempo, a 58,55 m de la portería que ataca.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "minuto",
+   "periodo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "El defensor es R. Piscopo, dorsal 27 de Melbourne V FC, a 4,94 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Western United controla un 44,7 % de la zona de 20 m por delante de Imai.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m",
+   "poseedor.nombre"
+  ]
+ },
+ {
+  "frase": "La dirección que más lo reduce es en diagonal hacia su portería y la banda izquierda: con ese paso de 2 m queda en 44,0 % (0,7 puntos menos) y Piscopo se aleja hasta 6,88 m.",
+  "campos": [
+   "direccion_optima",
+   "paso_m",
+   "espacio_contrafactual",
+   "reduccion",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ]
+ }
+]

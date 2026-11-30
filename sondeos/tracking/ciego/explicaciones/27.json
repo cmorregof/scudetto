@@ -1,0 +1,48 @@
+[
+ {
+  "frase": "Minuto 16 del primer tiempo: D. Pierias, el 20 de Adelaide United, tiene el balón a 38,16 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Adelaide United controla el 35,5 % de la zona de 20 m delante de él.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor es J. Courtney-Perkins (Sydney FC, 4), a 3,67 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "defensor.dorsal",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Si da 2 m hacia su propia portería, se aleja hasta 5,35 m y el control baja al 30,4 %, 5,15 puntos menos.",
+  "campos": [
+   "paso_m",
+   "direccion_optima",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "Cuatro de las ocho direcciones reducen el espacio.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

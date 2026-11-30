@@ -1,0 +1,39 @@
+{
+ "muestra": 10,
+ "id": "2006229:9_139",
+ "partido": {
+  "match_id": 2006229,
+  "equipo_local": "Melbourne City",
+  "equipo_visitante": "Macarthur FC"
+ },
+ "periodo": 1,
+ "minuto": 15,
+ "poseedor": {
+  "player_id": 159941,
+  "nombre": "M. Tilio",
+  "dorsal": 23,
+  "equipo": "Melbourne City",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 6871,
+  "nombre": "M. Jakoliš",
+  "dorsal": 44,
+  "equipo": "Macarthur FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 20,
+ "jugadores_extrapolados": 2,
+ "distancia_poseedor_defensor_m": 4.65,
+ "distancia_contrafactual_m": 5.65,
+ "distancia_poseedor_porteria_m": 42.5,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 3,
+ "espacio_original": 0.3673,
+ "espacio_contrafactual": 0.3524,
+ "reduccion": 0.0149,
+ "direccion_optima": "hacia la banda izquierda",
+ "cambio_distancia": "se aleja del poseedor"
+}

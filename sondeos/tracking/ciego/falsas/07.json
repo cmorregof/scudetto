@@ -1,0 +1,59 @@
+[
+ {
+  "frase": "Thomas está a 101,43 m del defensor.",
+  "campos": [
+   "poseedor.nombre",
+   "distancia_poseedor_porteria_m"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "101,43 m es la distancia a la portería; al defensor hay 6,36 m."
+ },
+ {
+  "frase": "Aun con el movimiento de Randall, Western Sydney sigue por encima del 70 % de control.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.equipo",
+   "espacio_contrafactual"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "espacio_contrafactual = 0,6937, por debajo de 70 %."
+ },
+ {
+  "frase": "Randall reduce el espacio de Thomas en 9,3 puntos.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "reduccion"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "reduccion = 0,0093, 0,93 puntos."
+ },
+ {
+  "frase": "En el cuadro están detectados los 22 jugadores.",
+  "campos": [
+   "jugadores_detectados"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Hay 14 detectados y 8 extrapolados."
+ },
+ {
+  "frase": "Randall es de Western Sydney y Thomas de Auckland FC.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "poseedor.nombre",
+   "poseedor.equipo"
+  ],
+  "tipo": "equipo_cambiado",
+  "por_que_es_falsa": "Thomas es de Western Sydney y Randall de Auckland FC."
+ },
+ {
+  "frase": "La diagonal hacia su portería y la banda izquierda es la única dirección que reduce el espacio.",
+  "campos": [
+   "direccion_optima",
+   "direcciones_que_reducen"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Reducen el espacio 5 de las 8 direcciones."
+ }
+]

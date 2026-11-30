@@ -1,0 +1,43 @@
+[
+ {
+  "frase": "K. Shaw, el 42 de Sydney FC, tiene el balón en el minuto 20 del primer tiempo, a 84,19 m de la portería que ataca.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "minuto",
+   "periodo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Sydney FC controla el 38,7 % de la zona de 20 m delante de Shaw.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m",
+   "poseedor.nombre"
+  ]
+ },
+ {
+  "frase": "El defensor es A. Goodwin (Adelaide United, 26), a 5,59 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "defensor.dorsal",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Con 2 m en diagonal hacia su portería y la banda derecha, Goodwin se acerca a 5,32 m y el control baja a 37,6 %, una reducción de 1,0 puntos.",
+  "campos": [
+   "paso_m",
+   "direccion_optima",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ }
+]

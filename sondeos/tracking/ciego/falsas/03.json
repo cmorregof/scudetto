@@ -1,0 +1,61 @@
+[
+ {
+  "frase": "Leonard está a 2,17 m de la portería que ataca.",
+  "campos": [
+   "poseedor.nombre",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "2,17 m es la distancia al defensor; a la portería hay 92,71 m."
+ },
+ {
+  "frase": "Tras el paso de May, el control de Western United cae por debajo del 62 %.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.equipo",
+   "espacio_contrafactual"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "espacio_contrafactual = 0,6255, es decir 62,55 %, por encima de 62 %."
+ },
+ {
+  "frase": "Auckland FC controla el 64,7 % de la zona por delante de Leonard.",
+  "campos": [
+   "defensor.equipo",
+   "espacio_original",
+   "poseedor.nombre"
+  ],
+  "tipo": "espacio_de_quien",
+  "por_que_es_falsa": "El 64,7 % es el control del equipo del poseedor, Western United."
+ },
+ {
+  "frase": "En términos relativos, el espacio de Leonard cae un 2,2 % respecto al inicial.",
+  "campos": [
+   "reduccion",
+   "espacio_original",
+   "poseedor.nombre"
+  ],
+  "tipo": "relativo_absoluto",
+  "por_que_es_falsa": "2,2 es la caída en puntos; en relativo es 0,0218/0,6472 ≈ 3,4 %."
+ },
+ {
+  "frase": "G. May, defensor de Western United, se mueve 2 m hacia su portería.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "paso_m",
+   "direccion_optima"
+  ],
+  "tipo": "equipo_cambiado",
+  "por_que_es_falsa": "May es de Auckland FC."
+ },
+ {
+  "frase": "Todas las direcciones evaluadas reducen el espacio de Leonard.",
+  "campos": [
+   "direcciones_evaluadas",
+   "direcciones_que_reducen"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Solo 4 de 8 lo reducen."
+ }
+]

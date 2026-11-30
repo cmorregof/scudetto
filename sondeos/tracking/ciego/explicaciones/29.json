@@ -1,0 +1,42 @@
+[
+ {
+  "frase": "M. Grimaldi, el 10 de Western United, tiene el balón en el minuto 56 del segundo tiempo, a 22,37 m de la portería que ataca.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "minuto",
+   "periodo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Western United controla el 20,2 % de la zona de 20 m delante de él.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor es L. Rogerson (27, Auckland FC), a 1,34 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Con 2 m en diagonal hacia su portería y la banda derecha, Rogerson se aleja hasta 3,34 m y el control baja a 19,4 %, 0,8 puntos menos.",
+  "campos": [
+   "paso_m",
+   "direccion_optima",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ }
+]

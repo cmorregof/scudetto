@@ -1,0 +1,57 @@
+[
+ {
+  "frase": "Después del paso de Germain, Auckland FC sigue controlando más de la mitad de la zona.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.equipo",
+   "espacio_contrafactual"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "Ni antes (49,4 %) ni después (48,9 %) supera la mitad."
+ },
+ {
+  "frase": "Germain tiene el balón para Macarthur FC.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "El poseedor es De Vries (Auckland FC)."
+ },
+ {
+  "frase": "De Vries está a 43,62 m de su propia portería.",
+  "campos": [
+   "poseedor.nombre",
+   "distancia_poseedor_porteria_m"
+  ],
+  "tipo": "referencia_cambiada",
+  "por_que_es_falsa": "43,62 m es la distancia a la portería que ataca, no a la suya."
+ },
+ {
+  "frase": "La reducción es de 5,4 puntos.",
+  "campos": [
+   "reduccion"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "reduccion = 0,0054, 0,54 puntos."
+ },
+ {
+  "frase": "El movimiento acerca a Germain hasta 7,19 m del poseedor.",
+  "campos": [
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "cambio_distancia_invertido",
+  "por_que_es_falsa": "Se aleja: de 5,44 a 7,19 m."
+ },
+ {
+  "frase": "Germain llega tarde porque iba agotado al final del partido.",
+  "campos": [
+   "defensor.nombre",
+   "minuto"
+  ],
+  "tipo": "causa_inventada",
+  "por_que_es_falsa": "El JSON no tiene datos de cansancio ni causas."
+ }
+]

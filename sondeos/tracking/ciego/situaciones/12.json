@@ -1,0 +1,39 @@
+{
+ "muestra": 12,
+ "id": "1996435:9_793",
+ "partido": {
+  "match_id": 1996435,
+  "equipo_local": "Sydney FC",
+  "equipo_visitante": "Adelaide United"
+ },
+ "periodo": 2,
+ "minuto": 72,
+ "poseedor": {
+  "player_id": 50971,
+  "nombre": "Y. Dukuly",
+  "dorsal": 19,
+  "equipo": "Adelaide United",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 51644,
+  "nombre": "R. Grant",
+  "dorsal": 23,
+  "equipo": "Sydney FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 16,
+ "jugadores_extrapolados": 6,
+ "distancia_poseedor_defensor_m": 6.0,
+ "distancia_contrafactual_m": 6.33,
+ "distancia_poseedor_porteria_m": 40.02,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.5015,
+ "espacio_contrafactual": 0.4308,
+ "reduccion": 0.0707,
+ "direccion_optima": "hacia su portería",
+ "cambio_distancia": "se aleja del poseedor"
+}

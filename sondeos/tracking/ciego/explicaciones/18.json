@@ -1,0 +1,52 @@
+[
+ {
+  "frase": "Minuto 74, segunda parte: J. Pearman (Perth Glory, 25) tiene el balón a 34,52 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "poseedor.dorsal",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "El defensor es L. Zabala, el 35 de Brisbane FC, a 2,39 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Perth Glory controla el 25,8 % de la zona de avance; con 2 m de Zabala hacia la banda derecha, baja a 25,7 %.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "paso_m",
+   "defensor.nombre",
+   "direccion_optima",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "Es una reducción de una décima de punto, y Zabala se acerca hasta quedar a 0,39 m de Pearman.",
+  "campos": [
+   "reduccion",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "poseedor.nombre"
+  ]
+ },
+ {
+  "frase": "Dos de las ocho direcciones reducen el espacio, y el cuadro tiene 12 jugadores detectados y 10 extrapolados.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas",
+   "jugadores_detectados",
+   "jugadores_extrapolados"
+  ]
+ }
+]

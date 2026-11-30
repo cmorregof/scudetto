@@ -1,0 +1,60 @@
+[
+ {
+  "frase": "Rose se acerca a Politidis con su paso hacia atrás.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "direccion_optima",
+   "cambio_distancia"
+  ],
+  "tipo": "cambio_distancia_invertido",
+  "por_que_es_falsa": "Se aleja: de 3,82 a 4,48 m."
+ },
+ {
+  "frase": "Tras el paso de Rose, Melbourne City queda con menos de una quinta parte de la zona.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.equipo",
+   "espacio_contrafactual"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "espacio_contrafactual = 0,2152, más de 20 %."
+ },
+ {
+  "frase": "Politidis está a unos 38 m de la portería que ataca y lleva el dorsal 22.",
+  "campos": [
+   "poseedor.nombre",
+   "distancia_poseedor_porteria_m",
+   "poseedor.dorsal"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "La distancia (38,76 m) es correcta; el dorsal 22 es de Rose, Politidis lleva el 38."
+ },
+ {
+  "frase": "El espacio de Politidis cae a la mitad.",
+  "campos": [
+   "poseedor.nombre",
+   "espacio_original",
+   "espacio_contrafactual"
+  ],
+  "tipo": "relativo_absoluto",
+  "por_que_es_falsa": "Cae de 25,5 % a 21,5 %, un 15,5 % relativo."
+ },
+ {
+  "frase": "L. Rose es jugador de Melbourne City.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.equipo"
+  ],
+  "tipo": "equipo_cambiado",
+  "por_que_es_falsa": "Rose es de Macarthur FC."
+ },
+ {
+  "frase": "No se evaluó ninguna dirección hacia la portería rival.",
+  "campos": [
+   "direcciones_evaluadas"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "direcciones_evaluadas = 8, las ocho."
+ }
+]

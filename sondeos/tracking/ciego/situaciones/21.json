@@ -1,0 +1,39 @@
+{
+ "muestra": 21,
+ "id": "2007448:9_522",
+ "partido": {
+  "match_id": 2007448,
+  "equipo_local": "Perth Glory",
+  "equipo_visitante": "Brisbane FC"
+ },
+ "periodo": 2,
+ "minuto": 62,
+ "poseedor": {
+  "player_id": 26981,
+  "nombre": "T. Okamoto",
+  "dorsal": 36,
+  "equipo": "Perth Glory",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 560901,
+  "nombre": "H. Hore",
+  "dorsal": 13,
+  "equipo": "Brisbane FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 13,
+ "jugadores_extrapolados": 9,
+ "distancia_poseedor_defensor_m": 5.62,
+ "distancia_contrafactual_m": 6.14,
+ "distancia_poseedor_porteria_m": 42.84,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 3,
+ "espacio_original": 0.2626,
+ "espacio_contrafactual": 0.214,
+ "reduccion": 0.0486,
+ "direccion_optima": "hacia su portería",
+ "cambio_distancia": "se aleja del poseedor"
+}

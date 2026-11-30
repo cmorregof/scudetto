@@ -1,0 +1,39 @@
+{
+ "muestra": 6,
+ "id": "2006229:9_761",
+ "partido": {
+  "match_id": 2006229,
+  "equipo_local": "Melbourne City",
+  "equipo_visitante": "Macarthur FC"
+ },
+ "periodo": 2,
+ "minuto": 79,
+ "poseedor": {
+  "player_id": 11891,
+  "nombre": "A. Behich",
+  "dorsal": 16,
+  "equipo": "Melbourne City",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 179963,
+  "nombre": "P. Makrillos",
+  "dorsal": 11,
+  "equipo": "Macarthur FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 17,
+ "jugadores_extrapolados": 5,
+ "distancia_poseedor_defensor_m": 4.51,
+ "distancia_contrafactual_m": 5.38,
+ "distancia_poseedor_porteria_m": 56.16,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.4634,
+ "espacio_contrafactual": 0.4454,
+ "reduccion": 0.018,
+ "direccion_optima": "hacia la banda izquierda",
+ "cambio_distancia": "se aleja del poseedor"
+}

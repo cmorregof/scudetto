@@ -1,0 +1,43 @@
+[
+ {
+  "frase": "Con 67 minutos jugados, en la segunda parte, J. Brimmer (22) tiene el balón para Auckland FC.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo"
+  ]
+ },
+ {
+  "frase": "Auckland FC controla algo más del 40 % de la zona de avance, y Brimmer está a 65,99 m de la portería que ataca.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "poseedor.nombre",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "El defensor es N. Botić, el 19 de Western United, a 6,13 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Solo 2 de las 8 direcciones reducen el espacio; la mayor reducción, hacia la banda izquierda, deja el control en 39,6 % (0,4 puntos menos) y aleja a Botić hasta 7,79 m.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas",
+   "direccion_optima",
+   "espacio_contrafactual",
+   "reduccion",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ]
+ }
+]

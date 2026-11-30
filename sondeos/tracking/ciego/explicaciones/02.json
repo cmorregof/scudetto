@@ -1,0 +1,44 @@
+[
+ {
+  "frase": "Minuto 9 del primer tiempo: J. O'Shea, el 26 de Brisbane FC, tiene el balón y su equipo domina el 29,8 % de la zona de avance.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "espacio_original"
+  ]
+ },
+ {
+  "frase": "El defensor es J. Barnett (Adelaide United, 14), a 3,83 m de él.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "defensor.dorsal",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Si Barnett da 2 m hacia su propia portería, el control de Brisbane FC en esa zona pasa a 29,6 %, unas dos décimas de punto menos (0,19).",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "poseedor.equipo",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "Ese movimiento lo aleja de O'Shea hasta 5,61 m, y es la mejor de las 3 direcciones, de 8, que recortan el espacio.",
+  "campos": [
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "poseedor.nombre",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas",
+   "direccion_optima"
+  ]
+ }
+]

@@ -1,0 +1,49 @@
+[
+ {
+  "frase": "M. Antonsson (Western Sydney, 9) tiene el balón en el minuto 28 de la primera parte, a 28,95 m de la portería rival.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "poseedor.dorsal",
+   "minuto",
+   "periodo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "L. Verstraete, el 6 de Auckland FC, es el defensor, a 2,24 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Western Sydney controla un 29,8 % de la zona; si Verstraete se desplaza 2 m en diagonal hacia su portería y la banda izquierda, baja a 29,1 %.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "Son 0,75 puntos menos, y el defensor se aleja de Antonsson hasta 3,97 m.",
+  "campos": [
+   "reduccion",
+   "cambio_distancia",
+   "poseedor.nombre",
+   "distancia_contrafactual_m"
+  ]
+ },
+ {
+  "frase": "La mitad de las direcciones evaluadas, 4 de 8, reducen el espacio.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

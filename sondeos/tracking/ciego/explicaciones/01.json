@@ -1,0 +1,43 @@
+[
+ {
+  "frase": "En el minuto 79, ya en la segunda parte, A. Cáceres (17) tiene el balón para Sydney FC y su equipo controla el 34,3 % de la zona de 20 m que tiene por delante.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor de referencia es J. Yull, dorsal 12 de Adelaide United, a 3,47 m del poseedor.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "De las 8 direcciones evaluadas, 3 le quitan espacio a Cáceres; la que más, en diagonal hacia su propia portería y la banda izquierda, hace que Yull se aleje hasta 5,17 m.",
+  "campos": [
+   "direcciones_evaluadas",
+   "direcciones_que_reducen",
+   "poseedor.nombre",
+   "direccion_optima",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ]
+ },
+ {
+  "frase": "Con ese paso de 2 m el espacio baja al 34,0 %, una reducción de 0,36 puntos porcentuales.",
+  "campos": [
+   "paso_m",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ }
+]

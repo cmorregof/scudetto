@@ -1,0 +1,39 @@
+{
+ "muestra": 23,
+ "id": "1996435:9_270",
+ "partido": {
+  "match_id": 1996435,
+  "equipo_local": "Sydney FC",
+  "equipo_visitante": "Adelaide United"
+ },
+ "periodo": 1,
+ "minuto": 20,
+ "poseedor": {
+  "player_id": 998256,
+  "nombre": "K. Shaw",
+  "dorsal": 42,
+  "equipo": "Sydney FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 51686,
+  "nombre": "A. Goodwin",
+  "dorsal": 26,
+  "equipo": "Adelaide United",
+  "detectado": true
+ },
+ "jugadores_detectados": 17,
+ "jugadores_extrapolados": 5,
+ "distancia_poseedor_defensor_m": 5.59,
+ "distancia_contrafactual_m": 5.32,
+ "distancia_poseedor_porteria_m": 84.19,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.3867,
+ "espacio_contrafactual": 0.3763,
+ "reduccion": 0.0104,
+ "direccion_optima": "en diagonal hacia su portería y la banda derecha",
+ "cambio_distancia": "se acerca al poseedor"
+}

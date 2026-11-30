@@ -1,0 +1,43 @@
+[
+ {
+  "frase": "Con 80 minutos jugados en la segunda mitad, D. Leonard (30) de Western United tiene el balón a 92,71 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Su equipo controla el 64,7 % de la zona de 20 m por delante.",
+  "campos": [
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor, G. May (10, Auckland FC), está a 2,17 m; moverlo 2 m hacia su propia portería deja ese control en 62,6 %, 2,2 puntos menos.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m",
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "May queda a 2,23 m, es decir, se aleja ligeramente del poseedor, y 4 de las 8 direcciones evaluadas reducen el espacio.",
+  "campos": [
+   "defensor.nombre",
+   "distancia_contrafactual_m",
+   "cambio_distancia",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

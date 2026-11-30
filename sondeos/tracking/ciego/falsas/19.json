@@ -1,0 +1,60 @@
+[
+ {
+  "frase": "Bility juega en Perth Glory, el equipo local.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.equipo",
+   "partido.equipo_local"
+  ],
+  "tipo": "equipo_cambiado",
+  "por_que_es_falsa": "Perth Glory es el local, pero Bility es de Brisbane FC."
+ },
+ {
+  "frase": "Después del movimiento, Brisbane FC deja de controlar la mayoría de la zona.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_contrafactual"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "espacio_contrafactual = 0,525, sigue por encima de la mitad."
+ },
+ {
+  "frase": "Taggart se acerca 2 m al poseedor.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "cambio_distancia"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "2 m es el paso; la distancia al poseedor solo baja de 8,33 a 8,28 m."
+ },
+ {
+  "frase": "La mayoría de los jugadores del cuadro están detectados.",
+  "campos": [
+   "jugadores_detectados",
+   "jugadores_extrapolados"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Solo 7 detectados frente a 15 extrapolados."
+ },
+ {
+  "frase": "El movimiento de Taggart reduce el espacio un 2,6 % respecto al original.",
+  "campos": [
+   "defensor.nombre",
+   "reduccion",
+   "espacio_original"
+  ],
+  "tipo": "relativo_absoluto",
+  "por_que_es_falsa": "2,6 son puntos; en relativo es 0,0263/0,5513 ≈ 4,8 %."
+ },
+ {
+  "frase": "Taggart presiona hacia la banda para obligar a Bility a jugar hacia atrás.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "poseedor.nombre"
+  ],
+  "tipo": "intencion_inventada",
+  "por_que_es_falsa": "El JSON no recoge intenciones."
+ }
+]

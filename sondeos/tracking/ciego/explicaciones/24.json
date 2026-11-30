@@ -1,0 +1,47 @@
+[
+ {
+  "frase": "En el minuto 32 del primer tiempo, N. Moreno (25) tiene el balón para Auckland FC a 34,54 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Auckland FC controla el 30,9 % de la zona de avance.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original"
+  ]
+ },
+ {
+  "frase": "El defensor es K. Adamson, el 20 de Macarthur FC, a 4,05 m; moverlo 2 m hacia su propia portería lo aleja hasta 4,49 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m",
+   "paso_m",
+   "direccion_optima",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ]
+ },
+ {
+  "frase": "Con ese paso el control baja al 21,5 %, una reducción de 9,4 puntos.",
+  "campos": [
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "Tres de las ocho direcciones reducen el espacio.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

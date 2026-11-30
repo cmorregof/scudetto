@@ -1,0 +1,41 @@
+[
+ {
+  "frase": "Ya en el minuto 91 de la segunda parte, F. De Vries (15) tiene el balón para Auckland FC.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo"
+  ]
+ },
+ {
+  "frase": "Auckland FC domina el 49,4 % de la zona de 20 m frente a él.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "V. Germain, el 98 de Macarthur FC, está a 5,44 m; su paso de 2 m en diagonal hacia su portería y la banda izquierda deja el control en 48,9 %.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m",
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "Es una reducción de 0,5 puntos, y Germain se aleja hasta 7,19 m.",
+  "campos": [
+   "reduccion",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ]
+ }
+]

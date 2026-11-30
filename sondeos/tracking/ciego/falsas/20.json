@@ -1,0 +1,60 @@
+[
+ {
+  "frase": "Moreno está a 4,38 m de la portería que ataca.",
+  "campos": [
+   "poseedor.nombre",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "4,38 m es la distancia al defensor; a la portería hay 74,23 m."
+ },
+ {
+  "frase": "El paso de Botić reduce el control de Auckland FC en 3 puntos.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.equipo",
+   "reduccion"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "reduccion = 0,0029, 0,29 puntos."
+ },
+ {
+  "frase": "Botić se acerca a Moreno hasta 6 m.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "cambio_distancia_invertido",
+  "por_que_es_falsa": "Se aleja: de 4,38 a 6 m."
+ },
+ {
+  "frase": "Solo una de las ocho direcciones reduce el espacio.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Son 5 de 8."
+ },
+ {
+  "frase": "Western United controla el 36,3 % de la zona por delante de Moreno.",
+  "campos": [
+   "defensor.equipo",
+   "espacio_original",
+   "poseedor.nombre"
+  ],
+  "tipo": "espacio_de_quien",
+  "por_que_es_falsa": "El 36,3 % es de Auckland FC, el equipo del poseedor."
+ },
+ {
+  "frase": "El partido se jugó en el campo de Auckland FC.",
+  "campos": [
+   "poseedor.equipo",
+   "partido.equipo_local"
+  ],
+  "tipo": "equipo_local_cambiado",
+  "por_que_es_falsa": "equipo_local = Western United."
+ }
+]

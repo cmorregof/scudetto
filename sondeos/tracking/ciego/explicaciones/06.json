@@ -1,0 +1,50 @@
+[
+ {
+  "frase": "Minuto 79, segunda parte: Melbourne City tiene el balón con A. Behich (16), a 56,16 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.equipo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Su equipo controla el 46,3 % de la zona de avance de 20 m.",
+  "campos": [
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor es P. Makrillos, el 11 de Macarthur FC, que está a 4,51 m de Behich.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m",
+   "poseedor.nombre"
+  ]
+ },
+ {
+  "frase": "Desplazado 2 m hacia la banda izquierda, Makrillos se aleja (5,38 m) y deja a Melbourne City con un 44,5 %, 1,8 puntos menos.",
+  "campos": [
+   "paso_m",
+   "direccion_optima",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "poseedor.equipo",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "Cuatro de las ocho direcciones reducen el espacio.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

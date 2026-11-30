@@ -1,0 +1,39 @@
+{
+ "muestra": 7,
+ "id": "1986691:9_204",
+ "partido": {
+  "match_id": 1986691,
+  "equipo_local": "Western Sydney",
+  "equipo_visitante": "Auckland FC"
+ },
+ "periodo": 1,
+ "minuto": 24,
+ "poseedor": {
+  "player_id": 23885,
+  "nombre": "L. Thomas",
+  "dorsal": 20,
+  "equipo": "Western Sydney",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 624628,
+  "nombre": "J. Randall",
+  "dorsal": 21,
+  "equipo": "Auckland FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 14,
+ "jugadores_extrapolados": 8,
+ "distancia_poseedor_defensor_m": 6.36,
+ "distancia_contrafactual_m": 8.36,
+ "distancia_poseedor_porteria_m": 101.43,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 5,
+ "espacio_original": 0.703,
+ "espacio_contrafactual": 0.6937,
+ "reduccion": 0.0093,
+ "direccion_optima": "en diagonal hacia su portería y la banda izquierda",
+ "cambio_distancia": "se aleja del poseedor"
+}

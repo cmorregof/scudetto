@@ -1,0 +1,41 @@
+[
+ {
+  "frase": "En el 86, ya en la segunda parte, el poseedor es L. Mauragis, el 12 de CC Mariners, a 43,54 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "CC Mariners controla el 30,3 % de su zona de avance.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original"
+  ]
+ },
+ {
+  "frase": "El defensor es C. Elliott (17) de Auckland FC, a 5,24 m de Mauragis.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m",
+   "poseedor.nombre"
+  ]
+ },
+ {
+  "frase": "Moverlo 2 m en diagonal hacia su portería y la banda izquierda baja ese control a 27,7 %, una reducción de 2,6 puntos, y lo aleja del poseedor hasta 7,23 m.",
+  "campos": [
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual",
+   "reduccion",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ]
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "frase": "N. Moreno, dorsal 25 de Auckland FC, tiene el balón en el minuto 84 de la segunda parte.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "minuto",
+   "periodo"
+  ]
+ },
+ {
+  "frase": "Está a 74,23 m de la portería que ataca y Auckland FC controla el 36,3 % de su zona de avance.",
+  "campos": [
+   "distancia_poseedor_porteria_m",
+   "poseedor.equipo",
+   "espacio_original"
+  ]
+ },
+ {
+  "frase": "El defensor, N. Botić (19, Western United), está a 4,38 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Cinco de las ocho direcciones reducen el espacio; la que más, en diagonal hacia su portería y la banda izquierda, aleja a Botić hasta 6 m y deja el control en 36,0 %, 0,3 puntos menos.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas",
+   "direccion_optima",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ }
+]

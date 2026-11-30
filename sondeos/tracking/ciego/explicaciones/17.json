@@ -1,0 +1,42 @@
+[
+ {
+  "frase": "J. Brimmer, el 22 de Auckland FC, tiene el balón en el minuto 52 del segundo tiempo.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "minuto",
+   "periodo"
+  ]
+ },
+ {
+  "frase": "Auckland FC controla el 28,5 % de la zona de 20 m por delante, con Brimmer a 46,24 m de la portería que ataca.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m",
+   "poseedor.nombre",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "M. Ruhs (Western United, 24) es el defensor, a 4,07 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "defensor.dorsal",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Moverlo 2 m hacia su propia portería lo acerca hasta 3,67 m y baja el control a 27,6 %, 0,9 puntos menos.",
+  "campos": [
+   "paso_m",
+   "direccion_optima",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ }
+]

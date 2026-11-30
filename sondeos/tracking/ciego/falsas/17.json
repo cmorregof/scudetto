@@ -1,0 +1,60 @@
+[
+ {
+  "frase": "Ruhs se aleja de Brimmer al ir hacia su portería.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "direccion_optima",
+   "cambio_distancia"
+  ],
+  "tipo": "cambio_distancia_invertido",
+  "por_que_es_falsa": "Se acerca: de 4,07 a 3,67 m."
+ },
+ {
+  "frase": "Ruhs reduce el espacio de Brimmer en 9 puntos.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "reduccion"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "reduccion = 0,0089, 0,89 puntos."
+ },
+ {
+  "frase": "Brimmer juega para Western United.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.equipo"
+  ],
+  "tipo": "equipo_cambiado",
+  "por_que_es_falsa": "Brimmer es de Auckland FC."
+ },
+ {
+  "frase": "Antes del movimiento, Auckland FC controla el 27,6 % de la zona.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_contrafactual"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "27,6 % es después; antes es 28,5 %."
+ },
+ {
+  "frase": "Las ocho direcciones reducen el espacio, y la que más es hacia su portería.",
+  "campos": [
+   "direcciones_evaluadas",
+   "direcciones_que_reducen",
+   "direccion_optima"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "La dirección es correcta, pero solo 4 de 8 reducen."
+ },
+ {
+  "frase": "Ruhs retrocede porque Brimmer acelera hacia él.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre"
+  ],
+  "tipo": "causa_inventada",
+  "por_que_es_falsa": "El JSON no tiene velocidades ni causas."
+ }
+]

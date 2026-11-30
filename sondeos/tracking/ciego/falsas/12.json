@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "Antes del movimiento, Adelaide United controlaba menos de la mitad de la zona.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "espacio_original = 0,5015, por encima de la mitad."
+ },
+ {
+  "frase": "El espacio de Dukuly baja un 7,1 % de su valor original.",
+  "campos": [
+   "reduccion",
+   "espacio_original",
+   "poseedor.nombre"
+  ],
+  "tipo": "relativo_absoluto",
+  "por_que_es_falsa": "7,1 son puntos; en relativo es 0,0707/0,5015 ≈ 14,1 %."
+ },
+ {
+  "frase": "Grant se acerca a Dukuly hasta quedar a 6 m.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "cambio_distancia",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "cambio_distancia_invertido",
+  "por_que_es_falsa": "6 m es la distancia inicial; Grant se aleja a 6,33 m."
+ },
+ {
+  "frase": "Sydney FC, que tiene el balón, pierde 7,1 puntos de control.",
+  "campos": [
+   "defensor.equipo",
+   "reduccion"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "El balón y el espacio son de Adelaide United."
+ },
+ {
+  "frase": "Lo que más reduce el espacio es que Grant cierre hacia la banda izquierda.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "La dirección óptima es hacia su portería."
+ },
+ {
+  "frase": "La jugada de Dukuly terminó en un remate a puerta.",
+  "campos": [
+   "poseedor.nombre"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El JSON no dice cómo terminó la jugada."
+ }
+]

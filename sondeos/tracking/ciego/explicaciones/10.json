@@ -1,0 +1,49 @@
+[
+ {
+  "frase": "En el minuto 15 del primer tiempo, M. Tilio (Melbourne City, 23) tiene el balón a 42,5 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.equipo",
+   "poseedor.dorsal",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Melbourne City controla el 36,7 % de la zona de avance.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original"
+  ]
+ },
+ {
+  "frase": "El defensor, M. Jakoliš (44, Macarthur FC), está a 4,65 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Si da 2 m hacia la banda izquierda, se aleja hasta 5,65 m y el control de Melbourne City baja a 35,2 %, 1,5 puntos menos.",
+  "campos": [
+   "paso_m",
+   "direccion_optima",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "poseedor.equipo",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "Reducen el espacio 3 de las 8 direcciones; en ese cuadro hay 20 jugadores detectados.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas",
+   "jugadores_detectados"
+  ]
+ }
+]

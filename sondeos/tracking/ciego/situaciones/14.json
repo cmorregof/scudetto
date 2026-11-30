@@ -1,0 +1,39 @@
+{
+ "muestra": 14,
+ "id": "2011166:9_60",
+ "partido": {
+  "match_id": 2011166,
+  "equipo_local": "Wellington P FC",
+  "equipo_visitante": "Melbourne V FC"
+ },
+ "periodo": 1,
+ "minuto": 6,
+ "poseedor": {
+  "player_id": 50977,
+  "nombre": "J. Rawlins",
+  "dorsal": 22,
+  "equipo": "Melbourne V FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 26969,
+  "nombre": "H. Ishige",
+  "dorsal": 9,
+  "equipo": "Wellington P FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 17,
+ "jugadores_extrapolados": 5,
+ "distancia_poseedor_defensor_m": 2.06,
+ "distancia_contrafactual_m": 4.03,
+ "distancia_poseedor_porteria_m": 66.01,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.4373,
+ "espacio_contrafactual": 0.4254,
+ "reduccion": 0.0119,
+ "direccion_optima": "hacia su portería",
+ "cambio_distancia": "se aleja del poseedor"
+}

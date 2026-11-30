@@ -1,0 +1,49 @@
+[
+ {
+  "frase": "El balón lo tiene D. Pierias, dorsal 20 de Adelaide United, en el minuto 53 del segundo tiempo.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "minuto",
+   "periodo"
+  ]
+ },
+ {
+  "frase": "Adelaide United controla el 45,3 % de la zona de avance de Pierias, que está a 78,32 m de la portería que ataca.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "poseedor.nombre",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "El defensor es P. Klimala, el 9 de Sydney FC, a 7,27 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "La dirección que más reduce el espacio es hacia su propia portería: con 2 m, Klimala se acerca al poseedor (6,33 m) y el control baja al 42,35 %, unos 3 puntos menos.",
+  "campos": [
+   "direccion_optima",
+   "paso_m",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "Tres de las ocho direcciones evaluadas lo reducen.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

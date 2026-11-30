@@ -1,0 +1,39 @@
+{
+ "muestra": 13,
+ "id": "1959846:9_100",
+ "partido": {
+  "match_id": 1959846,
+  "equipo_local": "Melbourne V FC",
+  "equipo_visitante": "Western United"
+ },
+ "periodo": 1,
+ "minuto": 12,
+ "poseedor": {
+  "player_id": 51008,
+  "nombre": "T. Imai",
+  "dorsal": 6,
+  "equipo": "Western United",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 51714,
+  "nombre": "R. Piscopo",
+  "dorsal": 27,
+  "equipo": "Melbourne V FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 16,
+ "jugadores_extrapolados": 6,
+ "distancia_poseedor_defensor_m": 4.94,
+ "distancia_contrafactual_m": 6.88,
+ "distancia_poseedor_porteria_m": 58.55,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.4469,
+ "espacio_contrafactual": 0.4401,
+ "reduccion": 0.0068,
+ "direccion_optima": "en diagonal hacia su portería y la banda izquierda",
+ "cambio_distancia": "se aleja del poseedor"
+}

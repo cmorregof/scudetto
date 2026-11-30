@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "Rawlins está a 2,06 m de la portería que ataca.",
+  "campos": [
+   "poseedor.nombre",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "2,06 m es la distancia al defensor; a la portería hay 66,01 m."
+ },
+ {
+  "frase": "El paso de Ishige hacia su portería lo deja a menos de 2 m de Rawlins.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "paso_m",
+   "poseedor.nombre"
+  ],
+  "tipo": "cambio_distancia_invertido",
+  "por_que_es_falsa": "Queda a 4,03 m: se aleja."
+ },
+ {
+  "frase": "Wellington P FC, con el balón, controla el 43,7 % de la zona.",
+  "campos": [
+   "defensor.equipo",
+   "espacio_original"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "El balón y ese control son de Melbourne V FC."
+ },
+ {
+  "frase": "Con el reloj en el minuto 66, Rawlins tiene el balón.",
+  "campos": [
+   "minuto",
+   "poseedor.nombre"
+  ],
+  "tipo": "minuto_cruzado",
+  "por_que_es_falsa": "El minuto es 6; 66,01 es la distancia a la portería."
+ },
+ {
+  "frase": "El control de Melbourne V FC cae por debajo del 42 %.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_contrafactual"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "espacio_contrafactual = 0,4254, por encima de 42 %."
+ },
+ {
+  "frase": "Ishige retrocede para no quedar superado a la espalda.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "causa_inventada",
+  "por_que_es_falsa": "El JSON no recoge motivos."
+ }
+]

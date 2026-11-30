@@ -1,0 +1,41 @@
+[
+ {
+  "frase": "En el minuto 62, segunda parte, el poseedor es T. Okamoto, el 36 de Perth Glory, a 42,84 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Perth Glory controla el 26,3 % de la zona de 20 m delante de él.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor es H. Hore (13, Brisbane FC), a 5,62 m; con 2 m hacia su propia portería se aleja hasta 6,14 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m",
+   "paso_m",
+   "direccion_optima",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ]
+ },
+ {
+  "frase": "Ese movimiento baja el control a 21,4 %, casi 5 puntos menos (4,86).",
+  "campos": [
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ }
+]

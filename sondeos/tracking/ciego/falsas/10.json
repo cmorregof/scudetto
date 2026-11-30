@@ -1,0 +1,59 @@
+[
+ {
+  "frase": "Jakoliš se mueve hacia la banda izquierda y se acerca a Tilio.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "cambio_distancia",
+   "poseedor.nombre"
+  ],
+  "tipo": "compuesta_mitad_falsa",
+  "por_que_es_falsa": "La dirección es correcta, pero se aleja (4,65 a 5,65 m)."
+ },
+ {
+  "frase": "El espacio original de Tilio es 35,2 %.",
+  "campos": [
+   "espacio_original",
+   "poseedor.nombre"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "35,2 % es el espacio contrafactual; el original es 36,7 %."
+ },
+ {
+  "frase": "La reducción de 1,5 puntos significa que Tilio pierde el 15 % de su espacio.",
+  "campos": [
+   "reduccion",
+   "espacio_original",
+   "poseedor.nombre"
+  ],
+  "tipo": "relativo_absoluto",
+  "por_que_es_falsa": "En relativo es 0,0149/0,3673 ≈ 4,1 %."
+ },
+ {
+  "frase": "Jakoliš es el 23 de Macarthur FC.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo"
+  ],
+  "tipo": "dorsal_cruzado",
+  "por_que_es_falsa": "El 23 es Tilio; Jakoliš lleva el 44."
+ },
+ {
+  "frase": "Los 22 jugadores aparecen detectados en el cuadro.",
+  "campos": [
+   "jugadores_detectados"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Hay 20 detectados y 2 extrapolados."
+ },
+ {
+  "frase": "Tilio está a 4,65 m de la línea de fondo.",
+  "campos": [
+   "poseedor.nombre",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "4,65 m es la distancia al defensor; el JSON no da distancia a la línea de fondo."
+ }
+]

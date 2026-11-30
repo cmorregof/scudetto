@@ -1,0 +1,43 @@
+[
+ {
+  "frase": "En el minuto 94 de la segunda parte, N. Duarte (29) tiene el balón para CC Mariners, a 53,73 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "CC Mariners controla el 23,2 % de la zona de avance.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original"
+  ]
+ },
+ {
+  "frase": "El defensor es N. Atkinson, el 13 de Melbourne City, a 6,04 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "En diagonal hacia su portería y la banda derecha, a 2 m, Atkinson se aleja hasta 6,62 m y el control baja a 21,3 %, 1,8 puntos menos; cuatro de las ocho direcciones lo reducen.",
+  "campos": [
+   "direccion_optima",
+   "paso_m",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "espacio_contrafactual",
+   "reduccion",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

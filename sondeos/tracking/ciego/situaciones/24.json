@@ -1,0 +1,39 @@
+{
+ "muestra": 24,
+ "id": "1996436:9_229",
+ "partido": {
+  "match_id": 1996436,
+  "equipo_local": "Auckland FC",
+  "equipo_visitante": "Macarthur FC"
+ },
+ "periodo": 1,
+ "minuto": 32,
+ "poseedor": {
+  "player_id": 43829,
+  "nombre": "N. Moreno",
+  "dorsal": 25,
+  "equipo": "Auckland FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 808580,
+  "nombre": "K. Adamson",
+  "dorsal": 20,
+  "equipo": "Macarthur FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 13,
+ "jugadores_extrapolados": 9,
+ "distancia_poseedor_defensor_m": 4.05,
+ "distancia_contrafactual_m": 4.49,
+ "distancia_poseedor_porteria_m": 34.54,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 3,
+ "espacio_original": 0.3087,
+ "espacio_contrafactual": 0.2147,
+ "reduccion": 0.094,
+ "direccion_optima": "hacia su portería",
+ "cambio_distancia": "se aleja del poseedor"
+}

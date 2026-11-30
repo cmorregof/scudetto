@@ -1,0 +1,39 @@
+{
+ "muestra": 4,
+ "id": "1996435:9_579",
+ "partido": {
+  "match_id": 1996435,
+  "equipo_local": "Sydney FC",
+  "equipo_visitante": "Adelaide United"
+ },
+ "periodo": 2,
+ "minuto": 53,
+ "poseedor": {
+  "player_id": 51005,
+  "nombre": "D. Pierias",
+  "dorsal": 20,
+  "equipo": "Adelaide United",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 17231,
+  "nombre": "P. Klimala",
+  "dorsal": 9,
+  "equipo": "Sydney FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 20,
+ "jugadores_extrapolados": 2,
+ "distancia_poseedor_defensor_m": 7.27,
+ "distancia_contrafactual_m": 6.33,
+ "distancia_poseedor_porteria_m": 78.32,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 3,
+ "espacio_original": 0.4534,
+ "espacio_contrafactual": 0.4235,
+ "reduccion": 0.0299,
+ "direccion_optima": "hacia su portería",
+ "cambio_distancia": "se acerca al poseedor"
+}

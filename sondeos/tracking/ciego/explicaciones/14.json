@@ -1,0 +1,45 @@
+[
+ {
+  "frase": "En el minuto 6, primera parte, J. Rawlins (22) tiene el balón para Melbourne V FC.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo"
+  ]
+ },
+ {
+  "frase": "El defensor es H. Ishige, el 9 de Wellington P FC, a 2,06 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Melbourne V FC controla el 43,7 % de la zona de avance, y Rawlins está a 66,01 m de la portería que ataca.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "poseedor.nombre",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Si Ishige da 2 m hacia su propia portería, se aleja hasta 4,03 m y el control de Melbourne V FC baja a 42,5 %, 1,2 puntos menos; reducen el espacio 4 de las 8 direcciones.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "poseedor.equipo",
+   "espacio_contrafactual",
+   "reduccion",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

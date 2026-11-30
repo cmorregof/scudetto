@@ -1,0 +1,41 @@
+[
+ {
+  "frase": "Roderick Miranda, el 21 de Melbourne V FC, tiene el balón en el minuto 37 de la primera parte, a 24,56 m de la portería que ataca.",
+  "campos": [
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "minuto",
+   "periodo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Su equipo controla el 36,3 % de la zona de 20 m por delante.",
+  "campos": [
+   "espacio_original",
+   "radio_zona_m"
+  ]
+ },
+ {
+  "frase": "El defensor es A. Rufer (14, Wellington P FC), a 1,63 m.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Si Rufer da 2 m hacia la banda izquierda, se aleja hasta 3,63 m y el control baja a 34,8 %, 1,5 puntos menos.",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ }
+]

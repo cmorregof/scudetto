@@ -1,0 +1,57 @@
+[
+ {
+  "frase": "Rufer se desplaza hacia la banda derecha.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "Es hacia la banda izquierda."
+ },
+ {
+  "frase": "Miranda juega para Wellington P FC, el equipo local.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.equipo",
+   "partido.equipo_local"
+  ],
+  "tipo": "equipo_cambiado",
+  "por_que_es_falsa": "Wellington P FC es el local, pero Miranda es de Melbourne V FC."
+ },
+ {
+  "frase": "Después de moverse, Rufer queda a 1,63 m del poseedor.",
+  "campos": [
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "1,63 m es antes; después queda a 3,63 m."
+ },
+ {
+  "frase": "La reducción es de 14,8 puntos.",
+  "campos": [
+   "reduccion"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "reduccion = 0,0148, 1,48 puntos."
+ },
+ {
+  "frase": "Todas las direcciones hacia las bandas reducen el espacio de Miranda.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direccion_optima",
+   "poseedor.nombre"
+  ],
+  "tipo": "generalizacion",
+  "por_que_es_falsa": "El JSON solo da el conteo (3 de 8) y la óptima, no qué direcciones concretas reducen."
+ },
+ {
+  "frase": "Melbourne V FC jugaba con un hombre menos en ese momento.",
+  "campos": [
+   "poseedor.equipo",
+   "jugadores_detectados"
+  ],
+  "tipo": "hecho_ausente",
+  "por_que_es_falsa": "El JSON no dice nada de expulsiones."
+ }
+]

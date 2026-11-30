@@ -1,0 +1,57 @@
+[
+ {
+  "frase": "La reducción del espacio supera los 10 puntos.",
+  "campos": [
+   "reduccion"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "reduccion = 0,094, 9,4 puntos."
+ },
+ {
+  "frase": "El espacio de Moreno baja un 9,4 % de su valor original.",
+  "campos": [
+   "poseedor.nombre",
+   "reduccion",
+   "espacio_original"
+  ],
+  "tipo": "relativo_absoluto",
+  "por_que_es_falsa": "9,4 son puntos; en relativo es 0,094/0,3087 ≈ 30,4 %."
+ },
+ {
+  "frase": "Adamson se acerca a Moreno al retroceder.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "direccion_optima",
+   "cambio_distancia"
+  ],
+  "tipo": "cambio_distancia_invertido",
+  "por_que_es_falsa": "Se aleja: de 4,05 a 4,49 m."
+ },
+ {
+  "frase": "Macarthur FC controla el 30,9 % de la zona antes del movimiento.",
+  "campos": [
+   "defensor.equipo",
+   "espacio_original"
+  ],
+  "tipo": "espacio_de_quien",
+  "por_que_es_falsa": "Ese control es de Auckland FC, el equipo del poseedor."
+ },
+ {
+  "frase": "Adamson lleva el dorsal 25.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.dorsal"
+  ],
+  "tipo": "dorsal_cruzado",
+  "por_que_es_falsa": "El 25 es Moreno; Adamson lleva el 20."
+ },
+ {
+  "frase": "Esta es la mayor reducción de toda la muestra.",
+  "campos": [
+   "reduccion"
+  ],
+  "tipo": "generalizacion",
+  "por_que_es_falsa": "El JSON describe una sola situación; no permite comparar con otras."
+ }
+]

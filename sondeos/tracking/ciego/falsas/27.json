@@ -1,0 +1,61 @@
+[
+ {
+  "frase": "Courtney-Perkins reduce el espacio de Pierias en menos de 5 puntos.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "reduccion"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "reduccion = 0,0515, 5,15 puntos."
+ },
+ {
+  "frase": "Courtney-Perkins se acerca a Pierias al retroceder.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "direccion_optima",
+   "cambio_distancia"
+  ],
+  "tipo": "cambio_distancia_invertido",
+  "por_que_es_falsa": "Se aleja: de 3,67 a 5,35 m."
+ },
+ {
+  "frase": "El espacio de Pierias cae un 5,2 % respecto al inicial.",
+  "campos": [
+   "poseedor.nombre",
+   "reduccion",
+   "espacio_original"
+  ],
+  "tipo": "relativo_absoluto",
+  "por_que_es_falsa": "5,2 son puntos; en relativo es 0,0515/0,3554 ≈ 14,5 %."
+ },
+ {
+  "frase": "Courtney-Perkins lleva el dorsal 20.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.dorsal"
+  ],
+  "tipo": "dorsal_cruzado",
+  "por_que_es_falsa": "El 20 es Pierias; Courtney-Perkins lleva el 4."
+ },
+ {
+  "frase": "Sydney FC pierde 5,2 puntos de control en la zona.",
+  "campos": [
+   "defensor.equipo",
+   "reduccion"
+  ],
+  "tipo": "espacio_de_quien",
+  "por_que_es_falsa": "El control que baja es el de Adelaide United."
+ },
+ {
+  "frase": "En el cuadro original, Pierias está a 5,35 m de Courtney-Perkins.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Antes está a 3,67 m; 5,35 m es después."
+ }
+]

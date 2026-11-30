@@ -1,0 +1,42 @@
+[
+ {
+  "frase": "Con el minuto 96 en juego, en la segunda parte, H. Politidis (38) tiene el balón para Melbourne City.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo"
+  ]
+ },
+ {
+  "frase": "Melbourne City controla un 25,5 % de la zona de avance, y el defensor es L. Rose (22, Macarthur FC), a 3,82 m.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Si Rose da 2 m hacia su propia portería, el control baja a 21,5 %, unos 4 puntos menos (3,95).",
+  "campos": [
+   "defensor.nombre",
+   "paso_m",
+   "direccion_optima",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "Ese paso lo aleja del poseedor hasta 4,48 m; tres de las ocho direcciones reducen el espacio.",
+  "campos": [
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

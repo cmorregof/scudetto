@@ -1,0 +1,62 @@
+[
+ {
+  "frase": "Hore reduce el espacio de Okamoto en más de 5 puntos.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "reduccion"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "reduccion = 0,0486, 4,86 puntos."
+ },
+ {
+  "frase": "Al retroceder, Hore se acerca a Okamoto.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "cambio_distancia",
+   "poseedor.nombre"
+  ],
+  "tipo": "cambio_distancia_invertido",
+  "por_que_es_falsa": "Se aleja: de 5,62 a 6,14 m."
+ },
+ {
+  "frase": "Brisbane FC tiene el balón con Okamoto.",
+  "campos": [
+   "defensor.equipo",
+   "poseedor.nombre"
+  ],
+  "tipo": "equipo_cambiado",
+  "por_que_es_falsa": "Okamoto es de Perth Glory."
+ },
+ {
+  "frase": "El espacio de Okamoto pasa del 26,3 % al 21,4 %, es decir, cae un 4,9 % de su valor.",
+  "campos": [
+   "poseedor.nombre",
+   "espacio_original",
+   "espacio_contrafactual",
+   "reduccion"
+  ],
+  "tipo": "relativo_absoluto",
+  "por_que_es_falsa": "4,9 son puntos; en relativo es 0,0486/0,2626 ≈ 18,5 %."
+ },
+ {
+  "frase": "La reducción se debe a que Hore cierra la línea de pase hacia el delantero.",
+  "campos": [
+   "reduccion",
+   "defensor.nombre"
+  ],
+  "tipo": "causa_inventada",
+  "por_que_es_falsa": "El JSON no habla de líneas de pase ni de causas."
+ },
+ {
+  "frase": "En el cuadro original, Okamoto está a 6,14 m de Hore.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Antes está a 5,62 m; 6,14 m es después."
+ }
+]

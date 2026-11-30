@@ -1,0 +1,39 @@
+{
+ "muestra": 16,
+ "id": "2006229:9_919",
+ "partido": {
+  "match_id": 2006229,
+  "equipo_local": "Melbourne City",
+  "equipo_visitante": "Macarthur FC"
+ },
+ "periodo": 2,
+ "minuto": 96,
+ "poseedor": {
+  "player_id": 771857,
+  "nombre": "H. Politidis",
+  "dorsal": 38,
+  "equipo": "Melbourne City",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 51655,
+  "nombre": "L. Rose",
+  "dorsal": 22,
+  "equipo": "Macarthur FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 16,
+ "jugadores_extrapolados": 6,
+ "distancia_poseedor_defensor_m": 3.82,
+ "distancia_contrafactual_m": 4.48,
+ "distancia_poseedor_porteria_m": 38.76,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 3,
+ "espacio_original": 0.2546,
+ "espacio_contrafactual": 0.2152,
+ "reduccion": 0.0395,
+ "direccion_optima": "hacia su portería",
+ "cambio_distancia": "se aleja del poseedor"
+}

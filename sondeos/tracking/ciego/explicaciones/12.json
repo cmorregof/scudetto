@@ -1,0 +1,49 @@
+[
+ {
+  "frase": "Minuto 72 del segundo tiempo: Y. Dukuly, dorsal 19 de Adelaide United, tiene el balón a 40,02 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Adelaide United controla algo más de la mitad de su zona de avance, un 50,15 %.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original"
+  ]
+ },
+ {
+  "frase": "El defensor es R. Grant (Sydney FC, 23), a 6 m de Dukuly.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "defensor.dorsal",
+   "distancia_poseedor_defensor_m",
+   "poseedor.nombre"
+  ]
+ },
+ {
+  "frase": "Con 2 m hacia su propia portería, Grant se aleja ligeramente (6,33 m) y el control baja a 43,1 %, 7,1 puntos menos.",
+  "campos": [
+   "paso_m",
+   "direccion_optima",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ },
+ {
+  "frase": "Cuatro de las ocho direcciones evaluadas reducen el espacio.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "Zabala se mueve hacia la banda izquierda.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "Es hacia la banda derecha."
+ },
+ {
+  "frase": "Antes del movimiento, Zabala ya estaba a menos de medio metro de Pearman.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Antes está a 2,39 m; 0,39 m es después."
+ },
+ {
+  "frase": "La reducción es de 1 punto porcentual.",
+  "campos": [
+   "reduccion"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "reduccion = 0,001, 0,1 puntos."
+ },
+ {
+  "frase": "La mayoría de las direcciones reduce el espacio de Pearman.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas",
+   "poseedor.nombre"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Solo 2 de 8."
+ },
+ {
+  "frase": "El cuadro tiene 12 jugadores extrapolados y 10 detectados.",
+  "campos": [
+   "jugadores_detectados",
+   "jugadores_extrapolados"
+  ],
+  "tipo": "cifras_intercambiadas",
+  "por_que_es_falsa": "Son 12 detectados y 10 extrapolados."
+ },
+ {
+  "frase": "Pearman es el 35 de Perth Glory.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.dorsal",
+   "poseedor.equipo"
+  ],
+  "tipo": "dorsal_cruzado",
+  "por_que_es_falsa": "Pearman lleva el 25; el 35 es Zabala."
+ }
+]

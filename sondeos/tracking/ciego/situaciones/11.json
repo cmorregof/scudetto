@@ -1,0 +1,39 @@
+{
+ "muestra": 11,
+ "id": "2011166:9_244",
+ "partido": {
+  "match_id": 2011166,
+  "equipo_local": "Wellington P FC",
+  "equipo_visitante": "Melbourne V FC"
+ },
+ "periodo": 1,
+ "minuto": 28,
+ "poseedor": {
+  "player_id": 42510,
+  "nombre": "S. Wootton",
+  "dorsal": 4,
+  "equipo": "Wellington P FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 29075,
+  "nombre": "N. Vergos",
+  "dorsal": 9,
+  "equipo": "Melbourne V FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 13,
+ "jugadores_extrapolados": 9,
+ "distancia_poseedor_defensor_m": 8.32,
+ "distancia_contrafactual_m": 10.11,
+ "distancia_poseedor_porteria_m": 81.51,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.4937,
+ "espacio_contrafactual": 0.4817,
+ "reduccion": 0.012,
+ "direccion_optima": "en diagonal hacia su portería y la banda izquierda",
+ "cambio_distancia": "se aleja del poseedor"
+}

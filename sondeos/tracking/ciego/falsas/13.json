@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "Western United juega de local.",
+  "campos": [
+   "poseedor.equipo",
+   "partido.equipo_local"
+  ],
+  "tipo": "equipo_local_cambiado",
+  "por_que_es_falsa": "equipo_local = Melbourne V FC; Western United es visitante."
+ },
+ {
+  "frase": "Piscopo reduce el espacio de Imai en casi 7 puntos.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "reduccion"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "reduccion = 0,0068, 0,68 puntos."
+ },
+ {
+  "frase": "Imai está a 58,55 m de Piscopo.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.nombre",
+   "distancia_poseedor_porteria_m"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "58,55 m es la distancia a la portería; a Piscopo hay 4,94 m."
+ },
+ {
+  "frase": "Las ocho direcciones evaluadas reducen el espacio de Imai.",
+  "campos": [
+   "direcciones_evaluadas",
+   "direcciones_que_reducen"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Solo 4 de 8 lo reducen."
+ },
+ {
+  "frase": "Tras el movimiento, el control de Western United sube al 44,0 %.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_contrafactual"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "Baja de 44,7 % a 44,0 %."
+ },
+ {
+  "frase": "Piscopo lleva el dorsal 6.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.dorsal"
+  ],
+  "tipo": "dorsal_cruzado",
+  "por_que_es_falsa": "El 6 es Imai; Piscopo es el 27."
+ }
+]

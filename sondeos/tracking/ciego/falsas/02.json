@@ -1,0 +1,63 @@
+[
+ {
+  "frase": "Con su paso hacia atrás, Barnett le quita casi dos puntos de control a Brisbane FC.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "reduccion",
+   "poseedor.equipo"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "La reducción es 0,0019, unas dos décimas de punto, no casi dos puntos."
+ },
+ {
+  "frase": "O'Shea está a 56,54 m del defensor.",
+  "campos": [
+   "poseedor.nombre",
+   "distancia_poseedor_porteria_m"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "56,54 m es la distancia a la portería; al defensor hay 3,83 m."
+ },
+ {
+  "frase": "Al retroceder hacia su portería, Barnett se acerca a O'Shea.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "cambio_distancia",
+   "poseedor.nombre"
+  ],
+  "tipo": "cambio_distancia_invertido",
+  "por_que_es_falsa": "cambio_distancia = se aleja del poseedor (3,83 a 5,61 m)."
+ },
+ {
+  "frase": "Barnett retrocede porque Adelaide United quería cerrar el pase a la espalda de su defensa.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "defensor.equipo"
+  ],
+  "tipo": "causa_inventada",
+  "por_que_es_falsa": "El JSON no contiene intenciones ni instrucciones; el movimiento es hipotético."
+ },
+ {
+  "frase": "En el minuto 9 Brisbane FC controlaba el 29,8 % de la zona y, tras el paso de Barnett, el control sube al 29,6 %.",
+  "campos": [
+   "minuto",
+   "poseedor.equipo",
+   "espacio_original",
+   "espacio_contrafactual"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "29,6 % es menor que 29,8 %: el control baja, no sube."
+ },
+ {
+  "frase": "La acción ocurre en el minuto 9 de la segunda parte.",
+  "campos": [
+   "minuto",
+   "periodo"
+  ],
+  "tipo": "periodo_cambiado",
+  "por_que_es_falsa": "periodo = 1."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "frase": "En el minuto 7 del primer tiempo, D. Hall (23) tiene el balón para Auckland FC, a 70,1 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "Auckland FC controla el 44,0 % de la zona de avance, y el defensor es T. Aquilina, el 39 de Newcastle, a 9,22 m.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Ninguna de las ocho direcciones evaluadas reduce el espacio.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas"
+  ]
+ },
+ {
+  "frase": "La dirección óptima del modelo, en diagonal hacia la portería rival y la banda derecha, acerca a Aquilina hasta 7,68 m, pero el control sube a 44,1 %: la reducción es negativa, de aproximadamente una décima de punto (−0,11).",
+  "campos": [
+   "direccion_optima",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "espacio_contrafactual",
+   "reduccion"
+  ]
+ }
+]

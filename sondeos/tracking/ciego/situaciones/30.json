@@ -1,0 +1,39 @@
+{
+ "muestra": 30,
+ "id": "1886347:9_83",
+ "partido": {
+  "match_id": 1886347,
+  "equipo_local": "Auckland FC",
+  "equipo_visitante": "Newcastle"
+ },
+ "periodo": 1,
+ "minuto": 7,
+ "poseedor": {
+  "player_id": 51667,
+  "nombre": "D. Hall",
+  "dorsal": 23,
+  "equipo": "Auckland FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 735573,
+  "nombre": "T. Aquilina",
+  "dorsal": 39,
+  "equipo": "Newcastle",
+  "detectado": true
+ },
+ "jugadores_detectados": 17,
+ "jugadores_extrapolados": 5,
+ "distancia_poseedor_defensor_m": 9.22,
+ "distancia_contrafactual_m": 7.68,
+ "distancia_poseedor_porteria_m": 70.1,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 0,
+ "espacio_original": 0.4396,
+ "espacio_contrafactual": 0.4406,
+ "reduccion": -0.0011,
+ "direccion_optima": "en diagonal hacia la portería rival y la banda derecha",
+ "cambio_distancia": "se acerca al poseedor"
+}

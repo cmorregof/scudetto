@@ -1,0 +1,39 @@
+{
+ "muestra": 28,
+ "id": "2010085:9_798",
+ "partido": {
+  "match_id": 2010085,
+  "equipo_local": "Melbourne City",
+  "equipo_visitante": "CC Mariners"
+ },
+ "periodo": 2,
+ "minuto": 94,
+ "poseedor": {
+  "player_id": 797424,
+  "nombre": "N. Duarte",
+  "dorsal": 29,
+  "equipo": "CC Mariners",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 104563,
+  "nombre": "N. Atkinson",
+  "dorsal": 13,
+  "equipo": "Melbourne City",
+  "detectado": true
+ },
+ "jugadores_detectados": 15,
+ "jugadores_extrapolados": 7,
+ "distancia_poseedor_defensor_m": 6.04,
+ "distancia_contrafactual_m": 6.62,
+ "distancia_poseedor_porteria_m": 53.73,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 4,
+ "espacio_original": 0.2317,
+ "espacio_contrafactual": 0.2134,
+ "reduccion": 0.0184,
+ "direccion_optima": "en diagonal hacia su portería y la banda derecha",
+ "cambio_distancia": "se aleja del poseedor"
+}

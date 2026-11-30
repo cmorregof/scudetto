@@ -1,0 +1,47 @@
+[
+ {
+  "frase": "En el minuto 93, en la segunda parte, Y. Dukuly (19) de Adelaide United tiene el balón a 24,44 m de la portería que ataca.",
+  "campos": [
+   "minuto",
+   "periodo",
+   "poseedor.nombre",
+   "poseedor.dorsal",
+   "poseedor.equipo",
+   "distancia_poseedor_porteria_m"
+  ]
+ },
+ {
+  "frase": "El defensor es C. Hollman, el 6 de Sydney FC, a 2,52 m de él.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.dorsal",
+   "defensor.equipo",
+   "distancia_poseedor_defensor_m"
+  ]
+ },
+ {
+  "frase": "Adelaide United controla casi el 45 % de la zona de 20 m delante de Dukuly.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "radio_zona_m",
+   "poseedor.nombre"
+  ]
+ },
+ {
+  "frase": "La dirección de mayor reducción es en diagonal hacia su portería y la banda derecha: Hollman se acerca hasta 1,61 m y el control baja a 37,1 %.",
+  "campos": [
+   "direccion_optima",
+   "defensor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m",
+   "espacio_contrafactual"
+  ]
+ },
+ {
+  "frase": "Son 7,8 puntos menos.",
+  "campos": [
+   "reduccion"
+  ]
+ }
+]

@@ -1,0 +1,39 @@
+{
+ "muestra": 18,
+ "id": "2007448:9_625",
+ "partido": {
+  "match_id": 2007448,
+  "equipo_local": "Perth Glory",
+  "equipo_visitante": "Brisbane FC"
+ },
+ "periodo": 2,
+ "minuto": 74,
+ "poseedor": {
+  "player_id": 966111,
+  "nombre": "J. Pearman",
+  "dorsal": 25,
+  "equipo": "Perth Glory",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 560898,
+  "nombre": "L. Zabala",
+  "dorsal": 35,
+  "equipo": "Brisbane FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 12,
+ "jugadores_extrapolados": 10,
+ "distancia_poseedor_defensor_m": 2.39,
+ "distancia_contrafactual_m": 0.39,
+ "distancia_poseedor_porteria_m": 34.52,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 2,
+ "espacio_original": 0.2582,
+ "espacio_contrafactual": 0.2572,
+ "reduccion": 0.001,
+ "direccion_optima": "hacia la banda derecha",
+ "cambio_distancia": "se acerca al poseedor"
+}

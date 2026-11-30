@@ -1,0 +1,61 @@
+[
+ {
+  "frase": "Brimmer tiene el balón para Auckland FC y Theoharous es el defensor.",
+  "campos": [
+   "defensor.nombre",
+   "defensor.equipo",
+   "poseedor.nombre"
+  ],
+  "tipo": "papel_cambiado",
+  "por_que_es_falsa": "Theoharous (CC Mariners) es el poseedor; Brimmer es el defensor."
+ },
+ {
+  "frase": "Brimmer está a 1 m de Theoharous.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "numero_alterado",
+  "por_que_es_falsa": "distancia_poseedor_defensor_m = 0,1."
+ },
+ {
+  "frase": "Brimmer se acerca todavía más a Theoharous con su paso.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "cambio_distancia"
+  ],
+  "tipo": "cambio_distancia_invertido",
+  "por_que_es_falsa": "Se aleja: de 0,1 a 2,09 m."
+ },
+ {
+  "frase": "El control de CC Mariners baja del 28,4 % al 27,4 %, más de un 10 % menos.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original",
+   "espacio_contrafactual",
+   "reduccion"
+  ],
+  "tipo": "relativo_absoluto",
+  "por_que_es_falsa": "En relativo es 0,0104/0,2843 ≈ 3,7 %."
+ },
+ {
+  "frase": "La dirección óptima es hacia la banda izquierda.",
+  "campos": [
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "Es en diagonal hacia su portería y la banda izquierda, no hacia la banda a secas."
+ },
+ {
+  "frase": "Brimmer estaba tan cerca porque acababa de robarle el balón a Theoharous.",
+  "campos": [
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m",
+   "poseedor.nombre"
+  ],
+  "tipo": "causa_inventada",
+  "por_que_es_falsa": "El JSON no dice que hubiera robo; Theoharous es el poseedor."
+ }
+]

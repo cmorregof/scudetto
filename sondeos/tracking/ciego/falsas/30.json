@@ -1,0 +1,58 @@
+[
+ {
+  "frase": "El paso de Aquilina reduce el espacio de Hall en 0,1 puntos.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "reduccion"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "reduccion = −0,0011: el espacio aumenta."
+ },
+ {
+  "frase": "Al menos una de las direcciones reduce el espacio de Hall.",
+  "campos": [
+   "direcciones_que_reducen",
+   "poseedor.nombre"
+  ],
+  "tipo": "negacion",
+  "por_que_es_falsa": "direcciones_que_reducen = 0."
+ },
+ {
+  "frase": "Aquilina se aleja de Hall hasta 7,68 m.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "cambio_distancia",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "cambio_distancia_invertido",
+  "por_que_es_falsa": "Se acerca: de 9,22 a 7,68 m."
+ },
+ {
+  "frase": "La dirección óptima es en diagonal hacia su portería y la banda derecha.",
+  "campos": [
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "Es en diagonal hacia la portería rival y la banda derecha."
+ },
+ {
+  "frase": "Newcastle era el equipo local.",
+  "campos": [
+   "defensor.equipo",
+   "partido.equipo_local"
+  ],
+  "tipo": "equipo_local_cambiado",
+  "por_que_es_falsa": "equipo_local = Auckland FC."
+ },
+ {
+  "frase": "Aquilina estaba demasiado lejos para influir en la jugada.",
+  "campos": [
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m"
+  ],
+  "tipo": "valoracion_inventada",
+  "por_que_es_falsa": "El JSON no contiene valoraciones sobre la influencia del defensor."
+ }
+]

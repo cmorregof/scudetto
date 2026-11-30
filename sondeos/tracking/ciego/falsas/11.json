@@ -1,0 +1,57 @@
+[
+ {
+  "frase": "En el cuadro original, Vergos está a 10,11 m de Wootton.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "distancia_contrafactual_m"
+  ],
+  "tipo": "antes_despues",
+  "por_que_es_falsa": "Antes está a 8,32 m; 10,11 m es después de moverlo."
+ },
+ {
+  "frase": "Wellington P FC controla exactamente la mitad de la zona de avance.",
+  "campos": [
+   "poseedor.equipo",
+   "espacio_original"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "espacio_original = 0,4937, no 0,5."
+ },
+ {
+  "frase": "La reducción es de 12 puntos porcentuales.",
+  "campos": [
+   "reduccion"
+  ],
+  "tipo": "unidad_cambiada",
+  "por_que_es_falsa": "reduccion = 0,012, 1,2 puntos."
+ },
+ {
+  "frase": "Wootton tiene el balón para Melbourne V FC.",
+  "campos": [
+   "poseedor.nombre",
+   "defensor.equipo"
+  ],
+  "tipo": "equipo_cambiado",
+  "por_que_es_falsa": "Wootton es de Wellington P FC."
+ },
+ {
+  "frase": "La diagonal hacia la portería rival y la banda izquierda es la que más reduce el espacio.",
+  "campos": [
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "Es la diagonal hacia su portería y la banda izquierda."
+ },
+ {
+  "frase": "Al moverse, Vergos gana 1,8 m de cercanía al poseedor.",
+  "campos": [
+   "defensor.nombre",
+   "distancia_poseedor_defensor_m",
+   "distancia_contrafactual_m",
+   "cambio_distancia"
+  ],
+  "tipo": "signo_comparacion",
+  "por_que_es_falsa": "La distancia aumenta 1,79 m: se aleja."
+ }
+]

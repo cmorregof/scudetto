@@ -1,0 +1,39 @@
+{
+ "muestra": 25,
+ "id": "2011166:9_320",
+ "partido": {
+  "match_id": 2011166,
+  "equipo_local": "Wellington P FC",
+  "equipo_visitante": "Melbourne V FC"
+ },
+ "periodo": 1,
+ "minuto": 37,
+ "poseedor": {
+  "player_id": 9175,
+  "nombre": "Roderick Miranda",
+  "dorsal": 21,
+  "equipo": "Melbourne V FC",
+  "detectado": true
+ },
+ "defensor": {
+  "player_id": 51015,
+  "nombre": "A. Rufer",
+  "dorsal": 14,
+  "equipo": "Wellington P FC",
+  "detectado": true
+ },
+ "jugadores_detectados": 16,
+ "jugadores_extrapolados": 6,
+ "distancia_poseedor_defensor_m": 1.63,
+ "distancia_contrafactual_m": 3.63,
+ "distancia_poseedor_porteria_m": 24.56,
+ "paso_m": 2.0,
+ "radio_zona_m": 20.0,
+ "direcciones_evaluadas": 8,
+ "direcciones_que_reducen": 3,
+ "espacio_original": 0.3628,
+ "espacio_contrafactual": 0.348,
+ "reduccion": 0.0148,
+ "direccion_optima": "hacia la banda izquierda",
+ "cambio_distancia": "se aleja del poseedor"
+}

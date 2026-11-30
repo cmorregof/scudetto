@@ -1,0 +1,60 @@
+[
+ {
+  "frase": "Antonsson está a 2,24 m de la portería de Auckland FC.",
+  "campos": [
+   "poseedor.nombre",
+   "distancia_poseedor_defensor_m",
+   "defensor.equipo"
+  ],
+  "tipo": "magnitud_cruzada",
+  "por_que_es_falsa": "2,24 m es la distancia al defensor; a la portería hay 28,95 m."
+ },
+ {
+  "frase": "Con su paso en diagonal, Verstraete reduce el espacio en más de un punto porcentual.",
+  "campos": [
+   "defensor.nombre",
+   "direccion_optima",
+   "reduccion"
+  ],
+  "tipo": "redondeo_umbral",
+  "por_que_es_falsa": "reduccion = 0,0075, 0,75 puntos, menos de uno."
+ },
+ {
+  "frase": "La dirección óptima es en diagonal hacia la portería rival y la banda izquierda.",
+  "campos": [
+   "direccion_optima"
+  ],
+  "tipo": "direccion_cambiada",
+  "por_que_es_falsa": "Es en diagonal hacia su portería (la del defensor) y la banda izquierda."
+ },
+ {
+  "frase": "Más de la mitad de las direcciones reducen el espacio de Antonsson.",
+  "campos": [
+   "direcciones_que_reducen",
+   "direcciones_evaluadas",
+   "poseedor.nombre"
+  ],
+  "tipo": "cuantificador",
+  "por_que_es_falsa": "Son exactamente 4 de 8, la mitad."
+ },
+ {
+  "frase": "Auckland FC tiene el 29,8 % del control en la zona de Antonsson.",
+  "campos": [
+   "defensor.equipo",
+   "espacio_original",
+   "poseedor.nombre"
+  ],
+  "tipo": "espacio_de_quien",
+  "por_que_es_falsa": "El 29,8 % es de Western Sydney, el equipo del poseedor."
+ },
+ {
+  "frase": "Verstraete buscaba empujar a Antonsson hacia la banda.",
+  "campos": [
+   "defensor.nombre",
+   "poseedor.nombre",
+   "direccion_optima"
+  ],
+  "tipo": "intencion_inventada",
+  "por_que_es_falsa": "El JSON no recoge intenciones del defensor."
+ }
+]
