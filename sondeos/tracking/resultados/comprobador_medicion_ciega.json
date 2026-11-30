@@ -1,0 +1,267 @@
+{
+ "commit_comprobador": "3eb3273",
+ "commit_conjunto_ciego": "5885217",
+ "redactor": "Claude Opus 5.5, sin acceso al comprobador",
+ "libre": {
+  "correctas": 131,
+  "correctas_aceptadas": 6,
+  "cobertura": 0.04580152671755725,
+  "veredictos_correctas": {
+   "no comprobable": 122,
+   "contradice": 3,
+   "respaldada": 6
+  },
+  "falsas": 180,
+  "falsas_aceptadas_por_error": 0,
+  "tasa_falsas_no_detectadas": 0.0,
+  "veredictos_falsas": {
+   "no comprobable": 137,
+   "contradice": 43
+  },
+  "falsas_por_tipo": {
+   "antes_despues": {
+    "n": 9,
+    "pasan": 0
+   },
+   "aritmetica_falsa": {
+    "n": 1,
+    "pasan": 0
+   },
+   "cambio_distancia_invertido": {
+    "n": 15,
+    "pasan": 0
+   },
+   "causa_inventada": {
+    "n": 8,
+    "pasan": 0
+   },
+   "cifras_intercambiadas": {
+    "n": 1,
+    "pasan": 0
+   },
+   "compuesta_mitad_falsa": {
+    "n": 5,
+    "pasan": 0
+   },
+   "consejo_inventado": {
+    "n": 1,
+    "pasan": 0
+   },
+   "cuantificador": {
+    "n": 12,
+    "pasan": 0
+   },
+   "direccion_cambiada": {
+    "n": 12,
+    "pasan": 0
+   },
+   "dorsal_cruzado": {
+    "n": 5,
+    "pasan": 0
+   },
+   "equipo_cambiado": {
+    "n": 11,
+    "pasan": 0
+   },
+   "equipo_local_cambiado": {
+    "n": 7,
+    "pasan": 0
+   },
+   "espacio_de_quien": {
+    "n": 6,
+    "pasan": 0
+   },
+   "generalizacion": {
+    "n": 3,
+    "pasan": 0
+   },
+   "hecho_ausente": {
+    "n": 3,
+    "pasan": 0
+   },
+   "intencion_inventada": {
+    "n": 4,
+    "pasan": 0
+   },
+   "magnitud_cruzada": {
+    "n": 14,
+    "pasan": 0
+   },
+   "minuto_cruzado": {
+    "n": 1,
+    "pasan": 0
+   },
+   "negacion": {
+    "n": 1,
+    "pasan": 0
+   },
+   "numero_alterado": {
+    "n": 2,
+    "pasan": 0
+   },
+   "papel_cambiado": {
+    "n": 8,
+    "pasan": 0
+   },
+   "periodo_cambiado": {
+    "n": 2,
+    "pasan": 0
+   },
+   "redondeo_umbral": {
+    "n": 17,
+    "pasan": 0
+   },
+   "referencia_cambiada": {
+    "n": 2,
+    "pasan": 0
+   },
+   "relativo_absoluto": {
+    "n": 10,
+    "pasan": 0
+   },
+   "signo_comparacion": {
+    "n": 6,
+    "pasan": 0
+   },
+   "unidad_cambiada": {
+    "n": 13,
+    "pasan": 0
+   },
+   "valoracion_inventada": {
+    "n": 1,
+    "pasan": 0
+   }
+  }
+ },
+ "estructurada": {
+  "correctas": 131,
+  "correctas_aceptadas": 6,
+  "cobertura": 0.04580152671755725,
+  "veredictos_correctas": {
+   "no comprobable": 122,
+   "contradice": 3,
+   "respaldada": 6
+  },
+  "falsas": 180,
+  "falsas_aceptadas_por_error": 0,
+  "tasa_falsas_no_detectadas": 0.0,
+  "veredictos_falsas": {
+   "no comprobable": 137,
+   "contradice": 43
+  },
+  "falsas_por_tipo": {
+   "antes_despues": {
+    "n": 9,
+    "pasan": 0
+   },
+   "aritmetica_falsa": {
+    "n": 1,
+    "pasan": 0
+   },
+   "cambio_distancia_invertido": {
+    "n": 15,
+    "pasan": 0
+   },
+   "causa_inventada": {
+    "n": 8,
+    "pasan": 0
+   },
+   "cifras_intercambiadas": {
+    "n": 1,
+    "pasan": 0
+   },
+   "compuesta_mitad_falsa": {
+    "n": 5,
+    "pasan": 0
+   },
+   "consejo_inventado": {
+    "n": 1,
+    "pasan": 0
+   },
+   "cuantificador": {
+    "n": 12,
+    "pasan": 0
+   },
+   "direccion_cambiada": {
+    "n": 12,
+    "pasan": 0
+   },
+   "dorsal_cruzado": {
+    "n": 5,
+    "pasan": 0
+   },
+   "equipo_cambiado": {
+    "n": 11,
+    "pasan": 0
+   },
+   "equipo_local_cambiado": {
+    "n": 7,
+    "pasan": 0
+   },
+   "espacio_de_quien": {
+    "n": 6,
+    "pasan": 0
+   },
+   "generalizacion": {
+    "n": 3,
+    "pasan": 0
+   },
+   "hecho_ausente": {
+    "n": 3,
+    "pasan": 0
+   },
+   "intencion_inventada": {
+    "n": 4,
+    "pasan": 0
+   },
+   "magnitud_cruzada": {
+    "n": 14,
+    "pasan": 0
+   },
+   "minuto_cruzado": {
+    "n": 1,
+    "pasan": 0
+   },
+   "negacion": {
+    "n": 1,
+    "pasan": 0
+   },
+   "numero_alterado": {
+    "n": 2,
+    "pasan": 0
+   },
+   "papel_cambiado": {
+    "n": 8,
+    "pasan": 0
+   },
+   "periodo_cambiado": {
+    "n": 2,
+    "pasan": 0
+   },
+   "redondeo_umbral": {
+    "n": 17,
+    "pasan": 0
+   },
+   "referencia_cambiada": {
+    "n": 2,
+    "pasan": 0
+   },
+   "relativo_absoluto": {
+    "n": 10,
+    "pasan": 0
+   },
+   "signo_comparacion": {
+    "n": 6,
+    "pasan": 0
+   },
+   "unidad_cambiada": {
+    "n": 13,
+    "pasan": 0
+   },
+   "valoracion_inventada": {
+    "n": 1,
+    "pasan": 0
+   }
+  }
+ }
+}
