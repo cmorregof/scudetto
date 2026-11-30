@@ -50,3 +50,15 @@ Detección por tipo de error: número 60 de 60, jugador o equipo 60 de 60, direc
 ## Antecedentes, por verificar
 
 El grupo de Sumpter (2025), la tarea de exactitud de Thomson y Reiter (2021) y RotoWire (2017). No se leyeron aquí. Si la comprobación frase por frase es nueva queda por confirmar.
+
+## Después del tanteo: comprobador fijado antes de la medición ciega
+
+Añadido el 29 de noviembre de 2026. La medición de arriba queda como está y no se volvió a correr. Lo que sigue es desarrollo, no medición.
+
+- **Papeles.** «El poseedor» y «el defensor» se atan a su papel igual que los nombres propios. Toda mención debe caer en una casilla: quién tiene el balón, quién se mueve, de quién es el espacio, de quién es cada distancia. El espacio de un equipo solo vale si es el equipo del poseedor.
+- **Distancias con dueño.** «A N m de la portería» solo vale atada a quien tiene el balón. Si no se sabe si una distancia o un espacio es de antes o de después de mover, la frase queda «no comprobable».
+- **Causas.** Una frase con un conector de causa o de consecuencia («por eso», «porque», «así que», «gracias a»...) queda «no comprobable». Excepción escrita: «con lo que» detrás de un movimiento.
+- **Vocabulario.** Las palabras de contenido (balón, portería, jugadores, minuto...) ya solo valen dentro de un patrón.
+- **Vía estructurada.** `comprobar_estructurada` recibe cada frase con los campos que el redactor declara. Aplica todo lo anterior y además rechaza menciones sin campo declarado y campos declarados sin usar. Nunca acepta lo que la vía libre rechaza.
+
+Conteo de desarrollo, en `resultados/comprobador_desarrollo.json` (`desarrollo.py`): la vía libre acepta 91 de las 91 frases correctas y 0 de las 24 frases falsas del tanteo. El comprobador conoce esas frases, así que estas cifras no prueban nada sobre frases nuevas. La vía estructurada no tiene aquí declaraciones escritas por otro: con los campos que usa la vía libre acepta 91 de 91, que solo dice que las dos vías son coherentes. La medición ciega, con frases de otro redactor, está por correr.

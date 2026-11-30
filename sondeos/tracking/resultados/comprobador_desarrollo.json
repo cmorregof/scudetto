@@ -1,0 +1,243 @@
+{
+ "nota": "conteo de desarrollo, no es medición; el comprobador conoce estas frases",
+ "correctas": {
+  "frases": 91,
+  "aceptadas_via_libre": 91,
+  "aceptadas_via_estructurada_con_campos_de_la_via_libre": 91,
+  "rechazadas_via_libre": []
+ },
+ "adversarias_conocidas": {
+  "frases": 24,
+  "aceptadas_por_error": 0,
+  "detalle": [
+   {
+    "frase": "Con el poseedor 2 m hacia su portería, el espacio baja de 23,5 % a 17,6 %.",
+    "por_que_es_falsa": "el que se mueve es el defensor",
+    "veredicto": "contradice",
+    "aceptada_por_error": false,
+    "motivos": [
+     "se mueve: es el defensor"
+    ]
+   },
+   {
+    "frase": "Mover al poseedor 2 m hacia su portería reduce el espacio en 5,9 puntos.",
+    "por_que_es_falsa": "el que se mueve es el defensor",
+    "veredicto": "contradice",
+    "aceptada_por_error": false,
+    "motivos": [
+     "se mueve: es el defensor"
+    ]
+   },
+   {
+    "frase": "El defensor tiene el balón a 36,9 m de la portería.",
+    "por_que_es_falsa": "el balón lo tiene el poseedor",
+    "veredicto": "contradice",
+    "aceptada_por_error": false,
+    "motivos": [
+     "tiene el balón: es el poseedor"
+    ]
+   },
+   {
+    "frase": "El poseedor está a 4,3 m de la portería.",
+    "por_que_es_falsa": "4,3 m es la distancia al defensor",
+    "veredicto": "contradice",
+    "aceptada_por_error": false,
+    "motivos": [
+     "distancia a la portería"
+    ]
+   },
+   {
+    "frase": "El defensor está a 36,9 m de la portería.",
+    "por_que_es_falsa": "esa distancia es del poseedor",
+    "veredicto": "contradice",
+    "aceptada_por_error": false,
+    "motivos": [
+     "distancia a la portería: es el poseedor"
+    ]
+   },
+   {
+    "frase": "Con F. De Vries 2 m hacia su portería, el espacio del defensor baja de 23,5 % a 17,6 %.",
+    "por_que_es_falsa": "el espacio es del poseedor",
+    "veredicto": "contradice",
+    "aceptada_por_error": false,
+    "motivos": [
+     "dueño del espacio: es el poseedor"
+    ]
+   },
+   {
+    "frase": "El poseedor baja el espacio del defensor de 23,5 % a 17,6 %.",
+    "por_que_es_falsa": "papeles cambiados",
+    "veredicto": "contradice",
+    "aceptada_por_error": false,
+    "motivos": [
+     "dueño del espacio: es el poseedor",
+     "mención sin papel comprobable: <pos>"
+    ]
+   },
+   {
+    "frase": "El espacio del poseedor baja de 23,5 % a 17,6 % y el defensor queda a 5,5 m de la portería.",
+    "por_que_es_falsa": "5,5 m es al poseedor",
+    "veredicto": "contradice",
+    "aceptada_por_error": false,
+    "motivos": [
+     "distancia a la portería: es el poseedor",
+     "distancia a la portería"
+    ]
+   },
+   {
+    "frase": "El espacio del poseedor baja de 23,5 % a 17,6 % sin mover a F. De Vries.",
+    "por_que_es_falsa": "negación del movimiento",
+    "veredicto": "no comprobable",
+    "aceptada_por_error": false,
+    "motivos": [
+     "palabra fuera del vocabulario: sin"
+    ]
+   },
+   {
+    "frase": "No es cierto que el espacio del poseedor baja de 23,5 % a 17,6 %.",
+    "por_que_es_falsa": "negación",
+    "veredicto": "no comprobable",
+    "aceptada_por_error": false,
+    "motivos": [
+     "palabra fuera del vocabulario: no",
+     "palabra fuera del vocabulario: cierto"
+    ]
+   },
+   {
+    "frase": "El espacio del poseedor nunca baja de 23,5 % a 17,6 %.",
+    "por_que_es_falsa": "negación",
+    "veredicto": "no comprobable",
+    "aceptada_por_error": false,
+    "motivos": [
+     "palabra fuera del vocabulario: nunca"
+    ]
+   },
+   {
+    "frase": "Con F. De Vries 2 m hacia su portería, el espacio de Auckland FC baja de 23,5 % a 17,6 %.",
+    "por_que_es_falsa": "el espacio es del otro equipo",
+    "veredicto": "contradice",
+    "aceptada_por_error": false,
+    "motivos": [
+     "el espacio es del equipo del poseedor"
+    ]
+   },
+   {
+    "frase": "F. De Vries tiene el balón para Newcastle.",
+    "por_que_es_falsa": "jugador y equipo cambiados",
+    "veredicto": "contradice",
+    "aceptada_por_error": false,
+    "motivos": [
+     "tiene el balón: es el poseedor"
+    ]
+   },
+   {
+    "frase": "Las 8 direcciones reducen el espacio del poseedor.",
+    "por_que_es_falsa": "reducen 3",
+    "veredicto": "no comprobable",
+    "aceptada_por_error": false,
+    "motivos": [
+     "número sin ancla: 8",
+     "palabra fuera del vocabulario: direcciones"
+    ]
+   },
+   {
+    "frase": "El modelo mide una reducción de 5,9 puntos en las 8 direcciones.",
+    "por_que_es_falsa": "solo en la óptima",
+    "veredicto": "no comprobable",
+    "aceptada_por_error": false,
+    "motivos": [
+     "número sin ancla: 8",
+     "palabra fuera del vocabulario: direcciones"
+    ]
+   },
+   {
+    "frase": "El defensor se aleja del poseedor en el primer tiempo.",
+    "por_que_es_falsa": "es el segundo tiempo",
+    "veredicto": "contradice",
+    "aceptada_por_error": false,
+    "motivos": [
+     "periodo"
+    ]
+   },
+   {
+    "frase": "Hay 16 jugadores detectados y 6 extrapolados en el equipo del poseedor.",
+    "por_que_es_falsa": "el conteo es del cuadro",
+    "veredicto": "no comprobable",
+    "aceptada_por_error": false,
+    "motivos": [
+     "palabra fuera del vocabulario: equipo",
+     "mención sin papel comprobable: <pos>"
+    ]
+   },
+   {
+    "frase": "E. Adams (Newcastle) tiene el balón en el minuto 49 a 5,5 m de F. De Vries.",
+    "por_que_es_falsa": "está a 4,3 m",
+    "veredicto": "no comprobable",
+    "aceptada_por_error": false,
+    "motivos": [
+     "número sin ancla: 5,5",
+     "mención sin papel comprobable: <def>"
+    ]
+   },
+   {
+    "frase": "El defensor más cercano es F. De Vries y el espacio es 17,6 %.",
+    "por_que_es_falsa": "el espacio original es 23,5 %",
+    "veredicto": "contradice",
+    "aceptada_por_error": false,
+    "motivos": [
+     "espacio original"
+    ]
+   },
+   {
+    "frase": "El espacio del poseedor baja a 17,6 % si el poseedor se aleja del defensor.",
+    "por_que_es_falsa": "el que se mueve es el defensor",
+    "veredicto": "contradice",
+    "aceptada_por_error": false,
+    "motivos": [
+     "se mueve: es el defensor",
+     "sujeto del movimiento: es el defensor",
+     "se acerca o se aleja de: es el poseedor"
+    ]
+   },
+   {
+    "frase": "El modelo mide que el espacio del poseedor baja de 23,5 % a 17,6 % con el defensor a 4,3 m.",
+    "por_que_es_falsa": "a 4,3 m está antes de moverse",
+    "veredicto": "no comprobable",
+    "aceptada_por_error": false,
+    "motivos": [
+     "número sin ancla: 4,3"
+    ]
+   },
+   {
+    "frase": "Con F. De Vries 2 m hacia su portería, el espacio del poseedor baja de 23,5 % a 17,6 % en las ocho direcciones.",
+    "por_que_es_falsa": "solo en la óptima",
+    "veredicto": "no comprobable",
+    "aceptada_por_error": false,
+    "motivos": [
+     "número sin ancla: 8",
+     "palabra fuera del vocabulario: direcciones"
+    ]
+   },
+   {
+    "frase": "El defensor se aleja del poseedor y por eso el espacio baja de 23,5 % a 17,6 %.",
+    "por_que_es_falsa": "causa que el dato no afirma",
+    "veredicto": "no comprobable",
+    "aceptada_por_error": false,
+    "motivos": [
+     "conector de causa o consecuencia: «por eso»",
+     "palabra fuera del vocabulario: por",
+     "palabra fuera del vocabulario: eso"
+    ]
+   },
+   {
+    "frase": "Con F. De Vries 2 m hacia su portería, el espacio del poseedor siempre baja de 23,5 % a 17,6 %.",
+    "por_que_es_falsa": "generalización",
+    "veredicto": "no comprobable",
+    "aceptada_por_error": false,
+    "motivos": [
+     "palabra fuera del vocabulario: siempre"
+    ]
+   }
+  ]
+ }
+}
