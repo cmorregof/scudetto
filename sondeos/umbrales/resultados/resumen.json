@@ -1,0 +1,243 @@
+{
+  "temporadas": [
+    "2016-17",
+    "2017-18",
+    "2018-19",
+    "2019-20",
+    "2020-21",
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26"
+  ],
+  "equipos_temporada": 200,
+  "semilla": 20261129,
+  "n_simulaciones": 10000,
+  "n_replicas": 500,
+  "n_bootstrap": 10000,
+  "hiperparametros": {
+    "xi": 0.001,
+    "penalizacion": 5.0,
+    "ventana": 1825
+  },
+  "commit_del_preregistro": "3d75eab03fa7b3ac6b018efb7951d96089042d79",
+  "definicion": {
+    "banda": [
+      0.05,
+      0.95
+    ],
+    "banda_alternativa": [
+      0.025,
+      0.975
+    ],
+    "k_seguidas": 3,
+    "primera_lectura": 6,
+    "ultima_jornada_de_alarma": 30,
+    "margen_ingenuo": 6,
+    "caida_sin_modelo": 10
+  },
+  "calibracion": {
+    "lecturas": 7600,
+    "dentro_observado": 0.875,
+    "dentro_observado_ic95": [
+      0.8447368421052631,
+      0.904342105263158
+    ],
+    "dentro_esperado": 0.9248061710526315,
+    "nominal": 0.8999999999999999,
+    "debajo_observado": 0.06907894736842106,
+    "debajo_esperado": 0.03732563157894737,
+    "encima_observado": 0.05592105263157895,
+    "final_dentro_observado": 0.81,
+    "final_dentro_esperado": 0.9122925000000001,
+    "final_debajo": 22,
+    "final_encima": 16,
+    "alternativa_dentro_observado": 0.9256578947368421,
+    "alternativa_dentro_observado_ic95": [
+      0.9021052631578947,
+      0.9477631578947369
+    ],
+    "alternativa_dentro_esperado": 0.9642954342105263
+  },
+  "alarmas": {
+    "principal": {
+      "modelo": {
+        "alarmas": 24,
+        "falsas": 7,
+        "verdaderas": 17,
+        "problemas": 22,
+        "tasa_falsas": 0.2916666666666667,
+        "precision": 0.7083333333333334,
+        "sensibilidad": 0.7727272727272727,
+        "f1": 0.7391304347826086,
+        "tasa_falsas_ic95": [
+          0.1111111111111111,
+          0.5
+        ],
+        "sensibilidad_ic95": [
+          0.5789473684210527,
+          0.9411764705882353
+        ],
+        "f1_ic95": [
+          0.5714285714285714,
+          0.8695652173913043
+        ],
+        "jornada_mediana_de_alarma": 17.0
+      },
+      "ingenua": {
+        "alarmas": 59,
+        "falsas": 39,
+        "verdaderas": 20,
+        "problemas": 22,
+        "tasa_falsas": 0.6610169491525424,
+        "precision": 0.3389830508474576,
+        "sensibilidad": 0.9090909090909091,
+        "f1": 0.49382716049382713,
+        "tasa_falsas_ic95": [
+          0.5384615384615384,
+          0.7818181818181819
+        ],
+        "sensibilidad_ic95": [
+          0.7727272727272727,
+          1.0
+        ],
+        "f1_ic95": [
+          0.34782608695652173,
+          0.6172839506172839
+        ],
+        "jornada_mediana_de_alarma": 17.0
+      },
+      "modelo_alt": {
+        "alarmas": 14,
+        "falsas": 4,
+        "verdaderas": 10,
+        "problemas": 17,
+        "tasa_falsas": 0.2857142857142857,
+        "precision": 0.7142857142857143,
+        "sensibilidad": 0.5882352941176471,
+        "f1": 0.6451612903225806,
+        "tasa_falsas_ic95": [
+          0.0625,
+          0.5454545454545454
+        ],
+        "sensibilidad_ic95": [
+          0.3333333333333333,
+          0.8235294117647058
+        ],
+        "f1_ic95": [
+          0.4,
+          0.8235294117647058
+        ],
+        "jornada_mediana_de_alarma": 19.0
+      },
+      "f1_modelo_menos_ingenua": 0.24530327428878151,
+      "f1_modelo_menos_ingenua_ic95": [
+        0.11271770667458367,
+        0.38087960889685024
+      ]
+    },
+    "sin_modelo": {
+      "modelo": {
+        "alarmas": 24,
+        "falsas": 6,
+        "verdaderas": 18,
+        "problemas": 43,
+        "tasa_falsas": 0.25,
+        "precision": 0.75,
+        "sensibilidad": 0.4186046511627907,
+        "f1": 0.5373134328358209,
+        "tasa_falsas_ic95": [
+          0.08333333333333333,
+          0.43478260869565216
+        ],
+        "sensibilidad_ic95": [
+          0.2708333333333333,
+          0.5681818181818182
+        ],
+        "f1_ic95": [
+          0.37735849056603776,
+          0.6750081168831168
+        ],
+        "jornada_mediana_de_alarma": 17.0
+      },
+      "ingenua": {
+        "alarmas": 59,
+        "falsas": 20,
+        "verdaderas": 39,
+        "problemas": 43,
+        "tasa_falsas": 0.3389830508474576,
+        "precision": 0.6610169491525424,
+        "sensibilidad": 0.9069767441860465,
+        "f1": 0.7647058823529411,
+        "tasa_falsas_ic95": [
+          0.21875,
+          0.46153846153846156
+        ],
+        "sensibilidad_ic95": [
+          0.8108108108108109,
+          0.9791772959183671
+        ],
+        "f1_ic95": [
+          0.6666666666666666,
+          0.8495575221238938
+        ],
+        "jornada_mediana_de_alarma": 17.0
+      },
+      "modelo_alt": {
+        "alarmas": 14,
+        "falsas": 2,
+        "verdaderas": 12,
+        "problemas": 43,
+        "tasa_falsas": 0.14285714285714285,
+        "precision": 0.8571428571428571,
+        "sensibilidad": 0.27906976744186046,
+        "f1": 0.42105263157894735,
+        "tasa_falsas_ic95": [
+          0.0,
+          0.35714285714285715
+        ],
+        "sensibilidad_ic95": [
+          0.14893617021276595,
+          0.4186046511627907
+        ],
+        "f1_ic95": [
+          0.24561403508771928,
+          0.5753528435035282
+        ],
+        "jornada_mediana_de_alarma": 19.0
+      },
+      "f1_modelo_menos_ingenua": -0.22739244951712023,
+      "f1_modelo_menos_ingenua_ic95": [
+        -0.381907865191828,
+        -0.08181431313784257
+      ]
+    }
+  },
+  "despues_de_la_alarma": {
+    "alarmas": 24,
+    "con_resto_por_debajo_de_lo_esperado": 21,
+    "resto_real_menos_esperado_medio": -6.414366666666666
+  },
+  "ruido_del_modelo": {
+    "equipos_temporada_simulados": 2000000,
+    "alarmas": 170415,
+    "fraccion_con_alarma": 0.0852075,
+    "tasa_falsas": 0.6601883637003785
+  },
+  "residuo_final": {
+    "media": -0.11473800000000008,
+    "desviacion_tipica": 9.983586672559042
+  },
+  "ascendidos": {
+    "equipos_temporada": 30,
+    "dentro_al_final": 0.7666666666666667
+  },
+  "veredicto": {
+    "descartado": true,
+    "razones": [
+      "la tasa de falsas alarmas pasa del 25 %"
+    ],
+    "desvio_de_cobertura": 0.04980617105263152
+  }
+}
