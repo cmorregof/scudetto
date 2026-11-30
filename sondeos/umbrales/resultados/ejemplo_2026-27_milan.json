@@ -1,0 +1,33 @@
+{
+  "temporada": "2026-27",
+  "equipo": "AC Milan",
+  "caracter": "banda retrospectiva, calculada el 29 de noviembre de 2026 con partidos anteriores al inicio de la temporada. No es el pronóstico registrado en 6562028.",
+  "ultimo_partido_de_la_historia": "2026-05-24",
+  "inicio_de_la_temporada": "2026-08-22",
+  "semilla": 20261129,
+  "n_simulaciones": 10000,
+  "partidos_leidos": 12,
+  "puntos_reales": 27,
+  "cotejo_con_el_corte": {
+    "archivo": "resultados/corte_2026-11-29/probabilidades.csv",
+    "puntos_actuales": 27,
+    "partidos_jugados": 12,
+    "coincide": true
+  },
+  "ultima_lectura": {
+    "jornada": 12,
+    "puntos": 27,
+    "media": 20.5828,
+    "inferior": 13,
+    "superior": 28,
+    "lectura": "dentro"
+  },
+  "lecturas": {
+    "dentro": 12
+  },
+  "banda_final": {
+    "media": 64.6709,
+    "inferior": 52,
+    "superior": 78
+  }
+}
