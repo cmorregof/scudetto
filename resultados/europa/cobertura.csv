@@ -1,0 +1,477 @@
+competicion,nombre,pais,nivel,temporada,estado,partidos,declarados,jugados,en_la_cancha,sin_jugar,despachos,anulados_o_aplazados,equipos_por_definir,noventa_por_confirmar,con_prorroga_o_penaltis,equipos,equipos_sin_ficha,primera_fecha,ultima_fecha,archivo
+it.1,Serie A,it,primera,2013-14,leída,380,380,380,380,0,0,0,0,0,0,20,0,2013-08-24,2014-05-18,openfootball_italy/2013-14/1-seriea.txt
+it.1,Serie A,it,primera,2014-15,leída,380,380,380,380,0,0,0,0,0,0,20,0,2014-08-30,2015-05-31,openfootball_italy/2014-15/1-seriea.txt
+it.1,Serie A,it,primera,2015-16,leída,380,380,380,380,0,0,0,0,0,0,20,0,2015-08-22,2016-05-15,openfootball_italy/2015-16/1-seriea.txt
+it.1,Serie A,it,primera,2016-17,leída,380,380,380,379,0,1,0,0,0,0,20,0,2016-08-20,2017-05-28,openfootball_italy/2016-17/1-seriea.txt
+it.1,Serie A,it,primera,2017-18,leída,380,380,380,380,0,0,0,0,0,0,20,0,2017-08-19,2018-05-20,openfootball_italy/2017-18/1-seriea.txt
+it.1,Serie A,it,primera,2018-19,leída,380,380,380,380,0,0,0,0,0,0,20,0,2018-08-18,2019-05-26,openfootball_italy/2018-19/1-seriea.txt
+it.1,Serie A,it,primera,2019-20,leída,380,380,380,380,0,0,0,0,0,0,20,0,2019-08-24,2020-08-02,openfootball_italy/2019-20/1-seriea.txt
+it.1,Serie A,it,primera,2020-21,leída,380,380,380,379,0,1,0,0,0,0,20,0,2020-09-19,2021-05-23,openfootball_italy/2020-21/1-seriea.txt
+it.1,Serie A,it,primera,2021-22,leída,380,380,380,380,0,0,0,0,0,0,20,0,2021-08-21,2022-05-22,openfootball_italy/2021-22/1-seriea.txt
+it.1,Serie A,it,primera,2022-23,leída,380,380,380,380,0,0,0,0,0,0,20,0,2022-08-13,2023-06-04,openfootball_italy/2022-23/1-seriea.txt
+it.1,Serie A,it,primera,2023-24,leída,380,380,380,380,0,0,0,0,0,0,20,0,2023-08-19,2024-06-02,openfootball_italy/2023-24/1-seriea.txt
+it.1,Serie A,it,primera,2024-25,leída,380,380,380,380,0,0,0,0,0,0,20,0,2024-08-17,2025-05-25,openfootball_italy/2024-25/1-seriea.txt
+it.1,Serie A,it,primera,2025-26,leída,380,380,380,380,0,0,0,0,0,0,20,0,2025-08-23,2026-05-24,openfootball_italy/2025-26/1-seriea.txt
+it.1,Serie A,it,primera,2026-27,leída,380,380,50,50,330,0,0,0,0,0,20,0,2026-08-22,2026-09-20,openfootball_italy/2026-27/1-seriea.txt
+it.2,Serie B,it,segunda,2013-14,leída,472,472,472,472,0,0,0,0,0,0,22,0,2013-08-23,2014-06-18,openfootball_italy/2013-14/2-serieb.txt
+it.2,Serie B,it,segunda,2014-15,leída,472,472,472,472,0,0,0,0,0,1,22,0,2014-08-29,2015-06-09,openfootball_italy/2014-15/2-serieb.txt
+it.2,Serie B,it,segunda,2015-16,leída,472,472,472,472,0,0,0,0,0,1,22,0,2015-09-05,2016-06-09,openfootball_italy/2015-16/2-serieb.txt
+it.2,Serie B,it,segunda,2016-17,leída,470,470,470,470,0,0,0,0,0,0,22,0,2016-08-26,2017-06-08,openfootball_italy/2016-17/2-serieb.txt
+it.2,Serie B,it,segunda,2017-18,leída,472,472,472,472,0,0,0,0,0,1,22,0,2017-08-25,2018-06-16,openfootball_italy/2017-18/2-serieb.txt
+it.2,Serie B,it,segunda,2018-19,leída,352,352,352,351,0,1,0,0,0,2,19,0,2018-08-24,2019-06-09,openfootball_italy/2018-19/2-serieb.txt
+it.2,Serie B,it,segunda,2019-20,leída,390,390,390,390,0,0,0,0,0,3,20,0,2019-08-23,2020-08-20,openfootball_italy/2019-20/2-serieb.txt
+it.2,Serie B,it,segunda,2020-21,leída,388,388,388,387,0,1,0,0,0,1,20,0,2020-09-25,2021-05-27,openfootball_italy/2020-21/2-serieb.txt
+it.2,Serie B,it,segunda,2021-22,leída,390,390,390,390,0,0,0,0,0,2,20,0,2021-08-20,2022-05-29,openfootball_italy/2021-22/2-serieb.txt
+it.2,Serie B,it,segunda,2022-23,leída,390,390,390,389,0,1,0,0,0,0,20,0,2022-08-12,2023-06-11,openfootball_italy/2022-23/2-serieb.txt
+it.2,Serie B,it,segunda,2023-24,leída,390,390,390,390,0,0,0,0,0,1,20,0,2023-08-18,2024-06-02,openfootball_italy/2023-24/2-serieb.txt
+it.2,Serie B,it,segunda,2024-25,leída,390,390,387,386,1,1,2,0,0,0,20,0,2024-08-16,2025-05-29,openfootball_italy/2024-25/2-serieb.txt
+it.2,Serie B,it,segunda,2025-26,leída,380,380,309,309,71,0,0,0,0,0,20,0,2025-08-22,2026-03-17,openfootball_italy/2025-26/2-serieb.txt
+it.2,Serie B,it,segunda,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+it.copa,Coppa Italia,it,copa,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+it.copa,Coppa Italia,it,copa,2014-15,ausente en la fuente,,,,,,,,,,,,,,,
+it.copa,Coppa Italia,it,copa,2015-16,ausente en la fuente,,,,,,,,,,,,,,,
+it.copa,Coppa Italia,it,copa,2016-17,ausente en la fuente,,,,,,,,,,,,,,,
+it.copa,Coppa Italia,it,copa,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+it.copa,Coppa Italia,it,copa,2018-19,ausente en la fuente,,,,,,,,,,,,,,,
+it.copa,Coppa Italia,it,copa,2019-20,ausente en la fuente,,,,,,,,,,,,,,,
+it.copa,Coppa Italia,it,copa,2020-21,leída,79,79,79,75,0,4,0,0,0,16,78,16,2020-09-22,2021-05-19,openfootball_italy/2020-21/cup.txt
+it.copa,Coppa Italia,it,copa,2021-22,leída,45,45,45,45,0,0,0,0,0,12,44,0,2021-08-07,2022-05-11,openfootball_italy/2021-22/cup.txt
+it.copa,Coppa Italia,it,copa,2022-23,leída,45,45,45,45,0,0,0,0,0,7,44,0,2022-07-30,2023-05-24,openfootball_italy/2022-23/cup.txt
+it.copa,Coppa Italia,it,copa,2023-24,leída,45,45,45,45,0,0,0,0,0,14,44,0,2023-08-05,2024-05-15,openfootball_italy/2023-24/cup.txt
+it.copa,Coppa Italia,it,copa,2024-25,leída,45,45,45,45,0,0,0,0,0,8,44,1,2024-08-03,2025-05-14,openfootball_italy/2024-25/cup.txt
+it.copa,Coppa Italia,it,copa,2025-26,ausente en la fuente,,,,,,,,,,,,,,,
+it.copa,Coppa Italia,it,copa,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+eng.1,Premier League,eng,primera,2013-14,leída,380,380,380,380,0,0,0,0,0,0,20,0,2013-08-17,2014-05-11,openfootball_england/2013-14/1-premierleague.txt
+eng.1,Premier League,eng,primera,2014-15,leída,380,380,380,380,0,0,0,0,0,0,20,0,2014-08-16,2015-05-24,openfootball_england/2014-15/1-premierleague.txt
+eng.1,Premier League,eng,primera,2015-16,leída,380,380,380,380,0,0,0,0,0,0,20,0,2015-08-08,2016-05-17,openfootball_england/2015-16/1-premierleague.txt
+eng.1,Premier League,eng,primera,2016-17,leída,380,380,380,380,0,0,0,0,0,0,20,0,2016-08-13,2017-05-21,openfootball_england/2016-17/1-premierleague.txt
+eng.1,Premier League,eng,primera,2017-18,leída,380,380,380,380,0,0,0,0,0,0,20,0,2017-08-11,2018-05-13,openfootball_england/2017-18/1-premierleague.txt
+eng.1,Premier League,eng,primera,2018-19,leída,380,380,380,380,0,0,0,0,0,0,20,0,2018-08-10,2019-05-12,openfootball_england/2018-19/1-premierleague.txt
+eng.1,Premier League,eng,primera,2019-20,leída,380,380,380,380,0,0,0,0,0,0,20,0,2019-08-09,2020-07-26,openfootball_england/2019-20/1-premierleague.txt
+eng.1,Premier League,eng,primera,2020-21,leída,380,380,380,380,0,0,0,0,0,0,20,0,2020-09-12,2021-05-23,openfootball_england/2020-21/1-premierleague.txt
+eng.1,Premier League,eng,primera,2021-22,leída,380,380,380,380,0,0,0,0,0,0,20,0,2021-08-13,2022-05-22,openfootball_england/2021-22/1-premierleague.txt
+eng.1,Premier League,eng,primera,2022-23,leída,380,380,380,380,0,0,0,0,0,0,20,0,2022-08-05,2023-05-28,openfootball_england/2022-23/1-premierleague.txt
+eng.1,Premier League,eng,primera,2023-24,leída,380,380,380,380,0,0,0,0,0,0,20,0,2023-08-11,2024-05-19,openfootball_england/2023-24/1-premierleague.txt
+eng.1,Premier League,eng,primera,2024-25,leída,380,380,380,380,0,0,0,0,0,0,20,0,2024-08-16,2025-05-25,openfootball_england/2024-25/1-premierleague.txt
+eng.1,Premier League,eng,primera,2025-26,leída,380,380,380,380,0,0,0,0,0,0,20,0,2025-08-15,2026-05-24,openfootball_england/2025-26/1-premierleague.txt
+eng.1,Premier League,eng,primera,2026-27,leída,380,380,50,50,330,0,0,0,0,0,20,0,2026-08-21,2026-09-20,openfootball_england/2026-27/1-premierleague.txt
+eng.2,Championship,eng,segunda,2013-14,leída,552,552,552,552,0,0,0,0,0,0,24,0,2013-08-03,2014-05-03,openfootball_england/2013-14/2-championship.txt
+eng.2,Championship,eng,segunda,2014-15,leída,552,552,552,552,0,0,0,0,0,0,24,0,2014-08-08,2015-05-02,openfootball_england/2014-15/2-championship.txt
+eng.2,Championship,eng,segunda,2015-16,leída,552,552,552,552,0,0,0,0,0,0,24,0,2015-08-07,2016-05-07,openfootball_england/2015-16/2-championship.txt
+eng.2,Championship,eng,segunda,2016-17,leída,552,552,552,552,0,0,0,0,0,0,24,0,2016-08-05,2017-05-07,openfootball_england/2016-17/2-championship.txt
+eng.2,Championship,eng,segunda,2017-18,leída,552,552,552,552,0,0,0,0,0,0,24,0,2017-08-04,2018-05-06,openfootball_england/2017-18/2-championship.txt
+eng.2,Championship,eng,segunda,2018-19,leída,552,552,552,551,0,1,0,0,0,0,24,0,2018-08-03,2019-05-05,openfootball_england/2018-19/2-championship.txt
+eng.2,Championship,eng,segunda,2019-20,leída,552,552,552,552,0,0,0,0,0,0,24,0,2019-08-02,2020-07-22,openfootball_england/2019-20/2-championship.txt
+eng.2,Championship,eng,segunda,2020-21,leída,552,552,552,552,0,0,0,0,0,0,24,0,2020-09-11,2021-05-08,openfootball_england/2020-21/2-championship.txt
+eng.2,Championship,eng,segunda,2021-22,leída,557,557,557,557,0,0,0,0,0,1,24,0,2021-08-06,2022-05-29,openfootball_england/2021-22/2-championship.txt
+eng.2,Championship,eng,segunda,2022-23,leída,557,557,557,557,0,0,0,0,0,1,24,0,2022-07-29,2023-05-27,openfootball_england/2022-23/2-championship.txt
+eng.2,Championship,eng,segunda,2023-24,leída,557,557,557,557,0,0,0,0,0,0,24,0,2023-08-04,2024-05-26,openfootball_england/2023-24/2-championship.txt
+eng.2,Championship,eng,segunda,2024-25,leída,557,557,557,557,0,0,0,0,0,1,24,0,2024-08-09,2025-05-24,openfootball_england/2024-25/2-championship.txt
+eng.2,Championship,eng,segunda,2025-26,leída,557,557,557,557,0,0,0,0,0,1,24,0,2025-08-08,2026-05-23,openfootball_england/2025-26/2-championship.txt
+eng.2,Championship,eng,segunda,2026-27,leída,552,552,95,95,457,0,0,0,0,0,24,0,2026-08-14,2026-09-20,openfootball_england/2026-27/2-championship.txt
+eng.copa,FA Cup,eng,copa,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+eng.copa,FA Cup,eng,copa,2014-15,ausente en la fuente,,,,,,,,,,,,,,,
+eng.copa,FA Cup,eng,copa,2015-16,ausente en la fuente,,,,,,,,,,,,,,,
+eng.copa,FA Cup,eng,copa,2016-17,ausente en la fuente,,,,,,,,,,,,,,,
+eng.copa,FA Cup,eng,copa,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+eng.copa,FA Cup,eng,copa,2018-19,leída,150,150,150,150,0,0,0,0,0,11,124,0,2018-11-09,2019-05-18,openfootball_england/2018-19/facup.txt
+eng.copa,FA Cup,eng,copa,2019-20,leída,156,156,156,156,0,0,0,0,0,10,123,1,2019-11-08,2020-08-01,openfootball_england/2019-20/facup.txt
+eng.copa,FA Cup,eng,copa,2020-21,leída,123,123,123,123,0,0,0,0,0,28,124,10,2020-11-06,2021-05-15,openfootball_england/2020-21/facup.txt
+eng.copa,FA Cup,eng,copa,2021-22,leída,136,136,136,136,0,0,0,0,0,18,124,10,2021-11-05,2022-05-14,openfootball_england/2021-22/facup.txt
+eng.copa,FA Cup,eng,copa,2022-23,leída,144,144,144,144,0,0,0,0,0,6,124,9,2022-11-04,2023-06-03,openfootball_england/2022-23/facup.txt
+eng.copa,FA Cup,eng,copa,2023-24,leída,149,149,149,149,0,0,0,0,0,11,124,11,2023-11-03,2024-05-25,openfootball_england/2023-24/facup.txt
+eng.copa,FA Cup,eng,copa,2024-25,leída,123,123,123,123,0,0,0,0,0,33,124,9,2024-11-01,2025-05-17,openfootball_england/2024-25/facup.txt
+eng.copa,FA Cup,eng,copa,2025-26,ausente en la fuente,,,,,,,,,,,,,,,
+eng.copa,FA Cup,eng,copa,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+eng.copa_liga,EFL Cup,eng,copa,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+eng.copa_liga,EFL Cup,eng,copa,2014-15,ausente en la fuente,,,,,,,,,,,,,,,
+eng.copa_liga,EFL Cup,eng,copa,2015-16,ausente en la fuente,,,,,,,,,,,,,,,
+eng.copa_liga,EFL Cup,eng,copa,2016-17,ausente en la fuente,,,,,,,,,,,,,,,
+eng.copa_liga,EFL Cup,eng,copa,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+eng.copa_liga,EFL Cup,eng,copa,2018-19,leída,93,93,93,93,0,0,0,0,0,20,92,0,2018-08-14,2019-02-24,openfootball_england/2018-19/eflcup.txt
+eng.copa_liga,EFL Cup,eng,copa,2019-20,leída,93,93,92,92,0,0,1,0,0,23,92,0,2019-08-06,2020-03-01,openfootball_england/2019-20/eflcup.txt
+eng.copa_liga,EFL Cup,eng,copa,2020-21,leída,91,91,90,90,0,1,0,0,0,20,92,0,2020-08-29,2021-04-25,openfootball_england/2020-21/eflcup.txt
+eng.copa_liga,EFL Cup,eng,copa,2021-22,leída,93,93,92,92,0,0,1,0,0,30,92,0,2021-07-31,2022-02-27,openfootball_england/2021-22/eflcup.txt
+eng.copa_liga,EFL Cup,eng,copa,2022-23,leída,93,93,93,93,0,0,0,0,0,18,92,0,2022-08-02,2023-02-26,openfootball_england/2022-23/eflcup.txt
+eng.copa_liga,EFL Cup,eng,copa,2023-24,leída,93,93,93,93,0,0,0,0,0,25,92,0,2023-08-08,2024-02-25,openfootball_england/2023-24/eflcup.txt
+eng.copa_liga,EFL Cup,eng,copa,2024-25,leída,93,93,93,93,0,0,0,0,0,15,92,0,2024-08-13,2025-03-16,openfootball_england/2024-25/eflcup.txt
+eng.copa_liga,EFL Cup,eng,copa,2025-26,ausente en la fuente,,,,,,,,,,,,,,,
+eng.copa_liga,EFL Cup,eng,copa,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+de.1,Bundesliga,de,primera,2013-14,leída,306,306,306,306,0,0,0,0,0,0,18,0,2013-08-09,2014-05-10,openfootball_deutschland/2013-14/1-bundesliga.txt
+de.1,Bundesliga,de,primera,2014-15,leída,306,306,306,306,0,0,0,0,0,0,18,0,2014-08-22,2015-05-23,openfootball_deutschland/2014-15/1-bundesliga.txt
+de.1,Bundesliga,de,primera,2015-16,leída,306,306,306,306,0,0,0,0,0,0,18,0,2015-08-14,2016-05-14,openfootball_deutschland/2015-16/1-bundesliga.txt
+de.1,Bundesliga,de,primera,2016-17,leída,306,306,306,306,0,0,0,0,0,0,18,0,2016-08-26,2017-05-20,openfootball_deutschland/2016-17/1-bundesliga.txt
+de.1,Bundesliga,de,primera,2017-18,leída,306,306,306,306,0,0,0,0,0,0,18,0,2017-08-18,2018-05-12,openfootball_deutschland/2017-18/1-bundesliga.txt
+de.1,Bundesliga,de,primera,2018-19,leída,306,306,306,306,0,0,0,0,0,0,18,0,2018-08-24,2019-05-18,openfootball_deutschland/2018-19/1-bundesliga.txt
+de.1,Bundesliga,de,primera,2019-20,leída,306,306,306,306,0,0,0,0,0,0,18,0,2019-08-16,2020-06-27,openfootball_deutschland/2019-20/1-bundesliga.txt
+de.1,Bundesliga,de,primera,2020-21,leída,306,306,306,306,0,0,0,0,0,0,18,0,2020-09-18,2021-05-22,openfootball_deutschland/2020-21/1-bundesliga.txt
+de.1,Bundesliga,de,primera,2021-22,leída,306,306,306,306,0,0,0,0,0,0,18,0,2021-08-13,2022-05-14,openfootball_deutschland/2021-22/1-bundesliga.txt
+de.1,Bundesliga,de,primera,2022-23,leída,306,306,306,306,0,0,0,0,0,0,18,0,2022-08-05,2023-05-27,openfootball_deutschland/2022-23/1-bundesliga.txt
+de.1,Bundesliga,de,primera,2023-24,leída,306,306,306,306,0,0,0,0,0,0,18,0,2023-08-18,2024-05-18,openfootball_deutschland/2023-24/1-bundesliga.txt
+de.1,Bundesliga,de,primera,2024-25,leída,306,306,306,305,0,1,0,0,0,0,18,0,2024-08-23,2025-05-17,openfootball_deutschland/2024-25/1-bundesliga.txt
+de.1,Bundesliga,de,primera,2025-26,leída,306,306,306,306,0,0,0,0,0,0,18,0,2025-08-22,2026-05-16,openfootball_deutschland/2025-26/1-bundesliga.txt
+de.1,Bundesliga,de,primera,2026-27,leída,306,306,36,36,270,0,0,0,0,0,18,0,2026-08-28,2026-09-20,openfootball_deutschland/2026-27/1-bundesliga.txt
+de.2,2. Bundesliga,de,segunda,2013-14,leída,306,306,306,306,0,0,0,0,0,0,18,0,2013-07-19,2014-05-11,openfootball_deutschland/2013-14/2-bundesliga2.txt
+de.2,2. Bundesliga,de,segunda,2014-15,leída,306,306,306,306,0,0,0,0,0,0,18,0,2014-08-01,2015-05-24,openfootball_deutschland/2014-15/2-bundesliga2.txt
+de.2,2. Bundesliga,de,segunda,2015-16,leída,306,306,306,306,0,0,0,0,0,0,18,0,2015-07-24,2016-05-15,openfootball_deutschland/2015-16/2-bundesliga2.txt
+de.2,2. Bundesliga,de,segunda,2016-17,leída,306,306,306,306,0,0,0,0,0,0,18,0,2016-08-05,2017-05-21,openfootball_deutschland/2016-17/2-bundesliga2.txt
+de.2,2. Bundesliga,de,segunda,2017-18,leída,306,306,306,306,0,0,0,0,0,0,18,0,2017-07-28,2018-05-13,openfootball_deutschland/2017-18/2-bundesliga2.txt
+de.2,2. Bundesliga,de,segunda,2018-19,leída,306,306,306,306,0,0,0,0,0,0,18,0,2018-08-03,2019-05-19,openfootball_deutschland/2018-19/2-bundesliga2.txt
+de.2,2. Bundesliga,de,segunda,2019-20,leída,306,306,306,306,0,0,0,0,0,0,18,0,2019-07-26,2020-06-28,openfootball_deutschland/2019-20/2-bundesliga2.txt
+de.2,2. Bundesliga,de,segunda,2020-21,leída,306,306,306,306,0,0,0,0,0,0,18,0,2020-09-18,2021-05-23,openfootball_deutschland/2020-21/2-bundesliga2.txt
+de.2,2. Bundesliga,de,segunda,2021-22,leída,306,306,306,306,0,0,0,0,0,0,18,0,2021-07-23,2022-05-15,openfootball_deutschland/2021-22/2-bundesliga2.txt
+de.2,2. Bundesliga,de,segunda,2022-23,leída,306,306,306,306,0,0,0,0,0,0,18,0,2022-07-15,2023-05-28,openfootball_deutschland/2022-23/2-bundesliga2.txt
+de.2,2. Bundesliga,de,segunda,2023-24,leída,306,306,306,306,0,0,0,0,0,0,18,0,2023-07-28,2024-05-19,openfootball_deutschland/2023-24/2-bundesliga2.txt
+de.2,2. Bundesliga,de,segunda,2024-25,leída,306,306,306,306,0,0,0,0,0,0,18,0,2024-08-02,2025-05-18,openfootball_deutschland/2024-25/2-bundesliga2.txt
+de.2,2. Bundesliga,de,segunda,2025-26,leída,306,306,99,99,207,0,0,0,0,0,18,0,2025-08-01,2025-11-02,openfootball_deutschland/2025-26/2-bundesliga2.txt
+de.2,2. Bundesliga,de,segunda,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+de.copa,DFB-Pokal,de,copa,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+de.copa,DFB-Pokal,de,copa,2014-15,ausente en la fuente,,,,,,,,,,,,,,,
+de.copa,DFB-Pokal,de,copa,2015-16,ausente en la fuente,,,,,,,,,,,,,,,
+de.copa,DFB-Pokal,de,copa,2016-17,ausente en la fuente,,,,,,,,,,,,,,,
+de.copa,DFB-Pokal,de,copa,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+de.copa,DFB-Pokal,de,copa,2018-19,leída,63,63,63,63,0,0,0,0,0,11,64,1,2018-08-17,2019-05-25,openfootball_deutschland/2018-19/cup.txt
+de.copa,DFB-Pokal,de,copa,2019-20,leída,63,63,63,63,0,0,0,0,0,15,64,0,2019-08-09,2020-07-04,openfootball_deutschland/2019-20/cup.txt
+de.copa,DFB-Pokal,de,copa,2020-21,leída,63,63,63,63,0,0,0,0,0,14,64,0,2020-09-11,2021-05-13,openfootball_deutschland/2020-21/cup.txt
+de.copa,DFB-Pokal,de,copa,2021-22,leída,63,63,63,62,0,1,0,0,0,19,64,0,2021-08-06,2022-05-21,openfootball_deutschland/2021-22/cup.txt
+de.copa,DFB-Pokal,de,copa,2022-23,leída,63,63,63,63,0,0,0,0,0,11,64,0,2022-07-29,2023-06-03,openfootball_deutschland/2022-23/cup.txt
+de.copa,DFB-Pokal,de,copa,2023-24,leída,63,63,63,63,0,0,0,0,0,13,64,0,2023-08-11,2024-05-25,openfootball_deutschland/2023-24/cup.txt
+de.copa,DFB-Pokal,de,copa,2024-25,leída,63,63,63,63,0,0,0,0,0,10,64,0,2024-08-16,2025-05-24,openfootball_deutschland/2024-25/cup.txt
+de.copa,DFB-Pokal,de,copa,2025-26,leída,59,59,48,48,8,0,0,3,0,11,64,3,2025-08-15,2025-10-29,openfootball_deutschland/2025-26/cup.txt
+de.copa,DFB-Pokal,de,copa,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+es.1,Primera División,es,primera,2013-14,leída,380,380,380,380,0,0,0,0,0,0,20,0,2013-08-17,2014-05-18,openfootball_espana/2013-14/1-liga.txt
+es.1,Primera División,es,primera,2014-15,leída,380,380,380,380,0,0,0,0,0,0,20,0,2014-08-23,2015-05-23,openfootball_espana/2014-15/1-liga.txt
+es.1,Primera División,es,primera,2015-16,leída,380,380,380,380,0,0,0,0,0,0,20,0,2015-08-21,2016-05-15,openfootball_espana/2015-16/1-liga.txt
+es.1,Primera División,es,primera,2016-17,leída,380,380,380,380,0,0,0,0,0,0,20,0,2016-08-19,2017-05-21,openfootball_espana/2016-17/1-liga.txt
+es.1,Primera División,es,primera,2017-18,leída,380,380,380,380,0,0,0,0,0,0,20,0,2017-08-18,2018-05-20,openfootball_espana/2017-18/1-liga.txt
+es.1,Primera División,es,primera,2018-19,leída,380,380,380,380,0,0,0,0,0,0,20,0,2018-08-17,2019-05-19,openfootball_espana/2018-19/1-liga.txt
+es.1,Primera División,es,primera,2019-20,leída,380,380,380,380,0,0,0,0,0,0,20,0,2019-08-16,2020-07-19,openfootball_espana/2019-20/1-liga.txt
+es.1,Primera División,es,primera,2020-21,leída,380,380,380,380,0,0,0,0,0,0,20,0,2020-09-12,2021-05-23,openfootball_espana/2020-21/1-liga.txt
+es.1,Primera División,es,primera,2021-22,leída,380,380,380,380,0,0,0,0,0,0,20,0,2021-08-13,2022-05-22,openfootball_espana/2021-22/1-liga.txt
+es.1,Primera División,es,primera,2022-23,leída,380,380,380,380,0,0,0,0,0,0,20,0,2022-08-12,2023-06-04,openfootball_espana/2022-23/1-liga.txt
+es.1,Primera División,es,primera,2023-24,leída,380,380,380,380,0,0,0,0,0,0,20,0,2023-08-11,2024-05-26,openfootball_espana/2023-24/1-liga.txt
+es.1,Primera División,es,primera,2024-25,leída,380,380,380,380,0,0,0,0,0,0,20,0,2024-08-15,2025-05-25,openfootball_espana/2024-25/1-liga.txt
+es.1,Primera División,es,primera,2025-26,leída,380,380,380,380,0,0,0,0,0,0,20,0,2025-08-15,2026-05-24,openfootball_espana/2025-26/1-liga.txt
+es.1,Primera División,es,primera,2026-27,leída,380,380,69,69,311,0,0,0,0,0,20,0,2026-08-15,2026-09-20,openfootball_espana/2026-27/1-liga.txt
+es.2,Segunda División,es,segunda,2013-14,leída,462,462,462,462,0,0,0,0,0,0,22,0,2013-08-16,2014-06-08,openfootball_espana/2013-14/2-liga2.txt
+es.2,Segunda División,es,segunda,2014-15,leída,462,462,462,462,0,0,0,0,0,0,22,0,2014-08-23,2015-06-07,openfootball_espana/2014-15/2-liga2.txt
+es.2,Segunda División,es,segunda,2015-16,leída,462,462,462,462,0,0,0,0,0,0,22,0,2015-08-22,2016-06-04,openfootball_espana/2015-16/2-liga2.txt
+es.2,Segunda División,es,segunda,2016-17,leída,462,462,462,462,0,0,0,0,0,0,22,0,2016-08-19,2017-06-11,openfootball_espana/2016-17/2-liga2.txt
+es.2,Segunda División,es,segunda,2017-18,leída,462,462,462,462,0,0,0,0,0,0,22,0,2017-08-18,2018-06-02,openfootball_espana/2017-18/2-liga2.txt
+es.2,Segunda División,es,segunda,2018-19,leída,462,462,462,441,0,21,0,0,0,0,22,0,2018-08-17,2019-06-09,openfootball_espana/2018-19/2-liga2.txt
+es.2,Segunda División,es,segunda,2019-20,leída,462,462,462,462,0,0,0,0,0,0,22,0,2019-08-17,2020-08-07,openfootball_espana/2019-20/2-liga2.txt
+es.2,Segunda División,es,segunda,2020-21,leída,462,462,462,462,0,0,0,0,0,0,22,0,2020-09-12,2021-05-30,openfootball_espana/2020-21/2-liga2.txt
+es.2,Segunda División,es,segunda,2021-22,leída,462,462,462,462,0,0,0,0,0,0,22,0,2021-08-13,2022-05-29,openfootball_espana/2021-22/2-liga2.txt
+es.2,Segunda División,es,segunda,2022-23,leída,462,462,462,462,0,0,0,0,0,0,22,0,2022-08-12,2023-05-28,openfootball_espana/2022-23/2-liga2.txt
+es.2,Segunda División,es,segunda,2023-24,leída,462,462,462,462,0,0,0,0,0,0,22,0,2023-08-11,2024-06-02,openfootball_espana/2023-24/2-liga2.txt
+es.2,Segunda División,es,segunda,2024-25,leída,462,462,453,453,9,0,0,0,0,0,22,0,2024-08-15,2025-05-31,openfootball_espana/2024-25/2-liga2.txt
+es.2,Segunda División,es,segunda,2025-26,leída,462,462,131,131,331,0,0,0,0,0,22,0,2025-08-15,2025-11-03,openfootball_espana/2025-26/2-liga2.txt
+es.2,Segunda División,es,segunda,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+es.copa,Copa del Rey,es,copa,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+es.copa,Copa del Rey,es,copa,2014-15,ausente en la fuente,,,,,,,,,,,,,,,
+es.copa,Copa del Rey,es,copa,2015-16,ausente en la fuente,,,,,,,,,,,,,,,
+es.copa,Copa del Rey,es,copa,2016-17,ausente en la fuente,,,,,,,,,,,,,,,
+es.copa,Copa del Rey,es,copa,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+es.copa,Copa del Rey,es,copa,2018-19,ausente en la fuente,,,,,,,,,,,,,,,
+es.copa,Copa del Rey,es,copa,2019-20,ausente en la fuente,,,,,,,,,,,,,,,
+es.copa,Copa del Rey,es,copa,2020-21,leída,127,127,126,126,1,0,0,0,0,28,126,57,2020-11-11,2021-04-17,openfootball_espana/2020-21/cup.txt
+es.copa,Copa del Rey,es,copa,2021-22,leída,127,127,127,127,0,0,0,0,0,25,126,60,2021-11-17,2022-04-23,openfootball_espana/2021-22/cup.txt
+es.copa,Copa del Rey,es,copa,2022-23,leída,126,126,126,126,0,0,0,0,0,33,125,63,2022-10-19,2023-05-06,openfootball_espana/2022-23/cup.txt
+es.copa,Copa del Rey,es,copa,2023-24,leída,126,126,125,124,0,1,0,0,1,31,125,63,2023-10-11,2024-04-06,openfootball_espana/2023-24/cup.txt
+es.copa,Copa del Rey,es,copa,2024-25,leída,126,126,126,126,0,0,0,0,0,27,125,62,2024-10-09,2025-04-26,openfootball_espana/2024-25/cup.txt
+es.copa,Copa del Rey,es,copa,2025-26,ausente en la fuente,,,,,,,,,,,,,,,
+es.copa,Copa del Rey,es,copa,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+fr.1,Ligue 1,fr,primera,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+fr.1,Ligue 1,fr,primera,2014-15,leída,380,380,380,380,0,0,0,0,0,0,20,0,2014-08-08,2015-05-23,openfootball_europe/france/2014-15_fr1.txt
+fr.1,Ligue 1,fr,primera,2015-16,leída,380,380,380,380,0,0,0,0,0,0,20,0,2015-08-07,2016-05-14,openfootball_europe/france/2015-16_fr1.txt
+fr.1,Ligue 1,fr,primera,2016-17,leída,380,380,380,379,0,1,0,0,0,0,20,0,2016-08-12,2017-05-20,openfootball_europe/france/2016-17_fr1.txt
+fr.1,Ligue 1,fr,primera,2017-18,leída,380,380,380,380,0,0,0,0,0,0,20,0,2017-08-04,2018-05-19,openfootball_europe/france/2017-18_fr1.txt
+fr.1,Ligue 1,fr,primera,2018-19,leída,380,380,380,380,0,0,0,0,0,0,20,0,2018-08-10,2019-05-24,openfootball_europe/france/2018-19_fr1.txt
+fr.1,Ligue 1,fr,primera,2019-20,leída,380,380,279,279,0,0,101,0,0,0,20,0,2019-08-09,2020-03-08,openfootball_europe/france/2019-20_fr1.txt
+fr.1,Ligue 1,fr,primera,2020-21,leída,380,380,380,380,0,0,0,0,0,0,20,0,2020-08-21,2021-05-23,openfootball_europe/france/2020-21_fr1.txt
+fr.1,Ligue 1,fr,primera,2021-22,leída,380,380,380,380,0,0,0,0,0,0,20,0,2021-08-06,2022-05-21,openfootball_europe/france/2021-22_fr1.txt
+fr.1,Ligue 1,fr,primera,2022-23,leída,380,380,380,380,0,0,0,0,0,0,20,0,2022-08-05,2023-06-03,openfootball_europe/france/2022-23_fr1.txt
+fr.1,Ligue 1,fr,primera,2023-24,leída,306,306,306,306,0,0,0,0,0,0,18,0,2023-08-11,2024-05-19,openfootball_europe/france/2023-24_fr1.txt
+fr.1,Ligue 1,fr,primera,2024-25,leída,306,306,306,305,0,1,0,0,0,0,18,0,2024-08-16,2025-05-17,openfootball_europe/france/2024-25_fr1.txt
+fr.1,Ligue 1,fr,primera,2025-26,leída,306,306,306,306,0,0,0,0,0,0,18,0,2025-08-15,2026-05-17,openfootball_europe/france/2025-26_fr1.txt
+fr.1,Ligue 1,fr,primera,2026-27,leída,306,306,45,45,261,0,0,0,0,0,18,0,2026-08-21,2026-09-20,openfootball_europe/france/2026-27_fr1.txt
+fr.2,Ligue 2,fr,segunda,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+fr.2,Ligue 2,fr,segunda,2014-15,leída,380,380,380,380,0,0,0,0,0,0,20,0,2014-08-01,2015-05-22,openfootball_europe/france/2014-15_fr2.txt
+fr.2,Ligue 2,fr,segunda,2015-16,leída,380,380,380,380,0,0,0,0,0,0,20,0,2015-07-31,2016-05-13,openfootball_europe/france/2015-16_fr2.txt
+fr.2,Ligue 2,fr,segunda,2016-17,leída,380,380,380,380,0,0,0,0,0,0,20,0,2016-07-29,2017-05-19,openfootball_europe/france/2016-17_fr2.txt
+fr.2,Ligue 2,fr,segunda,2017-18,leída,380,380,380,380,0,0,0,0,0,0,20,0,2017-07-28,2018-05-11,openfootball_europe/france/2017-18_fr2.txt
+fr.2,Ligue 2,fr,segunda,2018-19,leída,380,380,380,380,0,0,0,0,0,0,20,0,2018-07-27,2019-05-17,openfootball_europe/france/2018-19_fr2.txt
+fr.2,Ligue 2,fr,segunda,2019-20,leída,380,380,280,280,0,0,100,0,0,0,20,0,2019-07-26,2020-03-09,openfootball_europe/france/2019-20_fr2.txt
+fr.2,Ligue 2,fr,segunda,2020-21,leída,380,380,380,379,0,1,0,0,0,0,20,0,2020-08-22,2021-05-15,openfootball_europe/france/2020-21_fr2.txt
+fr.2,Ligue 2,fr,segunda,2021-22,leída,380,380,380,380,0,0,0,0,0,0,20,0,2021-07-24,2022-05-14,openfootball_europe/france/2021-22_fr2.txt
+fr.2,Ligue 2,fr,segunda,2022-23,leída,380,380,380,380,0,0,0,0,0,0,20,0,2022-07-30,2023-06-02,openfootball_europe/france/2022-23_fr2.txt
+fr.2,Ligue 2,fr,segunda,2023-24,leída,380,380,380,380,0,0,0,0,0,0,20,0,2023-08-05,2024-05-17,openfootball_europe/france/2023-24_fr2.txt
+fr.2,Ligue 2,fr,segunda,2024-25,leída,306,306,306,306,0,0,0,0,0,0,18,0,2024-08-16,2025-05-10,openfootball_europe/france/2024-25_fr2.txt
+fr.2,Ligue 2,fr,segunda,2025-26,leída,306,306,116,116,189,0,1,0,0,0,18,0,2025-08-09,2025-11-03,openfootball_europe/france/2025-26_fr2.txt
+fr.2,Ligue 2,fr,segunda,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+fr.copa,Coupe de France,fr,copa,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+fr.copa,Coupe de France,fr,copa,2014-15,ausente en la fuente,,,,,,,,,,,,,,,
+fr.copa,Coupe de France,fr,copa,2015-16,ausente en la fuente,,,,,,,,,,,,,,,
+fr.copa,Coupe de France,fr,copa,2016-17,ausente en la fuente,,,,,,,,,,,,,,,
+fr.copa,Coupe de France,fr,copa,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+fr.copa,Coupe de France,fr,copa,2018-19,ausente en la fuente,,,,,,,,,,,,,,,
+fr.copa,Coupe de France,fr,copa,2019-20,ausente en la fuente,,,,,,,,,,,,,,,
+fr.copa,Coupe de France,fr,copa,2020-21,ausente en la fuente,,,,,,,,,,,,,,,
+fr.copa,Coupe de France,fr,copa,2021-22,ausente en la fuente,,,,,,,,,,,,,,,
+fr.copa,Coupe de France,fr,copa,2022-23,ausente en la fuente,,,,,,,,,,,,,,,
+fr.copa,Coupe de France,fr,copa,2023-24,ausente en la fuente,,,,,,,,,,,,,,,
+fr.copa,Coupe de France,fr,copa,2024-25,leída,200,200,200,197,0,3,0,0,0,47,201,139,2024-11-10,2025-05-24,openfootball_europe/france/2024-25_frcup.txt
+fr.copa,Coupe de France,fr,copa,2025-26,ausente en la fuente,,,,,,,,,,,,,,,
+fr.copa,Coupe de France,fr,copa,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+at.1,Bundesliga de Austria,at,primera,2013-14,leída,180,180,180,180,0,0,0,0,0,0,10,0,2013-07-20,2014-05-12,openfootball_austria/2013-14/1-bundesliga.txt
+at.1,Bundesliga de Austria,at,primera,2014-15,leída,180,180,180,180,0,0,0,0,0,0,10,0,2014-07-19,2015-05-31,openfootball_austria/2014-15/1-bundesliga.txt
+at.1,Bundesliga de Austria,at,primera,2015-16,leída,180,180,180,180,0,0,0,0,0,0,10,0,2015-07-25,2016-05-15,openfootball_austria/2015-16/1-bundesliga.txt
+at.1,Bundesliga de Austria,at,primera,2016-17,leída,180,180,180,180,0,0,0,0,0,0,10,0,2016-07-23,2017-05-28,openfootball_austria/2016-17/1-bundesliga.txt
+at.1,Bundesliga de Austria,at,primera,2017-18,leída,180,180,180,180,0,0,0,0,0,0,10,0,2017-07-22,2018-05-27,openfootball_austria/2017-18/1-bundesliga.txt
+at.1,Bundesliga de Austria,at,primera,2018-19,leída,195,195,195,195,0,0,0,0,0,0,12,0,2018-07-27,2019-06-02,openfootball_austria/2018-19/1-bundesliga.txt
+at.1,Bundesliga de Austria,at,primera,2019-20,leída,195,195,195,195,0,0,0,0,0,0,12,0,2019-07-26,2020-07-15,openfootball_austria/2019-20/1-bundesliga.txt
+at.1,Bundesliga de Austria,at,primera,2020-21,leída,195,195,195,195,0,0,0,0,0,0,12,0,2020-09-11,2021-05-30,openfootball_austria/2020-21/1-bundesliga.txt
+at.1,Bundesliga de Austria,at,primera,2021-22,leída,195,195,195,195,0,0,0,0,0,0,12,0,2021-07-23,2022-05-29,openfootball_austria/2021-22/1-bundesliga.txt
+at.1,Bundesliga de Austria,at,primera,2022-23,leída,195,195,195,195,0,0,0,0,0,1,12,0,2022-07-22,2023-06-11,openfootball_austria/2022-23/1-bundesliga.txt
+at.1,Bundesliga de Austria,at,primera,2023-24,leída,195,195,195,195,0,0,0,0,0,0,12,0,2023-07-28,2024-05-28,openfootball_austria/2023-24/1-bundesliga.txt
+at.1,Bundesliga de Austria,at,primera,2024-25,leída,195,195,194,194,1,0,0,0,0,0,12,0,2024-08-02,2025-05-29,openfootball_austria/2024-25/1-bundesliga.txt
+at.1,Bundesliga de Austria,at,primera,2025-26,leída,195,195,195,195,0,0,0,0,0,0,12,0,2025-08-01,2026-05-25,openfootball_austria/2025-26/1-bundesliga.txt
+at.1,Bundesliga de Austria,at,primera,2026-27,leída,132,132,42,42,90,0,0,0,0,0,12,0,2026-07-31,2026-09-20,openfootball_austria/2026-27/1-bundesliga.txt
+at.2,2. Liga de Austria,at,segunda,2013-14,leída,180,180,180,180,0,0,0,0,0,0,10,0,2013-07-19,2014-05-23,openfootball_austria/2013-14/2-liga1.txt
+at.2,2. Liga de Austria,at,segunda,2014-15,leída,180,180,180,180,0,0,0,0,0,0,10,0,2014-07-18,2015-05-29,openfootball_austria/2014-15/2-liga1.txt
+at.2,2. Liga de Austria,at,segunda,2015-16,leída,180,180,180,180,0,0,0,0,0,0,10,0,2015-07-24,2016-05-25,openfootball_austria/2015-16/2-liga1.txt
+at.2,2. Liga de Austria,at,segunda,2016-17,leída,180,180,180,180,0,0,0,0,0,0,10,0,2016-07-22,2017-05-26,openfootball_austria/2016-17/2-liga1.txt
+at.2,2. Liga de Austria,at,segunda,2017-18,leída,180,180,180,180,0,0,0,0,0,0,10,0,2017-07-21,2018-05-25,openfootball_austria/2017-18/2-liga1.txt
+at.2,2. Liga de Austria,at,segunda,2018-19,leída,240,240,240,240,0,0,0,0,0,0,16,0,2018-07-27,2019-06-01,openfootball_austria/2018-19/2-liga2.txt
+at.2,2. Liga de Austria,at,segunda,2019-20,leída,240,240,240,240,0,0,0,0,0,0,16,0,2019-07-26,2020-07-31,openfootball_austria/2019-20/2-liga2.txt
+at.2,2. Liga de Austria,at,segunda,2020-21,leída,240,240,240,240,0,0,0,0,0,0,16,0,2020-09-11,2021-05-23,openfootball_austria/2020-21/2-liga2.txt
+at.2,2. Liga de Austria,at,segunda,2021-22,leída,240,240,240,240,0,0,0,0,0,0,16,0,2021-07-23,2022-05-22,openfootball_austria/2021-22/2-liga2.txt
+at.2,2. Liga de Austria,at,segunda,2022-23,leída,240,240,240,240,0,0,0,0,0,0,16,0,2022-07-22,2023-06-04,openfootball_austria/2022-23/2-liga2.txt
+at.2,2. Liga de Austria,at,segunda,2023-24,leída,240,240,240,240,0,0,0,0,0,0,16,0,2023-07-28,2024-05-25,openfootball_austria/2023-24/2-liga2.txt
+at.2,2. Liga de Austria,at,segunda,2024-25,leída,240,240,240,239,0,1,0,0,0,0,16,0,2024-08-02,2025-05-25,openfootball_austria/2024-25/2-liga2.txt
+at.2,2. Liga de Austria,at,segunda,2025-26,leída,240,240,96,96,144,0,0,0,0,0,16,0,2025-08-01,2025-11-02,openfootball_austria/2025-26/2-liga2.txt
+at.2,2. Liga de Austria,at,segunda,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+at.copa,ÖFB-Cup,at,copa,2013-14,leída,63,63,63,63,0,0,0,0,0,16,64,0,2013-07-12,2014-05-18,openfootball_austria/2013-14/cup.txt
+at.copa,ÖFB-Cup,at,copa,2014-15,leída,63,63,63,63,0,0,0,0,0,10,64,0,2014-07-11,2015-06-03,openfootball_austria/2014-15/cup.txt
+at.copa,ÖFB-Cup,at,copa,2015-16,leída,63,63,63,63,0,0,0,0,0,14,64,0,2015-07-17,2016-05-19,openfootball_austria/2015-16/cup.txt
+at.copa,ÖFB-Cup,at,copa,2016-17,leída,63,63,63,63,0,0,0,0,0,17,64,0,2016-07-08,2017-06-01,openfootball_austria/2016-17/cup.txt
+at.copa,ÖFB-Cup,at,copa,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+at.copa,ÖFB-Cup,at,copa,2018-19,leída,63,63,63,63,0,0,0,0,0,8,64,0,2018-07-20,2019-05-01,openfootball_austria/2018-19/cup.txt
+at.copa,ÖFB-Cup,at,copa,2019-20,leída,63,63,63,63,0,0,0,0,0,9,64,0,2019-07-19,2020-05-29,openfootball_austria/2019-20/cup.txt
+at.copa,ÖFB-Cup,at,copa,2020-21,leída,62,62,62,62,0,0,0,0,0,11,63,0,2020-08-28,2021-05-01,openfootball_austria/2020-21/cup.txt
+at.copa,ÖFB-Cup,at,copa,2021-22,leída,63,63,63,63,0,0,0,0,0,7,64,0,2021-07-16,2022-05-01,openfootball_austria/2021-22/cup.txt
+at.copa,ÖFB-Cup,at,copa,2022-23,leída,63,63,63,63,0,0,0,0,0,6,64,1,2022-07-15,2023-04-30,openfootball_austria/2022-23/cup.txt
+at.copa,ÖFB-Cup,at,copa,2023-24,leída,63,63,60,60,0,0,0,0,3,14,64,0,2023-07-20,2024-05-01,openfootball_austria/2023-24/cup.txt
+at.copa,ÖFB-Cup,at,copa,2024-25,leída,63,63,63,63,0,0,0,0,0,9,64,0,2024-07-26,2025-05-01,openfootball_austria/2024-25/cup.txt
+at.copa,ÖFB-Cup,at,copa,2025-26,leída,56,56,56,56,0,0,0,0,0,10,64,4,2025-07-25,2025-10-30,openfootball_austria/2025-26/cup.txt
+at.copa,ÖFB-Cup,at,copa,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+be.1,First Division A,be,primera,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+be.1,First Division A,be,primera,2014-15,ausente en la fuente,,,,,,,,,,,,,,,
+be.1,First Division A,be,primera,2015-16,ausente en la fuente,,,,,,,,,,,,,,,
+be.1,First Division A,be,primera,2016-17,ausente en la fuente,,,,,,,,,,,,,,,
+be.1,First Division A,be,primera,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+be.1,First Division A,be,primera,2018-19,leída,270,270,270,269,0,1,0,0,0,0,16,0,2018-07-27,2019-05-19,openfootball_belgium/2018-19/be1.txt
+be.1,First Division A,be,primera,2019-20,leída,240,240,232,232,0,0,8,0,0,0,16,0,2019-07-26,2020-03-07,openfootball_belgium/2019-20/be1.txt
+be.1,First Division A,be,primera,2020-21,leída,330,330,330,330,0,0,0,0,0,0,18,0,2020-08-08,2021-05-23,openfootball_belgium/2021-22/be1.txt
+be.1,First Division A,be,primera,2021-22,ausente en la fuente,,,,,,,,,,,,,,,
+be.1,First Division A,be,primera,2022-23,ausente en la fuente,,,,,,,,,,,,,,,
+be.1,First Division A,be,primera,2023-24,leída,313,313,313,312,0,1,0,0,0,0,16,0,2023-07-28,2024-06-02,openfootball_belgium/2023-24/be1.txt
+be.1,First Division A,be,primera,2024-25,leída,313,313,313,313,0,0,0,0,0,0,16,0,2024-07-26,2025-05-29,openfootball_belgium/2024-25/be1.txt
+be.1,First Division A,be,primera,2025-26,leída,240,240,121,121,119,0,0,0,0,0,16,0,2025-07-25,2025-11-28,openfootball_belgium/2025-26/be1.txt
+be.1,First Division A,be,primera,2026-27,leída,306,,1,1,305,0,0,0,0,0,18,0,2026-08-07,2026-08-07,openfootball_belgium/2026-27/be1.txt
+be.2,segunda división de Bélgica,be,segunda,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+be.2,segunda división de Bélgica,be,segunda,2014-15,ausente en la fuente,,,,,,,,,,,,,,,
+be.2,segunda división de Bélgica,be,segunda,2015-16,ausente en la fuente,,,,,,,,,,,,,,,
+be.2,segunda división de Bélgica,be,segunda,2016-17,ausente en la fuente,,,,,,,,,,,,,,,
+be.2,segunda división de Bélgica,be,segunda,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+be.2,segunda división de Bélgica,be,segunda,2018-19,ausente en la fuente,,,,,,,,,,,,,,,
+be.2,segunda división de Bélgica,be,segunda,2019-20,ausente en la fuente,,,,,,,,,,,,,,,
+be.2,segunda división de Bélgica,be,segunda,2020-21,ausente en la fuente,,,,,,,,,,,,,,,
+be.2,segunda división de Bélgica,be,segunda,2021-22,ausente en la fuente,,,,,,,,,,,,,,,
+be.2,segunda división de Bélgica,be,segunda,2022-23,ausente en la fuente,,,,,,,,,,,,,,,
+be.2,segunda división de Bélgica,be,segunda,2023-24,ausente en la fuente,,,,,,,,,,,,,,,
+be.2,segunda división de Bélgica,be,segunda,2024-25,ausente en la fuente,,,,,,,,,,,,,,,
+be.2,segunda división de Bélgica,be,segunda,2025-26,ausente en la fuente,,,,,,,,,,,,,,,
+be.2,segunda división de Bélgica,be,segunda,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+be.copa,Copa de Bélgica,be,copa,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+be.copa,Copa de Bélgica,be,copa,2014-15,ausente en la fuente,,,,,,,,,,,,,,,
+be.copa,Copa de Bélgica,be,copa,2015-16,ausente en la fuente,,,,,,,,,,,,,,,
+be.copa,Copa de Bélgica,be,copa,2016-17,ausente en la fuente,,,,,,,,,,,,,,,
+be.copa,Copa de Bélgica,be,copa,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+be.copa,Copa de Bélgica,be,copa,2018-19,ausente en la fuente,,,,,,,,,,,,,,,
+be.copa,Copa de Bélgica,be,copa,2019-20,ausente en la fuente,,,,,,,,,,,,,,,
+be.copa,Copa de Bélgica,be,copa,2020-21,ausente en la fuente,,,,,,,,,,,,,,,
+be.copa,Copa de Bélgica,be,copa,2021-22,ausente en la fuente,,,,,,,,,,,,,,,
+be.copa,Copa de Bélgica,be,copa,2022-23,ausente en la fuente,,,,,,,,,,,,,,,
+be.copa,Copa de Bélgica,be,copa,2023-24,ausente en la fuente,,,,,,,,,,,,,,,
+be.copa,Copa de Bélgica,be,copa,2024-25,leída,49,49,49,49,0,0,0,0,0,9,48,22,2024-09-06,2025-05-04,openfootball_belgium/2024-25/becup.txt
+be.copa,Copa de Bélgica,be,copa,2025-26,ausente en la fuente,,,,,,,,,,,,,,,
+be.copa,Copa de Bélgica,be,copa,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+nl.1,Eredivisie,nl,primera,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+nl.1,Eredivisie,nl,primera,2014-15,ausente en la fuente,,,,,,,,,,,,,,,
+nl.1,Eredivisie,nl,primera,2015-16,ausente en la fuente,,,,,,,,,,,,,,,
+nl.1,Eredivisie,nl,primera,2016-17,ausente en la fuente,,,,,,,,,,,,,,,
+nl.1,Eredivisie,nl,primera,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+nl.1,Eredivisie,nl,primera,2018-19,leída,306,306,306,306,0,0,0,0,0,0,18,0,2018-08-10,2019-05-15,openfootball_europe/netherlands/2018-19_nl1.txt
+nl.1,Eredivisie,nl,primera,2019-20,leída,306,306,232,232,0,0,74,0,0,0,18,0,2019-08-02,2020-03-08,openfootball_europe/netherlands/2019-20_nl1.txt
+nl.1,Eredivisie,nl,primera,2020-21,leída,306,306,306,306,0,0,0,0,0,0,18,0,2020-09-12,2021-05-16,openfootball_europe/netherlands/2020-21_nl1.txt
+nl.1,Eredivisie,nl,primera,2021-22,leída,306,306,306,306,0,0,0,0,0,0,18,0,2021-08-13,2022-05-15,openfootball_europe/netherlands/2021-22_nl1.txt
+nl.1,Eredivisie,nl,primera,2022-23,leída,306,306,306,306,0,0,0,0,0,0,18,0,2022-08-05,2023-05-28,openfootball_europe/netherlands/2022-23_nl1.txt
+nl.1,Eredivisie,nl,primera,2023-24,leída,306,306,306,306,0,0,0,0,0,0,18,0,2023-08-11,2024-05-19,openfootball_europe/netherlands/2023-24_nl1.txt
+nl.1,Eredivisie,nl,primera,2024-25,leída,306,306,306,306,0,0,0,0,0,0,18,0,2024-08-09,2025-05-18,openfootball_europe/netherlands/2024-25_nl1.txt
+nl.1,Eredivisie,nl,primera,2025-26,leída,306,306,305,305,0,0,1,0,0,0,18,0,2025-08-08,2026-05-17,openfootball_europe/netherlands/2025-26_nl1.txt
+nl.1,Eredivisie,nl,primera,2026-27,leída,306,306,63,63,243,0,0,0,0,0,18,0,2026-08-07,2026-09-20,openfootball_europe/netherlands/2026-27_nl1.txt
+nl.2,Eerste Divisie,nl,segunda,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+nl.2,Eerste Divisie,nl,segunda,2014-15,ausente en la fuente,,,,,,,,,,,,,,,
+nl.2,Eerste Divisie,nl,segunda,2015-16,ausente en la fuente,,,,,,,,,,,,,,,
+nl.2,Eerste Divisie,nl,segunda,2016-17,ausente en la fuente,,,,,,,,,,,,,,,
+nl.2,Eerste Divisie,nl,segunda,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+nl.2,Eerste Divisie,nl,segunda,2018-19,ausente en la fuente,,,,,,,,,,,,,,,
+nl.2,Eerste Divisie,nl,segunda,2019-20,ausente en la fuente,,,,,,,,,,,,,,,
+nl.2,Eerste Divisie,nl,segunda,2020-21,leída,380,380,380,380,0,0,0,0,0,0,20,0,2020-08-28,2021-05-12,openfootball_europe/netherlands/2020-21_nl2.txt
+nl.2,Eerste Divisie,nl,segunda,2021-22,leída,380,380,380,380,0,0,0,0,0,0,20,0,2021-08-06,2022-05-06,openfootball_europe/netherlands/2021-22_nl2.txt
+nl.2,Eerste Divisie,nl,segunda,2022-23,leída,380,380,380,380,0,0,0,0,0,0,20,0,2022-08-05,2023-05-19,openfootball_europe/netherlands/2022-23_nl2.txt
+nl.2,Eerste Divisie,nl,segunda,2023-24,leída,380,380,380,380,0,0,0,0,0,0,20,0,2023-08-11,2024-05-10,openfootball_europe/netherlands/2023-24_nl2.txt
+nl.2,Eerste Divisie,nl,segunda,2024-25,leída,380,380,370,370,10,0,0,0,0,0,20,0,2024-08-09,2025-05-02,openfootball_europe/netherlands/2024-25_nl2.txt
+nl.2,Eerste Divisie,nl,segunda,2025-26,ausente en la fuente,,,,,,,,,,,,,,,
+nl.2,Eerste Divisie,nl,segunda,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+nl.copa,KNVB Beker,nl,copa,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+nl.copa,KNVB Beker,nl,copa,2014-15,ausente en la fuente,,,,,,,,,,,,,,,
+nl.copa,KNVB Beker,nl,copa,2015-16,ausente en la fuente,,,,,,,,,,,,,,,
+nl.copa,KNVB Beker,nl,copa,2016-17,ausente en la fuente,,,,,,,,,,,,,,,
+nl.copa,KNVB Beker,nl,copa,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+nl.copa,KNVB Beker,nl,copa,2018-19,ausente en la fuente,,,,,,,,,,,,,,,
+nl.copa,KNVB Beker,nl,copa,2019-20,ausente en la fuente,,,,,,,,,,,,,,,
+nl.copa,KNVB Beker,nl,copa,2020-21,ausente en la fuente,,,,,,,,,,,,,,,
+nl.copa,KNVB Beker,nl,copa,2021-22,ausente en la fuente,,,,,,,,,,,,,,,
+nl.copa,KNVB Beker,nl,copa,2022-23,ausente en la fuente,,,,,,,,,,,,,,,
+nl.copa,KNVB Beker,nl,copa,2023-24,ausente en la fuente,,,,,,,,,,,,,,,
+nl.copa,KNVB Beker,nl,copa,2024-25,leída,109,109,109,109,0,0,0,0,0,26,110,71,2024-09-03,2025-04-21,openfootball_europe/netherlands/2024-25_nlcup.txt
+nl.copa,KNVB Beker,nl,copa,2025-26,ausente en la fuente,,,,,,,,,,,,,,,
+nl.copa,KNVB Beker,nl,copa,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+pt.1,Primeira Liga,pt,primera,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+pt.1,Primeira Liga,pt,primera,2014-15,ausente en la fuente,,,,,,,,,,,,,,,
+pt.1,Primeira Liga,pt,primera,2015-16,ausente en la fuente,,,,,,,,,,,,,,,
+pt.1,Primeira Liga,pt,primera,2016-17,ausente en la fuente,,,,,,,,,,,,,,,
+pt.1,Primeira Liga,pt,primera,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+pt.1,Primeira Liga,pt,primera,2018-19,leída,306,306,306,306,0,0,0,0,0,0,18,0,2018-08-10,2019-05-19,openfootball_europe/portugal/2018-19_pt1.txt
+pt.1,Primeira Liga,pt,primera,2019-20,leída,306,306,306,306,0,0,0,0,0,0,18,0,2019-08-09,2020-07-26,openfootball_europe/portugal/2019-20_pt1.txt
+pt.1,Primeira Liga,pt,primera,2020-21,leída,306,306,306,306,0,0,0,0,0,0,18,0,2020-09-18,2021-05-19,openfootball_europe/portugal/2020-21_pt1.txt
+pt.1,Primeira Liga,pt,primera,2021-22,leída,306,306,306,306,0,0,0,0,0,0,18,0,2021-08-06,2022-05-15,openfootball_europe/portugal/2021-22_pt1.txt
+pt.1,Primeira Liga,pt,primera,2022-23,leída,306,306,306,306,0,0,0,0,0,0,18,0,2022-08-05,2023-05-27,openfootball_europe/portugal/2022-23_pt1.txt
+pt.1,Primeira Liga,pt,primera,2023-24,leída,306,306,306,306,0,0,0,0,0,0,18,0,2023-08-11,2024-05-18,openfootball_europe/portugal/2023-24_pt1.txt
+pt.1,Primeira Liga,pt,primera,2024-25,leída,306,306,306,306,0,0,0,0,0,0,18,0,2024-08-09,2025-05-17,openfootball_europe/portugal/2024-25_pt1.txt
+pt.1,Primeira Liga,pt,primera,2025-26,leída,306,306,306,306,0,0,0,0,0,0,18,0,2025-08-08,2026-05-16,openfootball_europe/portugal/2025-26_pt1.txt
+pt.1,Primeira Liga,pt,primera,2026-27,leída,306,306,62,62,243,0,1,0,0,0,18,0,2026-08-07,2026-09-20,openfootball_europe/portugal/2026-27_pt1.txt
+pt.2,Liga Portugal 2,pt,segunda,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+pt.2,Liga Portugal 2,pt,segunda,2014-15,ausente en la fuente,,,,,,,,,,,,,,,
+pt.2,Liga Portugal 2,pt,segunda,2015-16,ausente en la fuente,,,,,,,,,,,,,,,
+pt.2,Liga Portugal 2,pt,segunda,2016-17,ausente en la fuente,,,,,,,,,,,,,,,
+pt.2,Liga Portugal 2,pt,segunda,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+pt.2,Liga Portugal 2,pt,segunda,2018-19,ausente en la fuente,,,,,,,,,,,,,,,
+pt.2,Liga Portugal 2,pt,segunda,2019-20,ausente en la fuente,,,,,,,,,,,,,,,
+pt.2,Liga Portugal 2,pt,segunda,2020-21,leída,306,306,306,306,0,0,0,0,0,0,18,0,2020-09-10,2021-05-22,openfootball_europe/portugal/2020-21_pt2.txt
+pt.2,Liga Portugal 2,pt,segunda,2021-22,leída,306,306,306,306,0,0,0,0,0,0,18,0,2021-08-07,2022-05-15,openfootball_europe/portugal/2021-22_pt2.txt
+pt.2,Liga Portugal 2,pt,segunda,2022-23,leída,306,306,306,306,0,0,0,0,0,0,18,0,2022-08-06,2023-05-28,openfootball_europe/portugal/2022-23_pt2.txt
+pt.2,Liga Portugal 2,pt,segunda,2023-24,leída,306,306,306,306,0,0,0,0,0,0,18,0,2023-08-12,2024-05-19,openfootball_europe/portugal/2023-24_pt2.txt
+pt.2,Liga Portugal 2,pt,segunda,2024-25,leída,306,306,234,234,72,0,0,0,0,0,18,0,2024-08-10,2025-03-16,openfootball_europe/portugal/2024-25_pt2.txt
+pt.2,Liga Portugal 2,pt,segunda,2025-26,ausente en la fuente,,,,,,,,,,,,,,,
+pt.2,Liga Portugal 2,pt,segunda,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+pt.copa,Taça de Portugal,pt,copa,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+pt.copa,Taça de Portugal,pt,copa,2014-15,ausente en la fuente,,,,,,,,,,,,,,,
+pt.copa,Taça de Portugal,pt,copa,2015-16,ausente en la fuente,,,,,,,,,,,,,,,
+pt.copa,Taça de Portugal,pt,copa,2016-17,ausente en la fuente,,,,,,,,,,,,,,,
+pt.copa,Taça de Portugal,pt,copa,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+pt.copa,Taça de Portugal,pt,copa,2018-19,ausente en la fuente,,,,,,,,,,,,,,,
+pt.copa,Taça de Portugal,pt,copa,2019-20,ausente en la fuente,,,,,,,,,,,,,,,
+pt.copa,Taça de Portugal,pt,copa,2020-21,ausente en la fuente,,,,,,,,,,,,,,,
+pt.copa,Taça de Portugal,pt,copa,2021-22,ausente en la fuente,,,,,,,,,,,,,,,
+pt.copa,Taça de Portugal,pt,copa,2022-23,ausente en la fuente,,,,,,,,,,,,,,,
+pt.copa,Taça de Portugal,pt,copa,2023-24,ausente en la fuente,,,,,,,,,,,,,,,
+pt.copa,Taça de Portugal,pt,copa,2024-25,leída,111,111,110,110,1,0,0,0,0,19,109,64,2024-09-20,2025-04-23,openfootball_europe/portugal/2024-25_ptcup.txt
+pt.copa,Taça de Portugal,pt,copa,2025-26,ausente en la fuente,,,,,,,,,,,,,,,
+pt.copa,Taça de Portugal,pt,copa,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.cl,Champions League,,champions,2013-14,leída,125,125,125,125,0,0,0,0,0,1,32,0,2013-09-17,2014-05-24,openfootball_champions_league/2013-14/cl.txt
+uefa.cl,Champions League,,champions,2014-15,leída,125,125,125,125,0,0,0,0,0,2,32,0,2014-09-16,2015-06-06,openfootball_champions_league/2014-15/cl.txt
+uefa.cl,Champions League,,champions,2015-16,leída,125,125,125,125,0,0,0,0,0,3,32,0,2015-09-15,2016-05-28,openfootball_champions_league/2015-16/cl.txt
+uefa.cl,Champions League,,champions,2016-17,leída,125,125,125,125,0,0,0,0,0,1,32,0,2016-09-13,2017-06-03,openfootball_champions_league/2016-17/cl.txt
+uefa.cl,Champions League,,champions,2017-18,leída,125,125,125,125,0,0,0,0,0,0,32,0,2017-09-12,2018-05-26,openfootball_champions_league/2017-18/cl.txt
+uefa.cl,Champions League,,champions,2018-19,leída,125,125,125,125,0,0,0,0,0,1,32,0,2018-09-18,2019-06-01,openfootball_champions_league/2018-19/cl.txt
+uefa.cl,Champions League,,champions,2019-20,leída,119,119,119,119,0,0,0,0,0,1,32,0,2019-09-17,2020-08-23,openfootball_champions_league/2019-20/cl.txt
+uefa.cl,Champions League,,champions,2020-21,leída,125,125,125,125,0,0,0,0,0,1,32,0,2020-10-20,2021-05-29,openfootball_champions_league/2020-21/cl.txt
+uefa.cl,Champions League,,champions,2021-22,leída,125,125,125,125,0,0,0,0,0,2,32,0,2021-09-14,2022-05-28,openfootball_champions_league/2021-22/cl.txt
+uefa.cl,Champions League,,champions,2022-23,leída,125,125,125,125,0,0,0,0,0,0,32,0,2022-09-06,2023-06-10,openfootball_champions_league/2022-23/cl.txt
+uefa.cl,Champions League,,champions,2023-24,leída,125,125,125,125,0,0,0,0,0,3,32,0,2023-09-19,2024-06-01,openfootball_champions_league/2023-24/cl.txt
+uefa.cl,Champions League,,champions,2024-25,leída,189,189,189,189,0,0,0,0,0,2,36,0,2024-09-17,2025-05-31,openfootball_champions_league/2024-25/cl.txt
+uefa.cl,Champions League,,champions,2025-26,leída,189,189,189,189,0,0,0,0,0,3,36,0,2025-09-16,2026-05-30,openfootball_champions_league/2025-26/cl.txt
+uefa.cl,Champions League,,champions,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.el,Europa League,,europa_league,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.el,Europa League,,europa_league,2014-15,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.el,Europa League,,europa_league,2015-16,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.el,Europa League,,europa_league,2016-17,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.el,Europa League,,europa_league,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.el,Europa League,,europa_league,2018-19,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.el,Europa League,,europa_league,2019-20,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.el,Europa League,,europa_league,2020-21,leída,205,205,205,204,0,1,0,0,0,2,56,0,2020-10-22,2021-05-26,openfootball_champions_league/2020-21/el.txt
+uefa.el,Europa League,,europa_league,2021-22,leída,141,141,139,139,0,0,2,0,0,5,40,0,2021-09-15,2022-05-18,openfootball_champions_league/2021-22/el.txt
+uefa.el,Europa League,,europa_league,2022-23,leída,141,141,141,141,0,0,0,0,0,6,40,0,2022-09-08,2023-05-31,openfootball_champions_league/2022-23/el.txt
+uefa.el,Europa League,,europa_league,2023-24,leída,141,141,141,141,0,0,0,0,0,4,40,0,2023-09-21,2024-05-22,openfootball_champions_league/2023-24/el.txt
+uefa.el,Europa League,,europa_league,2024-25,leída,189,189,189,189,0,0,0,0,0,5,36,0,2024-09-25,2025-05-21,openfootball_champions_league/2024-25/el.txt
+uefa.el,Europa League,,europa_league,2025-26,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.el,Europa League,,europa_league,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.conf,Conference League,,conference,2013-14,no existía,,,,,,,,,,,,,,,
+uefa.conf,Conference League,,conference,2014-15,no existía,,,,,,,,,,,,,,,
+uefa.conf,Conference League,,conference,2015-16,no existía,,,,,,,,,,,,,,,
+uefa.conf,Conference League,,conference,2016-17,no existía,,,,,,,,,,,,,,,
+uefa.conf,Conference League,,conference,2017-18,no existía,,,,,,,,,,,,,,,
+uefa.conf,Conference League,,conference,2018-19,no existía,,,,,,,,,,,,,,,
+uefa.conf,Conference League,,conference,2019-20,no existía,,,,,,,,,,,,,,,
+uefa.conf,Conference League,,conference,2020-21,no existía,,,,,,,,,,,,,,,
+uefa.conf,Conference League,,conference,2021-22,leída,141,141,141,140,0,1,0,0,0,2,40,0,2021-09-14,2022-05-25,openfootball_champions_league/2021-22/conf.txt
+uefa.conf,Conference League,,conference,2022-23,leída,141,141,141,141,0,0,0,0,0,6,40,0,2022-09-08,2023-06-07,openfootball_champions_league/2022-23/conf.txt
+uefa.conf,Conference League,,conference,2023-24,leída,141,141,141,141,0,0,0,0,0,7,40,0,2023-09-20,2024-05-29,openfootball_champions_league/2023-24/conf.txt
+uefa.conf,Conference League,,conference,2024-25,leída,153,153,153,153,0,0,0,0,0,7,36,0,2024-10-02,2025-05-28,openfootball_champions_league/2024-25/conf.txt
+uefa.conf,Conference League,,conference,2025-26,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.conf,Conference League,,conference,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.clq,"Champions League, fases previas",,previa_champions,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.clq,"Champions League, fases previas",,previa_champions,2014-15,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.clq,"Champions League, fases previas",,previa_champions,2015-16,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.clq,"Champions League, fases previas",,previa_champions,2016-17,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.clq,"Champions League, fases previas",,previa_champions,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.clq,"Champions League, fases previas",,previa_champions,2018-19,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.clq,"Champions League, fases previas",,previa_champions,2019-20,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.clq,"Champions League, fases previas",,previa_champions,2020-21,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.clq,"Champions League, fases previas",,previa_champions,2021-22,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.clq,"Champions League, fases previas",,previa_champions,2022-23,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.clq,"Champions League, fases previas",,previa_champions,2023-24,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.clq,"Champions League, fases previas",,previa_champions,2024-25,leída,90,90,90,90,0,0,0,0,0,6,52,0,2024-07-09,2024-08-28,openfootball_champions_league/2024-25/clq.txt
+uefa.clq,"Champions League, fases previas",,previa_champions,2025-26,leída,92,92,92,92,0,0,0,0,0,6,53,0,2025-07-08,2025-08-27,openfootball_champions_league/2025-26/clq.txt
+uefa.clq,"Champions League, fases previas",,previa_champions,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.elq,"Europa League, fases previas",,previa_europa_league,2013-14,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.elq,"Europa League, fases previas",,previa_europa_league,2014-15,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.elq,"Europa League, fases previas",,previa_europa_league,2015-16,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.elq,"Europa League, fases previas",,previa_europa_league,2016-17,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.elq,"Europa League, fases previas",,previa_europa_league,2017-18,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.elq,"Europa League, fases previas",,previa_europa_league,2018-19,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.elq,"Europa League, fases previas",,previa_europa_league,2019-20,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.elq,"Europa League, fases previas",,previa_europa_league,2020-21,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.elq,"Europa League, fases previas",,previa_europa_league,2021-22,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.elq,"Europa League, fases previas",,previa_europa_league,2022-23,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.elq,"Europa League, fases previas",,previa_europa_league,2023-24,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.elq,"Europa League, fases previas",,previa_europa_league,2024-25,leída,80,80,80,80,0,0,0,0,0,8,52,0,2024-07-11,2024-08-29,openfootball_champions_league/2024-25/elq.txt
+uefa.elq,"Europa League, fases previas",,previa_europa_league,2025-26,leída,82,82,82,82,0,0,0,0,0,11,53,0,2025-07-10,2025-08-28,openfootball_champions_league/2025-26/elq.txt
+uefa.elq,"Europa League, fases previas",,previa_europa_league,2026-27,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.confq,"Conference League, fases previas",,previa_conference,2013-14,no existía,,,,,,,,,,,,,,,
+uefa.confq,"Conference League, fases previas",,previa_conference,2014-15,no existía,,,,,,,,,,,,,,,
+uefa.confq,"Conference League, fases previas",,previa_conference,2015-16,no existía,,,,,,,,,,,,,,,
+uefa.confq,"Conference League, fases previas",,previa_conference,2016-17,no existía,,,,,,,,,,,,,,,
+uefa.confq,"Conference League, fases previas",,previa_conference,2017-18,no existía,,,,,,,,,,,,,,,
+uefa.confq,"Conference League, fases previas",,previa_conference,2018-19,no existía,,,,,,,,,,,,,,,
+uefa.confq,"Conference League, fases previas",,previa_conference,2019-20,no existía,,,,,,,,,,,,,,,
+uefa.confq,"Conference League, fases previas",,previa_conference,2020-21,no existía,,,,,,,,,,,,,,,
+uefa.confq,"Conference League, fases previas",,previa_conference,2021-22,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.confq,"Conference League, fases previas",,previa_conference,2022-23,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.confq,"Conference League, fases previas",,previa_conference,2023-24,ausente en la fuente,,,,,,,,,,,,,,,
+uefa.confq,"Conference League, fases previas",,previa_conference,2024-25,leída,256,256,256,254,0,2,0,0,0,24,152,0,2024-07-10,2024-08-29,openfootball_champions_league/2024-25/confq.txt
+uefa.confq,"Conference League, fases previas",,previa_conference,2025-26,leída,256,256,256,256,0,0,0,0,0,26,152,0,2025-07-08,2025-08-28,openfootball_champions_league/2025-26/confq.txt
+uefa.confq,"Conference League, fases previas",,previa_conference,2026-27,ausente en la fuente,,,,,,,,,,,,,,,

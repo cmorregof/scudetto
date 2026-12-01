@@ -34,7 +34,7 @@ The Streamlit app lives in `app/Inicio.py`, with its pages in `app/paginas/`. It
 
 ```bash
 conda env create -f entorno.yml                      # fixed versions, checked on macOS arm64
-bash herramientas/bajar_datos.sh                     # openfootball/italy at a fixed version
+bash herramientas/bajar_datos.sh                     # openfootball data at fixed versions, about 18 MB
 conda run -n scudetto python -m pytest -q pruebas    # tests, including the app
 conda activate scudetto && streamlit run app/Inicio.py
 ```
@@ -50,6 +50,8 @@ Match results come from [openfootball/italy](https://github.com/openfootball/ita
 - The update of the 2026/27 forecast adds 77 later matches, read from the calendar of the Italian Wikipedia article «Serie A 2026-2027» (CC BY-SA 4.0). That small file is stored in `fuentes/`, and `fuentes/README.md` gives the revision and the checks.
 - Two matches had their result decided by the sports courts, and they are flagged: Sassuolo against Pescara in 2016/17 and Verona against Roma in 2020/21.
 
+A second reader, `simulador/europa.py`, reads eight sibling openfootball repositories, all CC0 1.0: the other four big leagues plus Austria, Belgium, the Netherlands and Portugal, with their second divisions and cups where the source has them, and the three European cups. `simulador/clubes.py` gives every club one identifier across competitions, built from `openfootball/clubs` and a hand-written table of 34 exceptions. It reads 77,061 matches in 34 competitions, and `resultados/europa/cobertura.csv` says which seasons the source has and which it lacks. No model has been fitted to these data yet. `docs/DATOS_EUROPA.md` has the details.
+
 The data are not stored in this repository. Point deductions are not in the source either, so a table computed from these matches alone can differ from the official one. The deductions, with their sources, are in `simulador/reglas/`, and `docs/REGLAS.md` explains them.
 
 ## Tracking data
@@ -58,7 +60,7 @@ The tracking piece uses [SkillCorner Open Data](https://github.com/SkillCorner/o
 
 ## Licenses
 
-- **Match data.** openfootball/italy, CC0 1.0.
+- **Match data.** openfootball/italy and its sibling repositories for other leagues, the European cups and club names, CC0 1.0.
 - **Tracking data.** SkillCorner Open Data, MIT, with credit to SkillCorner and PySport.
 - **Reference tables.** `pruebas/referencia/tablas_finales_wikipedia.csv` holds final Serie A tables taken from English Wikipedia, with a link to each revision. It is licensed CC BY-SA 4.0, which requires attribution and that derived work be shared under the same license.
 - **2026/27 scores after 20 September.** `fuentes/serie_a_2026-27_wikipedia.csv` holds match scores taken from the Italian Wikipedia article «Serie A 2026-2027», with the revision in `fuentes/README.md`. It is licensed CC BY-SA 4.0, on the same terms.
