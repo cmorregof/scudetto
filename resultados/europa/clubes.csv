@@ -1,0 +1,1632 @@
+club,pais,origen,formas,partidos,primera_temporada,ultima_temporada,niveles
+ad:Atlètic Club d'Escaldes,ad,clubs,Atlétic Escaldes,6,2024-25,2025-26,previa_conference
+ad:FC Andorra,ad,clubs,FC Andorra,134,2020-21,2025-26,segunda | copa
+ad:FC Santa Coloma,ad,clubs,FC Santa Coloma,4,2025-26,2025-26,previa_conference
+ad:Inter Club d'Escaldes,ad,clubs,Inter Club d'Escaldes,8,2024-25,2025-26,previa_champions | previa_conference
+ad:UE Santa Coloma,ad,clubs,UE Santa Coloma,8,2024-25,2024-25,previa_champions | previa_europa_league | previa_conference
+al:FC Dinamo City,al,clubs,FC Dinamo City,6,2025-26,2025-26,previa_conference
+al:FK Partizani Tirana,al,clubs,FK Partizani,6,2024-25,2025-26,previa_conference
+al:KF Egnatia,al,manual,Egnatia Rrogozhine,10,2024-25,2025-26,previa_champions | previa_conference
+al:KF Tirana,al,clubs,KF Tiranë,2,2024-25,2024-25,previa_conference
+al:KF Vllaznia,al,clubs,FK Vllaznia,6,2024-25,2025-26,previa_conference
+am:Alashkert FC,am,clubs,FC Alashkert,6,2021-22,2021-22,conference
+am:Ararat-Armenia FC,am,clubs,FC Ararat-Armenia,8,2024-25,2025-26,previa_conference
+am:FC Noah,am,clubs,FC Noah,22,2024-25,2025-26,conference | previa_champions | previa_europa_league | previa_conference
+am:FC Pyunik,am,clubs,Pyunik FC,18,2022-23,2025-26,conference | previa_champions | previa_conference
+am:FC Urartu,am,clubs,FC Urartu,6,2024-25,2025-26,previa_conference
+at:1. SC Sollenau,at,clubs,SC Sollenau,4,2013-14,2015-16,copa
+at:1. Wiener Neustädter SC,at,clubs,1. Wiener Neustädter SC,227,2013-14,2021-22,primera | segunda | copa
+at:ASK Bad Vöslau,at,clubs,ASK Bad Vöslau,1,2013-14,2013-14,copa
+at:ASK Ebreichsdorf,at,clubs,ASK Ebreichsdorf,10,2015-16,2019-20,copa
+at:ASK Elektra Wien (-2021),at,clubs,AS Koma Elektra,4,2019-20,2020-21,copa
+at:ASK Klagenfurt,at,clubs,ASK Klagenfurt,2,2023-24,2024-25,copa
+at:ASK Kottingbrunn,at,clubs,ASK Kottingbrunn,2,2014-15,2015-16,copa
+at:ASK Voitsberg,at,clubs,ASK Voitsberg,36,2023-24,2025-26,segunda | copa
+at:ASK-BSC Bruck/Leitha,at,clubs,ASK-BSC Bruck/Leitha,5,2018-19,2021-22,copa
+at:ASKÖ Gmünd,at,clubs,ASKÖ Gmünd,1,2020-21,2020-21,copa
+at:ASKÖ Köttmannsdorf,at,clubs,ASKÖ Köttmannsdorf,4,2015-16,2024-25,copa
+at:ASKÖ Oedt,at,clubs,ASKÖ Oedt,5,2018-19,2025-26,copa
+at:ASV Annabichler SV 1923,at,clubs,Annabichler SV,1,2015-16,2015-16,copa
+at:ASV Draßburg,at,clubs,ASV Draßburg,8,2013-14,2024-25,copa
+at:ASV Schrems,at,clubs,ASV Schrems,1,2020-21,2020-21,copa
+at:ASV Siegendorf,at,clubs,ASV Siegendorf,8,2018-19,2024-25,copa
+at:ASV Spratzern,at,clubs,ASV Spratzern,1,2014-15,2014-15,copa
+at:ATSV Ober-Grafendorf,at,clubs,ATSV Ober-Grafendorf,2,2013-14,2014-15,copa
+at:ATSV Stadl-Paura,at,clubs,ATSV Stadl-Paura,7,2015-16,2021-22,copa
+at:ATSV Wolfsberg,at,clubs,ATSV Wolfsberg,7,2014-15,2025-26,copa
+at:ATUS Ferlach,at,clubs,ATUS Ferlach,2,2016-17,2023-24,copa
+at:ATUS Velden,at,clubs,ATUS Velden,3,2024-25,2025-26,copa
+at:Admira Landhaus,at,clubs,Admira Landhaus,1,2014-15,2014-15,copa
+at:Austria Klagenfurt,at,clubs,SK Austria Klagenfurt,313,2013-14,2025-26,primera | segunda | copa
+at:Austria Lustenau,at,clubs,Austria Lustenau,478,2013-14,2026-27,primera | segunda | copa
+at:Austria Salzburg,at,clubs,Austria Salzburg,80,2013-14,2025-26,segunda | copa
+at:Bischofshofen Sportklub 1933,at,clubs,SK Bischofshofen,3,2023-24,2025-26,copa
+at:DSV Leoben,at,clubs,DSV Leoben,38,2013-14,2024-25,segunda | copa
+at:Deutschlandsberger SC,at,clubs,Deutschlandsberger SC,9,2015-16,2024-25,copa
+at:Dornbirner SV,at,clubs,Dornbirner SV,5,2013-14,2020-21,copa
+at:FC Admira Wacker Mödling,at,clubs,FC Admira Wacker,462,2013-14,2025-26,primera | segunda | copa
+at:FC Alberschwende,at,clubs,FC Alberschwende,1,2018-19,2018-19,copa
+at:FC Bergheim,at,clubs,FC Bergheim,1,2016-17,2016-17,copa
+at:FC Blau-Weiß Linz,at,clubs,Blau-Weiß Linz | FC Blau Weiß Linz,345,2013-14,2025-26,primera | segunda | copa
+at:FC Deutschkreutz,at,clubs,FC Deutschkreutz,2,2020-21,2021-22,copa
+at:FC Dornbirn 1913,at,clubs,FC Dornbirn,167,2013-14,2025-26,segunda | copa
+at:FC Gleisdorf 09,at,clubs,FC Gleisdorf 09,8,2014-15,2021-22,copa
+at:FC Gratkorn,at,clubs,FC Gratkorn,1,2013-14,2013-14,copa
+at:FC Hard,at,clubs,FC Hard,5,2013-14,2016-17,copa
+at:FC Hertha Wels,at,clubs,FC Hertha Wels,32,2025-26,2025-26,segunda | copa
+at:FC Höchst,at,clubs,FC Höchst,2,2014-15,2015-16,copa
+at:FC Juniors OÖ,at,clubs,FC Juniors OÖ,122,2018-19,2021-22,segunda | copa
+at:FC Kitzbühel,at,clubs,FC Kitzbühel,10,2013-14,2024-25,copa
+at:FC Kufstein,at,clubs,FC Kufstein,7,2013-14,2023-24,copa
+at:FC Langenegg,at,clubs,FC Langenegg,1,2019-20,2019-20,copa
+at:FC Lankowitz,at,clubs,FC Lankowitz,7,2013-14,2015-16,copa
+at:FC Lauterach,at,clubs,FC Lauterach,2,2021-22,2025-26,copa
+at:FC Lendorf,at,clubs,FC Lendorf,5,2014-15,2025-26,copa
+at:FC Liefering,at,clubs,FC Liefering,420,2013-14,2025-26,segunda
+at:FC Lustenau 07,at,clubs,FC Lustenau,1,2021-22,2021-22,copa
+at:FC Marchfeld,at,clubs,FC Marchfeld Donauauen | FC Marchfeld Mannsdorf | SC Mannsdorf,15,2013-14,2025-26,copa
+at:FC Mauerwerk,at,clubs,FC Karabakh Wien | FC Mauerwerk,3,2016-17,2019-20,copa
+at:FC Pasching,at,clubs,FC Pasching,3,2013-14,2013-14,copa
+at:FC Pinzgau Saalfelden,at,clubs,FC Pinzgau Saalfelden,6,2018-19,2025-26,copa
+at:FC RB Salzburg,at,clubs,FC Red Bull Salzburg | FC Salzburg | RB Salzburg,574,2013-14,2026-27,primera | copa | champions | europa_league | previa_champions
+at:FC St. Veit,at,clubs,FC Sankt Veit,1,2013-14,2013-14,copa
+at:FC Stadlau,at,clubs,FC Stadlau,7,2015-16,2022-23,copa
+at:FC Wacker Innsbruck,at,clubs,FC Wacker Innsbruck,325,2013-14,2025-26,primera | segunda | copa
+at:FC Wacker Innsbruck II,at,clubs,FC Wacker Innsbruck II,30,2018-19,2018-19,segunda
+at:FC Wels,at,clubs,FC Wels,4,2015-16,2022-23,copa
+at:FC Wolfurt,at,clubs,FC Wolfurt,2,2019-20,2023-24,copa
+at:FC Zell am See,at,clubs,FC Zell am See,1,2019-20,2019-20,copa
+at:FCM Traiskirchen,at,clubs,FCM Traiskirchen,9,2016-17,2025-26,copa
+at:FK Austria Wien,at,clubs,Austria Wien,529,2013-14,2026-27,primera | copa | champions | conference | previa_conference
+at:FV Austria XIII,at,clubs,FV Austria XIII,2,2018-19,2023-24,copa
+at:Favoritner AC,at,clubs,Favoritner AC,1,2023-24,2023-24,copa
+at:First Vienna FC,at,clubs,First Vienna FC,175,2013-14,2025-26,segunda | copa
+at:Floridsdorfer AC,at,clubs,FAC Team für Wien | Floridsdorfer AC,415,2013-14,2025-26,segunda | copa
+at:Grazer AK,at,clubs,Grazer AK,256,2018-19,2026-27,primera | segunda | copa
+at:Kapfenberger SV,at,clubs,Kapfenberger SV 1919,456,2013-14,2025-26,segunda | copa
+at:LASK Linz,at,clubs,LASK | LASK Linz,505,2013-14,2026-27,primera | segunda | copa | europa_league | conference | previa_europa_league
+at:SAK Klagenfurt,at,clubs,SAK Klagenfurt,9,2013-14,2023-24,copa
+at:SC Admira Dornbirn,at,clubs,SC Admira Dornbirn,1,2022-23,2022-23,copa
+at:SC Golling,at,clubs,SC Golling,1,2015-16,2015-16,copa
+at:SC Hirschwang,at,sin ficha,SC Hirschwang,1,2025-26,2025-26,copa
+at:SC Imst,at,clubs,SC Imst,6,2022-23,2025-26,copa
+at:SC Kalsdorf,at,clubs,SC Kalsdorf,10,2013-14,2025-26,copa
+at:SC Korneuburg,at,clubs,SC Korneuburg,1,2024-25,2024-25,copa
+at:SC Krems,at,clubs,Kremser SC,6,2015-16,2025-26,copa
+at:SC Leopoldsdorf,at,clubs,SC Leopoldsdorf/Mfd.,1,2013-14,2013-14,copa
+at:SC Neusiedl am See,at,clubs,SC Neusiedl/See 1919,12,2014-15,2025-26,copa
+at:SC Pinkafeld,at,clubs,SC Pinkafeld,3,2013-14,2019-20,copa
+at:SC Red Star Penzing,at,clubs,SC Red Star Penzing,1,2015-16,2015-16,copa
+at:SC Retz,at,clubs,SC Retz,4,2013-14,2025-26,copa
+at:SC Ritzing,at,clubs,SC Ritzing,6,2014-15,2016-17,copa
+at:SC Röthis,at,clubs,SC Röthis,5,2022-23,2025-26,copa
+at:SC Schwaz,at,clubs,SC Schwaz,14,2013-14,2025-26,copa
+at:SC Trausdorf,at,clubs,SC Trausdorf,1,2015-16,2015-16,copa
+at:SC Weiz,at,clubs,SC Weiz,9,2014-15,2025-26,copa
+at:SC-ESV Parndorf,at,clubs,SC/ESV Parndorf,47,2013-14,2025-26,segunda | copa
+at:SCR Altach,at,clubs,SCR Altach,490,2013-14,2026-27,primera | segunda | copa
+at:SCU Ardagger,at,clubs,SCU Ardagger,1,2023-24,2023-24,copa
+at:SK Bad Wimsbach,at,clubs,SK Bad Wimsbach,2,2016-17,2016-17,copa
+at:SK Maria Saal,at,clubs,SK Maria Saal,1,2018-19,2018-19,copa
+at:SK Rapid Wien,at,clubs,Rapid Wien,551,2013-14,2026-27,primera | copa | europa_league | conference | previa_europa_league | previa_conference
+at:SK Rapid Wien II,at,clubs,Rapid Wien II,150,2020-21,2025-26,segunda
+at:SK Sturm Graz,at,clubs,SK Sturm Graz | Sturm Graz,540,2013-14,2026-27,primera | copa | champions | europa_league | conference | previa_champions
+at:SK Sturm Graz II,at,clubs,Sturm Graz II,120,2022-23,2025-26,segunda
+at:SK Treibach,at,clubs,SK Treibach,8,2016-17,2025-26,copa
+at:SK Vorwärts Steyr,at,clubs,Vorwärts Steyr,166,2013-14,2023-24,segunda | copa
+at:SKN St. Pölten,at,clubs,SKN St. Pölten,468,2013-14,2025-26,primera | segunda | copa
+at:SKU Amstetten,at,clubs,SKU Amstetten,271,2013-14,2025-26,segunda | copa
+at:SPG Silz/Mötz,at,clubs,SPG Silz/Mötz,1,2023-24,2023-24,copa
+at:SR Donaufeld,at,clubs,SR Donaufeld,6,2014-15,2025-26,copa
+at:SV Bad Schallerbach,at,clubs,SV Bad Schallerbach,1,2023-24,2023-24,copa
+at:SV Dellach/Gail,at,clubs,SV Dellach/Gail,2,2021-22,2022-23,copa
+at:SV Dinamo Helfort 15,at,sin ficha,SV Dinamo Helfort 15,1,2025-26,2025-26,copa
+at:SV Donau Wien,at,clubs,SV Donau Wien,3,2024-25,2025-26,copa
+at:SV Frauental,at,clubs,SV Frauental,1,2022-23,2022-23,copa
+at:SV Fügen,at,clubs,SV Fügen,2,2021-22,2022-23,copa
+at:SV Gloggnitz,at,clubs,SV Gloggnitz,2,2019-20,2024-25,copa
+at:SV Grieskirchen,at,clubs,SV Grieskirchen,1,2016-17,2016-17,copa
+at:SV Grödig,at,clubs,SV Grödig,122,2013-14,2021-22,primera | copa
+at:SV Grün-Weiß Micheldorf,at,clubs,SV Grün-Weiß Micheldorf,2,2014-15,2014-15,copa
+at:SV Haitzendorf,at,clubs,SV Haitzendorf,1,2023-24,2023-24,copa
+at:SV Hall,at,clubs,SV Hall,1,2019-20,2019-20,copa
+at:SV Horn,at,clubs,SV Horn,345,2013-14,2025-26,segunda | copa
+at:SV Innsbruck,at,clubs,SV Innsbruck,2,2015-16,2020-21,copa
+at:SV Kuchl,at,clubs,SV Kuchl,3,2021-22,2025-26,copa
+at:SV Lafnitz,at,clubs,SV Lafnitz,233,2013-14,2025-26,segunda | copa
+at:SV Leobendorf,at,clubs,SV Leobendorf,12,2014-15,2024-25,copa
+at:SV Mattersburg,at,clubs,SV Mattersburg,261,2013-14,2019-20,primera | segunda | copa
+at:SV Neuberg,at,clubs,SV Neuberg,1,2018-19,2018-19,copa
+at:SV Oberwart,at,clubs,SV Oberwart,6,2013-14,2025-26,copa
+at:SV Ried,at,clubs,SV Ried,490,2013-14,2026-27,primera | segunda | copa
+at:SV Schwechat,at,clubs,SV Schwechat,3,2013-14,2015-16,copa
+at:SV Seekirchen,at,clubs,SV Seekirchen,9,2013-14,2022-23,copa
+at:SV Spittal/Drau,at,clubs,SV Spittal/Drau,2,2021-22,2023-24,copa
+at:SV St. Jakob/Rosental,at,clubs,SV St. Jakob/Rosental,2,2020-21,2021-22,copa
+at:SV Stegersbach,at,clubs,SV Stegersbach,1,2013-14,2013-14,copa
+at:SV Straßwalchen,at,clubs,SV Straßwalchen,1,2018-19,2018-19,copa
+at:SV Stripfing,at,clubs,SV Stripfing/Weiden,104,2020-21,2025-26,segunda | copa
+at:SV Telfs,at,clubs,SV Telfs,1,2022-23,2022-23,copa
+at:SV Tillmitsch,at,sin ficha,SV Tillmitsch,1,2025-26,2025-26,copa
+at:SV Wallern,at,clubs,SV Wallern,9,2014-15,2025-26,copa
+at:SV Wals-Grünau,at,clubs,SV Wals-Grünau,3,2013-14,2025-26,copa
+at:SV Wienerberg,at,clubs,SV Wienerberg,1,2016-17,2016-17,copa
+at:SV Wildon,at,clubs,SV Wildon,1,2024-25,2024-25,copa
+at:SV Wimpassing,at,clubs,SV Wimpassing,1,2014-15,2014-15,copa
+at:SV Wörgl,at,clubs,SV Wörgl,3,2016-17,2020-21,copa
+at:SVG Reichenau,at,clubs,SVG Reichenau,10,2015-16,2025-26,copa
+at:SVg Purgstall,at,clubs,SVg Purgstall,2,2016-17,2022-23,copa
+at:SW Bregenz,at,clubs,Schwarz-Weiß Bregenz,105,2013-14,2025-26,segunda | copa
+at:Sportunion Mauer,at,clubs,Sportunion Mauer,2,2024-25,2024-25,copa
+at:Sportunion St. Martin/M.,at,sin ficha,Sportunion St. Martin/M.,1,2022-23,2022-23,copa
+at:TSV Hartberg,at,clubs,TSV Hartberg,427,2013-14,2026-27,primera | segunda | copa
+at:TSV Neumarkt,at,clubs,TSV Neumarkt,3,2013-14,2015-16,copa
+at:TSV St. Johann,at,clubs,TSV St. Johann,10,2013-14,2022-23,copa
+at:TWL Elektra,at,clubs,SC Team Wiener Linien | TWL Elektra,7,2013-14,2023-24,copa
+at:TuS Bad Gleichenberg,at,clubs,TuS Bad Gleichenberg,5,2019-20,2023-24,copa
+at:UFC Jennersdorf,at,sin ficha,UFC Jennersdorf,1,2025-26,2025-26,copa
+at:USC Eugendorf,at,clubs,USC Eugendorf,2,2014-15,2015-16,copa
+at:USK Anif,at,clubs,USK Maximarkt Anif,4,2016-17,2020-21,copa
+at:USV Allerheiligen,at,clubs,USV Allerheiligen,10,2013-14,2022-23,copa
+at:USV Mettersdorf,at,clubs,USV Mettersdorf,1,2018-19,2018-19,copa
+at:USV Rudersdorf,at,clubs,USV Rudersdorf,1,2016-17,2016-17,copa
+at:USV Scheiblingkirchen-Warth,at,clubs,USV Scheiblingkirchen-Warth,2,2018-19,2022-23,copa
+at:USV St. Anna,at,clubs,USV St. Anna,8,2019-20,2024-25,copa
+at:Union Dietach,at,clubs,Union Dietach,2,2024-25,2025-26,copa
+at:Union Edelweiß Linz,at,clubs,Union Edelweiß Linz,1,2019-20,2019-20,copa
+at:Union Gurten,at,clubs,Union Gurten,19,2014-15,2025-26,copa
+at:Union St. Florian,at,clubs,Union St. Florian,4,2013-14,2016-17,copa
+at:Union Vöcklamarkt,at,clubs,Union Vöcklamarkt,8,2013-14,2025-26,copa
+at:VST Völkermarkt,at,clubs,Völkermarkter ST 1868,2,2015-16,2018-19,copa
+at:VfB Hohenems,at,clubs,VfB Hohenems,13,2014-15,2025-26,copa
+at:Villacher SV,at,clubs,Villacher SV,2,2013-14,2013-14,copa
+at:WSC Hertha Wels,at,clubs,WSC Hertha,10,2018-19,2024-25,copa
+at:WSG Tirol,at,clubs,WSG Tirol | WSG Wattens,381,2013-14,2026-27,primera | segunda | copa
+at:Wiener Sport-Club,at,clubs,Wiener Sport-Club | Wiener Sportklub,15,2013-14,2025-26,copa
+at:Wiener Viktoria,at,clubs,SC Wiener Viktoria,6,2013-14,2024-25,copa
+at:Wolfsberger AC,at,clubs,Wolfsberger AC,519,2013-14,2026-27,primera | copa | europa_league | previa_europa_league | previa_conference
+at:Young Violets Austria Wien,at,manual,Austria Wien II,180,2018-19,2025-26,segunda
+az:Araz FK Naxçıvan,az,clubs,Araz-Naxçıvan PFK,4,2025-26,2025-26,previa_conference
+az:Qarabağ FK,az,clubs,Qarabağ Ağdam FK | Qarabağ FK,68,2017-18,2025-26,champions | europa_league | conference | previa_champions
+az:Sabah FC,az,clubs,Sabah FK,10,2024-25,2025-26,previa_europa_league | previa_conference
+az:Sumqayıt FK,az,clubs,Sumgayıt FK,2,2024-25,2024-25,previa_conference
+az:Zirä FK,az,clubs,Zira FK,10,2024-25,2025-26,previa_europa_league | previa_conference
+ba:FK Borac Banja Luka,ba,clubs,Borac Banja Luka,20,2024-25,2025-26,conference | previa_champions | previa_europa_league | previa_conference
+ba:FK Sarajevo,ba,clubs,FK Sarajevo,6,2024-25,2025-26,previa_conference
+ba:FK Željezničar,ba,clubs,Željezničar Sarajevo,2,2025-26,2025-26,previa_conference
+ba:HŠK Zrinjski,ba,clubs,Zrinjski Mostar,20,2023-24,2025-26,conference | previa_champions | previa_europa_league | previa_conference
+ba:Velež Mostar,ba,clubs,Velež Mostar,2,2024-25,2024-25,previa_conference
+be:Belisia Bilzen,be,sin ficha,Belisia Bilzen,2,2024-25,2024-25,copa
+be:Cercle Brugge,be,clubs,Cercle Brugge,250,2018-19,2026-27,primera | copa | conference | previa_europa_league | previa_conference
+be:Club Brugge,be,clubs,Club Brugge | Club Brugge KV,338,2016-17,2026-27,primera | copa | champions | europa_league | conference | previa_champions
+be:Etoile Elsautoise,be,sin ficha,Etoile Elsautoise,1,2024-25,2024-25,copa
+be:FCV Dender EH,be,clubs,FCV Dender EH,71,2024-25,2025-26,primera | copa
+be:K Lierse SK,be,clubs,Lierse SK,2,2024-25,2024-25,copa
+be:K. Beerschot VA,be,clubs,K Beerschot VA,73,2020-21,2024-25,primera | copa
+be:KAA Gent,be,clubs,KAA Gent,313,2015-16,2026-27,primera | copa | champions | europa_league | conference | previa_conference
+be:KAS Eupen,be,clubs,KAS Eupen,132,2018-19,2024-25,primera | copa
+be:KFC Dessel Sport,be,sin ficha,KFC Dessel Sport,1,2024-25,2024-25,copa
+be:KFC Houtvenne,be,sin ficha,KFC Houtvenne,1,2024-25,2024-25,copa
+be:KFC Sparta Petegem,be,sin ficha,KFC Sparta Petegem,1,2024-25,2024-25,copa
+be:KFC VW Hamme,be,sin ficha,KFC VW Hamme,1,2024-25,2024-25,copa
+be:KRC Genk,be,clubs,KRC Genk,280,2018-19,2026-27,primera | copa | champions | europa_league | conference | previa_europa_league
+be:KSC Lokeren OV,be,clubs,Sporting Lokeren,30,2018-19,2018-19,primera
+be:KSC Lokeren-Temse,be,sin ficha,KSC Lokeren-Temse,2,2024-25,2024-25,copa
+be:KSK Beveren,be,clubs,SK Beveren,36,2024-25,2026-27,primera | copa
+be:KV Diksmuide-Oostende,be,sin ficha,KV Diksmuide-Oostende,1,2024-25,2024-25,copa
+be:KV Kortrijk,be,clubs,KV Kortrijk,202,2018-19,2026-27,primera | copa
+be:KV Mechelen,be,clubs,KV Mechelen,216,2019-20,2026-27,primera | copa
+be:KV Oostende,be,clubs,KV Oostende,100,2018-19,2020-21,primera
+be:KVC Westerlo,be,clubs,KVC Westerlo,146,2023-24,2026-27,primera | copa
+be:KVV THES Sport Tessenderlo,be,sin ficha,KVV THES Sport Tessenderlo,1,2024-25,2024-25,copa
+be:Lommel United,be,clubs,Lommel SK,35,2024-25,2026-27,primera | copa
+be:Lyra-Lierse Berlaar,be,sin ficha,Lyra-Lierse Berlaar,2,2024-25,2024-25,copa
+be:Olympic Charleroi,be,sin ficha,Olympic Charleroi,2,2024-25,2024-25,copa
+be:Oud-Heverlee Leuven,be,clubs,OH Leuven | Oud-Heverlee Leuven,181,2020-21,2026-27,primera | copa
+be:Patro Eisden MM,be,sin ficha,Patro Eisden MM,3,2024-25,2024-25,copa
+be:R. Aywaille FC,be,sin ficha,R. Aywaille FC,1,2024-25,2024-25,copa
+be:RAAL La Louvière,be,manual,RAA La Louviére | RAAL La Louvière | RAAL La Louviére,66,2024-25,2026-27,primera | copa
+be:RAEC Mons,be,clubs,RAEC Mons,1,2024-25,2024-25,copa
+be:RFC Liège,be,clubs,RFC Liège,2,2024-25,2024-25,copa
+be:RFC Meux,be,sin ficha,RFC Meux,1,2024-25,2024-25,copa
+be:RFC Seraing,be,clubs,RFC Seraing,2,2024-25,2024-25,copa
+be:RJ Rochefortoise FC,be,sin ficha,RJ Rochefortoise FC,2,2024-25,2024-25,copa
+be:RSC Anderlecht,be,clubs,RSC Anderlecht,308,2013-14,2026-27,primera | copa | champions | europa_league | conference | previa_europa_league | previa_conference
+be:RUS Binche,be,sin ficha,RUS Binche,1,2024-25,2024-25,copa
+be:RWD Molenbeek,be,clubs,RWD Molenbeek,38,2023-24,2024-25,primera | copa
+be:Royal Antwerp FC,be,clubs,Royal Antwerp FC,280,2018-19,2026-27,primera | copa | champions | europa_league
+be:Royal Excel Mouscron,be,clubs,Royal Excel Mouscron,94,2018-19,2020-21,primera
+be:Royal Francs Borains,be,sin ficha,Royal Francs Borains,1,2024-25,2024-25,copa
+be:Royal Knokke FC,be,sin ficha,Royal Knokke FC,1,2024-25,2024-25,copa
+be:SC Dikkelvenne,be,sin ficha,SC Dikkelvenne,1,2024-25,2024-25,copa
+be:SK Deinze,be,sin ficha,SK Deinze,2,2024-25,2024-25,copa
+be:SV Zulte Waregem,be,clubs,SV Zulte Waregem,161,2018-19,2026-27,primera | copa
+be:Saint-Gilloise,be,clubs,Royale Union Saint-Gilloise | Union Saint-Gilloise,187,2022-23,2026-27,primera | copa | champions | europa_league | conference | previa_champions
+be:Sint-Truidense VV,be,manual,STVV | Sint-Truidense VV,237,2018-19,2026-27,primera | copa
+be:Sporting Charleroi,be,clubs,Sporting Charleroi,238,2018-19,2026-27,primera | copa | previa_conference
+be:Standard Liège,be,clubs,Standard Liège | Standard de Liège,262,2018-19,2026-27,primera | copa | europa_league
+be:Tubize-Braine,be,sin ficha,Tubize-Braine,2,2024-25,2024-25,copa
+be:VK Ninove,be,sin ficha,VK Ninove,1,2024-25,2024-25,copa
+be:Waasland-Beveren,be,clubs,Waasland-Beveren,94,2018-19,2020-21,primera
+bg:FC Arda Kardzhali,bg,manual,Arda Kardzhali,6,2025-26,2025-26,previa_conference
+bg:FC CSKA 1948 Sofia,bg,manual,CSKA 1948 Sofia,4,2024-25,2024-25,previa_conference
+bg:PFC Botev Plovdiv,bg,clubs,Botev Plovdiv,6,2024-25,2024-25,previa_europa_league | previa_conference
+bg:PFC CSKA Sofia,bg,clubs,CSKA Sofia,12,2020-21,2021-22,europa_league | conference
+bg:PFC Cherno More Varna,bg,clubs,Cherno More Varna,4,2024-25,2025-26,previa_conference
+bg:PFC Levski Sofia,bg,clubs,Levski Sofia,8,2025-26,2025-26,previa_europa_league | previa_conference
+bg:PFC Ludogorets Razgrad,bg,clubs,PFC Ludogorets Razgrad,64,2014-15,2025-26,champions | europa_league | conference | previa_champions | previa_europa_league
+by:FC BATE Borisov,by,clubs,BATE Borisov,12,2014-15,2015-16,champions
+by:FC Dinamo Brest,by,clubs,Dinamo Brest,2,2025-26,2025-26,previa_conference
+by:FC Dinamo Minsk,by,clubs,Dinamo Minsk,18,2024-25,2025-26,conference | previa_champions | previa_europa_league | previa_conference
+by:FC Neman Grodno,by,clubs,Neman Grodno,10,2024-25,2025-26,previa_conference
+by:FC Torpedo Zhodino,by,manual,Torpedo-BelAZ Zhodino,6,2024-25,2025-26,previa_conference
+by:FK Isloch Minsk,by,manual,FK Isloch Minsk,2,2024-25,2024-25,previa_conference
+ch:BSC Young Boys,ch,clubs,BSC Young Boys,42,2018-19,2025-26,champions | europa_league | previa_champions | previa_europa_league
+ch:FC Basel,ch,clubs,FC Basel 1893,52,2013-14,2025-26,champions | conference | previa_champions
+ch:FC Lausanne,ch,clubs,FC Lausanne-Sport,6,2025-26,2025-26,previa_conference
+ch:FC Lugano,ch,clubs,FC Lugano,24,2023-24,2025-26,conference | previa_champions | previa_europa_league | previa_conference
+ch:FC St. Gallen,ch,clubs,FC St. Gallen,12,2024-25,2024-25,conference | previa_conference
+ch:FC Zürich,ch,clubs,FC Zürich,10,2022-23,2024-25,europa_league | previa_conference
+ch:Servette FC,ch,clubs,Servette FC,20,2023-24,2025-26,europa_league | conference | previa_champions | previa_europa_league | previa_conference
+cy:AC Omonia Nicosia,cy,clubs,Omonia Nikosia,38,2020-21,2025-26,europa_league | conference | previa_conference
+cy:AEK Larnaca FC,cy,clubs,AEK Larnaca,20,2022-23,2025-26,europa_league | conference | previa_europa_league | previa_conference
+cy:APOEL Nicosia FC,cy,clubs,APOEL Nikosia,26,2014-15,2024-25,champions | conference | previa_champions | previa_europa_league
+cy:Anorthosis Famagusta FC,cy,clubs,Anorthosis Famagusta,6,2021-22,2021-22,conference
+cy:Apollon Limassol FC,cy,clubs,Apollon Limassol,6,2022-23,2022-23,conference
+cy:Aris Limassol FC,cy,clubs,Aris Limassol,10,2023-24,2025-26,europa_league | previa_conference
+cy:Pafos FC,cy,manual,Pafos FC | Paphos FC,32,2024-25,2025-26,champions | conference | previa_champions | previa_europa_league | previa_conference
+cz:1. FC Slovácko,cz,clubs,1. FC Slovácko,6,2022-23,2022-23,conference
+cz:AC Sparta Praha,cz,clubs,AC Sparta Praha,44,2020-21,2025-26,champions | europa_league | conference | previa_champions | previa_conference
+cz:FC Baník Ostrava,cz,clubs,Baník Ostrava,10,2024-25,2025-26,previa_europa_league | previa_conference
+cz:FC Slovan Liberec,cz,clubs,Slovan Liberec,6,2020-21,2020-21,europa_league
+cz:FK Jablonec,cz,clubs,FK Jablonec,6,2021-22,2021-22,conference
+cz:FK Mladá Boleslav,cz,clubs,FK Mladá Boleslav,12,2024-25,2024-25,conference | previa_conference
+cz:SK Sigma Olomouc,cz,clubs,Sigma Olomouc,2,2025-26,2025-26,previa_europa_league
+cz:SK Slavia Praha,cz,clubs,SK Slavia Praha | Slavia Praha,64,2019-20,2025-26,champions | europa_league | conference | previa_champions
+cz:Viktoria Plzeň,cz,clubs,Viktoria Plzeň,48,2013-14,2025-26,champions | europa_league | conference | previa_champions | previa_europa_league
+de:1. CfR Pforzheim,de,clubs,1. CfR Pforzheim,1,2018-19,2018-19,copa
+de:1. FC Düren,de,clubs,1. FC Düren,1,2020-21,2020-21,copa
+de:1. FC Heidenheim,de,clubs,1. FC Heidenheim 1846 | Heidenheim,434,2014-15,2025-26,primera | segunda | copa | conference | previa_conference
+de:1. FC Kaan-Marienborn,de,clubs,1. FC Kaan-Marienborn,1,2022-23,2022-23,copa
+de:1. FC Kaiserslautern,de,clubs,1. FC Kaiserslautern,324,2013-14,2025-26,segunda | copa
+de:1. FC Köln,de,clubs,1. FC Köln,501,2013-14,2026-27,primera | segunda | copa | conference
+de:1. FC Lok Stendal,de,clubs,1. FC Lok Stendal,1,2018-19,2018-19,copa
+de:1. FC Lokomotive Leipzig (1966-1991),de,clubs,1. FC Lok Leipzig,3,2021-22,2025-26,copa
+de:1. FC Magdeburg,de,clubs,1. FC Magdeburg,182,2018-19,2025-26,segunda | copa
+de:1. FC Nürnberg,de,clubs,1. FC Nürnberg,460,2013-14,2025-26,primera | segunda | copa
+de:1. FC Phönix Lübeck,de,clubs,1. FC Phönix Lübeck,1,2024-25,2024-25,copa
+de:1. FC Rielasingen-Arlen,de,clubs,1. FC Rielasingen-Arlen,1,2020-21,2020-21,copa
+de:1. FC Saarbrücken,de,clubs,1. FC Saarbrücken,12,2019-20,2025-26,copa
+de:1. FC Schweinfurt 05,de,clubs,1. FC Schweinfurt 05,3,2018-19,2025-26,copa
+de:1. FC Union Berlin,de,clubs,1. FC Union Berlin | Union Berlin,522,2013-14,2026-27,primera | segunda | copa | champions | europa_league | conference
+de:1. FSV Mainz 05,de,clubs,1. FSV Mainz 05,495,2013-14,2026-27,primera | copa | previa_conference
+de:Alemannia Aachen,de,clubs,Alemannia Aachen,2,2019-20,2024-25,copa
+de:Arminia Bielefeld,de,clubs,Arminia Bielefeld,359,2013-14,2025-26,primera | segunda | copa
+de:BFC Dynamo Berlin,de,clubs,BFC Dynamo,3,2018-19,2025-26,copa
+de:BSC Hastedt,de,clubs,BSC Hastedt,1,2018-19,2018-19,copa
+de:BSG Chemie Leipzig,de,clubs,BSG Chemie Leipzig,2,2018-19,2018-19,copa
+de:BSV Schwarz-Weiß Rehden,de,clubs,Schwarz-Weiß Rehden,1,2022-23,2022-23,copa
+de:BW Lohne,de,clubs,Blau-Weiß Lohne,2,2022-23,2025-26,copa
+de:Bahlinger SC,de,clubs,Bahlinger SC,1,2025-26,2025-26,copa
+de:Bayer 04 Leverkusen,de,clubs,Bayer 04 Leverkusen | Bayer Leverkusen,606,2013-14,2026-27,primera | copa | champions | europa_league
+de:Bayern München,de,clubs,Bayern München | FC Bayern München,651,2013-14,2026-27,primera | copa | champions
+de:Bor. Mönchengladbach,de,clubs,Bor. Mönchengladbach | Borussia M'gladbach | Borussia Mönchengladbach,518,2013-14,2026-27,primera | copa | champions
+de:Borussia Dortmund,de,clubs,Borussia Dortmund,616,2013-14,2026-27,primera | copa | champions | europa_league
+de:Bremer SV,de,clubs,Bremer SV,3,2021-22,2024-25,copa
+de:Chemnitzer FC,de,clubs,Chemnitzer FC,3,2019-20,2022-23,copa
+de:Dynamo Dresden,de,clubs,Dynamo Dresden,249,2013-14,2025-26,segunda | copa
+de:Eintracht Braunschweig,de,clubs,Eintracht Braunschweig,349,2013-14,2025-26,primera | segunda | copa
+de:Eintracht Frankfurt,de,clubs,Eintracht Frankfurt,548,2013-14,2026-27,primera | copa | champions | europa_league | conference
+de:Eintracht Norderstedt,de,clubs,Eintracht Norderstedt,3,2020-21,2025-26,copa
+de:Energie Cottbus,de,clubs,Energie Cottbus,41,2013-14,2025-26,segunda | copa
+de:FC 08 Homburg,de,clubs,FC 08 Homburg,4,2023-24,2025-26,copa
+de:FC 08 Villingen,de,clubs,FC 08 Villingen,3,2019-20,2024-25,copa
+de:FC Augsburg,de,clubs,FC Augsburg,494,2013-14,2026-27,primera | copa
+de:FC Carl Zeiss Jena,de,clubs,FC Carl Zeiss Jena,6,2018-19,2024-25,copa
+de:FC Einheit Wernigerode,de,clubs,Einheit Wernigerode,1,2022-23,2022-23,copa
+de:FC Erzgebirge Aue,de,clubs,Erzgebirge Aue,279,2013-14,2024-25,segunda | copa
+de:FC Gütersloh,de,clubs,FC Gütersloh,2,2023-24,2025-26,copa
+de:FC Ingolstadt 04,de,clubs,FC Ingolstadt 04,245,2013-14,2024-25,primera | segunda | copa
+de:FC Oberneuland,de,clubs,FC Oberneuland,3,2019-20,2023-24,copa
+de:FC Schalke 04,de,clubs,FC Schalke 04,521,2013-14,2026-27,primera | segunda | copa | champions
+de:FC St. Pauli,de,clubs,FC St. Pauli | FC St. Pauli 1910 | St. Pauli,461,2013-14,2025-26,primera | segunda | copa
+de:FC Teutonia 05,de,clubs,FC Teutonia 05,3,2022-23,2024-25,copa
+de:FC Viktoria 1889 Berlin,de,clubs,FC Viktoria 1889 Berlin,3,2019-20,2024-25,copa
+de:FC Viktoria Köln,de,clubs,Viktoria Köln,6,2018-19,2025-26,copa
+de:FC-Astoria Walldorf,de,clubs,FC-Astoria Walldorf,1,2023-24,2023-24,copa
+de:FK Pirmasens,de,clubs,FK Pirmasens,1,2025-26,2025-26,copa
+de:FSV Frankfurt,de,clubs,FSV Frankfurt,103,2013-14,2023-24,segunda | copa
+de:FSV Salmrohr,de,clubs,FSV Salmrohr,1,2019-20,2019-20,copa
+de:FV Engers 07,de,clubs,FV Engers 07,3,2020-21,2025-26,copa
+de:FV Illertissen,de,clubs,FV Illertissen,4,2022-23,2025-26,copa
+de:Fortuna Düsseldorf,de,clubs,Fortuna Düsseldorf,464,2013-14,2025-26,primera | segunda | copa
+de:Greifswalder FC,de,clubs,Greifswalder FC,2,2021-22,2024-25,copa
+de:Hallescher FC,de,clubs,Hallescher FC,4,2019-20,2025-26,copa
+de:Hamburger SV,de,clubs,Hamburger SV,499,2013-14,2026-27,primera | segunda | copa
+de:Hannover 96,de,clubs,Hannover 96,456,2013-14,2025-26,primera | segunda | copa
+de:Hansa Rostock,de,clubs,Hansa Rostock,114,2018-19,2025-26,segunda | copa
+de:Hertha BSC,de,clubs,Hertha BSC,463,2013-14,2025-26,primera | segunda | copa
+de:Holstein Kiel,de,clubs,Holstein Kiel,326,2017-18,2025-26,primera | segunda | copa
+de:KFC Uerdingen,de,clubs,KFC Uerdingen 05,1,2019-20,2019-20,copa
+de:KSV Baunatal,de,clubs,KSV Baunatal,1,2019-20,2019-20,copa
+de:Karlsruher SC,de,clubs,Karlsruher SC,391,2013-14,2025-26,segunda | copa
+de:Kickers Offenbach,de,clubs,Kickers Offenbach,3,2022-23,2024-25,copa
+de:MSV Duisburg,de,clubs,MSV Duisburg,108,2015-16,2020-21,segunda | copa
+de:MTV Eintracht Celle,de,clubs,MTV Eintracht Celle,1,2020-21,2020-21,copa
+de:Preußen Münster,de,clubs,Preußen Münster,73,2021-22,2025-26,segunda | copa
+de:RB Leipzig,de,clubs,RB Leipzig,541,2014-15,2026-27,primera | segunda | copa | champions | europa_league
+de:RSV Eintracht 1949,de,sin ficha,RSV Eintracht 1949,1,2025-26,2025-26,copa
+de:RSV Meinerzhagen,de,clubs,RSV Meinerzhagen,1,2020-21,2020-21,copa
+de:Rostocker FC,de,clubs,Rostocker FC,1,2023-24,2023-24,copa
+de:Rot-Weiss Essen,de,clubs,Rot-Weiss Essen,7,2020-21,2025-26,copa
+de:Rot-Weiß Koblenz,de,clubs,Rot-Weiß Koblenz,3,2018-19,2023-24,copa
+de:Rot-Weiß Oberhausen,de,clubs,Rot-Weiß Oberhausen,1,2018-19,2018-19,copa
+de:SC Freiburg,de,clubs,SC Freiburg,519,2013-14,2026-27,primera | segunda | copa | europa_league
+de:SC Paderborn 07,de,clubs,SC Paderborn 07,428,2013-14,2026-27,primera | segunda | copa
+de:SC Verl,de,clubs,SC Verl,3,2019-20,2019-20,copa
+de:SC Weiche Flensburg 08,de,clubs,Weiche Flensburg 08,3,2018-19,2021-22,copa
+de:SC Wiedenbrück,de,clubs,SC Wiedenbrück,1,2020-21,2020-21,copa
+de:SF Lotte,de,clubs,Sportfreunde Lotte,3,2021-22,2025-26,copa
+de:SG Großaspach,de,clubs,SG Sonnenhof Großaspach,1,2025-26,2025-26,copa
+de:SSV Jahn Regensburg,de,clubs,Jahn Regensburg,253,2017-18,2025-26,segunda | copa
+de:SSV Jeddeloh II,de,sin ficha,SSV Jeddeloh II,1,2018-19,2018-19,copa
+de:SSV Ulm 1846,de,clubs,SSV Ulm 1846,42,2018-19,2025-26,segunda | copa
+de:SV Atlas Delmenhorst,de,clubs,Atlas Delmenhorst,3,2019-20,2025-26,copa
+de:SV Babelsberg 03,de,clubs,SV Babelsberg 03,2,2021-22,2021-22,copa
+de:SV Darmstadt 98,de,clubs,SV Darmstadt 98,426,2014-15,2025-26,primera | segunda | copa
+de:SV Drochtersen/Assel,de,clubs,SV Drochtersen/Assel,2,2018-19,2019-20,copa
+de:SV Elversberg,de,clubs,SV 07 Elversberg,147,2018-19,2026-27,primera | segunda | copa
+de:SV Hemelingen,de,sin ficha,SV Hemelingen,1,2025-26,2025-26,copa
+de:SV Linx,de,clubs,SV Linx,1,2018-19,2018-19,copa
+de:SV Meppen,de,clubs,SV Meppen,2,2021-22,2024-25,copa
+de:SV Oberachern,de,clubs,SV Oberachern,2,2022-23,2023-24,copa
+de:SV Rödinghausen,de,clubs,SV Rödinghausen,4,2018-19,2022-23,copa
+de:SV Sandhausen,de,clubs,SV Sandhausen,353,2013-14,2025-26,segunda | copa
+de:SV Straelen,de,clubs,SV 19 Straelen,1,2022-23,2022-23,copa
+de:SV Todesfelde,de,clubs,SV Todesfelde,1,2020-21,2020-21,copa
+de:SV Waldhof Mannheim,de,clubs,Waldhof Mannheim,6,2019-20,2022-23,copa
+de:SV Wehen Wiesbaden,de,clubs,SV Wehen Wiesbaden,77,2018-19,2025-26,segunda | copa
+de:SpVgg Bayreuth,de,clubs,SpVgg Bayreuth,2,2021-22,2022-23,copa
+de:SpVgg Greuther Fürth,de,clubs,SpVgg Greuther Fürth | SpVgg Greuther Fürth 1903,455,2013-14,2025-26,primera | segunda | copa
+de:SpVgg Unterhaching,de,clubs,SpVgg Unterhaching,2,2023-24,2023-24,copa
+de:Stuttgarter Kickers,de,clubs,Stuttgarter Kickers,2,2022-23,2022-23,copa
+de:TSG 1899 Hoffenheim,de,clubs,1899 Hoffenheim | TSG 1899 Hoffenheim,518,2013-14,2026-27,primera | copa | champions | europa_league
+de:TSG Balingen,de,clubs,TSG Balingen,1,2023-24,2023-24,copa
+de:TSG Neustrelitz,de,clubs,TSG Neustrelitz,1,2022-23,2022-23,copa
+de:TSV 1860 München,de,clubs,TSV 1860 München,142,2013-14,2022-23,segunda | copa
+de:TSV Havelse,de,clubs,TSV Havelse,1,2020-21,2020-21,copa
+de:TSV Schott Mainz,de,clubs,TSV Schott Mainz,3,2022-23,2024-25,copa
+de:TSV Steinbach Haiger,de,clubs,TSV Steinbach Haiger,2,2018-19,2020-21,copa
+de:TuS Bersenbrück,de,clubs,TuS Bersenbrück,1,2023-24,2023-24,copa
+de:TuS Dassendorf,de,clubs,TuS Dassendorf,2,2018-19,2019-20,copa
+de:TuS Erndtebrück,de,clubs,TuS Erndtebrück,1,2018-19,2018-19,copa
+de:TuS Koblenz,de,clubs,TuS Koblenz,1,2024-25,2024-25,copa
+de:TuS Makkabi Berlin,de,clubs,TuS Makkabi Berlin,1,2023-24,2023-24,copa
+de:Türkgücü München,de,clubs,Türkgücü München,1,2021-22,2021-22,copa
+de:Union Fürstenwalde,de,clubs,Union Fürstenwalde,1,2020-21,2020-21,copa
+de:VSG Altglienicke,de,clubs,VSG Altglienicke,1,2020-21,2020-21,copa
+de:VfB Eichstätt,de,clubs,VfB Eichstätt,1,2019-20,2019-20,copa
+de:VfB Germania Halberstadt,de,clubs,Germania Halberstadt,1,2019-20,2019-20,copa
+de:VfB Lübeck,de,clubs,VfB Lübeck,5,2019-20,2025-26,copa
+de:VfB Stuttgart,de,clubs,VfB Stuttgart,511,2013-14,2026-27,primera | segunda | copa | champions
+de:VfL Bochum,de,clubs,VfL Bochum | VfL Bochum 1848,460,2013-14,2025-26,primera | segunda | copa
+de:VfL Oldenburg,de,clubs,VfL Oldenburg,1,2021-22,2021-22,copa
+de:VfL Osnabrück,de,clubs,VfL Osnabrück,109,2019-20,2024-25,segunda | copa
+de:VfL Wolfsburg,de,clubs,VfL Wolfsburg | Wolfsburg,480,2013-14,2025-26,primera | copa | champions
+de:VfR Aalen,de,clubs,VfR Aalen,69,2013-14,2024-25,segunda | copa
+de:VfV Hildesheim,de,clubs,VfV Hildesheim,1,2024-25,2024-25,copa
+de:Wacker Nordhausen,de,clubs,Wacker Nordhausen,1,2019-20,2019-20,copa
+de:Werder Bremen,de,clubs,SV Werder Bremen | Werder Bremen,499,2013-14,2026-27,primera | segunda | copa
+de:Wormatia Worms,de,clubs,Wormatia Worms,1,2018-19,2018-19,copa
+de:Wuppertaler SV,de,clubs,Wuppertaler SV,1,2021-22,2021-22,copa
+de:Würzburger Kickers,de,clubs,Würzburger Kickers,72,2016-17,2024-25,segunda | copa
+de:ZFC Meuselwitz,de,sin ficha,ZFC Meuselwitz,1,2025-26,2025-26,copa
+dk:Brøndby IF,dk,clubs,Brøndby IF,16,2021-22,2025-26,europa_league | previa_conference
+dk:FC København,dk,clubs,FC København,64,2013-14,2025-26,champions | conference | previa_champions | previa_conference
+dk:FC Midtjylland,dk,clubs,FC Midtjylland,44,2020-21,2025-26,champions | europa_league | conference | previa_champions | previa_europa_league
+dk:FC Nordsjælland,dk,clubs,FC Nordsjælland,6,2023-24,2023-24,conference
+dk:Randers FC,dk,clubs,Randers FC,8,2021-22,2021-22,conference
+dk:Silkeborg IF,dk,clubs,Silkeborg IF,14,2022-23,2025-26,conference | previa_europa_league | previa_conference
+ee:FC Flora Tallinn,ee,clubs,FC Flora,14,2021-22,2025-26,conference | previa_champions | previa_conference
+ee:FC Levadia Tallinn,ee,clubs,FCI Levadia,10,2024-25,2025-26,previa_champions | previa_conference
+ee:JK Nõmme Kalju,ee,clubs,JK Nõmme Kalju,4,2025-26,2025-26,previa_conference
+ee:JK Tallinna Kalev,ee,clubs,JK Tallinna Kalev,2,2024-25,2024-25,previa_conference
+ee:Paide Linnameeskond,ee,clubs,Paide Linnameeskond,10,2024-25,2025-26,previa_conference
+eng:AFC Bournemouth,eng,clubs,AFC Bournemouth | Bournemouth,598,2013-14,2026-27,primera | segunda | copa
+eng:AFC Fylde,eng,clubs,AFC Fylde,7,2019-20,2023-24,copa
+eng:AFC Sudbury,eng,sin ficha,AFC Sudbury,1,2021-22,2021-22,copa
+eng:AFC Wimbledon,eng,clubs,AFC Wimbledon,33,2018-19,2024-25,copa
+eng:Accrington Stanley FC,eng,clubs,Accrington Stanley,25,2018-19,2024-25,copa
+eng:Aldershot Town FC,eng,clubs,Aldershot Town,7,2018-19,2024-25,copa
+eng:Alfreton Town FC,eng,clubs,Alfreton Town,5,2018-19,2024-25,copa
+eng:Altrincham FC,eng,clubs,Altrincham FC,4,2019-20,2021-22,copa
+eng:Alvechurch FC,eng,sin ficha,Alvechurch FC,2,2022-23,2022-23,copa
+eng:Arsenal FC,eng,clubs,Arsenal | Arsenal FC,662,2013-14,2026-27,primera | copa | champions | europa_league
+eng:Aston Villa FC,eng,clubs,Aston Villa | Aston Villa FC,612,2013-14,2026-27,primera | segunda | copa | champions | conference
+eng:Banbury United FC,eng,sin ficha,Banbury United FC,2,2020-21,2021-22,copa
+eng:Barnet FC,eng,clubs,Barnet FC,16,2018-19,2024-25,copa
+eng:Barnsley FC,eng,clubs,Barnsley FC,305,2013-14,2024-25,segunda | copa
+eng:Barrow AFC,eng,clubs,Barrow AFC,18,2020-21,2024-25,copa
+eng:Billericay Town FC,eng,clubs,Billericay Town,3,2018-19,2019-20,copa
+eng:Birmingham City FC,eng,clubs,Birmingham City | Birmingham City FC,625,2013-14,2026-27,segunda | copa
+eng:Bishop's Stortford,eng,sin ficha,Bishop's Stortford,1,2020-21,2020-21,copa
+eng:Blackburn Rovers FC,eng,clubs,Blackburn Rovers | Blackburn Rovers FC,631,2013-14,2026-27,segunda | copa
+eng:Blackpool FC,eng,clubs,Blackpool FC,219,2013-14,2024-25,segunda | copa
+eng:Bolton Wanderers FC,eng,clubs,Bolton Wanderers | Bolton Wanderers FC,300,2013-14,2026-27,segunda | copa
+eng:Boreham Wood FC,eng,clubs,Boreham Wood,15,2018-19,2024-25,copa
+eng:Boston United FC,eng,clubs,Boston United,3,2019-20,2019-20,copa
+eng:Bowers & Pitsea FC,eng,sin ficha,Bowers & Pitsea FC,1,2021-22,2021-22,copa
+eng:Brackley Town,eng,sin ficha,Brackley Town,4,2020-21,2024-25,copa
+eng:Bracknell Town,eng,sin ficha,Bracknell Town,2,2022-23,2023-24,copa
+eng:Bradford City AFC,eng,clubs,Bradford City,25,2018-19,2024-25,copa
+eng:Braintree Town FC,eng,clubs,Braintree Town,1,2024-25,2024-25,copa
+eng:Brentford FC,eng,clubs,Brentford | Brentford FC,586,2014-15,2026-27,primera | segunda | copa
+eng:Brighton & Hove Albion FC,eng,clubs,Brighton & Hove Albion | Brighton & Hove Albion FC,612,2013-14,2026-27,primera | segunda | copa | europa_league
+eng:Bristol City FC,eng,clubs,Bristol City | Bristol City FC,584,2015-16,2026-27,segunda | copa
+eng:Bristol Rovers FC,eng,clubs,Bristol Rovers,33,2018-19,2024-25,copa
+eng:Bromley FC,eng,clubs,Bromley FC,10,2018-19,2024-25,copa
+eng:Burnley FC,eng,clubs,Burnley | Burnley FC,604,2013-14,2026-27,primera | segunda | copa
+eng:Burton Albion FC,eng,clubs,Burton Albion,124,2016-17,2024-25,segunda | copa
+eng:Bury FC,eng,clubs,Bury FC,4,2018-19,2019-20,copa
+eng:Buxton FC,eng,sin ficha,Buxton FC,4,2021-22,2022-23,copa
+eng:Cambridge United FC,eng,clubs,Cambridge United,28,2018-19,2024-25,copa
+eng:Canvey Island FC,eng,clubs,Canvey Island,2,2020-21,2020-21,copa
+eng:Carlisle United FC,eng,clubs,Carlisle United,23,2018-19,2024-25,copa
+eng:Carshalton Athletic FC,eng,clubs,Carshalton Athletic,1,2019-20,2019-20,copa
+eng:Charlton Athletic FC,eng,clubs,Charlton Athletic | Charlton Athletic FC,305,2013-14,2026-27,segunda | copa
+eng:Chelmsford City,eng,sin ficha,Chelmsford City,2,2022-23,2022-23,copa
+eng:Chelsea FC,eng,clubs,Chelsea FC,690,2013-14,2026-27,primera | copa | champions | conference | previa_conference
+eng:Cheltenham Town FC,eng,clubs,Cheltenham Town,28,2018-19,2024-25,copa
+eng:Chesham United,eng,sin ficha,Chesham United,2,2023-24,2024-25,copa
+eng:Chester FC,eng,clubs,Chester FC,2,2023-24,2023-24,copa
+eng:Chesterfield FC,eng,clubs,Chesterfield FC,16,2018-19,2024-25,copa
+eng:Chichester City FC,eng,clubs,Chichester City FC,1,2019-20,2019-20,copa
+eng:Chippenham Town FC,eng,clubs,Chippenham Town,3,2019-20,2022-23,copa
+eng:Chorley FC,eng,clubs,Chorley FC,7,2018-19,2020-21,copa
+eng:Coalville Town,eng,sin ficha,Coalville Town,1,2022-23,2022-23,copa
+eng:Colchester United FC,eng,clubs,Colchester United,21,2018-19,2024-25,copa
+eng:Concord Rangers,eng,sin ficha,Concord Rangers,1,2020-21,2020-21,copa
+eng:Coventry City FC,eng,clubs,Coventry City | Coventry City FC,350,2018-19,2026-27,primera | segunda | copa
+eng:Crawley Town FC,eng,clubs,Crawley Town,26,2018-19,2024-25,copa
+eng:Cray Valley PM,eng,sin ficha,Cray Valley PM,3,2020-21,2023-24,copa
+eng:Crewe Alexandra FC,eng,clubs,Crewe Alexandra,24,2018-19,2024-25,copa
+eng:Crystal Palace FC,eng,clubs,Crystal Palace | Crystal Palace FC,568,2013-14,2026-27,primera | copa | previa_conference
+eng:Curzon Ashton,eng,sin ficha,Curzon Ashton,4,2022-23,2024-25,copa
+eng:Dagenham & Redbridge FC,eng,clubs,Dagenham & Redbridge,9,2020-21,2024-25,copa
+eng:Darlington FC,eng,clubs,Darlington FC,4,2019-20,2020-21,copa
+eng:Derby County FC,eng,clubs,Derby County | Derby County FC,586,2013-14,2026-27,segunda | copa
+eng:Doncaster Rovers FC,eng,clubs,Doncaster Rovers,80,2013-14,2024-25,segunda | copa
+eng:Dover Athletic FC,eng,clubs,Dover Athletic,3,2018-19,2019-20,copa
+eng:Dulwich Hamlet FC,eng,clubs,Dulwich Hamlet,1,2019-20,2019-20,copa
+eng:Eastbourne Borough FC,eng,clubs,Eastbourne Borough,1,2020-21,2020-21,copa
+eng:Eastleigh FC,eng,clubs,Eastleigh FC,11,2019-20,2023-24,copa
+eng:Ebbsfleet United FC,eng,clubs,Ebbsfleet United,6,2018-19,2022-23,copa
+eng:Everton FC,eng,clubs,Everton | Everton FC,569,2013-14,2026-27,primera | copa
+eng:Exeter City FC,eng,clubs,Exeter City,30,2018-19,2024-25,copa
+eng:FC Halifax Town,eng,clubs,Halifax Town,6,2018-19,2022-23,copa
+eng:Farnborough FC,eng,sin ficha,Farnborough FC,2,2022-23,2022-23,copa
+eng:Fleetwood Town FC,eng,clubs,Fleetwood Town,30,2018-19,2024-25,copa
+eng:Forest Green Rovers FC,eng,clubs,Forest Green Rovers,24,2018-19,2024-25,copa
+eng:Fulham FC,eng,clubs,Fulham | Fulham FC,616,2013-14,2026-27,primera | segunda | copa
+eng:Gainsborough Trinity FC,eng,clubs,Gainsborough Trinity,2,2024-25,2024-25,copa
+eng:Gateshead FC,eng,clubs,Gateshead FC,7,2018-19,2023-24,copa
+eng:Gillingham FC,eng,clubs,Gillingham FC,36,2018-19,2024-25,copa
+eng:Grimsby Town FC,eng,clubs,Grimsby Town,28,2018-19,2024-25,copa
+eng:Guiseley AFC,eng,clubs,Guiseley AFC,4,2018-19,2024-25,copa
+eng:Hampton & Richmond Borough FC,eng,clubs,Hampton & Richmond Borough,2,2018-19,2020-21,copa
+eng:Harborough Town,eng,sin ficha,Harborough Town,2,2024-25,2024-25,copa
+eng:Haringey Borough FC,eng,clubs,Haringey Borough,1,2018-19,2018-19,copa
+eng:Harrogate Town AFC,eng,clubs,Harrogate Town,21,2019-20,2024-25,copa
+eng:Harrow Borough,eng,sin ficha,Harrow Borough,1,2021-22,2021-22,copa
+eng:Hartlepool United FC,eng,clubs,Hartlepool United,18,2018-19,2022-23,copa
+eng:Havant & Waterlooville FC,eng,clubs,Havant & Waterlooville,3,2020-21,2021-22,copa
+eng:Hayes & Yeading United,eng,sin ficha,Hayes & Yeading United,3,2019-20,2021-22,copa
+eng:Hednesford Town,eng,sin ficha,Hednesford Town,1,2024-25,2024-25,copa
+eng:Hereford FC (2014-),eng,clubs,Hereford FC,2,2022-23,2023-24,copa
+eng:Hitchin Town FC,eng,clubs,Hitchin Town,1,2018-19,2018-19,copa
+eng:Horsham FC,eng,sin ficha,Horsham FC,5,2021-22,2024-25,copa
+eng:Huddersfield Town AFC,eng,clubs,Huddersfield Town | Huddersfield Town AFC,511,2013-14,2024-25,primera | segunda | copa
+eng:Hull City AFC,eng,clubs,Hull City | Hull City AFC,590,2013-14,2026-27,primera | segunda | copa
+eng:Ipswich Town FC,eng,clubs,Ipswich Town | Ipswich Town FC,475,2013-14,2026-27,primera | segunda | copa
+eng:Kettering Town FC,eng,clubs,Kettering Town,2,2024-25,2024-25,copa
+eng:Kidderminster Harriers FC,eng,clubs,Kidderminster Harriers,5,2021-22,2023-24,copa
+eng:King's Lynn FC,eng,clubs,King's Lynn,5,2020-21,2022-23,copa
+eng:Kingstonian FC,eng,clubs,Kingstonian FC,2,2019-20,2019-20,copa
+eng:Leeds United FC,eng,clubs,Leeds United | Leeds United FC,634,2013-14,2026-27,primera | segunda | copa
+eng:Leicester City FC,eng,clubs,Leicester City | Leicester City FC,596,2013-14,2025-26,primera | segunda | copa | champions | europa_league | conference
+eng:Leyton Orient FC,eng,clubs,Leyton Orient,22,2019-20,2024-25,copa
+eng:Lincoln City FC,eng,clubs,Lincoln City | Lincoln City FC,76,2018-19,2026-27,segunda | copa
+eng:Liverpool FC,eng,clubs,Liverpool | Liverpool FC,683,2013-14,2026-27,primera | copa | champions | europa_league
+eng:Luton Town FC,eng,clubs,Luton Town | Luton Town FC,304,2018-19,2024-25,primera | segunda | copa
+eng:Macclesfield Town FC,eng,clubs,Macclesfield Town,7,2018-19,2019-20,copa
+eng:Maidenhead United FC,eng,clubs,Maidenhead United,6,2018-19,2024-25,copa
+eng:Maidstone United FC,eng,clubs,Maidstone United,10,2018-19,2024-25,copa
+eng:Maldon & Tiptree FC,eng,clubs,Maldon & Tiptree FC,3,2019-20,2020-21,copa
+eng:Manchester City FC,eng,clubs,Manchester City | Manchester City FC,729,2013-14,2026-27,primera | copa | champions
+eng:Manchester United FC,eng,clubs,Manchester United | Manchester United FC,675,2013-14,2026-27,primera | copa | champions | europa_league
+eng:Mansfield Town FC,eng,clubs,Mansfield Town,27,2018-19,2024-25,copa
+eng:Marine AFC,eng,sin ficha,Marine AFC,4,2020-21,2023-24,copa
+eng:Metropolitan Police FC,eng,clubs,Metropolitan Police,1,2018-19,2018-19,copa
+eng:Middlesbrough FC,eng,clubs,Middlesbrough FC,673,2013-14,2026-27,primera | segunda | copa
+eng:Millwall FC,eng,clubs,Millwall FC,583,2013-14,2026-27,segunda | copa
+eng:Milton Keynes Dons FC,eng,clubs,Milton Keynes Dons,70,2015-16,2024-25,segunda | copa
+eng:Morecambe FC,eng,clubs,Morecambe FC,29,2018-19,2024-25,copa
+eng:Nantwich Town FC,eng,clubs,Nantwich Town,1,2019-20,2019-20,copa
+eng:Needham Market,eng,sin ficha,Needham Market,1,2022-23,2022-23,copa
+eng:Newcastle United FC,eng,clubs,Newcastle United | Newcastle United FC,601,2013-14,2026-27,primera | segunda | copa | champions
+eng:Northampton Town FC,eng,clubs,Northampton Town,21,2018-19,2024-25,copa
+eng:Norwich City FC,eng,clubs,Norwich City | Norwich City FC,644,2013-14,2026-27,primera | segunda | copa
+eng:Nottingham Forest FC,eng,clubs,Nottingham Forest | Nottingham Forest FC,644,2013-14,2026-27,primera | segunda | copa
+eng:Notts County FC,eng,clubs,Notts County,12,2018-19,2024-25,copa
+eng:Oldham Athletic AFC,eng,clubs,Oldham Athletic,22,2018-19,2024-25,copa
+eng:Oxford City FC,eng,clubs,Oxford City,6,2018-19,2022-23,copa
+eng:Oxford United FC,eng,clubs,Oxford United | Oxford United FC,128,2018-19,2025-26,segunda | copa
+eng:Peterborough United FC,eng,clubs,Peterborough United | Peterborough United FC,79,2018-19,2024-25,segunda | copa
+eng:Plymouth Argyle FC,eng,clubs,Plymouth Argyle | Plymouth Argyle FC,126,2018-19,2024-25,segunda | copa
+eng:Port Vale FC,eng,clubs,Port Vale FC,26,2018-19,2024-25,copa
+eng:Portsmouth FC,eng,clubs,Portsmouth FC,170,2018-19,2026-27,segunda | copa
+eng:Preston North End FC,eng,clubs,Preston North End | Preston North End FC,583,2015-16,2026-27,segunda | copa
+eng:Queens Park Rangers FC,eng,clubs,Queens Park Rangers | Queens Park Rangers FC,663,2013-14,2026-27,primera | segunda | copa
+eng:Ramsgate,eng,sin ficha,Ramsgate,2,2023-24,2023-24,copa
+eng:Reading FC,eng,clubs,Reading FC,487,2013-14,2024-25,segunda | copa
+eng:Rochdale AFC,eng,clubs,Rochdale AFC,26,2018-19,2024-25,copa
+eng:Rotherham United FC,eng,clubs,Rotherham United | Rotherham United FC,345,2014-15,2024-25,segunda | copa
+eng:Rushall Olympic,eng,sin ficha,Rushall Olympic,1,2024-25,2024-25,copa
+eng:Salford City FC,eng,clubs,Salford City,24,2018-19,2024-25,copa
+eng:Scarborough Athletic FC,eng,clubs,Scarborough Athletic FC,3,2023-24,2024-25,copa
+eng:Scunthorpe United FC,eng,clubs,Scunthorpe United,9,2018-19,2021-22,copa
+eng:Sheffield United FC,eng,clubs,Sheffield United | Sheffield United FC,471,2017-18,2026-27,primera | segunda | copa
+eng:Sheffield Wednesday FC,eng,clubs,Sheffield Wednesday | Sheffield Wednesday FC,543,2013-14,2025-26,segunda | copa
+eng:Sheppey United,eng,sin ficha,Sheppey United,1,2023-24,2023-24,copa
+eng:Shrewsbury Town FC,eng,clubs,Shrewsbury Town,37,2018-19,2024-25,copa
+eng:Skelmersdale United,eng,sin ficha,Skelmersdale United,1,2020-21,2020-21,copa
+eng:Slough Town FC,eng,clubs,Slough Town,5,2018-19,2023-24,copa
+eng:Solihull Moors FC,eng,clubs,Solihull Moors,14,2018-19,2024-25,copa
+eng:South Shields FC,eng,clubs,South Shields FC,2,2020-21,2022-23,copa
+eng:Southampton FC,eng,clubs,Southampton FC,605,2013-14,2026-27,primera | segunda | copa
+eng:Southend United FC,eng,clubs,Southend United,11,2018-19,2024-25,copa
+eng:Southport FC,eng,clubs,Southport FC,3,2018-19,2018-19,copa
+eng:St. Albans City,eng,sin ficha,St. Albans City,2,2021-22,2021-22,copa
+eng:Stevenage FC,eng,clubs,Stevenage FC,30,2018-19,2024-25,copa
+eng:Stockport County FC,eng,clubs,Stockport County,22,2018-19,2024-25,copa
+eng:Stoke City FC,eng,clubs,Stoke City | Stoke City FC,639,2013-14,2026-27,primera | segunda | copa
+eng:Stourbridge FC,eng,clubs,Stourbridge FC,2,2019-20,2019-20,copa
+eng:Stratford Town,eng,sin ficha,Stratford Town,1,2021-22,2021-22,copa
+eng:Sunderland AFC,eng,clubs,Sunderland | Sunderland AFC,443,2013-14,2026-27,primera | segunda | copa
+eng:Sutton United FC,eng,clubs,Sutton United,14,2018-19,2024-25,copa
+eng:Swindon Town FC,eng,clubs,Swindon Town,19,2018-19,2024-25,copa
+eng:Tamworth FC,eng,clubs,Tamworth FC,3,2024-25,2024-25,copa
+eng:Taunton Town,eng,sin ficha,Taunton Town,1,2022-23,2022-23,copa
+eng:Tonbridge Angels,eng,sin ficha,Tonbridge Angels,2,2020-21,2024-25,copa
+eng:Torquay United FC,eng,clubs,Torquay United,5,2018-19,2022-23,copa
+eng:Tottenham Hotspur FC,eng,clubs,Tottenham Hotspur | Tottenham Hotspur FC,659,2013-14,2026-27,primera | copa | champions | europa_league | conference
+eng:Tranmere Rovers FC,eng,clubs,Tranmere Rovers,29,2018-19,2024-25,copa
+eng:United of Manchester,eng,sin ficha,United of Manchester,1,2020-21,2020-21,copa
+eng:Walsall FC,eng,clubs,Walsall FC,31,2018-19,2024-25,copa
+eng:Watford FC,eng,clubs,Watford FC,625,2013-14,2026-27,primera | segunda | copa
+eng:Wealdstone FC,eng,clubs,Wealdstone FC,2,2024-25,2024-25,copa
+eng:West Bromwich Albion FC,eng,clubs,West Bromwich Albion | West Bromwich Albion FC,623,2013-14,2026-27,primera | segunda | copa
+eng:West Ham United FC,eng,clubs,West Ham United | West Ham United FC,608,2013-14,2026-27,primera | segunda | copa | europa_league | conference
+eng:Weston-super-Mare AFC,eng,clubs,Weston-super-Mare AFC,2,2018-19,2024-25,copa
+eng:Weymouth FC,eng,clubs,Weymouth FC,2,2022-23,2022-23,copa
+eng:Whitby Town,eng,sin ficha,Whitby Town,1,2023-24,2023-24,copa
+eng:Wigan Athletic FC,eng,clubs,Wigan Athletic | Wigan Athletic FC,302,2013-14,2024-25,segunda | copa
+eng:Woking FC,eng,clubs,Woking FC,7,2018-19,2024-25,copa
+eng:Wolverhampton Wanderers FC,eng,clubs,Wolverhampton Wanderers | Wolverhampton Wanderers FC,572,2014-15,2026-27,primera | segunda | copa
+eng:Worksop Town FC,eng,sin ficha,Worksop Town FC,1,2023-24,2023-24,copa
+eng:Worthing FC,eng,sin ficha,Worthing FC,2,2023-24,2024-25,copa
+eng:Wycombe Wanderers FC,eng,clubs,Wycombe Wanderers | Wycombe Wanderers FC,75,2018-19,2024-25,segunda | copa
+eng:Yate Town,eng,sin ficha,Yate Town,1,2021-22,2021-22,copa
+eng:Yeovil Town FC,eng,clubs,Yeovil Town,56,2013-14,2023-24,segunda | copa
+eng:York City FC,eng,clubs,York City,8,2018-19,2024-25,copa
+es:AD Alcorcón,es,clubs,AD Alcorcón,430,2013-14,2024-25,segunda | copa
+es:AD CF Épila,es,sin ficha,AD CF Épila,1,2020-21,2020-21,copa
+es:AD Ceuta FC,es,manual,AD Ceuta FC,48,2022-23,2025-26,segunda | copa
+es:AD Llerenense,es,sin ficha,AD Llerenense,1,2023-24,2023-24,copa
+es:AD San Juan,es,sin ficha,AD San Juan,3,2020-21,2022-23,copa
+es:AD Tardienta,es,sin ficha,AD Tardienta,2,2023-24,2023-24,copa
+es:AUGC Deportiva Ceuta,es,sin ficha,AUGC Deportiva Ceuta,1,2020-21,2020-21,copa
+es:Albacete Balompié,es,clubs,Albacete,427,2014-15,2025-26,segunda | copa
+es:Algeciras CF,es,clubs,Algeciras CF,1,2021-22,2021-22,copa
+es:Anaitasuna FT,es,sin ficha,Anaitasuna FT,2,2020-21,2020-21,copa
+es:Antequera CF,es,sin ficha,Antequera CF,2,2023-24,2023-24,copa
+es:Arandina CF,es,sin ficha,Arandina CF,3,2023-24,2023-24,copa
+es:Arenas de Getxo,es,sin ficha,Arenas de Getxo,2,2022-23,2022-23,copa
+es:Arosa SC,es,sin ficha,Arosa SC,2,2023-24,2023-24,copa
+es:Astur CF,es,sin ficha,Astur CF,2,2024-25,2024-25,copa
+es:Atarfe Industrial CF,es,sin ficha,Atarfe Industrial CF,1,2021-22,2021-22,copa
+es:Athletic Club Bilbao,es,clubs,Athletic Bilbao | Athletic Club,588,2013-14,2026-27,primera | copa | champions | europa_league
+es:Athletic Club Bilbao B,es,manual,Athletic Club B,42,2015-16,2015-16,segunda
+es:Atlético Astorga,es,sin ficha,Atlético Astorga,2,2023-24,2023-24,copa
+es:Atlético Espeleño,es,sin ficha,Atlético Espeleño,1,2021-22,2021-22,copa
+es:Atlético Madrid,es,clubs,Atlético Madrid | Atlético de Madrid | Club Atlético de Madrid,684,2013-14,2026-27,primera | copa | champions
+es:Atlético Mancha Real,es,sin ficha,Atlético Mancha Real,3,2021-22,2021-22,copa
+es:Atlético Saguntino,es,sin ficha,Atlético Saguntino,2,2022-23,2022-23,copa
+es:Atlético Sanluqueño CF,es,sin ficha,Atlético Sanluqueño CF,3,2021-22,2023-24,copa
+es:Atlético de Lugones,es,sin ficha,Atlético de Lugones,3,2022-23,2023-24,copa
+es:Atzeneta UE,es,sin ficha,Atzeneta UE,2,2023-24,2023-24,copa
+es:Barakaldo CF,es,sin ficha,Barakaldo CF,3,2023-24,2024-25,copa
+es:Bergantiños FC,es,clubs,Bergantiños FC,3,2021-22,2024-25,copa
+es:Burgos CF,es,clubs,Burgos CF,221,2020-21,2025-26,segunda | copa
+es:CA Antoniano,es,clubs,CA Antoniano,1,2023-24,2023-24,copa
+es:CA Cirbonero,es,sin ficha,CA Cirbonero,1,2022-23,2022-23,copa
+es:CA Osasuna,es,clubs,CA Osasuna,570,2013-14,2026-27,primera | segunda | copa
+es:CA Pulpileño,es,sin ficha,CA Pulpileño,2,2020-21,2021-22,copa
+es:CD Alcoyano,es,clubs,CD Alcoyano,7,2020-21,2021-22,copa
+es:CD Aldeano,es,sin ficha,CD Aldeano,1,2021-22,2021-22,copa
+es:CD Alfaro,es,sin ficha,CD Alfaro,2,2022-23,2024-25,copa
+es:CD Algar,es,sin ficha,CD Algar,2,2022-23,2022-23,copa
+es:CD Amigó,es,sin ficha,CD Amigó,1,2022-23,2022-23,copa
+es:CD Arenteiro,es,sin ficha,CD Arenteiro,6,2021-22,2023-24,copa
+es:CD Arnedo,es,sin ficha,CD Arnedo,2,2022-23,2022-23,copa
+es:CD Atlético Baleares,es,clubs,Atlético Baleares,6,2020-21,2022-23,copa
+es:CD Atlético Paso,es,sin ficha,CD Atlético Paso,3,2022-23,2024-25,copa
+es:CD Aurrerá de Vitoria,es,sin ficha,CD Aurrerá de Vitoria,1,2024-25,2024-25,copa
+es:CD Autol,es,sin ficha,CD Autol,2,2022-23,2022-23,copa
+es:CD Azuaga,es,sin ficha,CD Azuaga,1,2023-24,2023-24,copa
+es:CD Badajoz,es,clubs,CD Badajoz,2,2020-21,2021-22,copa
+es:CD Baztán,es,sin ficha,CD Baztán,1,2024-25,2024-25,copa
+es:CD Boiro,es,sin ficha,CD Boiro,2,2023-24,2023-24,copa
+es:CD Brea,es,sin ficha,CD Brea,1,2021-22,2021-22,copa
+es:CD Buñol,es,sin ficha,CD Buñol,4,2020-21,2023-24,copa
+es:CD Calahorra,es,clubs,CD Calahorra,2,2020-21,2021-22,copa
+es:CD Cantolagua,es,sin ficha,CD Cantolagua,2,2020-21,2020-21,copa
+es:CD Cardassar,es,sin ficha,CD Cardassar,3,2020-21,2022-23,copa
+es:CD Castellón,es,clubs,CD Castellón,135,2020-21,2025-26,segunda | copa
+es:CD Cayón,es,sin ficha,CD Cayón,3,2021-22,2023-24,copa
+es:CD Cazalegas,es,sin ficha,CD Cazalegas,2,2022-23,2022-23,copa
+es:CD Colegios Diocesanos,es,sin ficha,CD Colegios Diocesanos,1,2020-21,2020-21,copa
+es:CD Coria,es,sin ficha,CD Coria,4,2020-21,2024-25,copa
+es:CD Cortes,es,sin ficha,CD Cortes,1,2024-25,2024-25,copa
+es:CD Covadonga,es,sin ficha,CD Covadonga,1,2023-24,2023-24,copa
+es:CD Cristo Atlético,es,sin ficha,CD Cristo Atlético,3,2021-22,2022-23,copa
+es:CD Cuarte,es,sin ficha,CD Cuarte,1,2024-25,2024-25,copa
+es:CD Diocesano,es,sin ficha,CD Diocesano,2,2022-23,2022-23,copa
+es:CD Ebro,es,clubs,CD Ebro,1,2021-22,2021-22,copa
+es:CD El Ejido 2012,es,sin ficha,CD El Ejido 2012,1,2020-21,2020-21,copa
+es:CD Eldense,es,clubs,CD Eldense,93,2021-22,2024-25,segunda | copa
+es:CD Estepona,es,sin ficha,CD Estepona,2,2024-25,2024-25,copa
+es:CD Extremadura,es,sin ficha,CD Extremadura,1,2024-25,2024-25,copa
+es:CD Fuentes,es,sin ficha,CD Fuentes,2,2022-23,2022-23,copa
+es:CD Guadalajara,es,clubs,CD Guadalajara,2,2022-23,2022-23,copa
+es:CD Guijuelo,es,sin ficha,CD Guijuelo,6,2020-21,2024-25,copa
+es:CD Gévora,es,sin ficha,CD Gévora,2,2024-25,2024-25,copa
+es:CD Hernani,es,sin ficha,CD Hernani,1,2021-22,2021-22,copa
+es:CD Hernán Cortés,es,sin ficha,CD Hernán Cortés,2,2023-24,2023-24,copa
+es:CD Huétor Tájar,es,sin ficha,CD Huétor Tájar,1,2022-23,2022-23,copa
+es:CD Ibiza,es,sin ficha,CD Ibiza,6,2020-21,2024-25,copa
+es:CD Injerto,es,sin ficha,CD Injerto,1,2021-22,2021-22,copa
+es:CD Laguna,es,sin ficha,CD Laguna,2,2021-22,2021-22,copa
+es:CD Laredo,es,sin ficha,CD Laredo,2,2020-21,2024-25,copa
+es:CD Lealtad,es,sin ficha,CD Lealtad,2,2020-21,2022-23,copa
+es:CD Leganés,es,clubs,CD Leganés,498,2014-15,2025-26,primera | segunda | copa
+es:CD Los Yébenes-San Bruno,es,sin ficha,CD Los Yébenes-San Bruno,1,2022-23,2022-23,copa
+es:CD Lugo,es,clubs,CD Lugo,428,2013-14,2023-24,segunda | copa
+es:CD Manacor,es,sin ficha,CD Manacor,2,2022-23,2023-24,copa
+es:CD Manchego Ciudad Real,es,sin ficha,CD Manchego Ciudad Real,1,2023-24,2023-24,copa
+es:CD Marchamalo,es,sin ficha,CD Marchamalo,3,2020-21,2021-22,copa
+es:CD Marino,es,sin ficha,CD Marino,1,2020-21,2020-21,copa
+es:CD Mensajero,es,sin ficha,CD Mensajero,2,2021-22,2023-24,copa
+es:CD Mirandés,es,clubs,CD Mirandés,471,2013-14,2025-26,segunda | copa
+es:CD Monte,es,sin ficha,CD Monte,1,2023-24,2023-24,copa
+es:CD Móstoles URJC,es,sin ficha,CD Móstoles URJC,1,2024-25,2024-25,copa
+es:CD Numancia,es,clubs,CD Numancia,299,2013-14,2024-25,segunda | copa
+es:CD Pradejón,es,sin ficha,CD Pradejón,1,2023-24,2023-24,copa
+es:CD Quintanar,es,sin ficha,CD Quintanar,2,2023-24,2023-24,copa
+es:CD Ribadumia,es,sin ficha,CD Ribadumia,2,2020-21,2020-21,copa
+es:CD Rincón,es,sin ficha,CD Rincón,4,2020-21,2022-23,copa
+es:CD San Roque,es,sin ficha,CD San Roque,3,2021-22,2023-24,copa
+es:CD Santa Amalia,es,sin ficha,CD Santa Amalia,2,2022-23,2022-23,copa
+es:CD Santurtzi,es,sin ficha,CD Santurtzi,1,2023-24,2023-24,copa
+es:CD Sauzal,es,sin ficha,CD Sauzal,1,2023-24,2023-24,copa
+es:CD Sonseca,es,sin ficha,CD Sonseca,1,2024-25,2024-25,copa
+es:CD Tenerife,es,clubs,CD Tenerife,518,2013-14,2024-25,segunda | copa
+es:CD Teruel,es,sin ficha,CD Teruel,4,2020-21,2023-24,copa
+es:CD Tudelano,es,sin ficha,CD Tudelano,4,2021-22,2024-25,copa
+es:CD Utrillas,es,sin ficha,CD Utrillas,2,2021-22,2021-22,copa
+es:CD Valle de Egüés,es,sin ficha,CD Valle de Egüés,2,2023-24,2023-24,copa
+es:CD Varea,es,sin ficha,CD Varea,2,2020-21,2023-24,copa
+es:CD Villa de Fortuna,es,sin ficha,CD Villa de Fortuna,2,2021-22,2021-22,copa
+es:CD Villamuriel,es,sin ficha,CD Villamuriel,2,2024-25,2024-25,copa
+es:CD Zirauki,es,sin ficha,CD Zirauki,1,2023-24,2023-24,copa
+es:CD l'Alcora,es,sin ficha,CD l'Alcora,2,2022-23,2022-23,copa
+es:CDA Navalcarnero,es,sin ficha,CDA Navalcarnero,6,2020-21,2023-24,copa
+es:CDE Ursaria,es,sin ficha,CDE Ursaria,1,2023-24,2023-24,copa
+es:CE Andratx,es,sin ficha,CE Andratx,4,2021-22,2023-24,copa
+es:CE Europa,es,sin ficha,CE Europa,4,2021-22,2024-25,copa
+es:CE L'Hospitalet,es,sin ficha,CE L'Hospitalet,2,2020-21,2024-25,copa
+es:CE Manresa,es,sin ficha,CE Manresa,2,2022-23,2023-24,copa
+es:CE Sabadell,es,clubs,CE Sabadell,129,2013-14,2021-22,segunda | copa
+es:CF Badalona Futur,es,sin ficha,CF Badalona Futur,2,2023-24,2024-25,copa
+es:CF Fuenlabrada,es,clubs,CF Fuenlabrada,133,2019-20,2022-23,segunda | copa
+es:CF Intercity,es,sin ficha,CF Intercity,3,2022-23,2022-23,copa
+es:CF Jaraíz,es,sin ficha,CF Jaraíz,1,2021-22,2021-22,copa
+es:CF La Nucía,es,sin ficha,CF La Nucía,5,2020-21,2022-23,copa
+es:CF Lorca Deportiva,es,clubs,Lorca Deportiva,2,2020-21,2023-24,copa
+es:CF Montañesa,es,sin ficha,CF Montañesa,1,2020-21,2020-21,copa
+es:CF Panadería Pulido,es,sin ficha,CF Panadería Pulido,1,2021-22,2021-22,copa
+es:CF Rayo Majadahonda,es,clubs,Rayo Majadahonda,47,2018-19,2022-23,segunda | copa
+es:CF Reus,es,clubs,CF Reus Deportiu,126,2016-17,2018-19,segunda
+es:CF Rusadir,es,sin ficha,CF Rusadir,1,2020-21,2020-21,copa
+es:CF San Agustín,es,sin ficha,CF San Agustín,2,2021-22,2021-22,copa
+es:CF Sporting Mahonés,es,sin ficha,CF Sporting Mahonés,1,2024-25,2024-25,copa
+es:CF Talavera,es,sin ficha,CF Talavera,3,2021-22,2023-24,copa
+es:CF Villanovense,es,clubs,CF Villanovense,3,2020-21,2023-24,copa
+es:CF Vimenor,es,sin ficha,CF Vimenor,1,2022-23,2022-23,copa
+es:CFI Alicante,es,sin ficha,CFI Alicante,2,2021-22,2021-22,copa
+es:CFJ Mollerussa,es,sin ficha,CFJ Mollerussa,4,2021-22,2022-23,copa
+es:CP Cacereño,es,sin ficha,CP Cacereño,7,2021-22,2024-25,copa
+es:CP Chinato,es,sin ficha,CP Chinato,1,2020-21,2020-21,copa
+es:CP Mijas Las Lagunas,es,sin ficha,CP Mijas Las Lagunas,1,2023-24,2023-24,copa
+es:CS Puertollano CF,es,sin ficha,CS Puertollano CF,1,2021-22,2021-22,copa
+es:Ceuta 6 de Junio,es,sin ficha,Ceuta 6 de Junio,4,2021-22,2024-25,copa
+es:Chiclana CF,es,sin ficha,Chiclana CF,4,2023-24,2024-25,copa
+es:Ciudad de Lucena,es,sin ficha,Ciudad de Lucena,2,2020-21,2024-25,copa
+es:Club Portugalete,es,sin ficha,Club Portugalete,2,2020-21,2020-21,copa
+es:Coruxo FC,es,sin ficha,Coruxo FC,2,2020-21,2022-23,copa
+es:Cultural Leonesa,es,clubs,CD Leonesa | Cultural Leonesa,90,2017-18,2025-26,segunda | copa
+es:Cádiz CF,es,clubs,Cádiz CF,417,2016-17,2025-26,primera | segunda | copa
+es:Córdoba CF,es,clubs,Córdoba CF,338,2013-14,2025-26,primera | segunda | copa
+es:DUX Logroño,es,sin ficha,DUX Logroño,1,2024-25,2024-25,copa
+es:Deportiva Minera,es,sin ficha,Deportiva Minera,3,2024-25,2024-25,copa
+es:Deportivo Alavés,es,clubs,CD Alavés | Deportivo Alavés,563,2013-14,2026-27,primera | segunda | copa
+es:Deportivo Murcia,es,sin ficha,Deportivo Murcia,2,2023-24,2023-24,copa
+es:Dinamo San Juan,es,sin ficha,Dinamo San Juan,1,2022-23,2022-23,copa
+es:Don Benito,es,sin ficha,Don Benito,1,2024-25,2024-25,copa
+es:EF Dolorense,es,sin ficha,EF Dolorense,1,2024-25,2024-25,copa
+es:Elche CF,es,clubs,Elche CF,535,2013-14,2026-27,primera | segunda | copa
+es:Extremadura UD,es,clubs,Extremadura UD,86,2018-19,2021-22,segunda | copa
+es:FC Barcelona,es,clubs,Barcelona | FC Barcelona,692,2013-14,2026-27,primera | copa | champions | europa_league
+es:FC Barcelona B,es,clubs,FC Barcelona B,126,2013-14,2017-18,segunda
+es:FC Cartagena,es,clubs,FC Cartagena,223,2020-21,2024-25,segunda | copa
+es:Getafe CF,es,clubs,Getafe CF,552,2013-14,2026-27,primera | segunda | copa
+es:Gimnàstic Tarragona,es,manual,Gimnàstic de Tarragona,175,2015-16,2024-25,segunda | copa
+es:Gimnástica Segoviana,es,clubs,Gimnástica Segoviana,4,2020-21,2024-25,copa
+es:Gimnástica Torrelavega,es,sin ficha,Gimnástica Torrelavega,2,2020-21,2022-23,copa
+es:Girona FC,es,clubs,Girona FC,547,2013-14,2025-26,primera | segunda | copa | champions
+es:Granada CF,es,clubs,Granada CF,539,2013-14,2025-26,primera | segunda | copa | europa_league
+es:Haro Deportivo,es,sin ficha,Haro Deportivo,2,2020-21,2020-21,copa
+es:Huracán Melilla,es,sin ficha,Huracán Melilla,2,2021-22,2021-22,copa
+es:Hércules CF,es,clubs,Hércules CF,45,2013-14,2024-25,segunda | copa
+es:Inter de Madrid,es,sin ficha,Inter de Madrid,2,2020-21,2021-22,copa
+es:Jove Español,es,sin ficha,Jove Español,1,2024-25,2024-25,copa
+es:Juventud Torremolinos,es,sin ficha,Juventud Torremolinos,3,2022-23,2024-25,copa
+es:Las Rozas CF,es,sin ficha,Las Rozas CF,4,2020-21,2024-25,copa
+es:Levante UD,es,clubs,Levante UD,564,2013-14,2026-27,primera | segunda | copa
+es:Linares Deportivo,es,sin ficha,Linares Deportivo,10,2020-21,2023-24,copa
+es:Lleida Esportiu,es,clubs,Lleida Esportiu,3,2020-21,2024-25,copa
+es:Lorca FC (2003-2022),es,manual,Lorca FC,42,2017-18,2017-18,segunda
+es:Manises CF,es,sin ficha,Manises CF,2,2024-25,2024-25,copa
+es:Marbella FC,es,sin ficha,Marbella FC,6,2020-21,2024-25,copa
+es:Melilla CD,es,sin ficha,Melilla CD,3,2022-23,2024-25,copa
+es:Miengo FC,es,sin ficha,Miengo FC,1,2020-21,2020-21,copa
+es:Montilla CF,es,sin ficha,Montilla CF,1,2022-23,2022-23,copa
+es:Mora CF,es,sin ficha,Mora CF,1,2021-22,2021-22,copa
+es:Málaga CF,es,clubs,Málaga CF,533,2013-14,2026-27,primera | segunda | copa
+es:Mérida AD,es,clubs,Mérida AD,2,2022-23,2022-23,copa
+es:Móstoles CF,es,sin ficha,Móstoles CF,1,2020-21,2020-21,copa
+es:Nalón CF,es,sin ficha,Nalón CF,1,2021-22,2021-22,copa
+es:Náxara CD,es,sin ficha,Náxara CD,2,2021-22,2023-24,copa
+es:Ontiñena CF,es,sin ficha,Ontiñena CF,2,2024-25,2024-25,copa
+es:Orihuela CF,es,sin ficha,Orihuela CF,4,2023-24,2024-25,copa
+es:Ourense CF,es,sin ficha,Ourense CF,6,2020-21,2024-25,copa
+es:Parla Escuela,es,sin ficha,Parla Escuela,2,2024-25,2024-25,copa
+es:Penya Independent,es,sin ficha,Penya Independent,1,2021-22,2021-22,copa
+es:Peña Deportiva,es,sin ficha,Peña Deportiva,5,2020-21,2023-24,copa
+es:Peña Sport FC,es,sin ficha,Peña Sport FC,1,2021-22,2021-22,copa
+es:Playas de Sotavento,es,sin ficha,Playas de Sotavento,1,2024-25,2024-25,copa
+es:Pontevedra CF,es,clubs,Pontevedra CF,9,2020-21,2024-25,copa
+es:Quintanar del Rey,es,sin ficha,Quintanar del Rey,2,2020-21,2022-23,copa
+es:RB Linense,es,sin ficha,RB Linense,1,2020-21,2020-21,copa
+es:RC Celta Vigo,es,manual,RC Celta | RC Celta de Vigo,549,2013-14,2026-27,primera | copa
+es:RCD Espanyol,es,clubs,Espanyol Barcelona | RCD Espanyol | RCD Espanyol de Barcelona,556,2013-14,2026-27,primera | segunda | copa
+es:RCD La Coruña,es,clubs,Deportivo La Coruña | RC Deportivo La Coruña,408,2013-14,2026-27,primera | segunda | copa
+es:RCD Mallorca,es,clubs,RCD Mallorca,500,2013-14,2025-26,primera | segunda | copa
+es:Racing Ferrol,es,clubs,Racing Ferrol,92,2021-22,2024-25,segunda | copa
+es:Racing Murcia FC,es,sin ficha,Racing Murcia FC,2,2020-21,2020-21,copa
+es:Racing Rioja CF,es,sin ficha,Racing Rioja CF,4,2020-21,2022-23,copa
+es:Rayo Vallecano,es,clubs,Rayo Vallecano | Rayo Vallecano de Madrid,572,2013-14,2026-27,primera | segunda | copa | previa_conference
+es:Real Avilés,es,sin ficha,Real Avilés,1,2023-24,2023-24,copa
+es:Real Betis,es,clubs,Real Betis | Real Betis Balompié,601,2013-14,2026-27,primera | segunda | copa | europa_league | conference | previa_conference
+es:Real Jaén CF,es,clubs,Real Jaén,44,2013-14,2024-25,segunda | copa
+es:Real Madrid,es,manual,Real Madrid | Real Madrid C.F. | Real Madrid CF,708,2013-14,2026-27,primera | copa | champions
+es:Real Madrid Castilla,es,clubs,Real Madrid Castilla,42,2013-14,2013-14,segunda
+es:Real Murcia CF,es,clubs,Real Murcia,44,2013-14,2023-24,segunda | copa
+es:Real Oviedo,es,clubs,Real Oviedo,467,2015-16,2025-26,primera | segunda | copa
+es:Real Racing Santander,es,clubs,Racing Santander | Real Racing Club de Santander,296,2014-15,2026-27,primera | segunda | copa
+es:Real Sociedad,es,clubs,Real Sociedad | Real Sociedad de Fútbol,608,2013-14,2026-27,primera | copa | champions | europa_league
+es:Real Sociedad B,es,clubs,Real Sociedad B,84,2021-22,2025-26,segunda
+es:Real Titánico,es,sin ficha,Real Titánico,1,2020-21,2020-21,copa
+es:Real Unión,es,clubs,Real Unión,3,2021-22,2022-23,copa
+es:Real Valladolid CF,es,clubs,Real Valladolid | Real Valladolid CF,537,2013-14,2025-26,primera | segunda | copa
+es:Real Zaragoza,es,clubs,Real Zaragoza,555,2013-14,2025-26,segunda | copa
+es:Real Ávila CF,es,sin ficha,Real Ávila CF,2,2024-25,2024-25,copa
+es:Recreativo Huelva,es,clubs,Recreativo Huelva,86,2013-14,2023-24,segunda | copa
+es:Rotlet Molinar,es,sin ficha,Rotlet Molinar,1,2023-24,2023-24,copa
+es:SD Almazán,es,sin ficha,SD Almazán,1,2022-23,2022-23,copa
+es:SD Amorebieta,es,clubs,SD Amorebieta,92,2020-21,2024-25,segunda | copa
+es:SD Beasain,es,sin ficha,SD Beasain,2,2022-23,2024-25,copa
+es:SD Compostela,es,clubs,SD Compostela,3,2020-21,2024-25,copa
+es:SD Eibar,es,clubs,SD Eibar,530,2013-14,2025-26,primera | segunda | copa
+es:SD Ejea,es,sin ficha,SD Ejea,2,2024-25,2024-25,copa
+es:SD Gernika,es,sin ficha,SD Gernika,4,2021-22,2023-24,copa
+es:SD Huesca,es,clubs,SD Huesca,465,2015-16,2025-26,primera | segunda | copa
+es:SD Leioa,es,sin ficha,SD Leioa,2,2020-21,2021-22,copa
+es:SD Logroñés,es,clubs,SD Logroñés,2,2020-21,2021-22,copa
+es:SD Ponferradina,es,clubs,SD Ponferradina,303,2013-14,2024-25,segunda | copa
+es:SD Solares,es,sin ficha,SD Solares,2,2021-22,2021-22,copa
+es:SD Tarazona,es,sin ficha,SD Tarazona,2,2020-21,2023-24,copa
+es:Salamanca CF UDS,es,sin ficha,Salamanca CF UDS,2,2024-25,2024-25,copa
+es:San Fernando CD,es,sin ficha,San Fernando CD,2,2020-21,2021-22,copa
+es:San Tirso SD,es,sin ficha,San Tirso SD,2,2024-25,2024-25,copa
+es:Selaya FC,es,sin ficha,Selaya FC,1,2024-25,2024-25,copa
+es:Sestao River,es,sin ficha,Sestao River,5,2020-21,2023-24,copa
+es:Sevilla FC,es,clubs,Sevilla | Sevilla FC,619,2013-14,2026-27,primera | copa | champions | europa_league
+es:Sevilla FC B,es,clubs,Sevilla Atlético,84,2016-17,2017-18,segunda
+es:Sporting Gijón,es,clubs,Sporting Gijón,553,2013-14,2025-26,primera | segunda | copa
+es:Terrassa FC,es,clubs,Terrassa FC,3,2020-21,2023-24,copa
+es:Turégano CF,es,sin ficha,Turégano CF,3,2022-23,2023-24,copa
+es:UB Conquense,es,sin ficha,UB Conquense,2,2024-25,2024-25,copa
+es:UCAM Murcia,es,clubs,UCAM Murcia CF,45,2016-17,2023-24,segunda | copa
+es:UD Almería,es,clubs,UD Almería,545,2013-14,2025-26,primera | segunda | copa
+es:UD Alzira,es,sin ficha,UD Alzira,2,2021-22,2022-23,copa
+es:UD Barbadás,es,sin ficha,UD Barbadás,2,2022-23,2022-23,copa
+es:UD Barbastro,es,sin ficha,UD Barbastro,6,2023-24,2024-25,copa
+es:UD Guía,es,sin ficha,UD Guía,1,2020-21,2020-21,copa
+es:UD Ibiza,es,clubs,UD Ibiza,93,2020-21,2024-25,segunda | copa
+es:UD Lanzarote,es,sin ficha,UD Lanzarote,1,2024-25,2024-25,copa
+es:UD Las Palmas,es,clubs,UD Las Palmas,538,2013-14,2025-26,primera | segunda | copa
+es:UD Llanera,es,sin ficha,UD Llanera,4,2020-21,2024-25,copa
+es:UD Logroñés,es,clubs,UD Logroñés,51,2020-21,2024-25,segunda | copa
+es:UD Melilla,es,clubs,UD Melilla,2,2023-24,2023-24,copa
+es:UD Montijo,es,sin ficha,UD Montijo,1,2021-22,2021-22,copa
+es:UD Mutilvera,es,sin ficha,UD Mutilvera,2,2020-21,2020-21,copa
+es:UD Poblense,es,sin ficha,UD Poblense,2,2020-21,2024-25,copa
+es:UD SS Reyes,es,sin ficha,UD SS Reyes,3,2021-22,2024-25,copa
+es:UD San Pedro,es,sin ficha,UD San Pedro,2,2024-25,2024-25,copa
+es:UD Socuéllamos,es,clubs,UD Socuéllamos,2,2020-21,2020-21,copa
+es:UD Tomares,es,sin ficha,UD Tomares,2,2020-21,2020-21,copa
+es:UE Cornellà,es,sin ficha,UE Cornellà,4,2020-21,2021-22,copa
+es:UE Llagostera,es,clubs,UE Llagostera,85,2014-15,2020-21,segunda | copa
+es:UE Olot,es,sin ficha,UE Olot,5,2020-21,2024-25,copa
+es:UE Rubí,es,sin ficha,UE Rubí,2,2023-24,2023-24,copa
+es:UE Sant Andreu,es,clubs,UE Sant Andreu,2,2024-25,2024-25,copa
+es:UE Vic,es,sin ficha,UE Vic,2,2024-25,2024-25,copa
+es:UM Escobedo,es,clubs,UM Escobedo,1,2024-25,2024-25,copa
+es:UP Langreo,es,sin ficha,UP Langreo,1,2024-25,2024-25,copa
+es:Unami CP,es,sin ficha,Unami CP,2,2021-22,2021-22,copa
+es:Unionistas CF,es,sin ficha,Unionistas CF,8,2021-22,2024-25,copa
+es:Universitario FC,es,sin ficha,Universitario FC,1,2022-23,2022-23,copa
+es:Unión Adarve,es,sin ficha,Unión Adarve,2,2021-22,2022-23,copa
+es:Unión Club Ceares,es,sin ficha,Unión Club Ceares,1,2021-22,2021-22,copa
+es:Unión Zona Norte,es,sin ficha,Unión Zona Norte,1,2023-24,2023-24,copa
+es:Utebo FC,es,sin ficha,Utebo FC,3,2022-23,2024-25,copa
+es:Utrera CD,es,sin ficha,Utrera CD,1,2022-23,2022-23,copa
+es:Valencia CF,es,clubs,Valencia CF,576,2013-14,2026-27,primera | copa | champions
+es:Velarde CF,es,sin ficha,Velarde CF,2,2022-23,2022-23,copa
+es:Victoria CF,es,sin ficha,Victoria CF,2,2021-22,2021-22,copa
+es:Villarreal CF,es,clubs,Villarreal | Villarreal CF,600,2013-14,2026-27,primera | copa | champions | europa_league | conference
+es:Villarreal CF B,es,clubs,Villarreal CF B,84,2022-23,2023-24,segunda
+es:Vélez CF,es,sin ficha,Vélez CF,1,2021-22,2021-22,copa
+es:Xerez CD,es,clubs,Xerez CD,1,2024-25,2024-25,copa
+es:Xerez DFC,es,sin ficha,Xerez DFC,1,2021-22,2021-22,copa
+es:Yeclano Deportivo,es,sin ficha,Yeclano Deportivo,7,2020-21,2024-25,copa
+es:Zamora CF,es,clubs,Zamora CF,8,2020-21,2024-25,copa
+es:Águilas FC,es,sin ficha,Águilas FC,3,2021-22,2024-25,copa
+fi:FC Ilves,fi,clubs,Ilves Tampere,8,2024-25,2025-26,previa_europa_league | previa_conference
+fi:HJK Helsinki,fi,clubs,HJK Helsinki,34,2021-22,2025-26,europa_league | conference | previa_champions | previa_conference
+fi:KuPS Kuopio,fi,clubs,Kuopion PS,12,2024-25,2025-26,previa_champions | previa_europa_league | previa_conference
+fi:SJK Seinäjoki,fi,clubs,SJK Seinäjoki,2,2025-26,2025-26,previa_conference
+fi:Vaasan Palloseura,fi,clubs,Vaasan PS,2,2024-25,2024-25,previa_conference
+fo:B36 Tórshavn,fo,clubs,B36 Tórshavn,2,2024-25,2024-25,previa_conference
+fo:HB Tórshavn,fo,clubs,HB Tórshavn,4,2024-25,2025-26,previa_conference
+fo:KÍ Klaksvík,fo,clubs,KÍ Klaksvík,20,2023-24,2025-26,conference | previa_champions | previa_europa_league | previa_conference
+fo:NSÍ Runavík,fo,clubs,NSÍ Runavík,2,2025-26,2025-26,previa_conference
+fo:Víkingur Gøta,fo,clubs,Víkingur,8,2024-25,2025-26,previa_champions | previa_conference
+fr:AC Ajaccio,fr,clubs,AC Ajaccio,415,2014-15,2024-25,primera | segunda | copa
+fr:AC Arles-Avignon,fr,clubs,AC Arles-Avignon,39,2014-15,2024-25,segunda | copa
+fr:AC Paris 15,fr,sin ficha,AC Paris 15,1,2024-25,2024-25,copa
+fr:AJ Auxerre,fr,clubs,AJ Auxerre | Auxerre,483,2014-15,2026-27,primera | segunda | copa
+fr:AS Beauvais,fr,sin ficha,AS Beauvais,2,2024-25,2024-25,copa
+fr:AS Béziers,fr,clubs,AS Béziers,38,2018-19,2018-19,segunda
+fr:AS Cannes,fr,clubs,AS Cannes,7,2024-25,2024-25,copa
+fr:AS Dragon,fr,sin ficha,AS Dragon,2,2024-25,2024-25,copa
+fr:AS Ginglin Cesson,fr,sin ficha,AS Ginglin Cesson,2,2024-25,2024-25,copa
+fr:AS Guereins,fr,sin ficha,AS Guereins,1,2024-25,2024-25,copa
+fr:AS Montferrand,fr,sin ficha,AS Montferrand,1,2024-25,2024-25,copa
+fr:AS Nancy Lorraine,fr,clubs,AS Nancy Lorraine,340,2014-15,2025-26,primera | segunda | copa
+fr:AS Saint-Étienne,fr,clubs,AS Saint-Étienne,449,2014-15,2025-26,primera | segunda | copa
+fr:AS Samaritaine,fr,sin ficha,AS Samaritaine,1,2024-25,2024-25,copa
+fr:AS Vitré,fr,sin ficha,AS Vitré,1,2024-25,2024-25,copa
+fr:ASC Biesheim,fr,sin ficha,ASC Biesheim,1,2024-25,2024-25,copa
+fr:ASJR Football,fr,sin ficha,ASJR Football,1,2024-25,2024-25,copa
+fr:Aigles d'Or de Mana,fr,sin ficha,Aigles d'Or de Mana,1,2024-25,2024-25,copa
+fr:Amiens SC,fr,clubs,Amiens SC,375,2016-17,2025-26,primera | segunda | copa
+fr:Angers SCO,fr,clubs,Angers SCO,486,2014-15,2026-27,primera | segunda | copa
+fr:Angoulême-Soyaux Charente,fr,clubs,Angoulême CFC,2,2024-25,2024-25,copa
+fr:Arras Football,fr,sin ficha,Arras Football,1,2024-25,2024-25,copa
+fr:Association Still-Mutzig,fr,sin ficha,Association Still-Mutzig,3,2024-25,2024-25,copa
+fr:Avenir Mourenxois,fr,sin ficha,Avenir Mourenxois,1,2024-25,2024-25,copa
+fr:Aviron Bayonnais,fr,sin ficha,Aviron Bayonnais,1,2024-25,2024-25,copa
+fr:Biars-Bretenoux,fr,sin ficha,Biars-Bretenoux,1,2024-25,2024-25,copa
+fr:Bourg-en-Bresse 01,fr,clubs,FC Bourg-Péronnas,114,2015-16,2017-18,segunda
+fr:C'Chartres Football,fr,sin ficha,C'Chartres Football,1,2024-25,2024-25,copa
+fr:CA Boulay,fr,sin ficha,CA Boulay,1,2024-25,2024-25,copa
+fr:CG Haubourdin,fr,sin ficha,CG Haubourdin,1,2024-25,2024-25,copa
+fr:CO Les Ulis,fr,sin ficha,CO Les Ulis,1,2024-25,2024-25,copa
+fr:COBSP Football,fr,sin ficha,COBSP Football,1,2024-25,2024-25,copa
+fr:CS Blénod et Pont-á-Mousson,fr,sin ficha,CS Blénod et Pont-á-Mousson,1,2024-25,2024-25,copa
+fr:CS Brétigny,fr,sin ficha,CS Brétigny,1,2024-25,2024-25,copa
+fr:CS Feytiat,fr,sin ficha,CS Feytiat,1,2024-25,2024-25,copa
+fr:CS Moulien,fr,sin ficha,CS Moulien,1,2024-25,2024-25,copa
+fr:Calais Beau Marais,fr,sin ficha,Calais Beau Marais,2,2024-25,2024-25,copa
+fr:Canet Roussillon,fr,sin ficha,Canet Roussillon,1,2024-25,2024-25,copa
+fr:Cannet Rocheville,fr,sin ficha,Cannet Rocheville,1,2024-25,2024-25,copa
+fr:Carnoux FC,fr,sin ficha,Carnoux FC,2,2024-25,2024-25,copa
+fr:Cazaux Olympique,fr,sin ficha,Cazaux Olympique,1,2024-25,2024-25,copa
+fr:Chambéry SF,fr,sin ficha,Chambéry SF,2,2024-25,2024-25,copa
+fr:Chamois Niortais FC,fr,clubs,Chamois Niortais,343,2014-15,2024-25,segunda | copa
+fr:Clermont Foot 63,fr,clubs,Clermont Foot 63,447,2014-15,2025-26,primera | segunda | copa
+fr:Cluses-Scionzier FC,fr,sin ficha,Cluses-Scionzier FC,2,2024-25,2024-25,copa
+fr:Diables Noirs,fr,sin ficha,Diables Noirs,2,2024-25,2024-25,copa
+fr:Dijon FCO,fr,clubs,Dijon FCO,345,2014-15,2024-25,primera | segunda | copa
+fr:Dinan Léhon,fr,sin ficha,Dinan Léhon,2,2024-25,2024-25,copa
+fr:EA Guingamp,fr,clubs,EA Guingamp,454,2014-15,2025-26,primera | segunda | copa
+fr:ES Beaumont Saint-Cyr,fr,sin ficha,ES Beaumont Saint-Cyr,2,2024-25,2024-25,copa
+fr:ES Grau-du-Roi,fr,sin ficha,ES Grau-du-Roi,1,2024-25,2024-25,copa
+fr:ES Thaon,fr,sin ficha,ES Thaon,4,2024-25,2024-25,copa
+fr:ES Troyes AC,fr,clubs,ES Troyes AC | ESTAC Troyes,487,2014-15,2026-27,primera | segunda | copa
+fr:ESA Linas-Montlhéry,fr,sin ficha,ESA Linas-Montlhéry,1,2024-25,2024-25,copa
+fr:ESB Marboz,fr,sin ficha,ESB Marboz,1,2024-25,2024-25,copa
+fr:ESOF La Roche,fr,sin ficha,ESOF La Roche,2,2024-25,2024-25,copa
+fr:Entente Feignies Aulnoye,fr,sin ficha,Entente Feignies Aulnoye,3,2024-25,2024-25,copa
+fr:Etoile Club Anstaing Chéreng,fr,sin ficha,Etoile Club Anstaing Chéreng,1,2024-25,2024-25,copa
+fr:FA Illkirch Graffenstaden,fr,sin ficha,FA Illkirch Graffenstaden,1,2024-25,2024-25,copa
+fr:FC 93 Bobigny,fr,sin ficha,FC 93 Bobigny,3,2024-25,2024-25,copa
+fr:FC Allobroges Asafia,fr,sin ficha,FC Allobroges Asafia,1,2024-25,2024-25,copa
+fr:FC Annecy,fr,clubs,FC Annecy,148,2022-23,2025-26,segunda | copa
+fr:FC Bourgoin-Jallieu,fr,sin ficha,FC Bourgoin-Jallieu,5,2024-25,2024-25,copa
+fr:FC Bressuire,fr,sin ficha,FC Bressuire,1,2024-25,2024-25,copa
+fr:FC Chambly,fr,clubs,FC Chambly,76,2019-20,2020-21,segunda
+fr:FC Chaumont,fr,sin ficha,FC Chaumont,1,2024-25,2024-25,copa
+fr:FC Comtal,fr,sin ficha,FC Comtal,1,2024-25,2024-25,copa
+fr:FC Espaly,fr,sin ficha,FC Espaly,4,2024-25,2024-25,copa
+fr:FC Fief-Gesté,fr,sin ficha,FC Fief-Gesté,1,2024-25,2024-25,copa
+fr:FC Fleury 91,fr,sin ficha,FC Fleury 91,1,2024-25,2024-25,copa
+fr:FC Foron,fr,sin ficha,FC Foron,1,2024-25,2024-25,copa
+fr:FC Freyming,fr,sin ficha,FC Freyming,1,2024-25,2024-25,copa
+fr:FC Grandvillars,fr,sin ficha,FC Grandvillars,1,2024-25,2024-25,copa
+fr:FC Gueugnon,fr,clubs,FC Gueugnon,1,2024-25,2024-25,copa
+fr:FC Hettange Grande,fr,sin ficha,FC Hettange Grande,1,2024-25,2024-25,copa
+fr:FC Istres,fr,clubs,FC Istres,2,2024-25,2024-25,copa
+fr:FC Lorient,fr,clubs,FC Lorient,482,2014-15,2026-27,primera | segunda | copa
+fr:FC Marmande 47,fr,sin ficha,FC Marmande 47,3,2024-25,2024-25,copa
+fr:FC Martigues,fr,clubs,FC Martigues,37,2024-25,2024-25,segunda | copa
+fr:FC Metz,fr,clubs,FC Metz,447,2014-15,2025-26,primera | segunda | copa
+fr:FC Nantes,fr,clubs,FC Nantes,454,2014-15,2025-26,primera | copa | europa_league
+fr:FC PRJ,fr,sin ficha,FC PRJ,1,2024-25,2024-25,copa
+fr:FC Porto Portugais d'Amiens,fr,sin ficha,FC Porto Portugais d'Amiens,1,2024-25,2024-25,copa
+fr:FC Raismes,fr,sin ficha,FC Raismes,1,2024-25,2024-25,copa
+fr:FC Rouen,fr,clubs,FC Rouen 1899,2,2024-25,2024-25,copa
+fr:FC Saint-Cyr Collonges,fr,sin ficha,FC Saint-Cyr Collonges,1,2024-25,2024-25,copa
+fr:FC Saint-Lô Manche,fr,sin ficha,FC Saint-Lô Manche,1,2024-25,2024-25,copa
+fr:FC Serquigny-Nassandres,fr,sin ficha,FC Serquigny-Nassandres,1,2024-25,2024-25,copa
+fr:FC Sochaux-Montbéliard,fr,clubs,FC Sochaux,346,2014-15,2024-25,segunda | copa
+fr:FC Valdahon Vercel,fr,sin ficha,FC Valdahon Vercel,1,2024-25,2024-25,copa
+fr:FC Versailles,fr,clubs,FC Versailles,2,2024-25,2024-25,copa
+fr:FC Vesoul,fr,sin ficha,FC Vesoul,1,2024-25,2024-25,copa
+fr:FC Villefranche,fr,clubs,FC Villefranche Beaujolais,1,2024-25,2024-25,copa
+fr:FCE Mérignac Arlac,fr,sin ficha,FCE Mérignac Arlac,1,2024-25,2024-25,copa
+fr:FCM Aubervilliers,fr,sin ficha,FCM Aubervilliers,2,2024-25,2024-25,copa
+fr:FCSR Haguenau,fr,sin ficha,FCSR Haguenau,4,2024-25,2024-25,copa
+fr:FCSR Obernai,fr,sin ficha,FCSR Obernai,1,2024-25,2024-25,copa
+fr:GFA Rumilly Vallières,fr,sin ficha,GFA Rumilly Vallières,2,2024-25,2024-25,copa
+fr:GFC Ajaccio,fr,manual,Gazélec FC Ajaccio,190,2014-15,2018-19,primera | segunda
+fr:GOAL FC,fr,clubs,GOAL FC,3,2024-25,2024-25,copa
+fr:Gallia Lucciana,fr,sin ficha,Gallia Lucciana,2,2024-25,2024-25,copa
+fr:Girondins de Bordeaux,fr,clubs,Girondins Bordeaux,383,2014-15,2024-25,primera | segunda | copa
+fr:Grenoble Foot 38,fr,clubs,Grenoble Foot 38,299,2018-19,2025-26,segunda | copa
+fr:Hauts Lyonnais,fr,sin ficha,Hauts Lyonnais,3,2024-25,2024-25,copa
+fr:Houilles AC,fr,sin ficha,Houilles AC,1,2024-25,2024-25,copa
+fr:JA Drancy,fr,sin ficha,JA Drancy,3,2024-25,2024-25,copa
+fr:JS Saint-Pierroise,fr,sin ficha,JS Saint-Pierroise,1,2024-25,2024-25,copa
+fr:Jeunesse Evolution,fr,sin ficha,Jeunesse Evolution,2,2024-25,2024-25,copa
+fr:Jura Dolois,fr,sin ficha,Jura Dolois,1,2024-25,2024-25,copa
+fr:Jura Sud,fr,sin ficha,Jura Sud,2,2024-25,2024-25,copa
+fr:L'Union Saint-Jean FC,fr,sin ficha,L'Union Saint-Jean FC,3,2024-25,2024-25,copa
+fr:LB Châteauroux,fr,clubs,LB Châteauroux,190,2014-15,2020-21,segunda
+fr:La Roche VF,fr,sin ficha,La Roche VF,3,2024-25,2024-25,copa
+fr:Le Havre AC,fr,clubs,Havre AC | Le Havre | Le Havre AC,479,2014-15,2026-27,primera | segunda | copa
+fr:Le Mans FC,fr,clubs,Le Mans FC,111,2019-20,2026-27,primera | segunda | copa
+fr:Le Puy Foot 43,fr,sin ficha,Le Puy Foot 43,4,2024-25,2024-25,copa
+fr:Le Touquet-Paris-Plage AC,fr,sin ficha,Le Touquet-Paris-Plage AC,2,2024-25,2024-25,copa
+fr:Lempdes SF,fr,sin ficha,Lempdes SF,1,2024-25,2024-25,copa
+fr:Liancourt Clermont,fr,sin ficha,Liancourt Clermont,2,2024-25,2024-25,copa
+fr:Lille OSC,fr,clubs,Lille | Lille OSC,527,2014-15,2026-27,primera | copa | champions | europa_league | conference | previa_champions
+fr:Luneville,fr,sin ficha,Luneville,2,2024-25,2024-25,copa
+fr:MOS Caen,fr,sin ficha,MOS Caen,1,2024-25,2024-25,copa
+fr:Marignane GCB,fr,clubs,Marignane Gignac,1,2024-25,2024-25,copa
+fr:Montpellier HSC,fr,clubs,Montpellier HSC,445,2014-15,2025-26,primera | segunda | copa
+fr:Nîmes Olympique,fr,clubs,Nîmes Olympique,342,2014-15,2022-23,primera | segunda
+fr:OC Cesson-Sévigné,fr,sin ficha,OC Cesson-Sévigné,2,2024-25,2024-25,copa
+fr:OGC Nice,fr,clubs,OGC Nice,507,2014-15,2026-27,primera | copa | europa_league | conference | previa_champions
+fr:Olympique Alès,fr,sin ficha,Olympique Alès,2,2024-25,2024-25,copa
+fr:Olympique Charleville Prix AM,fr,sin ficha,Olympique Charleville Prix AM,1,2024-25,2024-25,copa
+fr:Olympique Lyonnais,fr,clubs,Olympique Lyonnais,532,2014-15,2026-27,primera | copa | champions | europa_league
+fr:Olympique Saumur,fr,sin ficha,Olympique Saumur,1,2024-25,2024-25,copa
+fr:Olympique de Marseille,fr,clubs,Olympique Marseille | Olympique de Marseille,534,2013-14,2026-27,primera | copa | champions | europa_league | conference
+fr:Olympique de Valence,fr,sin ficha,Olympique de Valence,2,2024-25,2024-25,copa
+fr:Paris FC,fr,clubs,Paris FC,407,2015-16,2026-27,primera | segunda | copa
+fr:Paris Saint-Germain,fr,clubs,Paris Saint-Germain | Paris Saint-Germain FC,623,2013-14,2026-27,primera | copa | champions
+fr:Pau FC,fr,clubs,Pau FC,222,2020-21,2025-26,segunda | copa
+fr:Pays de Cassel,fr,sin ficha,Pays de Cassel,1,2024-25,2024-25,copa
+fr:RC Calais,fr,sin ficha,RC Calais,3,2024-25,2024-25,copa
+fr:RC Labourse,fr,sin ficha,RC Labourse,1,2024-25,2024-25,copa
+fr:RC Lens,fr,clubs,Lens | RC Lens | Racing Club de Lens,489,2014-15,2026-27,primera | segunda | copa | champions | europa_league | previa_conference
+fr:RC Roubaix,fr,sin ficha,RC Roubaix,1,2024-25,2024-25,copa
+fr:RC Saint-Joseph,fr,sin ficha,RC Saint-Joseph,3,2024-25,2024-25,copa
+fr:RC Strasbourg,fr,clubs,RC Strasbourg | RC Strasbourg Alsace,407,2016-17,2026-27,primera | segunda | copa | previa_conference
+fr:RCO Agde,fr,sin ficha,RCO Agde,2,2024-25,2024-25,copa
+fr:Red Star FC,fr,clubs,Red Star FC,184,2015-16,2025-26,segunda | copa
+fr:Rodez AF,fr,clubs,Rodez AF,259,2019-20,2025-26,segunda | copa
+fr:Ruffiac Malestroit Foot,fr,sin ficha,Ruffiac Malestroit Foot,1,2024-25,2024-25,copa
+fr:SA Mérignac,fr,sin ficha,SA Mérignac,3,2024-25,2024-25,copa
+fr:SAS Épinal,fr,clubs,SAS Épinal,1,2024-25,2024-25,copa
+fr:SC Anduzien,fr,sin ficha,SC Anduzien,1,2024-25,2024-25,copa
+fr:SC Bastia,fr,clubs,SC Bastia,300,2014-15,2025-26,primera | segunda | copa
+fr:SFC Neuilly-sur-Marne,fr,sin ficha,SFC Neuilly-sur-Marne,2,2024-25,2024-25,copa
+fr:SO Romorantin,fr,sin ficha,SO Romorantin,1,2024-25,2024-25,copa
+fr:SR Colmar,fr,sin ficha,SR Colmar,2,2024-25,2024-25,copa
+fr:SU Dives Cabourg,fr,sin ficha,SU Dives Cabourg,5,2024-25,2024-25,copa
+fr:Sablé FC,fr,sin ficha,Sablé FC,1,2024-25,2024-25,copa
+fr:Saint-Colomban Locminé,fr,sin ficha,Saint-Colomban Locminé,2,2024-25,2024-25,copa
+fr:Saint-Denis FC,fr,sin ficha,Saint-Denis FC,3,2024-25,2024-25,copa
+fr:Sauveteurs Brivois,fr,sin ficha,Sauveteurs Brivois,1,2024-25,2024-25,copa
+fr:St-Pierre de Milizac,fr,sin ficha,St-Pierre de Milizac,1,2024-25,2024-25,copa
+fr:Stade Beaucairois,fr,sin ficha,Stade Beaucairois,1,2024-25,2024-25,copa
+fr:Stade Brestois 29,fr,clubs,Stade Brestois | Stade Brestois 29,492,2014-15,2026-27,primera | segunda | copa | champions
+fr:Stade Briochin,fr,clubs,Stade Briochin,6,2024-25,2024-25,copa
+fr:Stade Béthunois,fr,sin ficha,Stade Béthunois,1,2024-25,2024-25,copa
+fr:Stade Lavallois,fr,clubs,Stade Lavallois,262,2014-15,2025-26,segunda | copa
+fr:Stade Malherbe Caen,fr,clubs,SM Caen,417,2014-15,2024-25,primera | segunda | copa
+fr:Stade Paimpolais,fr,sin ficha,Stade Paimpolais,1,2024-25,2024-25,copa
+fr:Stade Rennais FC,fr,clubs,Rennes | Stade Rennais | Stade Rennais FC 1901,510,2014-15,2026-27,primera | copa | champions | europa_league | conference
+fr:Stade de Reims,fr,clubs,Stade de Reims,450,2014-15,2025-26,primera | segunda | copa
+fr:TA Rennes,fr,sin ficha,TA Rennes,1,2024-25,2024-25,copa
+fr:Thouars Foot 79,fr,sin ficha,Thouars Foot 79,1,2024-25,2024-25,copa
+fr:Toulouse FC,fr,clubs,Toulouse FC,489,2014-15,2026-27,primera | segunda | copa | europa_league
+fr:Tours FC,fr,clubs,Tours FC,155,2014-15,2024-25,segunda | copa
+fr:UF Mâconnais,fr,sin ficha,UF Mâconnais,2,2024-25,2024-25,copa
+fr:US Alençon,fr,sin ficha,US Alençon,1,2024-25,2024-25,copa
+fr:US Avranches,fr,clubs,US Avranches,1,2024-25,2024-25,copa
+fr:US Bolbec,fr,sin ficha,US Bolbec,2,2024-25,2024-25,copa
+fr:US Boulogne,fr,clubs,US Boulogne,37,2024-25,2025-26,segunda | copa
+fr:US Chantilly,fr,sin ficha,US Chantilly,1,2024-25,2024-25,copa
+fr:US Colomiers,fr,sin ficha,US Colomiers,1,2024-25,2024-25,copa
+fr:US Concarneau,fr,clubs,US Concarneau,40,2023-24,2024-25,segunda | copa
+fr:US Couzeix-Chaptelat,fr,sin ficha,US Couzeix-Chaptelat,2,2024-25,2024-25,copa
+fr:US Crépy-en-Valois,fr,sin ficha,US Crépy-en-Valois,1,2024-25,2024-25,copa
+fr:US Créteil,fr,clubs,US Créteil-Lusitanos,76,2014-15,2015-16,segunda
+fr:US Monnaie,fr,sin ficha,US Monnaie,2,2024-25,2024-25,copa
+fr:US Montagnarde,fr,sin ficha,US Montagnarde,1,2024-25,2024-25,copa
+fr:US Nousseviller,fr,sin ficha,US Nousseviller,1,2024-25,2024-25,copa
+fr:US Noyelles-sous-Lens,fr,sin ficha,US Noyelles-sous-Lens,2,2024-25,2024-25,copa
+fr:US Orléans,fr,clubs,US Orléans,192,2014-15,2024-25,segunda | copa
+fr:US Pays Saint-Omer,fr,sin ficha,US Pays Saint-Omer,1,2024-25,2024-25,copa
+fr:US Philibertine,fr,sin ficha,US Philibertine,3,2024-25,2024-25,copa
+fr:US Quevilly-Rouen Métropole,fr,clubs,US Quevilly-Rouen,156,2017-18,2024-25,segunda | copa
+fr:US Raon-l'Etape,fr,sin ficha,US Raon-l'Etape,2,2024-25,2024-25,copa
+fr:US Saint-Malo,fr,sin ficha,US Saint-Malo,2,2024-25,2024-25,copa
+fr:US Sarre-Union,fr,sin ficha,US Sarre-Union,1,2024-25,2024-25,copa
+fr:US Thionville-Lusitanos,fr,sin ficha,US Thionville-Lusitanos,3,2024-25,2024-25,copa
+fr:USC Corte,fr,sin ficha,USC Corte,3,2024-25,2024-25,copa
+fr:USL Dunkerque,fr,clubs,USL Dunkerque,189,2020-21,2025-26,segunda | copa
+fr:USSA Vertou,fr,sin ficha,USSA Vertou,2,2024-25,2024-25,copa
+fr:Valence FC,fr,sin ficha,Valence FC,2,2024-25,2024-25,copa
+fr:Valenciennes FC,fr,clubs,Valenciennes FC,384,2014-15,2024-25,segunda | copa
+fr:Vannes OC,fr,clubs,Vannes OC,1,2024-25,2024-25,copa
+fr:Vendée Fontenay,fr,sin ficha,Vendée Fontenay,1,2024-25,2024-25,copa
+fr:Vendée Les Herbiers,fr,sin ficha,Vendée Les Herbiers,2,2024-25,2024-25,copa
+fr:Vierzon FC,fr,sin ficha,Vierzon FC,2,2024-25,2024-25,copa
+fr:Étoile Maritime,fr,sin ficha,Étoile Maritime,1,2024-25,2024-25,copa
+fr:Étoile de Matoury,fr,sin ficha,Étoile de Matoury,2,2024-25,2024-25,copa
+fr:Évian TG FC,fr,clubs,Évian Thonon Gaillard,76,2014-15,2015-16,primera | segunda
+ge:FC Dila Gori,ge,clubs,Dila Gori,4,2025-26,2025-26,previa_conference
+ge:FC Dinamo Batumi,ge,clubs,Dinamo Batumi,4,2024-25,2024-25,previa_champions | previa_conference
+ge:FC Dinamo Tbilisi,ge,clubs,Dinamo Tbilisi,2,2024-25,2024-25,previa_conference
+ge:FC Iberia 1999 Tbilisi,ge,clubs,FC Iberia 1999,8,2024-25,2025-26,previa_champions | previa_conference
+ge:FC Torpedo Kutaisi,ge,clubs,Torpedo Kutaisi,8,2024-25,2025-26,previa_conference
+ge:Spaeri FC,ge,manual,Spaeri FC,2,2025-26,2025-26,previa_conference
+gi:FC Magpies,gi,clubs,FCB Magpies,6,2024-25,2025-26,previa_conference
+gi:Lincoln FC,gi,clubs,Lincoln Red Imps,22,2021-22,2025-26,conference | previa_champions | previa_europa_league | previa_conference
+gi:St Joseph's FRAC,gi,clubs,St. Joseph's FC,6,2024-25,2025-26,previa_conference
+gr:AEK Athens FC,gr,clubs,AEK Athen,28,2018-19,2025-26,champions | europa_league | previa_conference
+gr:Aris Thessaloniki FC,gr,clubs,Aris Saloniki,2,2025-26,2025-26,previa_conference
+gr:Olympiacos Piraeus FC,gr,manual,Olympiakos Piraeus | PAE Olympiakos SFP,91,2013-14,2025-26,champions | europa_league | conference
+gr:PAOK FC,gr,clubs,PAOK Saloniki,48,2020-21,2025-26,europa_league | conference | previa_champions | previa_europa_league
+gr:Panathinaikos FC,gr,clubs,Panathinaikos,28,2023-24,2025-26,europa_league | conference | previa_champions | previa_europa_league | previa_conference
+hr:GNK Dinamo Zagreb,hr,clubs,Dinamo Zagreb | GNK Dinamo Zagreb,64,2015-16,2024-25,champions | europa_league | conference | previa_champions
+hr:HNK Hajduk Split,hr,clubs,Hajduk Split,8,2024-25,2025-26,previa_conference
+hr:HNK Rijeka,hr,clubs,HNK Rijeka,18,2020-21,2025-26,europa_league | previa_champions | previa_europa_league | previa_conference
+hr:NK Osijek,hr,clubs,NK Osijek,4,2024-25,2024-25,previa_conference
+hr:NK Varaždin,hr,clubs,NK Varaždin,2,2025-26,2025-26,previa_conference
+hu:Ferencvárosi TC,hu,clubs,Ferencvárosi TC,50,2020-21,2025-26,champions | europa_league | conference | previa_champions | previa_europa_league
+hu:Győri ETO FC,hu,clubs,Győri ETO FC,6,2025-26,2025-26,previa_conference
+hu:Paksi SE,hu,clubs,Paksi SE,14,2024-25,2025-26,previa_europa_league | previa_conference
+hu:Puskás Akadémia FC,hu,clubs,Puskás FC,8,2024-25,2025-26,previa_conference
+hu:Videoton FC,hu,clubs,Fehérvár FC,4,2024-25,2024-25,previa_conference
+ie:Dundalk FC,ie,clubs,Dundalk FC,6,2020-21,2020-21,europa_league
+ie:Shamrock Rovers FC,ie,clubs,Shamrock Rovers,28,2022-23,2025-26,conference | previa_champions | previa_europa_league | previa_conference
+ie:Shelbourne FC,ie,clubs,Shelbourne FC,12,2024-25,2025-26,previa_champions | previa_europa_league | previa_conference
+ie:St Patrick's Athletic FC,ie,clubs,St Patrick's Athletic,12,2024-25,2025-26,previa_conference
+il:Beitar Jerusalem FC,il,clubs,Beitar Jerusalem,4,2025-26,2025-26,previa_conference
+il:Hapoel Beer-Sheva FC,il,clubs,Hapoel Be'er Sheva,20,2020-21,2025-26,europa_league | conference | previa_europa_league | previa_conference
+il:Maccabi Haifa FC,il,clubs,Maccabi Haifa,28,2021-22,2025-26,champions | europa_league | conference | previa_conference
+il:Maccabi Petah Tikva FC,il,clubs,Maccabi Petach-Tikva,4,2024-25,2024-25,previa_europa_league | previa_conference
+il:Maccabi Tel-Aviv FC,il,clubs,Maccabi Tel Aviv,50,2015-16,2025-26,champions | europa_league | conference | previa_champions | previa_europa_league
+is:Breiðablik,is,clubs,Breiðablik,18,2023-24,2025-26,conference | previa_champions | previa_europa_league | previa_conference
+is:KA Akureyri,is,clubs,KA Akureyri,2,2025-26,2025-26,previa_conference
+is:Stjarnan,is,clubs,UMF Stjarnan,4,2024-25,2024-25,previa_conference
+is:Valur Reykjavík,is,clubs,Valur Reykjavík,8,2024-25,2025-26,previa_conference
+is:Víkingur Reykjavík,is,clubs,Víkingur Reykjavík,22,2024-25,2025-26,conference | previa_champions | previa_conference
+it:AC Cesena (1940-2018),it,clubs,AC Cesena | Cesena FC,294,2013-14,2025-26,primera | segunda | copa
+it:AC Chievo Verona,it,clubs,Chievo Verona,309,2013-14,2020-21,primera | segunda | copa
+it:AC Milan,it,clubs,AC Milan | Milan,604,2013-14,2026-27,primera | copa | champions | europa_league
+it:AC Monza,it,clubs,AC Monza,283,2020-21,2026-27,primera | segunda | copa
+it:AC Perugia,it,clubs,AC Perugia Calcio,331,2014-15,2022-23,segunda | copa
+it:AC Pisa,it,clubs,AC Pisa | Pisa | Pisa SC,319,2016-17,2025-26,primera | segunda | copa
+it:AC Reggiana,it,clubs,AC Reggiana 1919,158,2020-21,2025-26,segunda | copa
+it:AC Renate,it,clubs,AC Renate,2,2020-21,2020-21,copa
+it:ACF Fiorentina,it,clubs,ACF Fiorentina | Fiorentina,595,2013-14,2026-27,primera | copa | conference | previa_conference
+it:AS Livorno Calcio,it,clubs,AS Livorno,197,2013-14,2020-21,primera | segunda | copa
+it:AS Roma,it,clubs,AS Roma,643,2013-14,2026-27,primera | copa | champions | europa_league | conference
+it:ASD Pineto Calcio,it,sin ficha,ASD Pineto Calcio,1,2020-21,2020-21,copa
+it:ASD Trastevere,it,sin ficha,ASD Trastevere,1,2020-21,2020-21,copa
+it:Alessandria,it,manual,US Alessandria 1912,42,2020-21,2021-22,segunda | copa
+it:Ascoli,it,clubs,Ascoli Calcio | Ascoli Picchio FC,360,2015-16,2023-24,segunda | copa
+it:Atalanta Bergamo,it,clubs,Atalanta | Atalanta BC,612,2013-14,2026-27,primera | copa | champions | europa_league
+it:Aurora Pro Patria,it,sin ficha,Aurora Pro Patria,2,2020-21,2020-21,copa
+it:Avellino,it,clubs,AS Avellino | US Avellino,255,2013-14,2025-26,segunda | copa
+it:Bari,it,clubs,AS Bari | FC Bari 1908 | SSC Bari,380,2013-14,2025-26,segunda | copa
+it:Benevento Calcio,it,clubs,Benevento Calcio,282,2016-17,2022-23,primera | segunda | copa
+it:Bologna FC,it,clubs,Bologna | Bologna FC | Bologna FC 1909,563,2013-14,2026-27,primera | segunda | copa | champions
+it:Brescia Calcio,it,clubs,Brescia Calcio,489,2013-14,2024-25,primera | segunda | copa
+it:Cagliari Calcio,it,clubs,Cagliari | Cagliari Calcio,555,2013-14,2026-27,primera | segunda | copa
+it:Calcio Catania,it,clubs,Calcio Catania,82,2013-14,2024-25,primera | segunda | copa
+it:Calcio Foggia 1920,it,clubs,Foggia Calcio,79,2017-18,2023-24,segunda | copa
+it:Calcio Lecco,it,clubs,Calcio Lecco 1912,38,2023-24,2023-24,segunda
+it:Calcio Padova,it,clubs,Calcio Padova,122,2013-14,2025-26,segunda | copa
+it:Carpi,it,clubs,Carpi FC,248,2013-14,2020-21,primera | segunda | copa
+it:Carrarese Calcio,it,clubs,Carrarese Calcio,80,2020-21,2025-26,segunda | copa
+it:Casarano,it,sin ficha,Casarano,2,2020-21,2020-21,copa
+it:Cittadella,it,clubs,AS Cittadella,456,2013-14,2024-25,segunda | copa
+it:Como 1907,it,clubs,Como | Como 1907 | Como Calcio,274,2015-16,2026-27,primera | segunda | copa
+it:Cosenza Calcio,it,clubs,Cosenza Calcio,275,2018-19,2024-25,segunda | copa
+it:Empoli FC,it,clubs,Empoli FC,518,2013-14,2025-26,primera | segunda | copa
+it:FC Crotone,it,clubs,FC Crotone,357,2013-14,2023-24,primera | segunda | copa
+it:FC Internazionale Milano,it,clubs,FC Internazionale Milano | Inter,623,2013-14,2026-27,primera | copa | champions
+it:FC Südtirol,it,clubs,FC Südtirol,161,2020-21,2025-26,segunda | copa
+it:Feralpisalò,it,clubs,Feralpisalò,44,2020-21,2023-24,segunda | copa
+it:Frosinone Calcio,it,clubs,Frosinone Calcio,527,2014-15,2026-27,primera | segunda | copa
+it:GSD Ambrosiana,it,sin ficha,GSD Ambrosiana,1,2020-21,2020-21,copa
+it:Gelbison,it,sin ficha,Gelbison,1,2020-21,2020-21,copa
+it:Genoa CFC,it,clubs,Genoa | Genoa CFC,546,2013-14,2026-27,primera | segunda | copa
+it:Hellas Verona,it,clubs,Hellas Verona | Hellas Verona FC,509,2013-14,2025-26,primera | segunda | copa
+it:Juventus,it,clubs,Juventus | Juventus FC,671,2013-14,2026-27,primera | copa | champions | europa_league
+it:LR Vicenza Virtus,it,manual,L.R. Vicenza | L.R. Vicenza Virtus | Vicenza Calcio,210,2014-15,2023-24,segunda | copa
+it:Mantova SSD,it,clubs,Mantova 1911 SSD,78,2024-25,2025-26,segunda | copa
+it:Modena FC,it,clubs,Modena FC,289,2013-14,2025-26,segunda | copa
+it:Novara,it,clubs,Novara Calcio,175,2013-14,2020-21,segunda | copa
+it:Palermo FC,it,clubs,Palermo FC | US Palermo,399,2013-14,2025-26,primera | segunda | copa
+it:Parma Calcio,it,clubs,Parma | Parma Calcio 1913 | Parma FC,473,2013-14,2026-27,primera | segunda | copa
+it:Pescara,it,clubs,Delfino Pescara,372,2013-14,2025-26,primera | segunda | copa
+it:Piacenza Calcio,it,clubs,Piacenza Calcio,1,2020-21,2020-21,copa
+it:Pordenone Calcio,it,clubs,Pordenone Calcio,119,2019-20,2021-22,segunda | copa
+it:Potenza Calcio,it,clubs,Potenza,1,2020-21,2020-21,copa
+it:Pro Vercelli,it,clubs,Pro Vercelli,168,2014-15,2017-18,segunda
+it:Reggina 1914,it,clubs,Reggina 1914 | Reggina Calcio,161,2013-14,2022-23,segunda | copa
+it:SEF Torres 1903,it,sin ficha,SEF Torres 1903,1,2024-25,2024-25,copa
+it:SN Notaresco,it,sin ficha,SN Notaresco,2,2020-21,2020-21,copa
+it:SPAL Ferrara,it,clubs,SPAL 2013 Ferrara,278,2016-17,2022-23,primera | segunda | copa
+it:SS Juve Stabia,it,clubs,Juve Stabia | SS Juve Stabia,162,2013-14,2025-26,segunda | copa
+it:SS Lazio,it,clubs,Lazio | Lazio Roma | SS Lazio,590,2013-14,2026-27,primera | copa | champions | europa_league | conference
+it:SS Monopoli 1966,it,sin ficha,SS Monopoli 1966,3,2020-21,2020-21,copa
+it:SS Robur Siena,it,clubs,AC Siena,42,2013-14,2013-14,segunda
+it:SS Tritium 1908,it,sin ficha,SS Tritium 1908,1,2020-21,2020-21,copa
+it:SSC Napoli,it,clubs,Napoli | SSC Napoli,618,2013-14,2026-27,primera | copa | champions | europa_league
+it:SSD Città di Teramo,it,sin ficha,SSD Città di Teramo,2,2020-21,2020-21,copa
+it:SSD Latina Calcio,it,clubs,Latina Calcio,172,2013-14,2016-17,segunda
+it:Salernitana,it,clubs,US Salernitana 1919,406,2015-16,2024-25,primera | segunda | copa
+it:Sambenedettese,it,clubs,Sambenedettese,1,2020-21,2020-21,copa
+it:Sassari Latte Dolce,it,sin ficha,Sassari Latte Dolce,1,2020-21,2020-21,copa
+it:Spezia Calcio,it,clubs,Spezia Calcio,539,2013-14,2025-26,primera | segunda | copa
+it:Ternana,it,clubs,Ternana Calcio,332,2013-14,2023-24,segunda | copa
+it:Torino FC,it,clubs,Torino | Torino FC,545,2013-14,2026-27,primera | copa
+it:Trapani Calcio,it,clubs,Trapani Calcio,211,2013-14,2020-21,segunda | copa
+it:UC Sampdoria,it,clubs,Sampdoria | UC Sampdoria,508,2013-14,2025-26,primera | segunda | copa
+it:US Arezzo,it,sin ficha,US Arezzo,2,2020-21,2020-21,copa
+it:US Breno,it,sin ficha,US Breno,1,2020-21,2020-21,copa
+it:US Catanzaro,it,clubs,US Catanzaro,129,2020-21,2025-26,segunda | copa
+it:US Cremonese,it,clubs,Cremonese | US Cremonese,366,2017-18,2025-26,primera | segunda | copa
+it:US Lecce,it,clubs,Lecce | US Lecce,352,2018-19,2026-27,primera | segunda | copa
+it:US Pontedera,it,sin ficha,US Pontedera,1,2020-21,2020-21,copa
+it:US Sassuolo Calcio,it,clubs,Sassuolo | Sassuolo Calcio | US Sassuolo Calcio,542,2013-14,2026-27,primera | segunda | copa
+it:US Triestina,it,sin ficha,US Triestina,2,2020-21,2020-21,copa
+it:Udinese Calcio,it,clubs,Udinese | Udinese Calcio,544,2013-14,2026-27,primera | copa
+it:Unione Calcio Albinoleffe,it,clubs,UC AlbinoLeffe,2,2020-21,2020-21,copa
+it:Varese Calcio,it,clubs,AS Varese 1910,86,2013-14,2014-15,segunda
+it:Venezia FC,it,clubs,Venezia FC,405,2017-18,2026-27,primera | segunda | copa
+it:Virtus Entella,it,clubs,Virtus Entella,290,2014-15,2025-26,segunda | copa
+it:Virtus Francavilla,it,sin ficha,Virtus Francavilla,1,2020-21,2020-21,copa
+it:Virtus Lanciano,it,clubs,Virtus Lanciano,128,2013-14,2015-16,segunda
+kos:FC Ballkani,kos,manual,KF Ballkani,22,2022-23,2025-26,conference | previa_champions | previa_conference
+kos:FC Prishtina,kos,clubs,FC Prishtina,4,2025-26,2025-26,previa_europa_league | previa_conference
+kos:KF Drita,kos,clubs,Drita Gjilan | KF Drita,14,2024-25,2025-26,previa_champions | previa_europa_league | previa_conference
+kos:KF Llapi,kos,clubs,KF Llapi,4,2024-25,2024-25,previa_europa_league | previa_conference
+kos:KF Malisheva,kos,clubs,KF Malisheva,4,2024-25,2025-26,previa_conference
+kz:FC Aktobe,kz,clubs,FK Aktobe,6,2024-25,2025-26,previa_europa_league | previa_conference
+kz:FC Astana,kz,clubs,FK Astana,28,2015-16,2025-26,champions | conference | previa_conference
+kz:FC Kairat Almaty,kz,clubs,FK Kairat,22,2021-22,2025-26,champions | conference | previa_champions
+kz:FC Ordabasy Shymkent,kz,manual,FK Ordabasy,8,2024-25,2025-26,previa_champions | previa_conference
+kz:FC Tobol Kostanay,kz,clubs,Tobyl Kostanay,4,2024-25,2024-25,previa_europa_league | previa_conference
+li:FC Vaduz,li,clubs,FC Vaduz,12,2022-23,2025-26,conference | previa_conference
+lt:FA Šiauliai,lt,clubs,FA Šiauliai,2,2024-25,2024-25,previa_conference
+lt:FC Hegelmann,lt,clubs,FC Hegelmann,2,2025-26,2025-26,previa_conference
+lt:FK Banga,lt,clubs,Banga Gargždai,2,2025-26,2025-26,previa_conference
+lt:FK Kauno Žalgiris,lt,clubs,Kauno Žalgiris,6,2025-26,2025-26,previa_conference
+lt:FK TransINVEST,lt,clubs,FK TransINVEST,2,2024-25,2024-25,previa_conference
+lt:Panevėžys,lt,clubs,FK Panevėžys,8,2024-25,2024-25,previa_champions | previa_europa_league | previa_conference
+lt:VMFD Žalgiris,lt,clubs,FK Žalgiris,14,2022-23,2025-26,conference | previa_champions | previa_conference
+lu:F91 Dudelange,lu,clubs,F91 Dudelange,6,2024-25,2025-26,previa_conference
+lu:FC Differdange 03,lu,clubs,FC Differdange 03,12,2024-25,2025-26,previa_champions | previa_conference
+lu:FC Progrès Niederkorn,lu,clubs,Progrès Niedercorn,2,2024-25,2024-25,previa_conference
+lu:FC UNA Strassen,lu,clubs,UNA Strassen,4,2024-25,2025-26,previa_conference
+lu:Racing FC Union Lëtzebuerg,lu,clubs,RFCU Luxemburg,2,2025-26,2025-26,previa_conference
+lv:BFC Daugavpils,lv,clubs,BFC Daugavpils,2,2025-26,2025-26,previa_conference
+lv:FK Auda Riga,lv,clubs,FK Auda,8,2024-25,2025-26,previa_conference
+lv:FK Liepāja,lv,clubs,FK Liepāja,2,2024-25,2024-25,previa_conference
+lv:FK RFS,lv,clubs,FK RFS,30,2022-23,2025-26,europa_league | conference | previa_champions | previa_europa_league | previa_conference
+lv:Rīga FC,lv,clubs,Riga FC,8,2024-25,2025-26,previa_conference
+mc:AS Monaco,mc,clubs,AS Monaco | AS Monaco FC,550,2014-15,2026-27,primera | copa | champions | europa_league
+md:CS Petrocub Hîncești,md,clubs,CS Petrocub,18,2024-25,2025-26,conference | previa_champions | previa_europa_league | previa_conference
+md:FC Milsami Orhei,md,clubs,FC Milsami,10,2024-25,2025-26,previa_champions | previa_conference
+md:FC Sheriff Tiraspol,md,clubs,FC Sheriff,36,2021-22,2025-26,champions | europa_league | conference | previa_europa_league | previa_conference
+md:FC Zimbru Chișinău,md,clubs,FC Zimbru,4,2024-25,2025-26,previa_conference
+me:FK Budućnost Podgorica,me,clubs,FK Budućnost Podgorica,8,2024-25,2025-26,previa_champions | previa_conference
+me:FK Dečić,me,clubs,FK Dečić Tuzi,10,2024-25,2025-26,previa_champions | previa_conference
+me:FK Mornar,me,clubs,FK Mornar,6,2024-25,2024-25,previa_conference
+me:FK Sutjeska,me,clubs,FK Sutjeska,4,2025-26,2025-26,previa_conference
+mk:FC Struga,mk,clubs,FC Struga,4,2024-25,2024-25,previa_champions | previa_conference
+mk:FK Rabotnički,mk,clubs,FK Rabotnički,2,2025-26,2025-26,previa_conference
+mk:FK Shkëndija 79,mk,clubs,KF Shkëndija 79,10,2024-25,2025-26,previa_champions | previa_europa_league | previa_conference
+mk:FK Sileks,mk,clubs,Sileks Kratovo,2,2025-26,2025-26,previa_conference
+mk:FK Vardar,mk,clubs,Vardar Skopje,4,2025-26,2025-26,previa_conference
+mk:GFK Tikvesh 1930,mk,clubs,GFK Tikvesh,2,2024-25,2024-25,previa_conference
+mt:Birkirkara FC,mt,clubs,Birkirkara FC,2,2025-26,2025-26,previa_conference
+mt:Floriana FC,mt,clubs,Floriana FC,8,2024-25,2025-26,previa_conference
+mt:Hamrun Spartans FC,mt,clubs,Hamrun Spartans,12,2024-25,2025-26,previa_champions | previa_europa_league | previa_conference
+mt:Hibernians FC,mt,clubs,Hibernians FC,2,2025-26,2025-26,previa_conference
+mt:Marsaxlokk FC,mt,clubs,Marsaxlokk FC,2,2024-25,2024-25,previa_conference
+mt:Sliema Wanderers FC,mt,clubs,Sliema Wanderers,2,2024-25,2024-25,previa_conference
+nir:Cliftonville FC,nir,clubs,Cliftonville FC,4,2024-25,2025-26,previa_conference
+nir:Crusaders FC,nir,clubs,Crusaders FC,2,2024-25,2024-25,previa_conference
+nir:Derry City FC,nir,manual,Derry City,2,2024-25,2024-25,previa_conference
+nir:Dungannon Swifts FC,nir,clubs,Dungannon Swifts,2,2025-26,2025-26,previa_conference
+nir:Larne FC,nir,clubs,Larne FC,18,2024-25,2025-26,conference | previa_champions | previa_conference
+nir:Linfield FC,nir,clubs,Linfield FC,10,2024-25,2025-26,previa_champions | previa_conference
+nl:ACV Assen,nl,sin ficha,ACV Assen,1,2024-25,2024-25,copa
+nl:ADO '20,nl,sin ficha,ADO '20,2,2024-25,2024-25,copa
+nl:ADO Den Haag,nl,clubs,ADO Den Haag,289,2018-19,2026-27,primera | segunda | copa
+nl:AFC Ajax Zaterdag,nl,sin ficha,AFC Ajax Zaterdag,2,2024-25,2024-25,copa
+nl:ASWH Ido-Ambacht,nl,sin ficha,ASWH Ido-Ambacht,4,2024-25,2024-25,copa
+nl:AZ Alkmaar,nl,clubs,AZ | AZ Alkmaar,361,2018-19,2026-27,primera | copa | europa_league | conference | previa_conference
+nl:AZ Alkmaar II,nl,manual,AZ Alkmaar J,190,2020-21,2024-25,segunda
+nl:Achilles Veen,nl,sin ficha,Achilles Veen,2,2024-25,2024-25,copa
+nl:Ajax Amsterdam,nl,clubs,AFC Ajax,402,2013-14,2026-27,primera | copa | champions | europa_league | conference | previa_europa_league
+nl:Almere City FC,nl,clubs,Almere City FC,183,2020-21,2024-25,primera | segunda | copa
+nl:Amsterdamsche FC,nl,clubs,Amsterdamsche FC,3,2024-25,2024-25,copa
+nl:BV De Graafschap,nl,clubs,De Graafschap,227,2018-19,2024-25,primera | segunda | copa
+nl:BVV Barendrecht,nl,sin ficha,BVV Barendrecht,4,2024-25,2024-25,copa
+nl:Blauw Geel '38,nl,sin ficha,Blauw Geel '38,3,2024-25,2024-25,copa
+nl:Blauw Wit '34,nl,sin ficha,Blauw Wit '34,1,2024-25,2024-25,copa
+nl:DAW Schaijk,nl,sin ficha,DAW Schaijk,1,2024-25,2024-25,copa
+nl:DVS'33,nl,sin ficha,DVS'33,1,2024-25,2024-25,copa
+nl:De Treffers,nl,sin ficha,De Treffers,1,2024-25,2024-25,copa
+nl:EVV,nl,sin ficha,EVV,1,2024-25,2024-25,copa
+nl:Excelsior '31,nl,sin ficha,Excelsior '31,1,2024-25,2024-25,copa
+nl:Excelsior Maassluis,nl,clubs,Excelsior Maassluis,2,2024-25,2024-25,copa
+nl:FC 's-Gravenzande,nl,sin ficha,FC 's-Gravenzande,1,2024-25,2024-25,copa
+nl:FC De Bilt,nl,sin ficha,FC De Bilt,1,2024-25,2024-25,copa
+nl:FC Den Bosch,nl,clubs,FC Den Bosch,191,2020-21,2024-25,segunda | copa
+nl:FC Dordrecht,nl,clubs,FC Dordrecht,191,2020-21,2024-25,segunda | copa
+nl:FC Eindhoven,nl,clubs,FC Eindhoven,192,2020-21,2024-25,segunda | copa
+nl:FC Emmen,nl,clubs,FC Emmen,251,2018-19,2024-25,primera | segunda | copa
+nl:FC Groningen,nl,clubs,FC Groningen,312,2018-19,2026-27,primera | segunda | copa
+nl:FC Lisse,nl,sin ficha,FC Lisse,3,2024-25,2024-25,copa
+nl:FC Oss,nl,clubs,TOP Oss,191,2020-21,2024-25,segunda | copa
+nl:FC Rijnvogels,nl,sin ficha,FC Rijnvogels,3,2024-25,2024-25,copa
+nl:FC Twente,nl,clubs,FC Twente | FC Twente '65,286,2019-20,2026-27,primera | copa | europa_league | previa_champions
+nl:FC Utrecht,nl,clubs,FC Utrecht,316,2018-19,2026-27,primera | copa | previa_europa_league
+nl:FC Volendam,nl,clubs,FC Volendam,218,2020-21,2025-26,primera | segunda | copa
+nl:FC Winterswijk,nl,sin ficha,FC Winterswijk,3,2024-25,2024-25,copa
+nl:Feyenoord Rotterdam,nl,clubs,Feyenoord | Feyenoord Rotterdam,366,2017-18,2026-27,primera | copa | champions | europa_league | conference | previa_champions
+nl:Fortuna Sittard,nl,clubs,Fortuna Sittard,308,2018-19,2026-27,primera | copa
+nl:Forum Sport,nl,sin ficha,Forum Sport,1,2024-25,2024-25,copa
+nl:GVVV,nl,sin ficha,GVVV,1,2024-25,2024-25,copa
+nl:Go Ahead Eagles,nl,clubs,Go Ahead Eagles,249,2020-21,2026-27,primera | segunda | copa | previa_conference
+nl:HBC Heemstede,nl,sin ficha,HBC Heemstede,1,2024-25,2024-25,copa
+nl:HHC Hardenberg,nl,sin ficha,HHC Hardenberg,1,2024-25,2024-25,copa
+nl:HSC'21,nl,sin ficha,HSC'21,1,2024-25,2024-25,copa
+nl:HSV Hoek,nl,sin ficha,HSV Hoek,2,2024-25,2024-25,copa
+nl:HVV Hollandia,nl,sin ficha,HVV Hollandia,1,2024-25,2024-25,copa
+nl:Harkemase Boys,nl,sin ficha,Harkemase Boys,1,2024-25,2024-25,copa
+nl:Helmond Sport,nl,clubs,Helmond Sport,191,2020-21,2024-25,segunda | copa
+nl:Heracles Almelo,nl,clubs,Heracles Almelo,281,2018-19,2025-26,primera | segunda | copa
+nl:Jong Ajax,nl,clubs,Jong Ajax,190,2020-21,2024-25,segunda
+nl:Jong FC Utrecht,nl,manual,FC Utrecht J,190,2020-21,2024-25,segunda
+nl:Jong PSV,nl,clubs,Jong PSV,190,2020-21,2024-25,segunda
+nl:Juliana '31,nl,sin ficha,Juliana '31,2,2024-25,2024-25,copa
+nl:Koninklijke HFC,nl,sin ficha,Koninklijke HFC,3,2024-25,2024-25,copa
+nl:Kozakken Boys,nl,sin ficha,Kozakken Boys,1,2024-25,2024-25,copa
+nl:MVV Maastricht,nl,clubs,MVV,192,2020-21,2024-25,segunda | copa
+nl:NAC Breda,nl,clubs,NAC Breda,255,2018-19,2025-26,primera | segunda | copa
+nl:NEC Nijmegen,nl,clubs,NEC | NEC Nijmegen,244,2020-21,2026-27,primera | segunda | copa
+nl:ONS Sneek,nl,sin ficha,ONS Sneek,1,2024-25,2024-25,copa
+nl:Olde Veste '54,nl,sin ficha,Olde Veste '54,2,2024-25,2024-25,copa
+nl:PEC Zwolle,nl,clubs,PEC Zwolle,311,2018-19,2026-27,primera | segunda | copa
+nl:PSV Eindhoven,nl,clubs,PSV | PSV Eindhoven,386,2015-16,2026-27,primera | copa | champions | europa_league | conference
+nl:Quick Boys,nl,clubs,Quick Boys,4,2024-25,2024-25,copa
+nl:Quick Den Haag,nl,sin ficha,Quick Den Haag,2,2024-25,2024-25,copa
+nl:Quick'20,nl,sin ficha,Quick'20,3,2024-25,2024-25,copa
+nl:RKAV Volendam,nl,sin ficha,RKAV Volendam,1,2024-25,2024-25,copa
+nl:RKAVV Leidschendam,nl,sin ficha,RKAVV Leidschendam,2,2024-25,2024-25,copa
+nl:RKC Waalwijk,nl,clubs,RKC Waalwijk,207,2019-20,2024-25,primera | copa
+nl:RKVV DEM,nl,sin ficha,RKVV DEM,1,2024-25,2024-25,copa
+nl:Rijnsburgse Boys,nl,sin ficha,Rijnsburgse Boys,4,2024-25,2024-25,copa
+nl:Roda JC Kerkrade,nl,clubs,Roda JC Kerkrade,191,2020-21,2024-25,segunda | copa
+nl:Rohda Raalte,nl,sin ficha,Rohda Raalte,1,2024-25,2024-25,copa
+nl:SBV Excelsior Rotterdam,nl,clubs,SBV Excelsior,287,2018-19,2026-27,primera | segunda | copa
+nl:SC Cambuur,nl,clubs,SC Cambuur | SC Cambuur-Leeuwarden,218,2020-21,2026-27,primera | segunda | copa
+nl:SC Genemuiden,nl,sin ficha,SC Genemuiden,3,2024-25,2024-25,copa
+nl:SC Heerenveen,nl,clubs,SC Heerenveen | sc Heerenveen,309,2018-19,2026-27,primera | copa
+nl:SC Telstar,nl,manual,Telstar | Telstar 1963,260,2020-21,2026-27,primera | segunda | copa
+nl:SDC Putten,nl,sin ficha,SDC Putten,1,2024-25,2024-25,copa
+nl:SV Laar,nl,sin ficha,SV Laar,1,2024-25,2024-25,copa
+nl:SV Meerssen,nl,sin ficha,SV Meerssen,1,2024-25,2024-25,copa
+nl:SV Poortugaal,nl,sin ficha,SV Poortugaal,2,2024-25,2024-25,copa
+nl:SV Spakenburg,nl,sin ficha,SV Spakenburg,1,2024-25,2024-25,copa
+nl:SV TOGB,nl,sin ficha,SV TOGB,1,2024-25,2024-25,copa
+nl:SV Urk,nl,sin ficha,SV Urk,1,2024-25,2024-25,copa
+nl:SVBO,nl,sin ficha,SVBO,1,2024-25,2024-25,copa
+nl:SVV Scheveningen,nl,sin ficha,SVV Scheveningen,1,2024-25,2024-25,copa
+nl:Sparta Nijkerk,nl,sin ficha,Sparta Nijkerk,4,2024-25,2024-25,copa
+nl:Sparta Rotterdam,nl,clubs,Sparta Rotterdam,274,2019-20,2026-27,primera | copa
+nl:Sportlust '46,nl,sin ficha,Sportlust '46,2,2024-25,2024-25,copa
+nl:SteDoCo,nl,sin ficha,SteDoCo,1,2024-25,2024-25,copa
+nl:TEC VV,nl,sin ficha,TEC VV,2,2024-25,2024-25,copa
+nl:UDI'19/Beter Bed,nl,sin ficha,UDI'19/Beter Bed,2,2024-25,2024-25,copa
+nl:USV Elinkwijk,nl,sin ficha,USV Elinkwijk,1,2024-25,2024-25,copa
+nl:USV Hercules,nl,clubs,USV Hercules,3,2024-25,2024-25,copa
+nl:VV Capelle,nl,sin ficha,VV Capelle,3,2024-25,2024-25,copa
+nl:VV DOVO Veenendaal,nl,sin ficha,VV DOVO Veenendaal,3,2024-25,2024-25,copa
+nl:VV Eemdijk,nl,sin ficha,VV Eemdijk,4,2024-25,2024-25,copa
+nl:VV GOES,nl,sin ficha,VV GOES,1,2024-25,2024-25,copa
+nl:VV Geldrop/AEK,nl,sin ficha,VV Geldrop/AEK,1,2024-25,2024-25,copa
+nl:VV Gemert,nl,sin ficha,VV Gemert,2,2024-25,2024-25,copa
+nl:VV Heerjansdam,nl,sin ficha,VV Heerjansdam,1,2024-25,2024-25,copa
+nl:VV IJsselmeervogels,nl,clubs,IJsselmeervogels,3,2024-25,2024-25,copa
+nl:VV Katwijk,nl,sin ficha,VV Katwijk,2,2024-25,2024-25,copa
+nl:VV Kloetinge,nl,sin ficha,VV Kloetinge,1,2024-25,2024-25,copa
+nl:VV Kolping Boys,nl,sin ficha,VV Kolping Boys,3,2024-25,2024-25,copa
+nl:VV Noordwijk,nl,sin ficha,VV Noordwijk,6,2024-25,2024-25,copa
+nl:VV OJC Rosmalen,nl,sin ficha,VV OJC Rosmalen,3,2024-25,2024-25,copa
+nl:VV Sint Bavo,nl,sin ficha,VV Sint Bavo,2,2024-25,2024-25,copa
+nl:VV Smitshoek,nl,sin ficha,VV Smitshoek,1,2024-25,2024-25,copa
+nl:VV UNA,nl,sin ficha,VV UNA,1,2024-25,2024-25,copa
+nl:VVV Venlo,nl,clubs,VVV-Venlo,255,2018-19,2024-25,primera | segunda | copa
+nl:Vitesse Arnhem,nl,clubs,SBV Vitesse | Vitesse,253,2018-19,2024-25,primera | segunda | copa | conference
+nl:Willem II Tilburg,nl,clubs,Willem II | Willem II Tilburg,282,2018-19,2026-27,primera | segunda | copa
+nl:Zwaluw VFC,nl,sin ficha,Zwaluw VFC,2,2024-25,2024-25,copa
+nl:sv Huizen,nl,sin ficha,sv Huizen,1,2024-25,2024-25,copa
+no:Bodø/Glimt,no,clubs,FK Bodø/Glimt,64,2021-22,2025-26,champions | europa_league | conference | previa_champions
+no:Fredrikstad FK,no,clubs,Fredrikstad FK,4,2025-26,2025-26,previa_europa_league | previa_conference
+no:Molde FK,no,clubs,Molde FK,42,2020-21,2024-25,europa_league | conference | previa_europa_league
+no:Rosenborg BK,no,clubs,Rosenborg BK,6,2025-26,2025-26,previa_conference
+no:SK Brann,no,clubs,SK Brann,12,2024-25,2025-26,previa_champions | previa_europa_league | previa_conference
+no:Tromsø IL,no,clubs,Tromsø IL,4,2024-25,2024-25,previa_conference
+no:Viking FK,no,clubs,Viking FK,4,2025-26,2025-26,previa_conference
+pl:Jagiellonia Białystok,pl,clubs,Jagiellonia Białystok,24,2024-25,2025-26,conference | previa_champions | previa_europa_league | previa_conference
+pl:KKS Lech Poznań,pl,clubs,Lech Poznań,24,2020-21,2025-26,europa_league | conference | previa_champions | previa_europa_league
+pl:Legia Warszawa,pl,clubs,Legia Warszawa,44,2016-17,2025-26,champions | europa_league | conference | previa_europa_league | previa_conference
+pl:Raków Częstochowa,pl,clubs,Raków Częstochowa,12,2023-24,2025-26,europa_league | previa_conference
+pl:WKS Śląsk Wrocław,pl,clubs,Śląsk Wrocław,4,2024-25,2024-25,previa_conference
+pl:Wisła Kraków,pl,clubs,Wisła Kraków,8,2024-25,2024-25,previa_europa_league | previa_conference
+pt:1° de Dezembro,pt,sin ficha,1° de Dezembro,2,2024-25,2024-25,copa
+pt:AD Camacha,pt,sin ficha,AD Camacha,1,2024-25,2024-25,copa
+pt:AD Machico,pt,sin ficha,AD Machico,1,2024-25,2024-25,copa
+pt:AD Os Limianos,pt,sin ficha,AD Os Limianos,1,2024-25,2024-25,copa
+pt:AD Sanjoanense,pt,sin ficha,AD Sanjoanense,2,2024-25,2024-25,copa
+pt:AVS Futebol,pt,clubs,AVS,104,2023-24,2025-26,primera | segunda | copa
+pt:Académica de Coimbra,pt,clubs,Académica de Coimbra | Associação Académica de Coimbra,70,2020-21,2024-25,segunda | copa
+pt:Académico Viseu,pt,clubs,Académico de Viseu | Académico de Viseu FC,205,2020-21,2026-27,primera | segunda | copa
+pt:Aliança de Gandra,pt,sin ficha,Aliança de Gandra,1,2024-25,2024-25,copa
+pt:Amarante FC,pt,clubs,Amarante FC,3,2024-25,2024-25,copa
+pt:Amora FC,pt,sin ficha,Amora FC,2,2024-25,2024-25,copa
+pt:Anadia FC,pt,clubs,Anadia FC,2,2024-25,2024-25,copa
+pt:Arronches e Benfica,pt,sin ficha,Arronches e Benfica,1,2024-25,2024-25,copa
+pt:Atlético CP,pt,sin ficha,Atlético CP,2,2024-25,2024-25,copa
+pt:Atlético Marinhense,pt,sin ficha,Atlético Marinhense,1,2024-25,2024-25,copa
+pt:Atlético dos Arcos,pt,sin ficha,Atlético dos Arcos,2,2024-25,2024-25,copa
+pt:B-SAD,pt,manual,B-SAD | Belenenses SAD,170,2018-19,2022-23,primera | segunda
+pt:Boavista FC,pt,clubs,Boavista | Boavista FC,239,2018-19,2024-25,primera | copa
+pt:Brito SC,pt,sin ficha,Brito SC,3,2024-25,2024-25,copa
+pt:CA Pêro Pinheiro,pt,sin ficha,CA Pêro Pinheiro,2,2024-25,2024-25,copa
+pt:CD Alcains,pt,sin ficha,CD Alcains,2,2024-25,2024-25,copa
+pt:CD Aves,pt,clubs,CD Aves,68,2018-19,2019-20,primera
+pt:CD Cinfães,pt,sin ficha,CD Cinfães,3,2024-25,2024-25,copa
+pt:CD Cova Piedade,pt,clubs,CD Cova Piedade,34,2020-21,2020-21,segunda
+pt:CD Feirense,pt,clubs,CD Feirense,205,2018-19,2024-25,primera | segunda | copa
+pt:CD Fátima,pt,sin ficha,CD Fátima,1,2024-25,2024-25,copa
+pt:CD Lajense,pt,sin ficha,CD Lajense,1,2024-25,2024-25,copa
+pt:CD Mafra,pt,clubs,CD Mafra,172,2020-21,2024-25,segunda | copa
+pt:CD Nacional Madeira,pt,clubs,CD Nacional,273,2018-19,2026-27,primera | segunda | copa
+pt:CD Operário,pt,sin ficha,CD Operário,1,2024-25,2024-25,copa
+pt:CD Santa Clara,pt,clubs,CD Santa Clara,315,2018-19,2026-27,primera | segunda | copa | previa_conference
+pt:CD Tondela,pt,clubs,CD Tondela,273,2018-19,2025-26,primera | segunda | copa
+pt:CD Trofense,pt,clubs,CD Trofense,69,2021-22,2024-25,segunda | copa
+pt:CF Benfica,pt,sin ficha,CF Benfica,1,2024-25,2024-25,copa
+pt:CF Estrela da Amadora,pt,clubs,CF Estrela da Amadora | Estrela Amadora,206,2021-22,2026-27,primera | segunda | copa
+pt:CS Marítimo,pt,clubs,CS Marítimo,273,2018-19,2026-27,primera | segunda | copa
+pt:CU Fabril Barreiro,pt,clubs,Fabril do Barreiro,1,2024-25,2024-25,copa
+pt:Caldas SC,pt,sin ficha,Caldas SC,2,2024-25,2024-25,copa
+pt:Casa Pia,pt,clubs,Casa Pia AC,241,2020-21,2026-27,primera | segunda | copa
+pt:Eléctrico FC,pt,sin ficha,Eléctrico FC,1,2024-25,2024-25,copa
+pt:Estoril Praia,pt,clubs,GD Estoril | GD Estoril Praia,239,2020-21,2026-27,primera | segunda | copa
+pt:Estrela FC V. Novas,pt,sin ficha,Estrela FC V. Novas,1,2024-25,2024-25,copa
+pt:FC Alpendorada,pt,sin ficha,FC Alpendorada,2,2024-25,2024-25,copa
+pt:FC Alverca,pt,clubs,FC Alverca,105,2024-25,2026-27,primera | segunda | copa
+pt:FC Arouca,pt,clubs,FC Arouca,240,2020-21,2026-27,primera | segunda | copa
+pt:FC Barreirense,pt,clubs,FC Barreirense,1,2024-25,2024-25,copa
+pt:FC Castrense,pt,sin ficha,FC Castrense,1,2024-25,2024-25,copa
+pt:FC Famalicão,pt,clubs,FC Famalicão,274,2019-20,2026-27,primera | copa
+pt:FC Felgueiras,pt,manual,FC Felgueiras 1932,35,2024-25,2024-25,segunda | copa
+pt:FC Ferreiras,pt,sin ficha,FC Ferreiras,1,2024-25,2024-25,copa
+pt:FC Oliveira do Hospital,pt,sin ficha,FC Oliveira do Hospital,4,2024-25,2024-25,copa
+pt:FC Paços de Ferreira,pt,clubs,Paços de Ferreira,206,2019-20,2024-25,primera | segunda | copa
+pt:FC Penafiel,pt,clubs,FC Penafiel,172,2020-21,2024-25,segunda | copa
+pt:FC Porto,pt,clubs,FC Porto,402,2013-14,2026-27,primera | copa | champions | europa_league
+pt:FC Porto B,pt,clubs,FC Porto B,170,2020-21,2024-25,segunda
+pt:FC Serpa,pt,sin ficha,FC Serpa,1,2024-25,2024-25,copa
+pt:FC Tirsense,pt,clubs,FC Tirsense,7,2024-25,2024-25,copa
+pt:FC Vilaverdense,pt,manual,Vilaverdense FC,35,2023-24,2024-25,segunda | copa
+pt:FC Vizela,pt,clubs,FC Vizela,171,2020-21,2024-25,primera | segunda | copa
+pt:GD Bragança,pt,sin ficha,GD Bragança,1,2024-25,2024-25,copa
+pt:GD Chaves,pt,clubs,GD Chaves,207,2018-19,2024-25,primera | segunda | copa
+pt:GD Lagoa,pt,sin ficha,GD Lagoa,2,2024-25,2024-25,copa
+pt:GD Peniche,pt,sin ficha,GD Peniche,1,2024-25,2024-25,copa
+pt:Gil Vicente FC,pt,clubs,Gil Vicente | Gil Vicente FC,276,2019-20,2026-27,primera | copa
+pt:Gondomar SC,pt,sin ficha,Gondomar SC,2,2024-25,2024-25,copa
+pt:Guarda FC,pt,sin ficha,Guarda FC,1,2024-25,2024-25,copa
+pt:JD Lajense,pt,sin ficha,JD Lajense,2,2024-25,2024-25,copa
+pt:LFC Lourosa,pt,sin ficha,LFC Lourosa,2,2024-25,2024-25,copa
+pt:Leixões SC,pt,clubs,Leixões SC,173,2020-21,2024-25,segunda | copa
+pt:Louletano,pt,sin ficha,Louletano,1,2024-25,2024-25,copa
+pt:Lusitano GC,pt,sin ficha,Lusitano GC,4,2024-25,2024-25,copa
+pt:Marco,pt,sin ficha,Marco,1,2024-25,2024-25,copa
+pt:Maria da Fonte,pt,sin ficha,Maria da Fonte,2,2024-25,2024-25,copa
+pt:Moncarapachense,pt,sin ficha,Moncarapachense,2,2024-25,2024-25,copa
+pt:Monção,pt,sin ficha,Monção,1,2024-25,2024-25,copa
+pt:Moreirense FC,pt,clubs,Moreirense FC,309,2018-19,2026-27,primera | segunda | copa
+pt:Mortágua FC,pt,sin ficha,Mortágua FC,1,2024-25,2024-25,copa
+pt:Moura Atletico,pt,sin ficha,Moura Atletico,2,2024-25,2024-25,copa
+pt:O Elvas,pt,sin ficha,O Elvas,5,2024-25,2024-25,copa
+pt:Olímpico Montijo,pt,sin ficha,Olímpico Montijo,1,2024-25,2024-25,copa
+pt:Os Belenenses,pt,clubs,Os Belenenses,36,2023-24,2024-25,segunda | copa
+pt:Os Marialvas,pt,sin ficha,Os Marialvas,2,2024-25,2024-25,copa
+pt:Pevidém SC,pt,sin ficha,Pevidém SC,2,2024-25,2024-25,copa
+pt:Portimonense SC,pt,clubs,Portimonense SC,240,2018-19,2024-25,primera | segunda | copa
+pt:Rabo Peixe,pt,sin ficha,Rabo Peixe,1,2024-25,2024-25,copa
+pt:Rebordosa AC,pt,sin ficha,Rebordosa AC,4,2024-25,2024-25,copa
+pt:Rio Ave FC,pt,clubs,Rio Ave FC,312,2018-19,2026-27,primera | segunda | copa
+pt:SC Braga,pt,clubs,Sporting Braga | Sporting Clube de Braga,366,2018-19,2026-27,primera | copa | champions | europa_league | conference | previa_europa_league
+pt:SC Coimbrões,pt,sin ficha,SC Coimbrões,1,2024-25,2024-25,copa
+pt:SC Covilhã,pt,clubs,Sporting Covilhã,105,2020-21,2024-25,segunda | copa
+pt:SC Farense,pt,clubs,SC Farense,173,2020-21,2024-25,primera | segunda | copa
+pt:SC Ferreira do Zêzere,pt,sin ficha,SC Ferreira do Zêzere,1,2024-25,2024-25,copa
+pt:SC Lusitânia,pt,sin ficha,SC Lusitânia,3,2024-25,2024-25,copa
+pt:SC Pombal,pt,sin ficha,SC Pombal,1,2024-25,2024-25,copa
+pt:SC Régua,pt,sin ficha,SC Régua,1,2024-25,2024-25,copa
+pt:SC São João Vêr,pt,sin ficha,SC São João Vêr,5,2024-25,2024-25,copa
+pt:SC União Torreense,pt,clubs,União Torreense,104,2022-23,2024-25,segunda | copa
+pt:SC Vila Real,pt,sin ficha,SC Vila Real,3,2024-25,2024-25,copa
+pt:SL Benfica,pt,clubs,SL Benfica | Sport Lisboa e Benfica,427,2013-14,2026-27,primera | copa | champions | europa_league | previa_champions
+pt:SL Benfica B,pt,clubs,SL Benfica B,170,2020-21,2024-25,segunda
+pt:Sandinenses,pt,sin ficha,Sandinenses,2,2024-25,2024-25,copa
+pt:Sertanense FC,pt,sin ficha,Sertanense FC,1,2024-25,2024-25,copa
+pt:Sporting CP,pt,clubs,Sporting CP | Sporting Clube de Portugal,383,2014-15,2026-27,primera | copa | champions | europa_league
+pt:UD Oliveirense,pt,clubs,UD Oliveirense,137,2020-21,2024-25,segunda | copa
+pt:UD Tocha,pt,sin ficha,UD Tocha,1,2024-25,2024-25,copa
+pt:UD Vilafranquense (-2023),pt,clubs,UD Vilafranquense,102,2020-21,2022-23,segunda
+pt:USC Paredes,pt,sin ficha,USC Paredes,2,2024-25,2024-25,copa
+pt:União Coimbra,pt,sin ficha,União Coimbra,1,2024-25,2024-25,copa
+pt:União Santarém,pt,sin ficha,União Santarém,2,2024-25,2024-25,copa
+pt:União Sintrense,pt,sin ficha,União Sintrense,2,2024-25,2024-25,copa
+pt:União de Leiria,pt,clubs,União Leiria,71,2023-24,2024-25,segunda | copa
+pt:Varzim SC,pt,clubs,Varzim SC,71,2020-21,2024-25,segunda | copa
+pt:Vianense,pt,sin ficha,Vianense,1,2024-25,2024-25,copa
+pt:Vieira SC,pt,sin ficha,Vieira SC,1,2024-25,2024-25,copa
+pt:Vitória de Guimarães,pt,clubs,Vitória Guimarães,323,2018-19,2026-27,primera | copa | conference | previa_conference
+pt:Vitória de Setúbal,pt,clubs,Vitória Setúbal,68,2018-19,2019-20,primera
+ro:CFR Cluj,ro,clubs,CFR Cluj,34,2020-21,2025-26,europa_league | conference | previa_europa_league | previa_conference
+ro:CS Corvinul Hunedoara,ro,clubs,FC Corvinul Hunedoara,6,2024-25,2024-25,previa_europa_league | previa_conference
+ro:Steaua București,ro,clubs,FC Steaua Bucureşti | FCSB,40,2013-14,2025-26,champions | europa_league | conference | previa_champions | previa_europa_league
+ro:U Cluj,ro,clubs,Universitatea Cluj,2,2025-26,2025-26,previa_conference
+ro:Universitatea Craiova,ro,clubs,CS Universitatea Craiova,8,2024-25,2025-26,previa_conference
+rs:Bačka Topola,rs,clubs,TSC Bačka Topola,16,2023-24,2024-25,europa_league | conference | previa_europa_league
+rs:FK Novi Pazar,rs,clubs,FK Novi Pazar,2,2025-26,2025-26,previa_conference
+rs:FK Partizan Belgrade,rs,clubs,Partizan,30,2021-22,2025-26,conference | previa_champions | previa_europa_league | previa_conference
+rs:FK Radnički 1923,rs,clubs,FK Radnički 1923,4,2024-25,2025-26,previa_conference
+rs:FK Vojvodina,rs,clubs,Vojvodina,4,2024-25,2024-25,previa_europa_league | previa_conference
+rs:FK Čukarički,rs,clubs,FK Čukarički,6,2023-24,2023-24,conference
+rs:Red Star Belgrade,rs,clubs,Crvena Zvezda | FK Crvena Zvezda,56,2018-19,2025-26,champions | europa_league | previa_champions
+ru:FC Krasnodar,ru,clubs,FK Krasnodar,8,2020-21,2020-21,champions | europa_league
+ru:FC Rostov,ru,clubs,FK Rostov,6,2016-17,2016-17,champions
+ru:FC Spartak Moskva,ru,clubs,Spartak Moskva,14,2017-18,2021-22,champions | europa_league
+ru:Lokomotiv Moskva,ru,clubs,Lokomotiv Moskva,24,2018-19,2021-22,champions | europa_league
+ru:PFC CSKA Moskva,ru,clubs,CSKA Moskva,42,2013-14,2020-21,champions | europa_league
+ru:Zenit St. Petersburg,ru,clubs,Zenit St. Petersburg,42,2013-14,2021-22,champions | europa_league
+sco:Aberdeen FC,sco,clubs,Aberdeen FC,8,2023-24,2025-26,conference | previa_europa_league
+sco:Celtic FC,sco,clubs,Celtic FC,56,2013-14,2025-26,champions | europa_league | conference | previa_champions
+sco:Dundee United,sco,clubs,Dundee United,4,2025-26,2025-26,previa_conference
+sco:Heart of Midlothian FC,sco,clubs,Heart of Midlothian,14,2022-23,2024-25,conference | previa_europa_league
+sco:Hibernian FC,sco,clubs,Hibernian FC,6,2025-26,2025-26,previa_europa_league | previa_conference
+sco:Kilmarnock FC,sco,clubs,Kilmarnock FC,6,2024-25,2024-25,previa_europa_league | previa_conference
+sco:Rangers FC,sco,clubs,Rangers FC,59,2020-21,2025-26,champions | europa_league | previa_champions
+sco:Saint Mirren FC,sco,clubs,St. Mirren FC,4,2024-25,2024-25,previa_conference
+se:AIK,se,clubs,AIK Solna,4,2025-26,2025-26,previa_conference
+se:BK Häcken,se,clubs,BK Häcken,20,2023-24,2025-26,europa_league | previa_europa_league | previa_conference
+se:Djurgårdens IF,se,clubs,Djurgårdens IF,26,2022-23,2024-25,conference | previa_conference
+se:Hammarby IF,se,clubs,Hammarby IF,4,2025-26,2025-26,previa_conference
+se:IF Elfsborg,se,clubs,IF Elfsborg,16,2024-25,2024-25,europa_league | previa_europa_league
+se:Malmö FF,se,clubs,Malmö FF,46,2014-15,2025-26,champions | europa_league | previa_champions | previa_europa_league
+si:FC Koper,si,clubs,FC Koper,4,2025-26,2025-26,previa_conference
+si:NK Bravo,si,clubs,NK Bravo,4,2024-25,2024-25,previa_conference
+si:NK Celje,si,clubs,NK Celje,28,2024-25,2025-26,conference | previa_champions | previa_europa_league | previa_conference
+si:NK Maribor,si,clubs,NK Maribor,22,2014-15,2025-26,champions | previa_europa_league | previa_conference
+si:NK Olimpija Ljubljana,si,clubs,Olimpija Ljubljana,28,2023-24,2025-26,conference | previa_champions | previa_conference
+si:NŠ Mura,si,clubs,NŠ Mura,6,2021-22,2021-22,conference
+sk:FC DAC 1904 Dunajská Streda,sk,manual,FC DAC 1904,2,2024-25,2024-25,previa_conference
+sk:FC Košice,sk,clubs,FC Košice,2,2025-26,2025-26,previa_conference
+sk:FC Spartak Trnava,sk,clubs,Spartak Trnava,16,2023-24,2025-26,conference | previa_europa_league | previa_conference
+sk:MFK Ružomberok,sk,clubs,MFK Ružomberok,8,2024-25,2024-25,previa_europa_league | previa_conference
+sk:MŠK Žilina,sk,clubs,MŠK Žilina,2,2025-26,2025-26,previa_conference
+sk:ŠK Slovan Bratislava,sk,clubs,Slovan Bratislava | ŠK Slovan Bratislava,44,2021-22,2025-26,champions | conference | previa_champions | previa_europa_league
+sm:SP La Fiorita,sm,clubs,SP La Fiorita,6,2024-25,2025-26,previa_conference
+sm:SP Tre Fiori,sm,clubs,SP Tre Fiori,2,2025-26,2025-26,previa_conference
+sm:SP Tre Penne,sm,clubs,SP Tre Penne,2,2024-25,2024-25,previa_conference
+sm:Virtus FC,sm,clubs,SS Virtus,10,2024-25,2025-26,previa_champions | previa_conference
+tr:Beşiktaş İstanbul,tr,clubs,Beşiktaş,42,2016-17,2025-26,champions | europa_league | conference | previa_europa_league | previa_conference
+tr:Fenerbahçe İstanbul,tr,clubs,Fenerbahçe,46,2021-22,2025-26,europa_league | conference | previa_champions
+tr:Galatasaray İstanbul,tr,clubs,Galatasaray | Galatasaray SK,72,2013-14,2025-26,champions | europa_league | previa_champions
+tr:Samsunspor,tr,clubs,Samsunspor,2,2025-26,2025-26,previa_europa_league
+tr:Sivasspor,tr,clubs,Sivasspor,14,2020-21,2022-23,europa_league | conference
+tr:Trabzonspor,tr,clubs,Trabzonspor,14,2022-23,2024-25,europa_league | conference | previa_europa_league | previa_conference
+tr:İstanbul Başakşehir,tr,clubs,İstanbul Başakşehir,32,2020-21,2025-26,champions | conference | previa_conference
+ua:FC Dynamo Kyiv,ua,clubs,Dinamo Kiev,56,2015-16,2025-26,champions | europa_league | previa_champions | previa_europa_league
+ua:FC Kryvbas Kryvyi Rih,ua,clubs,Kryvbas Kryvyi Rih,4,2024-25,2024-25,previa_europa_league | previa_conference
+ua:FC Olexandriya,ua,manual,FK Oleksandriya,2,2025-26,2025-26,previa_conference
+ua:FC Shakhtar Donetsk,ua,clubs,FK Shakhtar Donetsk | Shakhtar Donetsk,90,2013-14,2025-26,champions | europa_league | previa_europa_league | previa_conference
+ua:FC Zorya Luhansk,ua,clubs,Zorya Lugansk,18,2020-21,2023-24,europa_league | conference
+ua:Polissya Zhytomyr,ua,clubs,Polissya Zhytomyr,8,2024-25,2025-26,previa_conference
+ua:SC Dnipro-1,ua,clubs,SK Dnipro-1,10,2022-23,2024-25,conference | previa_conference
+wal:Bala Town FC,wal,clubs,Bala Town,2,2024-25,2024-25,previa_conference
+wal:Caernarfon Town FC,wal,clubs,Caernarfon Town,4,2024-25,2024-25,previa_conference
+wal:Cardiff City FC,wal,clubs,Cardiff City | Cardiff City FC,607,2013-14,2026-27,primera | segunda | copa
+wal:Connah's Quay Nomads FC,wal,clubs,Connah's Quay Nomads,2,2024-25,2024-25,previa_conference
+wal:Haverfordwest County AFC,wal,clubs,Haverfordwest County,2,2025-26,2025-26,previa_conference
+wal:Merthyr Town FC,wal,clubs,Merthyr Town,1,2022-23,2022-23,copa
+wal:Newport County AFC,wal,clubs,Newport County,40,2018-19,2024-25,copa
+wal:Penybont FC,wal,clubs,Penybont FC,2,2025-26,2025-26,previa_conference
+wal:Swansea City AFC,wal,clubs,Swansea City | Swansea City AFC,631,2013-14,2026-27,primera | segunda | copa
+wal:The New Saints FC,wal,clubs,The New Saints,18,2024-25,2025-26,conference | previa_champions | previa_europa_league | previa_conference
+wal:Wrexham AFC,wal,clubs,Wrexham AFC,111,2018-19,2026-27,segunda | copa

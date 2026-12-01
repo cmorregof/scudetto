@@ -242,7 +242,42 @@ Tarea 1 de `docs/ENCARGO_SESION_REMOTA.md`. La hizo Claude Code en el Mac de Car
 
 - Revisar el corte antes de citarlo en la carta. La cifra del Milan no ve su partido contra el Cagliari ni Como contra Juventus, que enfrenta a dos rivales directos por los cuatro primeros puestos.
 - Decidir si se corre otro corte cuando termine la jornada 13. Sería `resultados/corte_2026-11-30/`, con su propio registro previo.
-- Las tareas 2 y 3 del encargo esperan a que revises esta.
+- Las tareas 2 y 3 del encargo esperaban esta revisión. Carlos dijo «Sí, sigue» el 1 de diciembre y la tarea 2 está en la sección siguiente.
+
+### Lector de otras ligas y nombres de clubes, 1 de diciembre
+
+Tarea 2 de `docs/ENCARGO_SESION_REMOTA.md`: pendientes 1 a 8 de `docs/ENCARGO_FUERZA_ENTRE_LIGAS.md`, que son la parte común con `docs/ENCARGO_ENTRENADOR.md`. El detalle está en `docs/DATOS_EUROPA.md`. No se ajustó ningún modelo.
+
+- [x] 1. Los ocho repositorios existen y tienen licencia CC0 1.0. Se leyó el `LICENSE.md` de cada uno
+- [x] 2. Commits fijos en `herramientas/bajar_datos.sh`. Los ocho que proponía la búsqueda eran el último commit de su repositorio el 1 de diciembre
+- [x] 3. Descarga con clon sin blobs y solo los archivos que se leen. Pesa 15 MB. El disco sigue al 96 %, con 19 GB libres
+- [x] 4. El lector de la Serie A falla con la prórroga y los penaltis: deja el marcador dentro del nombre del visitante y da el partido por no jugado. Con el sufijo de país lee el partido y deja el país pegado al nombre. El lector nuevo, `simulador/europa.py`, entiende esos casos y tiene una prueba por cada uno. `simulador/datos.py` no cambió
+- [x] 5. Los `.conf.txt` de Inglaterra son clasificaciones y se usan como comprobación. El archivo belga de 2026/27, con comentarios en neerlandés, se lee
+- [x] 6. `simulador/clubes.py` y `simulador/reglas/clubes.csv`. Hay 1.631 clubes con identificador. La prueba obligatoria pasa
+- [x] 7. Cada partido lleva competición y nivel. Son 34 competiciones y nueve niveles
+- [x] 8. `resultados/europa/cobertura.csv`, con 476 filas y un estado que separa lo leído, lo que falta en la fuente y lo que no existía
+- [ ] 9. Decir qué ligas quedan conectadas y desde cuándo. No era parte de esta tarea. Queda adelantado el conteo de partidos europeos por liga y temporada, en `resultados/europa/conexiones.csv`
+
+**Lo que no era como decía la búsqueda.**
+
+- A Bélgica le faltan 2021/22 y 2022/23. La carpeta `2021-22` del repositorio trae la temporada 2020/21, y así se lee.
+- 2025/26 está incompleta en las segundas divisiones de Alemania, España, Francia, Austria e Italia, y en Bélgica. De esa temporada no hay Europa League ni Conference League.
+- `openfootball/clubs` junta el CSKA Sofia con el CSKA 1948 Sofia, y Os Belenenses con la sociedad que se separó de él en 2018. Se separaron a mano.
+
+**Decisiones tomadas sin preguntar.**
+
+- El lector nuevo va en un módulo aparte y el de la Serie A queda intacto, para no tocar el código del pronóstico registrado. Una prueba comprueba que los dos dan los mismos partidos de la Serie A.
+- El marcador de un partido con prórroga es el de los noventa minutos. La prórroga y los penaltis se guardan aparte.
+- Se lee desde 2013/14, que es donde empieza `openfootball/italy`, aunque el modelo arranque en 2020/21.
+- Entran la segunda división y la copa de cada país donde la fuente las trae. La tercera división y las ligas regionales no entran.
+- Un club que solo aparece en una copa nacional y no está en `clubs` recibe su propio nombre como identificador. Son 556, con una mediana de dos partidos. En ligas y copas europeas eso es un error.
+- Cuatro partidos de copa traen la prórroga repetida en el lugar del marcador de los noventa minutos. Ese marcador queda «por confirmar» y los partidos no entran en un modelo.
+- `herramientas/bajar_datos.sh` baja ahora todo. Con `italia` baja solo lo que usa el simulador.
+
+**Para Carlos.**
+
+- Decidir qué hacer con los dos años que faltan de Bélgica. Sin 2021/22 ni 2022/23, sus clubes tienen partidos europeos esas temporadas y ningún partido de casa.
+- La tarea 3, el entrenador, puede empezar. Portugal tiene 306 partidos por temporada de 2018/19 a 2025/26 e Inglaterra 380, y hay prueba de ello.
 
 ## De Carlos
 

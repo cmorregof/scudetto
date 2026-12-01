@@ -1,0 +1,38 @@
+{
+ "fuente": "openfootball (CC0 1.0), en los commits de herramientas/bajar_datos.sh",
+ "commits": {
+  "openfootball_austria": "627ba1b3ebddc5a513420239356f490bef2453ec",
+  "openfootball_belgium": "1166d3c9c5725aec01e1bbeaa20f6467e39ddbb8",
+  "openfootball_champions_league": "abfaeddc2ee3d14f99ecc163c9ddb46cb4d67cef",
+  "openfootball_clubs": "ae3800227c449447b3a337fc0aac79a8f02f4c8b",
+  "openfootball_deutschland": "c34532ab6950aa0089ef1c736ffdb8c818c3356f",
+  "openfootball_england": "9ee7a0c351805c99cc334478a9bf04b7d0432fec",
+  "openfootball_espana": "80035a93dd4920985af52aa097a54a6fb888563b",
+  "openfootball_europe": "63df627f3c87ce71708f016522ea236cf74332c3",
+  "openfootball_italy": "48954d163c312aa705efacb64f771267031fe6eb"
+ },
+ "temporadas": [
+  "2013-14",
+  "2026-27"
+ ],
+ "competiciones": 34,
+ "archivos_leidos": 272,
+ "partidos": 77061,
+ "jugados": 72757,
+ "en_la_cancha": 72709,
+ "clubes": 1631,
+ "clubes_por_origen": {
+  "clubs": 1044,
+  "sin ficha": 556,
+  "manual": 31
+ },
+ "carpetas_corregidas": {
+  "be.1 2021-22": "2020-21"
+ },
+ "noventa_minutos_por_confirmar": [
+  "es.copa 2023-24: CP Cacereño - CD Castellón",
+  "at.copa 2023-24: ASK Voitsberg - First Vienna FC",
+  "at.copa 2023-24: SV Bad Schallerbach - WSG Tirol",
+  "at.copa 2023-24: ASK Klagenfurt - FC Admira Wacker"
+ ]
+}
